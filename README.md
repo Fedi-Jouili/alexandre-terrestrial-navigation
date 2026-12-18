@@ -58,7 +58,7 @@ Neo4j 5.26 (Docker)  →  Cypher (src/graphs, networks.Q)  →  Python (src/logi
 | M2 | livraisons optimales aux dépôts | programmation linéaire (GLOP), dualité |
 | M3 | ouverture des dépôts | PLNE à grand M |
 
-Formulations complètes : `reports/final/formulations/formulations.pdf` et chapitre 5 du rapport.
+Formulations complètes : `Poster_Package_Definitive/formulations/formulations.pdf` et chapitre 5 du rapport.
 
 ## 6. Principaux résultats vérifiés
 
@@ -87,9 +87,7 @@ RO/
 ├── notebooks/               01 à 15, exécutés
 ├── experiments/             protocoles gelés et leurs empreintes SHA-256, scripts E1 et E2
 ├── results/                 v2/ (gelés), v3/, final/ (expériences, figures, preuves)
-├── reports/final/           rapport final (PDF et sources LaTeX)
 ├── Poster_Package_Definitive/   dossier documentaire du poster (textes, figures, tableaux)
-├── poster/                  poster initial (LaTeX et PDF)
 ├── documentation/           guides : tableau de bord, Neo4j et Docker, soutenance, explications
 ├── references/              bibliographie (BibTeX)
 ├── suivi/                   plan, état du projet, audits, évaluations et révisions, avec leurs preuves
@@ -98,8 +96,8 @@ RO/
 ```
 
 Non versionnés (voir `.gitignore`) : `.env`, environnement virtuel, base et sauvegardes Neo4j, quelques données
-brutes lourdes ou à redistribution non établie (retéléchargeables, URL et empreintes dans le journal), anciennes
-versions archivées localement.
+brutes lourdes ou à redistribution non établie (retéléchargeables, URL et empreintes dans le journal), et les dossiers
+`reports/` (rapport) et `poster/` (poster initial), conservés par l'auteur hors du dépôt.
 
 ## 8. Installation
 
@@ -150,8 +148,7 @@ La barre latérale indique l'état de Neo4j, l'instance servie et la version. Gu
 .venv\Scripts\python tools\build_fond_carte.py               # fond en relief et toponymes (après fetch_natural_earth_relief.py)
 .venv\Scripts\python tools\export_carte_poster.py            # figures cartographiques du poster
 .venv\Scripts\python tools\run_notebooks.py 15               # notebook 15 en noyau neuf
-.venv\Scripts\python tools\build_final_report.py             # rapport final (XeLaTeX, Biber)
-.venv\Scripts\python tools\build_poster_package_definitive.py   # dossier documentaire du poster et son archive zip
+.venv\Scripts\python tools\build_final_report.py             # rapport final (XeLaTeX, Biber ; nécessite le dossier reports/, hors dépôt)
 ```
 
 Les protocoles gelés (`experiments/PROTOCOL_v2.md`, `PROTOCOL_v3_logistique_resistance.md`,
@@ -172,8 +169,8 @@ retéléchargent avec les scripts `tools/fetch_*.py` ; leurs empreintes permette
 
 | Livrable | Emplacement |
 |---|---|
-| Rapport final (27 pages) | `reports/final/rapport_final.pdf` ; sources `reports/final/rapport_final_template.tex` |
-| Poster | `poster/poster.pdf` (poster initial) ; le poster définitif se compose à partir du dossier documentaire `Poster_Package_Definitive/` (textes, figures, tableaux), qui ne contient pas de poster graphique |
+| Rapport final (27 pages) | non publié dans ce dépôt (disponible auprès de l'auteur) |
+| Poster | non publié dans ce dépôt ; le dossier documentaire `Poster_Package_Definitive/` (textes, figures, tableaux, formulations) en contient les éléments, sans poster graphique |
 | Notebooks | `notebooks/01_…` à `15_Navigation_Optimization_and_Neo4j_Integration.ipynb` |
 | Tableau de bord | `dashboard/` (18 pages) |
 | Graphe Neo4j | `tools/neo4j_import.py`, requêtes `neo4j/queries/queries.cypher` |

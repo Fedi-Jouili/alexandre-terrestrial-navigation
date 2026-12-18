@@ -72,3 +72,7 @@ desktop.ini
 ~$*
 suivi/**/sources_avant/**/*.zip
 suivi/**/sources_avant/**/*.pdf
+
+# ===== Livrables conservés en local seulement (choix de l'auteur) =====
+poster/
+reports/
