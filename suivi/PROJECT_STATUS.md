@@ -390,3 +390,7 @@ cette archive.
   historiques laissés intacts, empreintes revérifiées) ; scripts de surveillance temporaires archivés ; doublons
   `results/nbrun_*.err`, journaux vides et dossiers vides supprimés ; `.gitignore` complété (archive, zip du poster,
   fichiers bruts de plus de 25 Mo). Tests : 336 réussis.
+- Suppressions validées par l'auteur (2026-12-18) : dossier local `archive/` (anciens dossiers poster, copie parasite
+  `notebooks/Data`, anciennes captures, scripts de surveillance), 8 sauvegardes Neo4j anciennes et l'archive .tgz du
+  12/12 (les 2 sauvegardes du 16/12 sont conservées), 13 anciennes captures du tableau de bord,
+  `tools/build_poster_package_final.py`.

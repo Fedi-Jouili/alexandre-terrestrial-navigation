@@ -1,29 +1,74 @@
+# ===== Secrets (mots de passe dans .env, jamais versionnés ; voir .env.example) =====
 .env
-.venv/
-__pycache__/
-.ipynb_checkpoints/
-.pytest_cache/
-neo4j/data/
-notebooks/Data/
-# fichiers auxiliaires de LaTeX (rapport et poster) ; les journaux de validation (*.log) restent versionnés
-reports/**/*.aux
-reports/**/*.log
-reports/**/*.out
-reports/**/*.toc
-poster/**/*.aux
-poster/**/*.log
-poster/**/*.out
-neo4j/backups/
-dashboard/.streamlit/secrets.toml
+.env.*
+!.env.example
 .streamlit/secrets.toml
-# --- publication GitHub (2026-12-18) ---
-# archive locale (anciens livrables, rangements) et éditeur
-archive/
-.vscode/
-# archive du dossier poster : régénérée par tools/build_poster_package_definitive.py (le dossier est versionné)
-Poster_Package_Definitive.zip
-# données brutes trop lourdes pour GitHub (> 25 Mo) : retéléchargeables, empreintes dans Data/metadata/download_log.csv
+dashboard/.streamlit/secrets.toml
+
+# ===== Python =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# ===== LaTeX : sous-produits de compilation (les PDF restent versionnés) =====
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+reports/**/*.log
+poster/**/*.log
+
+# ===== Neo4j : base et sauvegardes locales (reconstruites par tools/neo4j_import.py) =====
+neo4j/data/
+neo4j/backups/
+
+# ===== Données brutes trop lourdes pour GitHub (> 20 Mo) =====
+# retéléchargeables ; URL et SHA-256 dans Data/metadata/download_log.csv
 Data/raw/natural_earth/HYP_50M_SR_W.zip
 Data/raw/logistics/needs/who_domestic_water_2020.pdf
 Data/raw/pleiades/pleiades-locations-latest.csv.gz
 Data/raw/pleiades_gis_data.zip
+notebooks/Data/
+# AWMC « open water » : 17 régions (≈ 165 Mo), lues par aucun script ; retéléchargeables (dépôt AWMC/geodata)
+Data/raw/awmc/*open_water_osm_edits*
+
+# ===== Données brutes à redistribution non établie (conservées en local, retéléchargeables) =====
+# Harvard Dataverse, ports antiques : « custom terms » ; rapports FAO et OMS : droits des éditeurs
+Data/raw/ancient_ports/
+Data/raw/logistics/needs/*.pdf
+
+# ===== Historique interne non publié (conservé en local) =====
+# anciennes versions du rapport, du poster et des guides ; captures des évaluations du tableau de bord
+reports/archive_*/
+poster/archive_*/
+documentation/archive/
+suivi/Dashboard_Evaluation/screenshots/
+suivi/Dashboard_Evaluation_Final/screenshots/
+suivi/Cartographie_Revision/captures/
+
+# ===== Produits régénérables et archive locale =====
+Poster_Package_Definitive.zip
+archive/
+
+# ===== Système et éditeurs =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+suivi/**/sources_avant/**/*.zip
+suivi/**/sources_avant/**/*.pdf
