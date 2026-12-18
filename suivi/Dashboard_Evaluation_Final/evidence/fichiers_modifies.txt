@@ -1,0 +1,57 @@
+MODIFIÉS
+dashboard/app.py
+dashboard/components/cartes.py
+dashboard/components/layout.py
+dashboard/components/theme.py
+dashboard/pages/p01_accueil.py
+dashboard/pages/p02_contexte_historique.py
+dashboard/pages/p04_graphe_neo4j.py
+dashboard/pages/p05_modelisation.py
+dashboard/pages/p07_resultats_e1.py
+dashboard/pages/p08_resultats_e2.py
+dashboard/pages/p09_incertitude.py
+dashboard/pages/p10_testabilite_historique.py
+dashboard/pages/p11_conclusions.py
+dashboard/pages/p12_atlas.py
+dashboard/pages/p13_fiche_armee.py
+dashboard/pages/p15_logistique_climat.py
+dashboard/pages/p16_scenarios.py
+dashboard/pages/p17_validation_couplage.py
+dashboard/pages/p18_cartographie.py
+dashboard/services/cartographie.py
+dashboard/services/logistics.py
+src/logistics/model.py
+src/maps/carto.py
+compose.yaml
+README.md
+documentation/DASHBOARD_GUIDE.md
+PROJECT_STATUS.md
+
+CRÉÉS
+dashboard/tests/test_corrections_evaluation.py
+dashboard/VERSION
+src/logistics/resolution.py
+src/logistics/statuts.py
+tests/test_statuts_resolution.py
+pytest.ini
+
+APRÈS LA MISSION — régénération du rapport et du poster avec 300 tests (17-18/12, sur demande)
+Code et gabarit modifiés (originaux dans sources_avant_corrections/) :
+tools/build_poster_package_definitive.py
+tools/dashboard_screenshots.py
+reports/final/rapport_final_template.tex
+Documentation mise à jour :
+README.md
+PROJECT_STATUS.md (§15, §16)
+Produits régénérés :
+reports/final/rapport_final.tex, .pdf (et fichiers auxiliaires LaTeX)
+reports/final/figures/capture_decision.png, couplage.png
+results/final/key_numbers_final.json
+results/final/evidence/pytest_final.log, pytest_controle.log, build_rapport.log, build_dossier_poster.log
+Poster_Package_Definitive/ et Poster_Package_Definitive.zip
+dashboard/screenshots/ (23 captures refaites ; anciennes dans archive_avant_corrections_2026-12-17/)
+Archives créées (anciens fichiers) :
+results/final/evidence/pytest_final_cartographie_255.log, pytest_controle_cartographie_255.log,
+build_rapport_cartographie_255.log, build_dossier_poster_cartographie_255.log
+Preuves corrigées (mot de passe masqué) :
+Dashboard_Evaluation_Final/evidence/docker_inspect_dashboard_avant.json, docker_inspect_dashboard_apres.json

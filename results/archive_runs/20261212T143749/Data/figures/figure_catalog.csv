@@ -1,0 +1,28 @@
+figure,nature,caption,png,pdf
+eda/06_pleiades_carte_compatibilite,"historique (EDA, notebook 01)",06 pleiades carte compatibilite,True,False
+eda/06_pleiades_carte_etablissements,"historique (EDA, notebook 01)",06 pleiades carte etablissements,True,False
+eda/06_pleiades_dates,"historique (EDA, notebook 01)",06 pleiades dates,True,False
+eda/06_pleiades_noms_par_lieu,"historique (EDA, notebook 01)",06 pleiades noms par lieu,True,False
+eda/06_pleiades_precision,"historique (EDA, notebook 01)",06 pleiades precision,True,False
+eda/06_pleiades_types,"historique (EDA, notebook 01)",06 pleiades types,True,False
+eda/07_other_sources_search_results_documentary_csv_year,"historique (EDA, notebook 01)",07 other sources search results documentary csv year,True,False
+eda/09_carte_zone_etude,"historique (EDA, notebook 01)",09 carte zone etude,True,False
+03_indicators/indicator_status,historique (méta-analyse),"Statut des indicateurs envisagés pour P, D, C",True,True
+03_indicators/chronology,historique,"Chronologie des épisodes (Arrien, années conventionnelles)",True,True
+03_indicators/map_documented_episodes,historique,"Carte des lieux des épisodes ; tracé = ordre narratif, pas itinéraire",True,True
+03_indicators/coverage_bias,historique (méta-analyse),Nombre de lieux Pleiades par bande de longitude,True,True
+04_graph/place_degree_distribution,historique (graphe de connaissances),Distribution des degrés des nœuds Place,True,True
+04_graph/event_subgraph,historique (graphe de connaissances),"Événements, lieux et source dans Neo4j",True,True
+05_modeling/toy_graph,illustratif (graphe fictif),Graphe jouet à 5 sommets utilisé pour l'exemple résolu à la main,True,True
+06_algorithms/shortest_path_times,expérimental (synthétique),Temps des algorithmes de plus court chemin selon n,True,True
+06_algorithms/heuristic_gap_n10,expérimental (synthétique),"Écart des heuristiques à l'optimum exact, n=10",True,True
+10_final/methodology_diagram,illustratif (diagramme méthodologique),Enchaînement des phases et séparation des deux volets,True,True
+10_final/abstract_weighted_graph,expérimental (synthétique),Graphe abstrait pondéré et solution de compromis,True,True
+07_multiobjective/pareto_projections,expérimental (synthétique),Projections 2D du front exact et des solutions trouvées par somme pondérée et ε-contrainte,True,True
+07_multiobjective/pareto_3d,expérimental (synthétique),Front tri-objectif exact en 3D,True,True
+07_multiobjective/weight_sensitivity,expérimental (synthétique),Solution optimale en fonction des poids,True,True
+07_multiobjective/tradeoff_matrix,expérimental (synthétique),Corrélations de rang entre objectifs le long du front exact,True,True
+08_benchmark/heuristic_optimality_rate,expérimental (synthétique),Taux d'optimum atteint par les heuristiques selon n,True,True
+08_benchmark/runtime_scaling,expérimental (synthétique),"Temps de calcul selon n (médiane, déciles)",True,True
+08_benchmark/front_quality,expérimental (synthétique),Hypervolume et couverture des fronts approchés,True,True
+09_sensitivity/robustness_vs_uncertainty,expérimental (synthétique),Stabilité de l'optimum et survie du front de Pareto sous perturbation des paramètres,True,True

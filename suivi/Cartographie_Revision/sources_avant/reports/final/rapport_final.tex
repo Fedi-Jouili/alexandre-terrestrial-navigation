@@ -1,0 +1,534 @@
+% Rapport final — gabarit. Les marqueurs (clé entre doubles chevrons) sont remplacés par tools/build_final_report.py à partir de
+% src/evaluation/final_numbers.py (aucun chiffre saisi à la main). Ne pas éditer rapport_final.tex directement.
+\documentclass[11pt,a4paper]{report}
+\usepackage{fontspec}
+\usepackage[french]{babel}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,longtable}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[backend=biber,style=authoryear,maxcitenames=2,maxbibnames=6,uniquelist=false]{biblatex}
+\addbibresource{../../references/references.bib}
+\graphicspath{{figures/}{../../results/v3/figures/}{../../results/final/figures/}}
+\setlength{\parskip}{3pt}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\begin{document}
+\begin{titlepage}
+\centering
+{\large École Supérieure de la Statistique et de l'Analyse de l'Information (ESSAI)\\ Université de Carthage\par}
+\vspace{3.5cm}
+{\LARGE\bfseries Aide à la navigation terrestre\\ par la recherche opérationnelle\par}
+\vspace{0.8cm}
+{\Large Alexandre le Grand (334--323 av. J.-C.) : graphes de connaissances, climat et optimisation multicritère\par}
+\vspace{2.5cm}
+{\large Projet de recherche opérationnelle\par}
+\vspace{0.6cm}
+{\large Fedi Jouili\\ 2\textsuperscript{e} année, groupe A\par}
+\vfill
+{\large Décembre 2026\par}
+\end{titlepage}
+
+\tableofcontents
+
+% ======================================================================================================
+\chapter{Introduction}
+\section{Contexte et motivation}
+Le sujet demande un tableau de bord d'aide à la navigation fondé sur un graphe de connaissances Neo4j et sur des
+modèles de recherche opérationnelle : un véhicule et ses caractéristiques, des étapes, des contraintes
+réglementaires, des conditions météorologiques et climatiques, des indicateurs de durée, de consommation et de
+sécurité, et des scénarios d'optimisation comparables. L'enseignant ayant autorisé une trajectoire terrestre, nous
+avons retenu la navigation terrestre d'une armée en marche, la campagne d'Alexandre le Grand (334--323 av. J.-C.) :
+c'est un déplacement long, contraint par l'eau, les vivres, la neige des cols et la chaleur, et documenté par des
+sources lisibles.
+
+Ce choix impose une séparation stricte. Le volet \emph{historique} est descriptif et rétrospectif : il documente ce
+que rapportent les sources, avec leur incertitude. Le volet \emph{expérimental} porte toutes les optimisations sur
+des réseaux \emph{abstraits} de navigation générique, sans aucune correspondance avec des lieux réels. Aucun
+itinéraire militaire n'est optimisé et aucune recommandation opérationnelle n'est formulée.
+
+\section{Problématique}
+\begin{quote}\itshape
+Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il d'intégrer les contraintes de navigation terrestre et de comparer des scénarios abstraits de déplacement afin d'éclairer la prise de décision ?
+\end{quote}
+Cette formulation est notre formulation de travail, sous réserve de validation par l'enseignant.
+
+\section{Objectifs}
+\begin{enumerate}
+\item Structurer les données (véhicule, étapes, contraintes, zones climatiques, itinéraires) dans un graphe Neo4j
+conforme au schéma du sujet, avec la provenance de chaque observation historique.
+\item Extraire par Cypher les paramètres et les contraintes des modèles, et les transmettre aux solveurs.
+\item Formuler et valider des modèles exacts : plus court chemin sous contraintes de ressources (programmation
+dynamique et PLNE), programmation linéaire et dualité, PLNE à grand M, optimisation multicritère.
+\item Démontrer expérimentalement ce que le couplage graphe -- solveurs apporte à la décision.
+\item Offrir un tableau de bord interactif permettant de comparer deux scénarios.
+\end{enumerate}
+
+\section{Organisation du rapport}
+Le chapitre~\ref{ch:donnees} présente l'adaptation du sujet et les données ; le chapitre~\ref{ch:graphe} le graphe de
+connaissances ; le chapitre~\ref{ch:modeles} les modèles ; le chapitre~\ref{ch:couplage} le couplage et son
+expérience comparative ; le chapitre~\ref{ch:resultats} les résultats ; le chapitre~\ref{ch:dashboard} le tableau de
+bord ; le chapitre~\ref{ch:discussion} la discussion et la validation.
+
+% ======================================================================================================
+\chapter{Adaptation du sujet et données}\label{ch:donnees}
+\section{Correspondance avec le sujet}
+\begin{table}[h]\centering\small
+\caption{Correspondance entre le schéma du sujet et le projet.}\label{tab:corresp}
+\begin{tabularx}{\textwidth}{@{}lXX@{}}\toprule
+Sujet & Volet historique (descriptif) & Volet expérimental (abstrait, optimisé) \\\midrule
+Ship & \code{Army} : effectifs, besoins, autonomies & \code{NetVehicle} : convoi générique \\
+Port & \code{Place} : lieu attesté (Pleiades) & \code{NetNode} : étape abstraite \\
+Leg & \code{Leg} : segment documenté ou modélisé & \code{NetLeg} : arc \\
+Route & \code{Route} : itinéraire décrit par les sources & \code{NetRoute} : itinéraire calculé \\
+WeatherZone & normales climatiques modernes & \code{NetZone} : profil synthétique \\
+Regulation & \code{Constraint} : neige, chaleur, eau, vivres & \code{NetConstraint} : neige, fermeture, autonomies \\
+\bottomrule\end{tabularx}
+\end{table}
+Les « réglementations » deviennent des \emph{contraintes physiques ou d'exploitation} : chute de neige, fermeture
+saisonnière d'un passage, autonomie en eau et en vivres. Ce ne sont pas des règles juridiques ; c'est l'adaptation
+du concept de réglementation au déplacement terrestre. Les relations du sujet sont conservées telles quelles :
+\code{DEPARTS\_FROM}, \code{ARRIVES\_AT}, \code{CROSSES}, \code{SUBJECT\_TO}, \code{APPLIES\_TO}.
+
+\section{Contexte historique et sources}
+La campagne est documentée par Arrien \parencite{arrian_chinnock1884}, Diodore \parencite{diodorus_welles1963},
+Plutarque \parencite{plutarch_perrin1919}, Quinte-Curce et Justin ; les lieux viennent du gazetteer Pleiades
+\parencite{pleiades}. Le projet rassemble 274 fichiers bruts issus de 29 sources, tous
+journalisés avec leur empreinte SHA-256. 220 observations historiques ont été relevées
+(214 retenues après retrait des doublons), chacune avec l'extrait vérifié dans le chapitre
+cité. Les traditions sont distinguées (Arrien d'une part, la vulgate de l'autre), et les contradictions sont
+conservées, jamais moyennées.
+
+\section{Ressources de l'armée}
+Les sources donnent 16 effectifs ou renforts, 19 observations de ravitaillement et
+15 épisodes météorologiques. 22 paramètres de besoins sont documentés : ration d'une
+chénice de blé (Hérodote 7.187, Polybe 6.39) convertie avec \textcite{smith1890} et l'USDA \parencite{usdafdc} ;
+besoins en eau de l'homme \parencite{who2020water} et du cheval \parencite{omafra2023} ; énergie
+\parencite{fao2004energy} ; vitesse de route de 30~km/j \parencite{scheidel2015orbis}. Les autonomies sont de
+4~jours d'eau (Diodore 17.49) et de 30~jours de vivres (Plutarque~15). Ce sont des ordres de grandeur déclarés,
+réutilisés pour le véhicule abstrait. Les sources ne donnent aucun effectif d'ensemble des bêtes de somme ni de
+l'armement de l'armée en marche. Les mentions chiffrées qui existent sont dispersées et rattachées à des épisodes
+(section~\ref{sec:ameliorations}) ; elles ne sont ni extrapolées ni utilisées par les modèles.
+
+\section{Climat}
+Le climat des étapes est décrit par les normales NASA POWER \parencite{nasapower}, réanalyse MERRA-2
+\parencite{gelaro2017}, sur 2001--2025, en 43 points. C'est une approximation \emph{moderne}
+déclarée : elle ne reconstitue pas le climat de 334--323 av. J.-C. La variable \code{T2M\_MAX} de la climatologie
+POWER est le maximum absolu de la période ; nous utilisons la moyenne des maxima journaliers, recalculée sur les
+séries journalières (écart moyen de 9~°C). On obtient 152 alertes mensuelles, dont
+116 de chaleur.
+
+\section{Hypothèses et limites des données}
+Les distances historiques exactes, les points d'eau intermédiaires et la mesure météorologique antique sont
+inconnus. Aucune de ces informations n'est complétée : une absence de mention est « non documentée », jamais zéro.
+
+\section{Contrôles complémentaires des données}\label{sec:ameliorations}
+Ces contrôles ont été ajoutés après la finalisation. Ils sont descriptifs et ne modifient ni les tables validées ni
+les expériences.
+\begin{itemize}
+\item \textbf{Altitude.} Pour 5 points sur 43, l'altitude du lieu (modèle
+numérique de terrain) diffère de plus de 500~m de celle de la maille du climat, jusqu'à 1\,631~m. Une
+correction par le gradient de l'atmosphère type ($-6{,}5$~°C/km, hypothèse déclarée, sensibilité de $-5$ à $-8$)
+donne 126 alertes chaleur au lieu de 116.
+\item \textbf{Seconde réanalyse.} Pour les 15 étapes des cas d'étude, ERA5 (1991--2020) et POWER
+diffèrent en moyenne de 1{,}65~°C sur la moyenne des maxima journaliers. L'écart dépasse 3~°C en
+montagne. C'est l'incertitude du climat \emph{moderne} ; aucune des deux réanalyses n'est le climat antique.
+\item \textbf{Hydrographie.} 3 étapes sur 15 sont à moins de 10~km d'une eau
+intérieure de l'AWMC, dérivée du Barrington Atlas. Natural Earth ne retient que les grands cours d'eau. Ces distances
+sont une indication géographique, jamais une preuve d'eau disponible.
+\item \textbf{Bématistes.} 12 distances sur 17 relient deux lieux localisés dans Pleiades.
+Le facteur de détour implicite va de 0{,}74 à 2{,}42, et seuls 4 segments sont
+compatibles avec la plage $[1{,}2 ; 1{,}5]$ du protocole. Une valeur inférieure à 1 signale une identification ou un
+nombre douteux. Le texte transmis n'étaye donc que partiellement cette plage.
+\item \textbf{Double codage de R5.} 2 codeurs aveugles retrouvent toutes les cotes d'origine ($\kappa$ pondéré
+minimal 1, 24 extraits vérifiés mot pour mot). Ces codeurs sont des agents d'IA : l'accord
+mesure surtout la clarté de l'échelle, et un second codeur humain reste nécessaire.
+\item \textbf{Équipement et bêtes de somme.} Un relevé dans les cinq auteurs recense 122 mentions
+(bêtes de somme, chariots, chevaux, éléphants, armes, vivres), toutes à extrait vérifié mot pour mot. Les valeurs
+chiffrées sont lisibles dans leur extrait. Ce sont des mentions ponctuelles : par exemple des armures pour
+25\,000 fantassins à l'Acésinès (Diodore 17.95), ou les mulets et chameaux du trésor de Persépolis (Plutarque~37).
+\item \textbf{Épisodes supplémentaires.} Thèbes, Cyropolis, Massaga et Sangala apportent 18 observations
+retenues. Sur 16 épisodes, 13 sont classables, et l'ordre des 12 épisodes d'origine reste stable
+($\tau = $ 0{,}89). Les résultats à 12 épisodes, issus du protocole figé, ne sont pas modifiés.
+\end{itemize}
+
+% ======================================================================================================
+\chapter{Graphe de connaissances}\label{ch:graphe}
+\section{Modélisation Neo4j}
+Le graphe (Neo4j 5.26, Docker) compte 10\,974 nœuds et 38\,299 relations, dont 701
+nœuds expérimentaux. Les deux espaces sont séparés : aucune relation ne relie un nœud expérimental à un nœud
+historique, ce qu'un contrôle automatique vérifie. Les identifiants sont uniques (contraintes d'unicité et index),
+et chaque relation documentaire porte sa source. La figure~\ref{fig:schema} montre le schéma réel, extrait de la
+base.
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.92\textwidth]{v3_neo4j_schema.png}
+\caption{Schéma réel du volet historique (extrait), avec les comptes lus dans la base.}\label{fig:schema}
+\end{figure}
+
+\section{Réseaux expérimentaux}
+19 réseaux abstraits sont enregistrés : un réseau simple, un réseau à contraintes saisonnières (col fermé
+l'hiver), une chaîne à ressources limitées, un réseau à contraintes incompatibles, un réseau à plusieurs solutions
+efficaces, un réseau multicritère, un réseau isolé pour la mise à jour dynamique, et 12 réseaux générés de 8 à
+20 nœuds. Chacun est défini dans \code{src/logistics/networks.py}, écrit en JSON (empreinte SHA-256) puis importé par
+\code{MERGE} : une seconde importation ne crée aucun doublon.
+
+\section{Requêtes Cypher}
+Le catalogue compte 35 requêtes documentées. Les requêtes d'extraction du solveur suivent les
+relations du sujet :
+\begin{verbatim}
+MATCH (l:NetLeg {net_id: $id})-[s:SUBJECT_TO]->(k:NetConstraint)
+      -[:APPLIES_TO]->(v:NetVehicle)
+RETURN l.leg_id AS arc, k.type AS contrainte, s.mois AS mois, k.valeur AS valeur
+\end{verbatim}
+
+\section{Validation de la base}
+La validation (script \code{tools/neo4j\_validate.py}, option \code{--reimport}) réussit 15 contrôles sur
+15 : les comptes de la base égalent ceux recalculés depuis les fichiers ; il n'y a ni doublon, ni
+relation documentaire sans source, ni orphelin non expliqué ; le réimport est idempotent ; la persistance est vérifiée
+après redémarrage.
+
+% ======================================================================================================
+\chapter{Modèles de recherche opérationnelle}\label{ch:modeles}
+\section{Graphe et données du modèle}
+Un réseau est un graphe orienté $G=(V,A)$ d'origine $s$ et de destination $t$. L'arc $(i,j)$ a une longueur $d_{ij}$
+et une durée en jours entiers $\tau_{ij}(t)=\lceil d_{ij}f/(v\,m_{ij}\,s_{ij}(t))\rceil$ ($v$ : vitesse ; $f$ : détour ;
+$m$ : facteur de montagne ; $s$ : facteur de neige le mois du départ). L'arc est fermé les mois de
+$\Phi_{ij}\subset\{1,\dots,12\}$. Le véhicule emporte au plus $\bar W$ jours d'eau et $\bar F$ jours de vivres ; les étapes de
+$L_W$ et $L_F$ permettent de les reconstituer.
+
+\section{Modèle M1 : plus court chemin sous contraintes de ressources}
+\subsection{Programmation dynamique (étiquetage)}
+Une étiquette est un état $(i,t,w,f,\delta)$ : étape, date, eau, vivres, jours de marche sans eau. Par un arc ouvert au
+mois de $t$, la transition est admissible si $f\ge\tau$ et $\delta+(\tau-w)^+\le\varepsilon$ ; alors
+\[ w'=\begin{cases}\bar W & j\in L_W\\ (w-\tau)^+ & \text{sinon}\end{cases},\qquad
+   f'=\begin{cases}\bar F & j\in L_F\\ f-\tau & \text{sinon}\end{cases},\qquad \delta'=\delta+(\tau-w)^+. \]
+À étape et date égales, $(w,f,\delta)$ domine $(w',f',\delta')$ si $w\ge w'$, $f\ge f'$ et $\delta\le\delta'$. Cette règle est
+valide car les transitions sont monotones : davantage d'eau ou de vivres n'interdit aucune suite de décisions.
+L'attente est un arc explicite, car la durée dépend de la saison (le temps n'est pas FIFO). Les étiquettes sont
+traitées par date croissante \parencite{irnich2005}.
+
+\subsection{PLNE sur le réseau espace-temps}
+Sur le réseau des couples $(i,t)$, on cherche un flot unitaire $x_a\in\{0,1\}$ avec des variables de ressources
+$W_v\in[0,\bar W]$, $F_v\in[0,\bar F]$, $\Delta_v\in[0,\varepsilon]$ et de manque $g_a\ge0$ :
+\[ \min \sum_{a\to(t,\cdot)} \mathrm{date}(a)\,x_a+\frac{1}{H+2}\sum_{v=(t,\cdot)}\Delta_v \]
+sous la conservation du flot et, pour tout arc $a=(u\to v)$,
+\begin{align*}
+& F_u\ge c^F_a x_a, && F_v\le F_u-c^F_a+M_F(1-x_a) \quad (v\notin L_F),\\
+& g_a\ge c^W_a-W_u-M_W(1-x_a),\quad g_a\le c^W_a x_a, && W_v\le W_u-c^W_a+g_a+M_W(1-x_a) \quad (v\notin L_W),\\
+& \Delta_v\ge\Delta_u+g_a-M_\Delta(1-x_a), &&
+\end{align*}
+où $L_W$ et $L_F$ sont les étapes qui fournissent l'eau et les vivres (la consommation d'un arc d'attente y est
+nulle). Les constantes $M_W=\bar W+c_{\max}$ et $M_F=\bar F+c_{\max}$ sont les plus petites valeurs communes à tous
+les arcs qui relâchent ces contraintes dans tous les cas quand $x_a=0$. La constante $M_\Delta=\min(\varepsilon,H)+c_{\max}$
+est valide mais pas minimale : $\min(\varepsilon,H)$ suffirait, puisque $g_a=0$ quand $x_a=0$. Le modèle est résolu par SCIP via OR-Tools \parencite{ortools}. Le front (arrivée, jours sans eau) s'obtient
+par $\varepsilon$-contrainte exacte \parencite{haimes1971}.
+
+\section{Modèle M2 : programmation linéaire et dualité}
+Sur un itinéraire fixé, on pré-positionne des vivres : $\tau_k$ jours de besoin sur l'arc $k$, capacité $F$, coût
+$c_k$ (distance de la base au dépôt $k$).
+\[ \min\sum_k c_kq_k\quad\text{s.c.}\quad y_{k-1}+q_k+r_k-y_k=\tau_{k-1}\ (u_k),\qquad y_k\le F\ (v_k\le0),\qquad
+   y_k\ge\tau_k\ (w_k\ge0). \]
+La contrainte de couverture $y_k\ge\tau_k$ interdit un stock négatif en route. Le dual,
+\[ \max\sum_k\tau_{k-1}u_k+F\sum_kv_k+\sum_k\tau_kw_k\quad\text{s.c.}\quad -u_k+u_{k+1}+v_k+w_k\le0,\ u_k\le c_k, \]
+est écrit explicitement et résolu séparément. Le primal est résolu par le simplexe (GLOP) ; la dualité forte et les
+écarts complémentaires sont vérifiés. La valeur marginale d'un jour de besoin sur l'arc $k$ vaut $u_{k+1}+w_k$.
+
+\section{Modèle M3 : PLNE et méthode du grand M}
+L'ouverture du dépôt $k$ est une variable $z_k\in\{0,1\}$ avec $q_k\le F\,z_k$ et $\sum_k z_k\le K'$. La constante
+$M=F$ est valide, car une livraison ne peut dépasser la capacité moins le stock d'arrivée ($q_k\le F-a_k\le F$) ;
+elle est atteinte lorsque le convoi arrive à l'étape sans stock ($a_k=0$).
+
+\section{Optimisation multicritère}
+Chaque itinéraire est évalué sur cinq critères à minimiser : durée, jours sans eau, ressources pour 1\,000 hommes,
+ressources pour 1\,000 animaux, difficulté. On utilise la dominance de Pareto, le front exact, l'$\varepsilon$-contrainte
+et la somme pondérée normalisée \parencite{ehrgott2005}. Une solution efficace est dite supportée si elle optimise une
+somme pondérée à poids strictement positifs (test par programme linéaire). La somme pondérée n'atteint pas les
+solutions non supportées. Sous incertitude, chaque critère est un intervalle ; la Proposition~1 caractérise
+l'efficacité possible et nécessaire par deux scénarios extrêmes.
+
+% ======================================================================================================
+\chapter{Couplage Neo4j et optimisation}\label{ch:couplage}
+\section{Architecture}
+\begin{figure}[h]\centering
+\includegraphics[width=\textwidth]{couplage.png}
+\caption{Chaîne fonctionnelle réellement exécutée : données, graphe, Cypher, adaptateur, solveurs, résultats, tableau de bord.}\label{fig:couplage}
+\end{figure}
+Cinq requêtes Cypher extraient le réseau, le véhicule, les étapes, les zones, les arcs et les contraintes
+(figure~\ref{fig:couplage}). L'adaptateur \code{vers\_modele} construit les objets du modèle et refuse toute donnée
+invalide (distance manquante, étape inconnue, mois hors de 1 à 12, véhicule incomplet) ; aucune valeur n'est
+complétée silencieusement. Sans Neo4j, le tableau de bord le signale ; le mode « fichiers » est explicitement
+présenté comme un mode hors connexion qui ne démontre pas le couplage.
+
+\section{Validation de bout en bout}
+Des tests exécutent la chaîne réelle : pour les 19 réseaux, le modèle construit depuis Neo4j est identique
+à celui construit depuis les fichiers ; les fronts et coûts retrouvés depuis Neo4j égalent les calculs manuels ; une
+infaisabilité est expliquée ; le réimport est idempotent ; une route calculée est réécrite dans le graphe
+(\code{NetRoute}).
+
+\section{Expérience comparative A/B/C}
+Le protocole a été figé avant le calcul confirmatoire (empreinte SHA-256). Trois configurations reçoivent le même
+solveur : \textbf{A}, sans les contraintes saisonnières \code{SUBJECT\_TO} ; \textbf{B}, avec toutes les informations
+lues dans des fichiers ; \textbf{C}, avec les mêmes informations extraites de Neo4j. La comparaison A/B mesure l'effet
+de l'information ; la comparaison B/C celui du support. L'expérience porte sur 76 cas (19 réseaux, 4 mois de
+départ).
+
+\begin{figure}[h]\centering
+\includegraphics[width=\textwidth]{abc_comparaison.png}
+\caption{Expérience A/B/C : plans A irréalisables par saison, retards des plans A rejoués, temps d'extraction.}\label{fig:abc}
+\end{figure}
+
+Avec les mêmes informations, les configurations B et C donnent la même solution dans 76 cas sur
+76 : le support ne change pas l'optimum. L'extraction médiane prend 230{,}7~ms par Cypher,
+contre 0{,}8~ms depuis un fichier. Sans les contraintes saisonnières, 72 plans sont
+annoncés faisables, mais 11 d'entre eux sont irréalisables une fois rejoués sous les vraies
+contraintes (14 arcs fermés empruntés, retard maximal de 14~jours ; 4 de
+ces plans comptent aussi des jours sans vivres). Dans 4 cas, A annonce un plan alors que B
+prouve qu'il n'en existe aucun.
+
+Le protocole attendait des plans irréalisables en hiver et aucun en été. Hors du réseau NET-INCOMPATIBLE, c'est ce qui
+est observé : 7 plans irréalisables sur 17 au départ de janvier, et
+0 sur 51 au départ d'avril, de juillet ou d'octobre. NET-INCOMPATIBLE, dont
+un arc est fermé toute l'année, donne un plan irréalisable chaque mois (4 au total) : A ignore aussi
+les fermetures permanentes, et l'attendu « aucun en été » ne valait que pour les contraintes saisonnières.
+
+La PLNE de contrôle conclut dans 58 cas sur 76 (50 optimums et
+8 infaisabilités prouvées), et l'étiquetage concorde dans 58 de ces cas. Dans
+18 cas, SCIP n'a pas conclu dans la limite de 120~s : ces cas sont rapportés, et ne comptent ni comme
+accord ni comme désaccord. Les temps ont été mesurés sur une machine chargée ; ils sont indicatifs. Une vérification
+complémentaire, hors protocole, a repris ces cas après l'expérience (section~\ref{sec:complement}).
+
+\section{Mise à jour dynamique}
+Sur le réseau isolé NET-DYN, une fermeture est ajoutée dans Neo4j, avec sa provenance (motif, date) et une nouvelle
+version du réseau. Cypher la récupère, le modèle la reçoit, le solveur évite l'arc fermé et le résultat change ; le
+tableau de bord affiche le nouvel itinéraire (test automatisé) ; la restauration rend l'état initial. Ces
+7 contrôles sur 7 réussissent.
+
+\section{Interprétation}
+Neo4j n'est pas un solveur et n'améliore ni l'optimum ni le temps de calcul ; l'extraction est même plus lente que la
+lecture d'un fichier. Ce qui compte, c'est l'information que le graphe structure : sans les contraintes reliées aux
+arcs et au véhicule, la décision est fausse. Le graphe apporte ces contraintes typées et reliées, une provenance
+interrogeable et une mise à jour qui se propage sans modifier le code. Un fichier structuré bien tenu porterait la
+même information ; l'avantage du graphe tient à l'intégration, aux requêtes et à la traçabilité, pas à la
+performance.
+
+% ======================================================================================================
+\chapter{Expérimentations et résultats}\label{ch:resultats}
+\section{Exemples calculés à la main}
+Sur le réseau simple, la vitesse vaut 30~km/j et l'eau emportée 4~jours. Par A : $3+3=6$~jours ; on arrive en A avec
+1~jour d'eau, et A--T en demande 3, d'où 2~jours sans eau. Par B : $5+2=7$~jours et 1~jour sans eau. Le trajet
+direct (8~jours, 4~jours sans eau) est dominé. Étiquetage, PLNE et exploration exhaustive retrouvent le front
+$\{(6;2),(7;1)\}$. Sur la chaîne à ressources limitées, les 51~jours de besoin dépassent les 30~jours emportés : on
+remplit A (10~jours à 300~km) puis on livre 11~jours en B (750~km), soit 11\,250~jour·km. Les valeurs duales
+valent 300, 750, 750 et 750 et sont confirmées par différences finies ; le grand M retrouve l'énumération (aucun
+dépôt : infaisable ; un dépôt : 15\,750 ; deux : 11\,250).
+
+\section{Validation exacte et banc d'essai}
+\begin{table}[h]\centering\small
+\caption{Validation des méthodes exactes.}\label{tab:valid}
+\begin{tabular}{@{}lll@{}}\toprule
+Contrôle & Résultat & Méthode de référence \\\midrule
+Petits réseaux (3--4 nœuds) & 300/300 & force brute (chemins et attentes) \\
+Réseaux de 6 à 22 nœuds & 83/83 & PLNE, cas conclus en 120~s \\
+Exploration exhaustive & 56/56 & états sans dominance (plafond de 400\,000) \\
+Au moins une des deux & 99/100 & PLNE ou exploration exhaustive \\
+Cas non conclus repris & 19/19 & hors protocole (section~\ref{sec:complement}) \\
+Contrôle indépendant & 150/150 & explorateur écrit séparément \\
+Dépôts : grand M & 32/32 & énumération des sous-ensembles \\
+Dépôts : dualité forte & 32/32 & dual explicite (HiGHS) \\
+\bottomrule\end{tabular}
+\end{table}
+Le banc complémentaire compte 100 cas (92 faisables) sur des réseaux en couches de
+6 à 22 nœuds. Aucune méthode ne contredit l'étiquetage. La PLNE n'a pas conclu dans 17 cas, et
+l'exploration exhaustive a atteint son plafond dans 44 cas ; seul un cas n'a été confirmé par
+aucune des deux, et il a été repris dans la vérification complémentaire. Le temps médian de l'étiquetage reste de
+l'ordre de la milliseconde. Celui de la PLNE se compte en dizaines de secondes, sans croissance avec le nombre de
+nœuds : la médiane est la plus forte pour 10 nœuds (figure~\ref{fig:banc}). La difficulté semble tenir à la
+structure de l'instance plus qu'à sa taille ; cette hypothèse n'est pas testée ici. Sur les chaînes de dépôts, le
+temps de l'énumération croît rapidement avec le nombre de dépôts candidats ($2^k$ sous-ensembles), alors que le PL
+reste sous la milliseconde ; le temps du grand M n'a pas été chronométré séparément. Le banc a révélé un défaut : sans
+la contrainte de couverture, le programme linéaire admettait un stock négatif en route. Il a été corrigé et protégé
+par un test de non-régression, dont un test de mutation confirme qu'il détecte la réintroduction du défaut.
+
+\begin{figure}[h]\centering
+\includegraphics[width=\textwidth]{banc_temps.png}
+\caption{Temps de calcul médians selon la taille (échelle logarithmique). Pour l'exploration exhaustive, les cas
+plafonnés comptent le temps écoulé jusqu'au plafond ; pour la PLNE, les cas non conclus comptent la limite de 120~s.
+Mesures faites sur une machine chargée.}\label{fig:banc}
+\end{figure}
+
+\subsection{Vérification complémentaire des cas non conclus}\label{sec:complement}
+Après l'expérience, et hors protocole, les 19 cas non conclus ont été repris : les cas A/B/C dont la PLNE
+a atteint la limite, et le cas du banc qu'aucune méthode n'avait confirmé. L'exploration exhaustive a été relancée
+jusqu'à 1\,000\,000 d'états, et la PLNE avec une limite de 600~s. L'étiquetage est confirmé dans 19
+cas sur 19, avec 0 désaccord. La PLNE conclut dans 19 cas, dont
+15 en moins de 120~s sur la machine moins chargée. Ces résultats complètent ceux du protocole sans
+les remplacer (\code{tools/verif\_complementaire.py}).
+
+\section{Fronts de Pareto et sensibilité}
+\begin{figure}[h]\centering
+\includegraphics[width=0.48\textwidth]{v3_abstrait_M1_reseau_front.png}\hfill
+\includegraphics[width=0.48\textwidth]{v3_abstrait_sensibilite.png}
+\caption{À gauche : réseau simple et front exact. À droite : sensibilité de l'arrivée à la vitesse et à l'autonomie en eau.}\label{fig:front}
+\end{figure}
+Sur le réseau à plusieurs solutions efficaces, le front (arrivée, jours sans eau) compte trois points
+$\{(6;2),(7;1),(8;0)\}$. L'analyse de sensibilité montre le changement d'itinéraire quand la vitesse ou l'autonomie
+varient. Sur le réseau saisonnier, partir en hiver impose la plaine (col fermé), alors qu'au printemps le col est le
+plus rapide. Sur le réseau multicritère, la Proposition~1, appliquée avec des boîtes indépendantes par alternative,
+déclare toutes les alternatives « possiblement efficaces » : elle est prudente. Les scénarios communs sont plus
+informatifs, car certaines alternatives y sont efficaces partout et d'autres jamais.
+
+\section{Résultats complémentaires : comparaison d'algorithmes et testabilité}
+Une expérience de comparaison d'algorithmes porte sur 1\,440 couples (instance, problème). Une expérience de
+testabilité, sur 1\,440 instances synthétiques et selon un protocole gelé, examine si l'on peut reconnaître
+un décideur optimisateur à ses choix. Les rapports de vraisemblance médians valent 5{,}63 contre un choix
+aléatoire uniforme et 2{,}31 contre une marche aléatoire. 75~\% des chemins efficaces ne sont
+pas supportés, et un test fondé sur la somme pondérée les ignorerait. Appliquée aux sources, la question « l'itinéraire
+historique était-il optimal ? » est \emph{non testable} : les conditions d'identification ne sont pas réunies.
+
+% ======================================================================================================
+\chapter{Tableau de bord interactif}\label{ch:dashboard}
+Le tableau de bord (Streamlit, conteneur Docker, connecté à Neo4j et à OR-Tools) suit le sujet : présentation,
+navigation et environnement, recherche opérationnelle, graphe de connaissances, validation et conclusions ; les études
+complémentaires (testabilité historique, atlas, analyse documentaire) sont regroupées à la fin. La page d'aide à la
+décision :
+\begin{itemize}
+\item lit la liste des réseaux dans Neo4j ;
+\item affiche la fiche du véhicule et les contraintes \code{SUBJECT\_TO}, en distinguant celles qui agissent sur le
+modèle (fermeture, neige) de celles qui sont seulement informatives ;
+\item permet de régler deux scénarios côte à côte (mois, information complète ou incomplète, neige, budget de jours
+sans eau, attente) ;
+\item résout chaque scénario par étiquetage, méthode exacte, et affiche le statut de la solution ; la PLNE est un
+contrôle indépendant lancé à la demande, avec une limite interactive de 30~s, et une limite atteinte n'est jamais
+présentée comme une infaisabilité ;
+\item compare les indicateurs, rejoue un plan décidé sans les contraintes du graphe et explique pourquoi les résultats
+diffèrent (fermetures, attente saisonnière, infaisabilité démontrée) ;
+\item propose une synthèse pour la décision : plan, contraintes respectées, alertes, alternative efficace et coût du
+compromis ;
+\item montre le front exact, les compromis multicritères des itinéraires admissibles et la sensibilité au mois de
+départ ;
+\item n'applique le modèle des dépôts qu'aux itinéraires que seule l'autonomie en vivres rend infaisables ;
+\item enregistre un itinéraire calculé dans le graphe.
+\end{itemize}
+Les étapes réellement exécutées (connexion, requête, données extraites, paramètres, résolution, résultats,
+comparaison) sont affichées avec leur durée. D'autres pages présentent les formulations des modèles M1, M2 et M3, la
+correspondance entre les concepts du sujet et les étiquettes du graphe, puis l'expérience A/B/C, la mise à jour
+dynamique et le banc d'essai.
+
+\begin{figure}[h]\centering
+\includegraphics[width=\textwidth]{capture_decision.png}
+\caption{Capture réelle de la page d'aide à la décision (réseau à contraintes saisonnières).}\label{fig:dash}
+\end{figure}
+
+\section{Cartographie et comparaison des trajectoires}
+Une page cartographique présente les deux espaces dans des onglets distincts, sans les mélanger.
+\begin{itemize}
+\item \textbf{La carte historique.} Elle est descriptive, et ses données sont lues dans Neo4j par cinq requêtes de
+l'espace historique. Elle place 24 épisodes datés sur 25 (le Rocher sogdien, non
+localisé, n'est pas placé), les 5 itinéraires décrits par les sources et leurs 14 tronçons.
+Les segments sont des droites \emph{schématiques} entre lieux attestés, jamais un tracé reconstitué. Des couches
+activables ajoutent l'étendue de l'empire, l'hydrographie (Natural Earth, AWMC), le climat moderne du mois choisi, les
+alertes de chaleur, l'altitude, les incertitudes de localisation et le nombre d'observations vérifiées. Des filtres
+portent sur la période, le type d'épisode, l'itinéraire et la région, et un curseur suit la chronologie. Un clic sur
+un épisode, une étape d'itinéraire, un tronçon ou un point climatique ouvre sa fiche : lieu, date, coordonnées, niveau
+de certitude, sources, observations, climat moderne et indications géographiques ; une information absente est
+signalée comme telle.
+\item \textbf{Le réseau expérimental.} Il trace les solutions effectivement calculées par les solveurs : durée
+minimale, déficit minimal (avec l'attente), point choisi du front de Pareto, arcs fermés. On choisit le mois, les
+contraintes actives, propres à chaque réseau (toute désactivation est signalée), et l'information transmise.
+D'autres onglets comparent deux scénarios et l'état d'un réseau avant et après une modification écrite dans Neo4j.
+\end{itemize}
+Aucune solution n'est projetée sur des lieux réels. La carte fonctionne hors ligne ; les fonds Carto et OpenTopoMap
+sont optionnels et demandent Internet.
+
+\begin{figure}[h]\centering
+\includegraphics[width=\textwidth]{cartographie/carte_historique_complete.pdf}
+\caption{Déplacements documentés (figure de la page cartographique) : épisodes datés, itinéraires décrits et succession
+chronologique, tous schématiques ; halos : localisation incertaine.}\label{fig:carte}
+\end{figure}
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.49\textwidth]{cartographie/trajectoires_reseau_abstrait.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{cartographie/avant_apres_neo4j.pdf}
+\caption{À gauche : trajectoires calculées sur un réseau abstrait pour deux scénarios. À droite : solution avant et
+après une fermeture écrite dans Neo4j (état restauré ensuite).}\label{fig:trajectoires}
+\end{figure}
+
+% ======================================================================================================
+\chapter{Discussion et validation}\label{ch:discussion}
+\section{Contributions}
+\begin{enumerate}
+\item Un couplage graphe de connaissances -- solveurs exécuté de bout en bout, testé et mesuré.
+\item Des modèles exacts validés : calculs manuels, énumération, formulation indépendante, dual explicite.
+\item Une démonstration expérimentale qui distingue l'effet de l'information de celui du support.
+\item Un graphe de provenance où chaque nombre historique est relié à son passage source.
+\end{enumerate}
+
+\section{Qualité scientifique et reproductibilité}
+Les données brutes sont journalisées (SHA-256) ; les protocoles sont figés avant les calculs confirmatoires ; les
+réseaux expérimentaux sont régénérables à partir de leurs graines. La suite de tests compte 300 tests
+réussis, 0 en échec et 0 ignorés. Des tests verts n'excluent pas toute erreur : c'est un
+banc d'essai qui a révélé le défaut du stock négatif.
+
+\section{Résultats historiques descriptifs}
+Les durées rapportées par les sources sont comparées à un simple calcul distance / vitesse, sans optimisation.
+\begin{itemize}
+\item Hindou Kouch, en 327 : 10~jours rapportés, entre 8 et 20~jours calculés. C'est une concordance
+dans une plage large, pas une validation forte.
+\item Hindou Kouch, en 329 : les 16 à 17~jours rapportés servent seulement à calibrer le facteur de neige.
+\item Gédrosie : désaccord, avec 60~jours rapportés contre une vitesse implicite de 5{,}2 à
+6{,}5~km/j.
+\item Portes persiques : accord partiel ; le détour implicite de la distance de Strabon dépasse la plage supposée.
+\end{itemize}
+La résistance rapportée aux épisodes de confrontation est décrite par une analyse SMAA-2 \parencite{lahdelma2001} :
+9 épisodes classables sur 12, et un accord entre traditions mesuré par $\tau=$~0{,}8
+\parencite{kendall1938}. C'est une description, sans valeur prédictive ni prescriptive. Aucune concordance n'est une
+preuve d'optimalité.
+
+\section{Limites}
+\begin{itemize}
+\item Réseaux expérimentaux de petite à moyenne taille ; aucune étude au-delà de 22~nœuds.
+\item Vitesse, autonomies et besoins sont des ordres de grandeur déclarés.
+\item Le climat est moderne.
+\item L'eau est modélisée en jours, si bien que la chaleur n'agit que sur les quantités consommées.
+\item Les critères de ressources sont corrélés à la durée.
+\item La Proposition~1 au niveau des alternatives est prudente.
+\item La confrontation historique est descriptive.
+\end{itemize}
+
+\section{Correspondance avec les consignes}
+Le schéma Neo4j, les relations, les requêtes Cypher, les solveurs, l'optimisation multicritère, les alertes, la
+fiche du véhicule, la comparaison interactive de scénarios et la validation du couplage sont réalisés et prouvés.
+Deux adaptations sont assumées : les optimisations portent sur des réseaux abstraits et non sur une géographie
+réelle, et les contraintes physiques tiennent lieu de réglementation.
+
+% ======================================================================================================
+\chapter*{Conclusion générale}\addcontentsline{toc}{chapter}{Conclusion générale}
+Le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet d'intégrer les
+contraintes de navigation terrestre --- neige, fermetures saisonnières, autonomies --- comme des connaissances reliées
+aux segments et au véhicule, de les transmettre aux solveurs par Cypher et de comparer des scénarios abstraits de
+déplacement dans un tableau de bord. Les modèles exacts sont validés. L'expérience A/B/C montre que la valeur
+ajoutée tient à l'information structurée (des plans faux sans elle) et non au support, qui ne change pas l'optimum et
+ralentit l'extraction. Les perspectives sont des réseaux plus grands, une modélisation de l'eau en volume et une
+interface de saisie de nouveaux réseaux.
+
+\printbibliography[heading=bibintoc,title={Bibliographie}]
+
+\appendix
+\chapter{Reproduction}
+\begin{verbatim}
+python -m pip install -r requirements.txt
+docker compose up -d                   # Neo4j puis le tableau de bord
+python tools/neo4j_import.py           # graphe et réseaux
+python tools/neo4j_validate.py --reimport
+python tools/run_final_experiments.py  # A/B/C, dynamique, banc
+python tools/verif_complementaire.py   # cas non conclus
+python tools/run_notebooks.py 15
+python tools/build_final_report.py
+python -m pytest tests dashboard/tests
+\end{verbatim}
+\end{document}

@@ -1,0 +1,16 @@
+OK  connexion_et_authentification
+OK  contraintes_unicite
+OK  index
+OK  comparaison_sources_base
+OK  rattachements_v2
+OK  statuts_v2_vocabulaire
+OK  provenance_relations_documentaires
+OK  types_de_relation_connus
+OK  unicite_identifiants
+OK  orphelins
+OK  separation_historique_experimental
+OK  connexions_non_presentees_comme_routes
+OK  segments_non_presentes_comme_routes
+OK  persistance_apres_redemarrage
+OK  requetes_scientifiques
+VALIDÉ → neo4j\validation\persistence_report.json

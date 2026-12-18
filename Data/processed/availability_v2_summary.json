@@ -1,0 +1,319 @@
+{
+ "observations_total": 220,
+ "observations_retenues": 214,
+ "doublons_signales": 6,
+ "par_jeu": {
+  "A (révision 2026-12-12)": 135,
+  "K (Arrien, DM2)": 64,
+  "O (observations curées)": 8,
+  "X (Diodore, Plutarque, DM2)": 7
+ },
+ "par_auteur": {
+  "Arrien": 98,
+  "Quinte-Curce": 35,
+  "Diodore de Sicile": 32,
+  "Plutarque": 13,
+  "Strabon": 10,
+  "Justin": 9,
+  "Pline l'Ancien": 7,
+  "Xénophon": 6,
+  "Hérodote": 4
+ },
+ "par_tradition": {
+  "Arrien (Ptolémée, Aristobule)": 100,
+  "vulgate (Diodore, Quinte-Curce, Justin)": 76,
+  "Plutarque (sources multiples)": 12,
+  "Strabon (sources non précisées)": 8,
+  "bématistes (via Ératosthène–Strabon, Pline)": 8,
+  "Xénophon (armée de Cyrus le Jeune, 401 av. J.-C.)": 6,
+  "Hérodote (Ve s. av. J.-C., avant la campagne)": 4
+ },
+ "observations_sans_condition": 28,
+ "statuts_v2": {
+  "Partiellement documenté": 4,
+  "Hypothèse non vérifiable": 3,
+  "Non identifiable": 2,
+  "Incertain": 1,
+  "Contradictoire": 1,
+  "Documenté": 1
+ },
+ "statuts_v1": {
+  "manquant": 4,
+  "non vérifiable": 4,
+  "non identifiable": 2,
+  "incertain": 1,
+  "contradictoire": 1
+ },
+ "indicateurs": {
+  "G": {
+   "decisions_documentees": 10,
+   "segments_avec_decision": 7,
+   "segments_total": 24,
+   "segments": [
+    "E07->E08",
+    "E08->E09",
+    "E15->E16",
+    "E17->E18",
+    "E21->E22",
+    "E22->E23",
+    "E24->E25"
+   ],
+   "reseau": {
+    "awmc_routes": {
+     "total_dans_emprise_perse": 732,
+     "attestees_avant_330": 5,
+     "posterieures_seulement": 222,
+     "non_datees": 505,
+     "longitudes_des_routes_avant_330": [
+      27.2,
+      27.3,
+      27.5,
+      27.8,
+      28.0
+     ]
+    },
+    "pleiades_route_next": {
+     "route_next_total": 218,
+     "route_next_dans_emprise_perse": 32,
+     "datees_avant_330": 1,
+     "datees_avant_330_titres": [
+      "Ea temple (Khorsabad) (-720 à -540)"
+     ],
+     "datees_apres_330": 11,
+     "non_datees": 20
+    }
+   },
+   "route_royale_etapes": 6,
+   "xenophon_etapes": 6,
+   "C_A_chemins_pour_alpha_005": 1101,
+   "C_A_R2_chemins_pour_alpha_005": 1453146
+  },
+  "C-seg": {
+   "observations": 62,
+   "directes": 53,
+   "indirectes": 9,
+   "exploitables": 2,
+   "segments_total": 24,
+   "segments_complets": 2,
+   "segments_portions": 16,
+   "segments_indirects": 2,
+   "segments_vides": 4,
+   "segments_complets_liste": [
+    "E13->E14",
+    "E20->E21"
+   ],
+   "segments_complets_detail": [
+    "E13->E14 : 20 jours (Arr. Anab. 3.16)",
+    "E20->E21 : 290 milles et 390 pas (Hydaspe → Hyphase) (Plin. NH 6.62)"
+   ],
+   "dans_un_episode": 4,
+   "traditions": 7,
+   "independantes_etablies": 4,
+   "autres_traditions": 3,
+   "comparaisons": {
+    "paires": 11,
+    "concordances": 6,
+    "contradictions": 1,
+    "differences_de_contexte": 4,
+    "paires_comparables": 7,
+    "groupes": 7
+   }
+  },
+  "C-alt": {
+   "observations": 7,
+   "directes": 5,
+   "indirectes": 2,
+   "decisions_documentees": 10,
+   "decisions_cout_alternative_partiel": 1,
+   "decisions_cout_alternative_indirect": 1,
+   "decisions_cout_alternative_complet": 0,
+   "liste_partiel": [
+    "D07"
+   ],
+   "liste_indirect": [
+    "D06"
+   ],
+   "routes_documentees_non_suivies": 1,
+   "traditions": 4,
+   "independantes_etablies": 2,
+   "autres_traditions": 2,
+   "comparaisons": {
+    "paires": 2,
+    "concordances": 1,
+    "contradictions": 1,
+    "differences_de_contexte": 0,
+    "paires_comparables": 2,
+    "groupes": 2
+   }
+  },
+  "C-unit": {
+   "observations": 14,
+   "stade_mille": {
+    "paires": 5,
+    "concordances": 4,
+    "contradictions": 1,
+    "differences_de_contexte": 0,
+    "paires_comparables": 5,
+    "groupes": 5
+   },
+   "parasange_stade": 30,
+   "parasange_source": "Hdt. 5.53 (déclarée par l'auteur, au conditionnel)",
+   "vitesses": [
+    {
+     "obs": "A079",
+     "min": 40,
+     "max": 40,
+     "contexte": "descente du fleuve (Quinte-Curce 9.3)",
+     "nature": "observée (environ)"
+    },
+    {
+     "obs": "A124",
+     "min": 150,
+     "max": 150,
+     "contexte": "Route royale, convention d'Hérodote (« if »)",
+     "nature": "hypothèse de l'auteur"
+    },
+    {
+     "obs": "A100",
+     "min": 200,
+     "max": 600,
+     "contexte": "Gédrosie, étapes surtout de nuit (Strabon 15.2.6)",
+     "nature": "observée (fourchette)"
+    },
+    {
+     "obs": "K0071",
+     "min": 300,
+     "max": 300,
+     "contexte": "marche forcée vers Artacoana, 600 stades en 2 jours (Arrien 3.25)",
+     "nature": "observée"
+    },
+    {
+     "obs": "A112",
+     "min": 300,
+     "max": 300,
+     "contexte": "poursuite de Darius, 3 300 stades en 11 jours (Plutarque 42)",
+     "nature": "observée"
+    },
+    {
+     "obs": "K0083",
+     "min": 500,
+     "max": 500,
+     "contexte": "vers Maracanda, 1 500 stades en 3 jours (Arrien 4.6)",
+     "nature": "observée"
+    },
+    {
+     "obs": "A110",
+     "min": 600,
+     "max": 600,
+     "contexte": "navigation sur l'Indus, au moins 600 stades par jour (Pline 6.60)",
+     "nature": "observée (au moins)"
+    }
+   ],
+   "vitesse_min": 40,
+   "vitesse_max": 600,
+   "rapport_max_min": 15.0,
+   "segments_unites_multiples": 9,
+   "traditions": 6,
+   "independantes_etablies": 3,
+   "autres_traditions": 3
+  },
+  "D": {
+   "observations": 62,
+   "indicateurs_d_episode": 47,
+   "episodes_intermediaires": 11,
+   "episodes_total": 25,
+   "episodes_couverts": 11,
+   "episodes_pertes_propres": 8,
+   "episodes_deux_traditions": 6,
+   "traditions": 4,
+   "independantes_etablies": 2,
+   "autres_traditions": 2,
+   "comparaisons": {
+    "paires": 35,
+    "concordances": 12,
+    "contradictions": 18,
+    "differences_de_contexte": 5,
+    "paires_comparables": 30,
+    "groupes": 11
+   }
+  },
+  "P": {
+   "observations": 27,
+   "indicateurs_economiques": 22,
+   "valeur_option_rejetee": 5,
+   "episodes_total": 25,
+   "episodes_couverts": 7,
+   "episodes_deux_traditions": 5,
+   "traditions": 4,
+   "independantes_etablies": 2,
+   "autres_traditions": 2,
+   "comparaisons": {
+    "paires": 33,
+    "concordances": 10,
+    "contradictions": 9,
+    "differences_de_contexte": 14,
+    "paires_comparables": 19,
+    "groupes": 8
+   }
+  },
+  "B": {
+   "observations_chiffrees": 156,
+   "borne_inferieure": 10,
+   "borne_superieure": 5,
+   "intervalle": 4,
+   "approximation_sans_borne": 29,
+   "sans_qualificatif": 108,
+   "groupes_avec_enveloppe": 30,
+   "paires_contradictoires": 30,
+   "ecart_contradictions_median": 0.428,
+   "ecart_contradictions_min": 0.109,
+   "ecart_contradictions_max": 0.867,
+   "C_B_epsilon_max": 0.05
+  },
+  "X": {
+   "paires": 86,
+   "concordances": 33,
+   "contradictions": 30,
+   "differences_de_contexte": 23,
+   "groupes": 33,
+   "groupes_avec_contradiction": 16,
+   "groupes_concordants_seulement": 14,
+   "groupes_contexte_seulement": 3,
+   "paires_traditions_differentes": 58,
+   "paires_independance_etablie": 24,
+   "concordances_independance_etablie": 5,
+   "contradictions_independance_etablie": 11,
+   "divergences_internes_arrien": 4
+  },
+  "K": {
+   "decisions_documentees": 10,
+   "decisions_exploitables_C_D": 0,
+   "k_star": 4,
+   "segments_total": 24,
+   "decisions_imposees_ou_contestees": 2
+  },
+  "U": {
+   "cas_documentes": 8,
+   "divisions": 6,
+   "decisions_collectives": 2,
+   "episodes_ou_segments": 8
+  },
+  "H1": {
+   "sejours": 15,
+   "segments_avec_sejour": 7,
+   "episodes_avec_sejour": 3,
+   "segments_total": 24
+  },
+  "W": {
+   "decisions_documentees": 10,
+   "motifs_rapportes": 9,
+   "motifs_hors_valeur_difficulte_cout": 4,
+   "liste": [
+    "D02",
+    "D08",
+    "D09",
+    "D10"
+   ]
+  }
+ }
+}

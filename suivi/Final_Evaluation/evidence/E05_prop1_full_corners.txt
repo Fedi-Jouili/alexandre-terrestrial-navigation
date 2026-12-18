@@ -1,0 +1,2 @@
+150 instances × 4 alternatives × 3 critères, 4 096 sommets chacune
+verdicts {'N': 343, 'P': 160, 'D': 97} incohérences {'N_non_toujours': 0, 'D_mais_parfois': np.int64(0), 'P_jamais': 0}

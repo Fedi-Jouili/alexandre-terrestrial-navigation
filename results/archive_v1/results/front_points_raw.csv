@@ -1,0 +1,1398 @@
+n,seed,method,P,D,C
+9,0,Énumération exacte,4.45,5.09,52.1
+9,0,Énumération exacte,4.8,5.99,162.3
+9,0,Énumération exacte,15.79,18.1,204.5
+9,0,Énumération exacte,11.37,15.74,251.4
+9,0,Énumération exacte,17.91,22.76,287.8
+9,0,Énumération exacte,13.96,16.42,228.0
+9,0,Énumération exacte,24.95,28.53,330.8
+9,0,Énumération exacte,31.77,33.05,337.6
+9,0,Énumération exacte,19.66,25.56,317.5
+9,0,Énumération exacte,33.02,37.1,358.6
+9,0,Énumération exacte,6.05,10.04,220.6
+9,0,Énumération exacte,10.5,15.13,296.2
+9,0,Énumération exacte,23.86,26.67,337.3
+9,0,Énumération exacte,19.44,24.31,445.3
+9,0,Énumération exacte,25.98,31.33,481.7
+9,0,Énumération exacte,22.03,24.99,421.9
+9,0,Énumération exacte,26.2,32.58,385.7
+9,0,Somme pondérée (PLNE),4.45,5.09,52.1
+9,0,Somme pondérée (PLNE),31.77,33.05,337.6
+9,0,Somme pondérée (PLNE),33.02,37.1,358.6
+9,0,Somme pondérée (recherche locale),4.45,5.09,52.1
+9,0,Somme pondérée (recherche locale),4.8,5.99,162.3
+9,0,Somme pondérée (recherche locale),33.02,37.1,392.5
+9,0,Epsilon-contrainte (PLNE),4.45,5.09,52.1
+9,0,Epsilon-contrainte (PLNE),4.8,5.99,162.3
+9,0,Epsilon-contrainte (PLNE),6.05,10.04,220.6
+9,0,Epsilon-contrainte (PLNE),15.79,18.1,204.5
+9,0,Epsilon-contrainte (PLNE),17.91,22.76,287.8
+9,0,Epsilon-contrainte (PLNE),23.86,26.67,337.3
+9,0,Epsilon-contrainte (PLNE),24.95,28.53,330.8
+9,0,Epsilon-contrainte (PLNE),33.02,37.1,358.6
+9,0,Epsilon-contrainte (PLNE),25.98,31.33,481.7
+9,1,Énumération exacte,27.0,24.06,148.2
+9,1,Énumération exacte,30.52,28.64,252.6
+9,1,Énumération exacte,33.88,31.54,324.9
+9,1,Énumération exacte,23.0,21.62,229.0
+9,1,Énumération exacte,28.37,25.32,262.8
+9,1,Énumération exacte,35.89,32.34,273.6
+9,1,Énumération exacte,31.73,28.22,362.0
+9,1,Énumération exacte,15.2,11.92,158.8
+9,1,Énumération exacte,22.72,18.94,169.6
+9,1,Énumération exacte,26.24,23.52,274.0
+9,1,Énumération exacte,29.6,26.42,346.3
+9,1,Énumération exacte,37.35,35.16,364.7
+9,1,Énumération exacte,18.56,14.82,258.0
+9,1,Énumération exacte,26.31,23.56,276.4
+9,1,Énumération exacte,29.83,28.14,379.5
+9,1,Énumération exacte,7.75,8.74,74.3
+9,1,Énumération exacte,24.92,24.58,144.2
+9,1,Énumération exacte,40.12,36.5,283.4
+9,1,Énumération exacte,28.44,29.16,248.6
+9,1,Énumération exacte,33.81,32.86,269.6
+9,1,Énumération exacte,16.64,17.02,211.2
+9,1,Énumération exacte,24.16,24.04,222.0
+9,1,Énumération exacte,43.64,41.08,310.6
+9,1,Énumération exacte,3.36,2.9,91.4
+9,1,Énumération exacte,6.88,7.48,193.3
+9,1,Énumération exacte,12.25,11.18,227.1
+9,1,Énumération exacte,19.77,18.2,237.9
+9,1,Énumération exacte,39.25,35.24,326.5
+9,1,Énumération exacte,11.11,11.64,109.8
+9,1,Énumération exacte,28.28,27.48,179.7
+9,1,Énumération exacte,43.48,39.4,318.9
+9,1,Énumération exacte,31.8,32.06,284.1
+9,1,Énumération exacte,37.17,35.76,305.1
+9,1,Énumération exacte,27.52,26.94,257.5
+9,1,Énumération exacte,47.0,43.98,346.1
+9,1,Somme pondérée (PLNE),7.75,8.74,74.3
+9,1,Somme pondérée (PLNE),3.36,2.9,91.4
+9,1,Somme pondérée (PLNE),27.0,24.06,148.2
+9,1,Somme pondérée (PLNE),43.64,41.08,310.6
+9,1,Somme pondérée (PLNE),43.48,39.4,318.9
+9,1,Somme pondérée (PLNE),18.56,14.82,258.0
+9,1,Somme pondérée (PLNE),47.0,43.98,346.1
+9,1,Somme pondérée (recherche locale),7.75,8.74,74.3
+9,1,Somme pondérée (recherche locale),3.36,2.9,91.4
+9,1,Somme pondérée (recherche locale),11.11,11.64,109.8
+9,1,Somme pondérée (recherche locale),43.48,39.4,318.9
+9,1,Epsilon-contrainte (PLNE),7.75,8.74,74.3
+9,1,Epsilon-contrainte (PLNE),3.36,2.9,91.4
+9,1,Epsilon-contrainte (PLNE),11.11,11.64,109.8
+9,1,Epsilon-contrainte (PLNE),15.2,11.92,158.8
+9,1,Epsilon-contrainte (PLNE),27.0,24.06,148.2
+9,1,Epsilon-contrainte (PLNE),22.72,18.94,169.6
+9,1,Epsilon-contrainte (PLNE),28.28,27.48,179.7
+9,1,Epsilon-contrainte (PLNE),28.44,29.16,248.6
+9,1,Epsilon-contrainte (PLNE),28.37,25.32,262.8
+9,1,Epsilon-contrainte (PLNE),31.8,32.06,284.1
+9,1,Epsilon-contrainte (PLNE),40.12,36.5,283.4
+9,1,Epsilon-contrainte (PLNE),33.88,31.54,324.9
+9,1,Epsilon-contrainte (PLNE),43.64,41.08,310.6
+9,1,Epsilon-contrainte (PLNE),47.0,43.98,346.1
+9,2,Énumération exacte,2.69,2.33,120.1
+9,2,Énumération exacte,12.01,10.39,180.5
+9,2,Énumération exacte,17.61,14.6,288.3
+9,2,Énumération exacte,26.63,23.59,318.4
+9,2,Énumération exacte,30.74,26.62,355.1
+9,2,Énumération exacte,23.85,24.19,196.8
+9,2,Énumération exacte,29.45,28.4,304.6
+9,2,Énumération exacte,38.47,37.39,334.7
+9,2,Énumération exacte,33.56,31.43,341.3
+9,2,Énumération exacte,42.58,40.42,371.4
+9,2,Énumération exacte,12.4,9.57,305.3
+9,2,Énumération exacte,21.72,17.63,322.3
+9,2,Énumération exacte,34.6,32.87,340.3
+9,2,Somme pondérée (PLNE),2.69,2.33,120.1
+9,2,Somme pondérée (PLNE),23.85,24.19,196.8
+9,2,Somme pondérée (PLNE),42.58,40.42,371.4
+9,2,Somme pondérée (PLNE),30.74,26.62,355.1
+9,2,Somme pondérée (PLNE),21.72,17.63,325.0
+9,2,Somme pondérée (recherche locale),2.69,2.33,120.1
+9,2,Somme pondérée (recherche locale),12.01,10.39,180.5
+9,2,Somme pondérée (recherche locale),30.74,26.62,355.1
+9,2,Somme pondérée (recherche locale),21.72,17.63,325.0
+9,2,Epsilon-contrainte (PLNE),2.69,2.33,120.1
+9,2,Epsilon-contrainte (PLNE),12.01,10.39,180.5
+9,2,Epsilon-contrainte (PLNE),23.85,24.19,196.8
+9,2,Epsilon-contrainte (PLNE),17.61,14.6,288.3
+9,2,Epsilon-contrainte (PLNE),12.4,9.57,305.3
+9,2,Epsilon-contrainte (PLNE),26.63,23.59,318.4
+9,2,Epsilon-contrainte (PLNE),29.45,28.4,304.6
+9,2,Epsilon-contrainte (PLNE),38.47,37.39,334.7
+9,2,Epsilon-contrainte (PLNE),21.72,17.63,322.3
+9,2,Epsilon-contrainte (PLNE),30.74,26.62,355.1
+9,2,Epsilon-contrainte (PLNE),34.6,32.87,340.3
+9,2,Epsilon-contrainte (PLNE),42.58,40.42,371.4
+9,3,Énumération exacte,12.86,14.59,65.3
+9,3,Énumération exacte,19.13,19.16,152.3
+9,3,Énumération exacte,28.89,26.22,233.9
+9,3,Énumération exacte,22.82,21.91,244.7
+9,3,Énumération exacte,32.58,28.97,326.3
+9,3,Énumération exacte,23.63,25.84,186.2
+9,3,Énumération exacte,33.53,32.86,279.4
+9,3,Énumération exacte,13.73,12.41,175.6
+9,3,Énumération exacte,23.49,19.47,257.2
+9,3,Énumération exacte,7.28,8.76,157.3
+9,3,Énumération exacte,13.87,18.78,74.4
+9,3,Énumération exacte,20.14,23.35,161.4
+9,3,Énumération exacte,29.9,30.41,243.0
+9,3,Énumération exacte,23.83,26.1,253.8
+9,3,Énumération exacte,14.74,16.6,184.7
+9,3,Énumération exacte,24.5,23.66,266.3
+9,3,Énumération exacte,10.77,11.25,119.4
+9,3,Énumération exacte,17.04,15.82,205.4
+9,3,Énumération exacte,20.73,18.57,231.9
+9,3,Énumération exacte,27.32,28.59,169.6
+9,3,Énumération exacte,33.59,33.16,256.6
+9,3,Énumération exacte,20.67,18.27,212.6
+9,3,Énumération exacte,9.9,7.02,172.2
+9,3,Énumération exacte,19.66,14.08,253.8
+9,3,Énumération exacte,36.21,31.42,304.0
+9,3,Énumération exacte,23.77,25.8,255.1
+9,3,Énumération exacte,37.22,35.61,350.3
+9,3,Énumération exacte,10.91,11.21,289.5
+9,3,Énumération exacte,14.4,13.7,251.6
+9,3,Énumération exacte,24.36,21.02,364.1
+9,3,Énumération exacte,30.95,31.04,301.8
+9,3,Somme pondérée (PLNE),12.86,14.59,65.3
+9,3,Somme pondérée (PLNE),9.9,7.02,172.2
+9,3,Somme pondérée (PLNE),27.32,28.59,169.6
+9,3,Somme pondérée (PLNE),36.21,31.42,304.0
+9,3,Somme pondérée (PLNE),19.66,14.08,253.8
+9,3,Somme pondérée (PLNE),37.22,35.61,350.3
+9,3,Somme pondérée (recherche locale),12.86,14.59,65.3
+9,3,Somme pondérée (recherche locale),13.87,18.78,74.4
+9,3,Somme pondérée (recherche locale),28.89,26.22,233.9
+9,3,Somme pondérée (recherche locale),32.58,28.97,326.3
+9,3,Somme pondérée (recherche locale),29.9,30.41,243.0
+9,3,Somme pondérée (recherche locale),33.59,33.16,335.4
+9,3,Somme pondérée (recherche locale),37.22,35.61,467.6
+9,3,Epsilon-contrainte (PLNE),12.86,14.59,65.3
+9,3,Epsilon-contrainte (PLNE),13.87,18.78,74.4
+9,3,Epsilon-contrainte (PLNE),9.9,7.02,172.2
+9,3,Epsilon-contrainte (PLNE),13.73,12.41,175.6
+9,3,Epsilon-contrainte (PLNE),19.13,19.16,152.3
+9,3,Epsilon-contrainte (PLNE),20.14,23.35,161.4
+9,3,Epsilon-contrainte (PLNE),23.63,25.84,186.2
+9,3,Epsilon-contrainte (PLNE),27.32,28.59,169.6
+9,3,Epsilon-contrainte (PLNE),20.73,18.57,231.9
+9,3,Epsilon-contrainte (PLNE),28.89,26.22,233.9
+9,3,Epsilon-contrainte (PLNE),19.66,14.08,253.8
+9,3,Epsilon-contrainte (PLNE),23.49,19.47,257.2
+9,3,Epsilon-contrainte (PLNE),29.9,30.41,243.0
+9,3,Epsilon-contrainte (PLNE),33.59,33.16,256.6
+9,3,Epsilon-contrainte (PLNE),36.21,31.42,304.0
+9,3,Epsilon-contrainte (PLNE),24.36,21.02,364.1
+9,3,Epsilon-contrainte (PLNE),37.22,35.61,350.3
+9,4,Énumération exacte,0.0,0.0,41.8
+9,4,Énumération exacte,7.64,10.26,74.8
+9,4,Énumération exacte,20.11,23.0,178.4
+9,4,Énumération exacte,31.46,29.91,161.8
+9,4,Énumération exacte,43.42,41.08,283.9
+9,4,Énumération exacte,9.19,12.71,52.3
+9,4,Énumération exacte,17.4,15.6,258.0
+9,4,Énumération exacte,18.95,18.05,222.8
+9,4,Énumération exacte,36.43,34.2,306.9
+9,4,Énumération exacte,37.98,36.65,284.4
+9,4,Énumération exacte,35.78,30.82,282.8
+9,4,Énumération exacte,14.12,15.57,153.0
+9,4,Énumération exacte,15.67,18.02,130.5
+9,4,Énumération exacte,21.46,20.75,191.2
+9,4,Énumération exacte,23.01,23.2,168.7
+9,4,Énumération exacte,30.95,28.34,219.9
+9,4,Énumération exacte,32.5,30.79,197.4
+9,4,Énumération exacte,30.3,24.96,195.8
+9,4,Énumération exacte,41.22,35.25,332.0
+9,4,Énumération exacte,37.94,35.22,232.9
+9,4,Somme pondérée (PLNE),0.0,0.0,41.8
+9,4,Somme pondérée (PLNE),9.19,12.71,52.3
+9,4,Somme pondérée (PLNE),31.46,29.91,161.8
+9,4,Somme pondérée (PLNE),30.3,24.96,195.8
+9,4,Somme pondérée (PLNE),41.22,35.25,332.0
+9,4,Somme pondérée (PLNE),43.42,41.08,283.9
+9,4,Somme pondérée (recherche locale),0.0,0.0,41.8
+9,4,Epsilon-contrainte (PLNE),0.0,0.0,41.8
+9,4,Epsilon-contrainte (PLNE),7.64,10.26,74.8
+9,4,Epsilon-contrainte (PLNE),9.19,12.71,52.3
+9,4,Epsilon-contrainte (PLNE),14.12,15.57,153.0
+9,4,Epsilon-contrainte (PLNE),15.67,18.02,130.5
+9,4,Epsilon-contrainte (PLNE),31.46,29.91,161.8
+9,4,Epsilon-contrainte (PLNE),23.01,23.2,168.7
+9,4,Epsilon-contrainte (PLNE),30.3,24.96,195.8
+9,4,Epsilon-contrainte (PLNE),32.5,30.79,197.4
+9,4,Epsilon-contrainte (PLNE),30.95,28.34,219.9
+9,4,Epsilon-contrainte (PLNE),37.94,35.22,232.9
+9,4,Epsilon-contrainte (PLNE),17.4,15.6,258.0
+9,4,Epsilon-contrainte (PLNE),35.78,30.82,282.8
+9,4,Epsilon-contrainte (PLNE),43.42,41.08,283.9
+9,4,Epsilon-contrainte (PLNE),36.43,34.2,306.9
+11,0,Énumération exacte,4.5,5.42,77.3
+11,0,Énumération exacte,21.53,20.59,228.4
+11,0,Énumération exacte,35.55,32.79,243.3
+11,0,Énumération exacte,49.97,47.19,339.6
+11,0,Énumération exacte,46.82,43.98,389.5
+11,0,Énumération exacte,56.48,52.14,696.0
+11,0,Énumération exacte,38.32,36.73,285.4
+11,0,Énumération exacte,42.77,41.64,293.6
+11,0,Énumération exacte,39.62,38.43,343.5
+11,0,Énumération exacte,39.34,36.95,461.0
+11,0,Énumération exacte,53.36,49.15,475.9
+11,0,Énumération exacte,34.89,32.04,374.8
+11,0,Énumération exacte,48.91,44.24,389.7
+11,0,Énumération exacte,49.31,46.44,471.1
+11,0,Énumération exacte,63.33,58.64,486.0
+11,0,Énumération exacte,31.88,29.07,380.9
+11,0,Énumération exacte,56.13,53.09,444.3
+11,0,Énumération exacte,14.02,12.2,121.7
+11,0,Énumération exacte,25.72,23.17,188.2
+11,0,Énumération exacte,31.05,27.37,224.1
+11,0,Énumération exacte,45.47,41.77,320.4
+11,0,Énumération exacte,36.99,34.36,301.6
+11,0,Énumération exacte,42.32,38.56,370.3
+11,0,Énumération exacte,32.54,29.45,317.5
+11,0,Énumération exacte,39.08,34.62,375.8
+11,0,Énumération exacte,26.97,24.81,304.6
+11,0,Énumération exacte,19.8,19.11,244.0
+11,0,Énumération exacte,33.82,31.31,258.9
+11,0,Énumération exacte,45.52,42.28,325.4
+11,0,Énumération exacte,11.32,11.7,153.3
+11,0,Énumération exacte,28.35,26.87,304.4
+11,0,Énumération exacte,56.79,53.47,415.6
+11,0,Énumération exacte,18.52,17.25,260.2
+11,0,Énumération exacte,23.85,21.45,296.1
+11,0,Énumération exacte,37.87,33.65,311.0
+11,0,Énumération exacte,52.29,48.05,407.3
+11,0,Énumération exacte,16.65,15.9,222.0
+11,0,Énumération exacte,42.37,39.07,303.4
+11,0,Énumération exacte,40.64,37.59,361.2
+11,0,Énumération exacte,52.34,48.56,427.7
+11,0,Énumération exacte,25.06,22.42,318.5
+11,0,Énumération exacte,44.86,41.53,511.7
+11,0,Énumération exacte,30.39,26.62,354.4
+11,0,Énumération exacte,44.41,38.82,369.3
+11,0,Énumération exacte,44.81,41.02,450.7
+11,0,Énumération exacte,58.83,53.22,465.6
+11,0,Énumération exacte,27.38,23.65,360.5
+11,0,Énumération exacte,40.33,36.26,543.4
+11,0,Énumération exacte,33.16,30.56,387.0
+11,0,Énumération exacte,47.18,42.76,401.9
+11,0,Énumération exacte,58.88,53.73,468.4
+11,0,Énumération exacte,51.63,47.67,423.9
+11,0,Somme pondérée (PLNE),4.5,5.42,77.3
+11,0,Somme pondérée (PLNE),49.97,47.19,339.6
+11,0,Somme pondérée (PLNE),35.55,32.79,243.3
+11,0,Somme pondérée (PLNE),14.02,12.2,121.7
+11,0,Somme pondérée (PLNE),63.33,58.64,486.0
+11,0,Somme pondérée (PLNE),58.83,53.22,465.6
+11,0,Somme pondérée (PLNE),44.41,38.82,369.3
+11,0,Somme pondérée (recherche locale),4.5,5.42,77.3
+11,0,Somme pondérée (recherche locale),30.39,26.62,354.4
+11,0,Somme pondérée (recherche locale),49.31,46.44,471.1
+11,0,Somme pondérée (recherche locale),63.33,58.64,697.8
+11,0,Somme pondérée (recherche locale),39.34,36.95,461.0
+11,0,Epsilon-contrainte (PLNE),4.5,5.42,77.3
+11,0,Epsilon-contrainte (PLNE),14.02,12.2,121.7
+11,0,Epsilon-contrainte (PLNE),21.53,20.59,228.4
+11,0,Epsilon-contrainte (PLNE),31.05,27.37,224.1
+11,0,Epsilon-contrainte (PLNE),35.55,32.79,243.3
+11,0,Epsilon-contrainte (PLNE),37.87,33.65,311.0
+11,0,Epsilon-contrainte (PLNE),45.52,42.28,325.4
+11,0,Epsilon-contrainte (PLNE),49.97,47.19,339.6
+11,0,Epsilon-contrainte (PLNE),39.08,34.62,375.8
+11,0,Epsilon-contrainte (PLNE),47.18,42.76,401.9
+11,0,Epsilon-contrainte (PLNE),52.34,48.56,427.7
+11,0,Epsilon-contrainte (PLNE),56.79,53.47,415.6
+11,0,Epsilon-contrainte (PLNE),53.36,49.15,475.9
+11,0,Epsilon-contrainte (PLNE),63.33,58.64,486.0
+11,1,Énumération exacte,0.0,0.0,71.1
+11,1,Énumération exacte,14.22,14.44,134.3
+11,1,Énumération exacte,19.86,21.6,146.0
+11,1,Énumération exacte,33.25,31.85,288.7
+11,1,Énumération exacte,44.82,39.48,341.9
+11,1,Énumération exacte,27.65,25.58,220.4
+11,1,Énumération exacte,17.71,18.75,220.0
+11,1,Énumération exacte,25.23,23.19,237.5
+11,1,Énumération exacte,31.1,29.0,262.4
+11,1,Énumération exacte,48.31,43.79,333.0
+11,1,Énumération exacte,42.67,36.63,315.6
+11,1,Énumération exacte,25.5,22.73,267.5
+11,1,Énumération exacte,33.52,31.39,315.2
+11,1,Énumération exacte,48.54,42.44,410.4
+11,1,Énumération exacte,54.18,49.6,390.6
+11,1,Énumération exacte,38.81,34.19,370.4
+11,1,Énumération exacte,23.87,23.9,140.4
+11,1,Énumération exacte,29.51,31.06,152.1
+11,1,Énumération exacte,37.3,35.04,226.5
+11,1,Énumération exacte,34.88,32.65,243.6
+11,1,Énumération exacte,40.75,38.46,268.5
+11,1,Énumération exacte,35.15,32.19,273.6
+11,1,Énumération exacte,37.26,34.15,285.3
+11,1,Énumération exacte,50.69,45.29,371.4
+11,1,Énumération exacte,21.93,19.63,206.3
+11,1,Énumération exacte,12.28,10.17,139.1
+11,1,Énumération exacte,17.81,18.67,238.6
+11,1,Énumération exacte,25.33,23.11,256.1
+11,1,Énumération exacte,40.93,37.17,310.0
+11,1,Énumération exacte,44.71,40.82,268.3
+11,1,Énumération exacte,50.35,47.98,280.0
+11,1,Énumération exacte,56.22,53.79,343.9
+11,1,Énumération exacte,33.7,32.07,183.4
+11,1,Énumération exacte,39.34,39.23,195.1
+11,1,Énumération exacte,45.21,45.04,277.2
+11,1,Énumération exacte,46.86,43.67,312.9
+11,1,Énumération exacte,52.73,49.48,337.8
+11,1,Énumération exacte,50.58,46.63,311.5
+11,1,Énumération exacte,31.49,28.26,274.4
+11,1,Énumération exacte,37.36,34.07,299.3
+11,1,Énumération exacte,47.09,42.32,328.3
+11,1,Énumération exacte,9.83,8.17,127.0
+11,1,Énumération exacte,15.36,16.67,226.5
+11,1,Énumération exacte,25.09,24.92,232.4
+11,1,Énumération exacte,22.88,21.11,244.0
+11,1,Énumération exacte,38.48,35.17,297.9
+11,1,Énumération exacte,38.17,37.73,265.1
+11,1,Énumération exacte,42.26,38.82,256.2
+11,1,Énumération exacte,47.9,45.98,267.9
+11,1,Énumération exacte,17.74,18.17,233.9
+11,1,Énumération exacte,27.16,28.98,180.2
+11,1,Énumération exacte,53.77,51.79,331.8
+11,1,Énumération exacte,31.25,30.07,171.3
+11,1,Énumération exacte,36.89,37.23,183.0
+11,1,Énumération exacte,42.76,43.04,265.1
+11,1,Énumération exacte,48.13,44.63,299.4
+11,1,Énumération exacte,29.04,26.26,262.3
+11,1,Énumération exacte,34.91,32.07,287.2
+11,1,Énumération exacte,44.64,40.32,316.2
+11,1,Somme pondérée (PLNE),0.0,0.0,71.1
+11,1,Somme pondérée (PLNE),29.51,31.06,152.1
+11,1,Somme pondérée (PLNE),39.34,39.23,195.1
+11,1,Somme pondérée (PLNE),50.35,47.98,280.0
+11,1,Somme pondérée (PLNE),42.67,36.63,315.6
+11,1,Somme pondérée (PLNE),56.22,53.79,343.9
+11,1,Somme pondérée (PLNE),54.18,49.6,390.6
+11,1,Somme pondérée (recherche locale),0.0,0.0,71.1
+11,1,Somme pondérée (recherche locale),12.28,10.17,139.1
+11,1,Somme pondérée (recherche locale),39.34,39.23,195.1
+11,1,Somme pondérée (recherche locale),37.3,35.04,226.5
+11,1,Somme pondérée (recherche locale),21.93,19.63,206.3
+11,1,Epsilon-contrainte (PLNE),0.0,0.0,71.1
+11,1,Epsilon-contrainte (PLNE),14.22,14.44,134.3
+11,1,Epsilon-contrainte (PLNE),19.86,21.6,146.0
+11,1,Epsilon-contrainte (PLNE),23.87,23.9,140.4
+11,1,Epsilon-contrainte (PLNE),29.51,31.06,152.1
+11,1,Epsilon-contrainte (PLNE),21.93,19.63,206.3
+11,1,Epsilon-contrainte (PLNE),31.25,30.07,171.3
+11,1,Epsilon-contrainte (PLNE),36.89,37.23,183.0
+11,1,Epsilon-contrainte (PLNE),39.34,39.23,195.1
+11,1,Epsilon-contrainte (PLNE),22.88,21.11,244.0
+11,1,Epsilon-contrainte (PLNE),37.3,35.04,226.5
+11,1,Epsilon-contrainte (PLNE),42.26,38.82,256.2
+11,1,Epsilon-contrainte (PLNE),25.5,22.73,267.5
+11,1,Epsilon-contrainte (PLNE),31.49,28.26,274.4
+11,1,Epsilon-contrainte (PLNE),40.93,37.17,310.0
+11,1,Epsilon-contrainte (PLNE),48.13,44.63,299.4
+11,1,Epsilon-contrainte (PLNE),50.58,46.63,311.5
+11,1,Epsilon-contrainte (PLNE),42.67,36.63,315.6
+11,1,Epsilon-contrainte (PLNE),48.31,43.79,333.0
+11,1,Epsilon-contrainte (PLNE),56.22,53.79,343.9
+11,1,Epsilon-contrainte (PLNE),50.69,45.29,371.4
+11,2,Énumération exacte,18.14,22.2,141.4
+11,2,Énumération exacte,26.12,29.59,188.0
+11,2,Énumération exacte,33.32,38.83,228.2
+11,2,Énumération exacte,18.88,21.59,179.9
+11,2,Énumération exacte,10.92,12.16,121.9
+11,2,Énumération exacte,18.16,20.16,148.8
+11,2,Énumération exacte,26.14,27.55,195.4
+11,2,Énumération exacte,9.2,11.45,136.4
+11,2,Énumération exacte,17.18,18.84,183.0
+11,2,Énumération exacte,31.38,33.34,228.2
+11,2,Énumération exacte,9.94,10.84,172.8
+11,2,Énumération exacte,18.9,19.55,186.0
+11,2,Énumération exacte,28.36,28.37,333.4
+11,2,Énumération exacte,7.24,8.0,75.6
+11,2,Énumération exacte,25.66,25.53,247.7
+11,2,Énumération exacte,19.08,19.65,221.5
+11,2,Énumération exacte,28.04,28.36,234.7
+11,2,Énumération exacte,15.22,15.39,122.2
+11,2,Énumération exacte,24.18,24.1,135.4
+11,2,Énumération exacte,29.42,29.89,167.4
+11,2,Énumération exacte,30.0,31.81,225.5
+11,2,Énumération exacte,33.64,32.92,282.8
+11,2,Énumération exacte,14.56,13.27,102.6
+11,2,Énumération exacte,25.46,27.47,178.7
+11,2,Énumération exacte,32.7,35.47,205.6
+11,2,Énumération exacte,40.68,42.86,252.2
+11,2,Énumération exacte,49.32,55.24,355.4
+11,2,Énumération exacte,33.44,34.86,244.1
+11,2,Énumération exacte,25.48,25.43,183.2
+11,2,Énumération exacte,32.72,33.43,210.1
+11,2,Énumération exacte,40.7,40.82,256.7
+11,2,Énumération exacte,47.38,49.75,352.5
+11,2,Énumération exacte,34.66,38.92,210.1
+11,2,Énumération exacte,42.64,46.31,256.7
+11,2,Énumération exacte,31.74,32.11,244.3
+11,2,Énumération exacte,24.5,24.11,234.1
+11,2,Énumération exacte,33.46,32.82,247.3
+11,2,Énumération exacte,35.6,36.37,338.6
+11,2,Énumération exacte,21.8,21.27,186.7
+11,2,Énumération exacte,29.78,28.66,233.3
+11,2,Énumération exacte,38.74,37.37,246.5
+11,2,Énumération exacte,45.42,46.3,383.4
+11,2,Énumération exacte,44.56,45.08,336.6
+11,2,Énumération exacte,46.5,50.57,336.6
+11,2,Énumération exacte,22.54,20.66,227.2
+11,2,Énumération exacte,31.5,29.37,240.4
+11,2,Énumération exacte,37.32,37.08,330.5
+11,2,Énumération exacte,7.98,7.39,121.8
+11,2,Énumération exacte,16.94,16.1,135.0
+11,2,Énumération exacte,42.6,41.63,334.0
+11,2,Énumération exacte,22.18,21.89,167.0
+11,2,Énumération exacte,22.76,23.81,225.1
+11,2,Énumération exacte,26.4,24.92,282.4
+11,2,Somme pondérée (PLNE),7.24,8.0,75.6
+11,2,Somme pondérée (PLNE),7.98,7.39,121.8
+11,2,Somme pondérée (PLNE),24.18,24.1,135.4
+11,2,Somme pondérée (PLNE),42.64,46.31,256.7
+11,2,Somme pondérée (PLNE),29.42,29.89,167.4
+11,2,Somme pondérée (PLNE),14.56,13.27,102.6
+11,2,Somme pondérée (PLNE),40.7,40.82,256.7
+11,2,Somme pondérée (PLNE),38.74,37.37,246.5
+11,2,Somme pondérée (PLNE),42.6,41.63,334.0
+11,2,Somme pondérée (PLNE),49.32,55.24,355.4
+11,2,Somme pondérée (PLNE),47.38,49.75,352.5
+11,2,Somme pondérée (PLNE),45.42,46.3,383.4
+11,2,Somme pondérée (recherche locale),7.24,8.0,75.6
+11,2,Somme pondérée (recherche locale),7.98,7.39,121.8
+11,2,Somme pondérée (recherche locale),29.42,29.89,167.4
+11,2,Somme pondérée (recherche locale),24.18,24.1,135.4
+11,2,Somme pondérée (recherche locale),42.6,41.63,345.8
+11,2,Somme pondérée (recherche locale),35.24,37.6,286.5
+11,2,Somme pondérée (recherche locale),37.18,43.09,287.8
+11,2,Somme pondérée (recherche locale),31.38,33.34,306.7
+11,2,Epsilon-contrainte (PLNE),7.24,8.0,75.6
+11,2,Epsilon-contrainte (PLNE),14.56,13.27,102.6
+11,2,Epsilon-contrainte (PLNE),7.98,7.39,121.8
+11,2,Epsilon-contrainte (PLNE),18.16,20.16,148.8
+11,2,Epsilon-contrainte (PLNE),24.18,24.1,135.4
+11,2,Epsilon-contrainte (PLNE),18.9,19.55,186.0
+11,2,Epsilon-contrainte (PLNE),26.14,27.55,195.4
+11,2,Epsilon-contrainte (PLNE),29.42,29.89,167.4
+11,2,Epsilon-contrainte (PLNE),32.7,35.47,205.6
+11,2,Epsilon-contrainte (PLNE),22.54,20.66,227.2
+11,2,Epsilon-contrainte (PLNE),33.46,32.82,247.3
+11,2,Epsilon-contrainte (PLNE),38.74,37.37,246.5
+11,2,Epsilon-contrainte (PLNE),26.4,24.92,282.4
+11,2,Epsilon-contrainte (PLNE),33.64,32.92,282.8
+11,2,Epsilon-contrainte (PLNE),40.7,40.82,256.7
+11,2,Epsilon-contrainte (PLNE),42.64,46.31,256.7
+11,2,Epsilon-contrainte (PLNE),44.56,45.08,336.6
+11,2,Epsilon-contrainte (PLNE),46.5,50.57,336.6
+11,2,Epsilon-contrainte (PLNE),45.42,46.3,383.4
+11,2,Epsilon-contrainte (PLNE),49.32,55.24,355.4
+11,3,Énumération exacte,1.82,4.48,158.6
+11,3,Énumération exacte,40.23,40.57,435.3
+11,3,Énumération exacte,35.86,34.93,394.9
+11,3,Énumération exacte,11.05,14.33,186.3
+11,3,Énumération exacte,41.5,42.69,435.4
+11,3,Énumération exacte,45.33,46.04,483.4
+11,3,Énumération exacte,37.13,37.05,395.0
+11,3,Énumération exacte,40.96,40.4,443.0
+11,3,Énumération exacte,18.81,20.06,231.4
+11,3,Énumération exacte,37.79,38.95,416.2
+11,3,Énumération exacte,27.44,30.1,340.2
+11,3,Énumération exacte,33.42,33.31,375.8
+11,3,Énumération exacte,39.69,38.28,434.3
+11,3,Énumération exacte,23.26,20.55,213.9
+11,3,Énumération exacte,38.08,40.71,411.9
+11,3,Énumération exacte,44.06,43.92,447.5
+11,3,Énumération exacte,45.88,48.4,486.6
+11,3,Énumération exacte,36.7,36.0,378.3
+11,3,Énumération exacte,38.52,40.48,417.4
+11,3,Énumération exacte,42.05,45.05,436.3
+11,3,Énumération exacte,38.95,41.53,414.8
+11,3,Énumération exacte,32.33,30.36,281.8
+11,3,Énumération exacte,34.15,34.84,320.9
+11,3,Énumération exacte,3.83,3.35,168.5
+11,3,Énumération exacte,5.65,7.83,207.6
+11,3,Énumération exacte,14.88,17.68,265.9
+11,3,Énumération exacte,27.09,23.9,293.5
+11,3,Énumération exacte,10.1,8.32,227.0
+11,3,Énumération exacte,47.15,50.52,524.7
+11,3,Énumération exacte,14.68,15.68,310.9
+11,3,Énumération exacte,19.13,16.17,293.4
+11,3,Énumération exacte,27.46,29.23,418.1
+11,3,Somme pondérée (PLNE),1.82,4.48,158.6
+11,3,Somme pondérée (PLNE),3.83,3.35,168.5
+11,3,Somme pondérée (PLNE),23.26,20.55,213.9
+11,3,Somme pondérée (PLNE),32.33,30.36,281.8
+11,3,Somme pondérée (PLNE),27.09,23.9,293.5
+11,3,Somme pondérée (PLNE),44.06,43.92,447.5
+11,3,Somme pondérée (PLNE),45.88,48.4,486.6
+11,3,Somme pondérée (PLNE),47.15,50.52,524.7
+11,3,Somme pondérée (recherche locale),1.82,4.48,158.6
+11,3,Somme pondérée (recherche locale),3.83,3.35,168.5
+11,3,Somme pondérée (recherche locale),23.26,20.55,213.9
+11,3,Somme pondérée (recherche locale),27.09,23.9,293.5
+11,3,Epsilon-contrainte (PLNE),1.82,4.48,158.6
+11,3,Epsilon-contrainte (PLNE),3.83,3.35,168.5
+11,3,Epsilon-contrainte (PLNE),5.65,7.83,207.6
+11,3,Epsilon-contrainte (PLNE),11.05,14.33,186.3
+11,3,Epsilon-contrainte (PLNE),10.1,8.32,227.0
+11,3,Epsilon-contrainte (PLNE),23.26,20.55,213.9
+11,3,Epsilon-contrainte (PLNE),19.13,16.17,293.4
+11,3,Epsilon-contrainte (PLNE),27.09,23.9,293.5
+11,3,Epsilon-contrainte (PLNE),32.33,30.36,281.8
+11,3,Epsilon-contrainte (PLNE),27.44,30.1,340.2
+11,3,Epsilon-contrainte (PLNE),34.15,34.84,320.9
+11,3,Epsilon-contrainte (PLNE),27.46,29.23,418.1
+11,3,Epsilon-contrainte (PLNE),36.7,36.0,378.3
+11,3,Epsilon-contrainte (PLNE),38.95,41.53,414.8
+11,3,Epsilon-contrainte (PLNE),41.5,42.69,435.4
+11,3,Epsilon-contrainte (PLNE),44.06,43.92,447.5
+11,3,Epsilon-contrainte (PLNE),47.15,50.52,524.7
+11,4,Énumération exacte,6.77,4.74,139.6
+11,4,Énumération exacte,9.78,9.86,225.1
+11,4,Énumération exacte,29.0,26.3,307.9
+11,4,Énumération exacte,30.35,29.04,270.4
+11,4,Énumération exacte,34.5,32.59,309.2
+11,4,Énumération exacte,25.76,23.68,318.5
+11,4,Énumération exacte,31.26,29.97,319.8
+11,4,Énumération exacte,42.18,42.82,386.7
+11,4,Énumération exacte,11.98,12.67,265.6
+11,4,Énumération exacte,31.2,29.11,348.4
+11,4,Énumération exacte,36.7,35.4,349.7
+11,4,Énumération exacte,21.61,20.13,290.5
+11,4,Énumération exacte,22.75,18.56,301.2
+11,4,Énumération exacte,24.1,21.3,263.7
+11,4,Énumération exacte,28.25,24.85,302.5
+11,4,Énumération exacte,33.67,31.41,368.1
+11,4,Énumération exacte,35.02,34.15,330.6
+11,4,Énumération exacte,39.17,37.7,369.4
+11,4,Énumération exacte,5.5,6.29,51.1
+11,4,Énumération exacte,9.65,9.84,89.9
+11,4,Énumération exacte,33.43,34.67,258.5
+11,4,Énumération exacte,40.2,39.41,379.9
+11,4,Énumération exacte,36.96,36.79,390.5
+11,4,Énumération exacte,42.4,42.22,428.8
+11,4,Énumération exacte,33.95,31.67,381.6
+11,4,Énumération exacte,38.1,39.78,327.1
+11,4,Énumération exacte,20.83,20.57,87.3
+11,4,Énumération exacte,27.6,25.31,208.7
+11,4,Énumération exacte,45.68,46.83,361.5
+11,4,Énumération exacte,42.44,44.21,383.0
+11,4,Énumération exacte,47.88,49.64,402.0
+11,4,Énumération exacte,39.43,39.09,365.7
+11,4,Énumération exacte,30.46,31.54,203.3
+11,4,Énumération exacte,31.75,33.42,232.3
+11,4,Énumération exacte,32.66,34.35,269.4
+11,4,Énumération exacte,18.14,18.87,92.5
+11,4,Énumération exacte,23.84,25.69,111.1
+11,4,Énumération exacte,30.61,30.43,232.5
+11,4,Énumération exacte,33.47,36.66,227.1
+11,4,Énumération exacte,23.58,24.3,132.8
+11,4,Énumération exacte,29.28,31.12,159.1
+11,4,Énumération exacte,36.05,35.86,280.5
+11,4,Énumération exacte,38.91,42.09,275.1
+11,4,Énumération exacte,34.76,38.54,175.8
+11,4,Énumération exacte,41.53,43.28,297.2
+11,4,Énumération exacte,33.21,35.27,159.8
+11,4,Énumération exacte,38.29,40.66,318.7
+11,4,Énumération exacte,29.97,32.65,181.3
+11,4,Énumération exacte,31.26,34.53,210.3
+11,4,Énumération exacte,36.96,41.35,236.6
+11,4,Énumération exacte,43.73,46.09,358.0
+11,4,Énumération exacte,19.28,17.3,103.2
+11,4,Énumération exacte,22.29,22.42,204.9
+11,4,Énumération exacte,27.99,29.24,223.5
+11,4,Énumération exacte,34.76,33.98,344.9
+11,4,Énumération exacte,27.73,27.85,245.2
+11,4,Énumération exacte,5.44,5.43,113.9
+11,4,Énumération exacte,11.14,12.25,140.2
+11,4,Énumération exacte,36.9,35.93,440.5
+11,4,Énumération exacte,33.89,30.81,423.2
+11,4,Énumération exacte,35.24,33.55,385.7
+11,4,Énumération exacte,39.39,37.1,424.5
+11,4,Énumération exacte,28.47,28.81,289.4
+11,4,Énumération exacte,20.77,19.71,140.5
+11,4,Énumération exacte,27.54,24.45,261.9
+11,4,Énumération exacte,39.37,38.23,418.9
+11,4,Énumération exacte,30.55,29.57,285.7
+11,4,Énumération exacte,19.22,16.44,156.4
+11,4,Énumération exacte,22.23,21.56,258.1
+11,4,Énumération exacte,27.93,28.38,276.7
+11,4,Énumération exacte,34.7,33.12,398.1
+11,4,Énumération exacte,20.57,19.18,118.9
+11,4,Énumération exacte,24.72,22.73,157.7
+11,4,Énumération exacte,10.94,11.72,117.3
+11,4,Énumération exacte,15.09,15.27,156.1
+11,4,Énumération exacte,26.27,26.0,153.5
+11,4,Énumération exacte,33.04,30.74,274.9
+11,4,Énumération exacte,44.87,44.52,431.9
+11,4,Énumération exacte,35.9,36.97,269.5
+11,4,Énumération exacte,35.41,38.08,247.5
+11,4,Énumération exacte,15.07,16.4,140.9
+11,4,Énumération exacte,29.93,30.66,220.0
+11,4,Énumération exacte,31.48,33.93,215.8
+11,4,Énumération exacte,38.25,38.67,337.2
+11,4,Énumération exacte,17.53,17.09,155.6
+11,4,Énumération exacte,24.3,21.83,277.0
+11,4,Énumération exacte,15.98,13.82,171.5
+11,4,Énumération exacte,31.46,30.5,413.2
+11,4,Énumération exacte,17.33,16.56,134.0
+11,4,Énumération exacte,21.48,20.11,172.8
+11,4,Énumération exacte,11.83,13.78,166.9
+11,4,Énumération exacte,28.45,29.94,222.5
+11,4,Énumération exacte,35.22,34.68,343.9
+11,4,Énumération exacte,28.25,29.41,200.9
+11,4,Énumération exacte,32.4,32.96,239.7
+11,4,Énumération exacte,33.95,36.23,235.5
+11,4,Énumération exacte,40.72,40.97,356.9
+11,4,Somme pondérée (PLNE),5.5,6.29,51.1
+11,4,Somme pondérée (PLNE),6.77,4.74,139.6
+11,4,Somme pondérée (PLNE),20.83,20.57,87.3
+11,4,Somme pondérée (PLNE),33.21,35.27,159.8
+11,4,Somme pondérée (PLNE),19.28,17.3,103.2
+11,4,Somme pondérée (PLNE),34.76,38.54,175.8
+11,4,Somme pondérée (PLNE),33.04,30.74,274.9
+11,4,Somme pondérée (PLNE),22.75,18.56,301.2
+11,4,Somme pondérée (PLNE),45.68,46.83,361.5
+11,4,Somme pondérée (PLNE),47.88,49.64,402.0
+11,4,Somme pondérée (PLNE),44.87,44.52,431.9
+11,4,Somme pondérée (recherche locale),5.5,6.29,51.1
+11,4,Somme pondérée (recherche locale),6.77,4.74,139.6
+11,4,Somme pondérée (recherche locale),34.76,38.54,175.8
+11,4,Somme pondérée (recherche locale),33.21,35.27,159.8
+11,4,Somme pondérée (recherche locale),20.83,20.57,87.3
+11,4,Somme pondérée (recherche locale),19.22,16.44,156.4
+11,4,Somme pondérée (recherche locale),29.28,31.12,177.3
+11,4,Somme pondérée (recherche locale),36.05,35.86,298.7
+11,4,Somme pondérée (recherche locale),24.72,22.73,157.7
+11,4,Somme pondérée (recherche locale),47.88,49.64,485.6
+11,4,Epsilon-contrainte (PLNE),5.5,6.29,51.1
+11,4,Epsilon-contrainte (PLNE),9.65,9.84,89.9
+11,4,Epsilon-contrainte (PLNE),19.28,17.3,103.2
+11,4,Epsilon-contrainte (PLNE),20.83,20.57,87.3
+11,4,Epsilon-contrainte (PLNE),6.77,4.74,139.6
+11,4,Epsilon-contrainte (PLNE),24.72,22.73,157.7
+11,4,Epsilon-contrainte (PLNE),26.27,26.0,153.5
+11,4,Epsilon-contrainte (PLNE),33.21,35.27,159.8
+11,4,Epsilon-contrainte (PLNE),28.25,29.41,200.9
+11,4,Epsilon-contrainte (PLNE),34.76,38.54,175.8
+11,4,Epsilon-contrainte (PLNE),9.78,9.86,225.1
+11,4,Epsilon-contrainte (PLNE),30.35,29.04,270.4
+11,4,Epsilon-contrainte (PLNE),33.95,36.23,235.5
+11,4,Epsilon-contrainte (PLNE),36.96,41.35,236.6
+11,4,Epsilon-contrainte (PLNE),25.76,23.68,318.5
+11,4,Epsilon-contrainte (PLNE),31.26,29.97,319.8
+11,4,Epsilon-contrainte (PLNE),36.05,35.86,280.5
+11,4,Epsilon-contrainte (PLNE),38.91,42.09,275.1
+11,4,Epsilon-contrainte (PLNE),41.53,43.28,297.2
+11,4,Epsilon-contrainte (PLNE),36.7,35.4,349.7
+11,4,Epsilon-contrainte (PLNE),40.72,40.97,356.9
+11,4,Epsilon-contrainte (PLNE),45.68,46.83,361.5
+11,4,Epsilon-contrainte (PLNE),36.96,36.79,393.8
+11,4,Epsilon-contrainte (PLNE),42.4,42.22,428.8
+11,4,Epsilon-contrainte (PLNE),47.88,49.64,402.0
+13,0,Énumération exacte,0.0,0.0,11.6
+13,0,Énumération exacte,9.01,8.54,64.8
+13,0,Énumération exacte,18.53,17.48,149.3
+13,0,Énumération exacte,28.76,26.84,159.6
+13,0,Énumération exacte,15.86,15.14,82.9
+13,0,Énumération exacte,25.38,24.08,169.5
+13,0,Énumération exacte,3.79,2.77,68.8
+13,0,Énumération exacte,52.61,47.43,331.5
+13,0,Énumération exacte,49.91,46.32,354.7
+13,0,Énumération exacte,57.11,51.94,366.0
+13,0,Énumération exacte,51.38,45.77,365.4
+13,0,Énumération exacte,30.67,27.1,284.0
+13,0,Énumération exacte,46.88,41.26,329.3
+13,0,Énumération exacte,59.33,57.55,365.2
+13,0,Énumération exacte,23.54,21.07,194.3
+13,0,Énumération exacte,39.75,35.23,239.6
+13,0,Énumération exacte,20.0,16.93,152.1
+13,0,Énumération exacte,26.85,23.53,170.2
+13,0,Énumération exacte,24.5,21.44,283.8
+13,0,Énumération exacte,31.35,28.04,301.9
+13,0,Énumération exacte,59.29,54.1,369.9
+13,0,Énumération exacte,63.79,58.61,404.4
+13,0,Énumération exacte,46.39,42.4,322.6
+13,0,Énumération exacte,37.35,33.77,322.4
+13,0,Énumération exacte,53.56,47.93,367.7
+13,0,Énumération exacte,27.64,22.89,265.7
+13,0,Énumération exacte,43.85,37.05,311.0
+13,0,Énumération exacte,48.35,41.56,442.7
+13,0,Énumération exacte,9.52,8.94,124.8
+13,0,Énumération exacte,25.73,23.1,208.1
+13,0,Énumération exacte,35.56,31.09,304.3
+13,0,Énumération exacte,19.75,18.3,135.1
+13,0,Énumération exacte,35.96,32.46,180.4
+13,0,Énumération exacte,13.51,13.05,125.1
+13,0,Énumération exacte,33.26,31.35,219.9
+13,0,Énumération exacte,20.36,19.65,143.2
+13,0,Énumération exacte,29.88,28.59,229.8
+13,0,Énumération exacte,14.02,13.45,175.6
+13,0,Énumération exacte,30.23,27.61,258.9
+13,0,Énumération exacte,37.08,34.21,277.0
+13,0,Énumération exacte,46.91,42.2,373.2
+13,0,Énumération exacte,37.87,33.57,372.5
+13,0,Énumération exacte,54.08,47.73,417.8
+13,0,Énumération exacte,24.25,22.81,185.9
+13,0,Énumération exacte,40.46,36.97,231.2
+13,0,Énumération exacte,10.51,12.89,137.1
+13,0,Énumération exacte,18.0,18.16,137.8
+13,0,Énumération exacte,53.96,50.62,308.6
+13,0,Énumération exacte,34.21,32.32,221.1
+13,0,Énumération exacte,41.06,38.92,239.2
+13,0,Énumération exacte,50.89,46.91,335.4
+13,0,Énumération exacte,58.06,52.44,380.0
+13,0,Énumération exacte,50.17,47.85,240.3
+13,0,Énumération exacte,37.27,36.15,193.0
+13,0,Énumération exacte,46.79,45.09,277.5
+13,0,Énumération exacte,44.44,41.68,238.1
+13,0,Énumération exacte,43.4,41.64,300.4
+13,0,Énumération exacte,18.52,16.64,185.3
+13,0,Énumération exacte,34.73,30.8,230.6
+13,0,Énumération exacte,44.25,39.74,315.1
+13,0,Énumération exacte,16.21,14.16,125.6
+13,0,Énumération exacte,47.59,43.0,424.3
+13,0,Énumération exacte,20.71,18.67,257.3
+13,0,Énumération exacte,21.22,19.07,307.8
+13,0,Énumération exacte,31.45,28.43,318.1
+13,0,Énumération exacte,6.85,6.6,80.7
+13,0,Énumération exacte,16.37,15.54,167.3
+13,0,Énumération exacte,23.06,20.76,126.0
+13,0,Énumération exacte,32.58,29.7,210.5
+13,0,Énumération exacte,13.62,10.76,144.8
+13,0,Énumération exacte,62.44,55.42,407.5
+13,0,Énumération exacte,59.74,54.31,430.7
+13,0,Énumération exacte,66.94,59.93,442.0
+13,0,Énumération exacte,45.0,39.6,396.1
+13,0,Énumération exacte,61.21,53.76,441.4
+13,0,Énumération exacte,40.5,35.09,360.0
+13,0,Énumération exacte,56.71,49.25,405.3
+13,0,Énumération exacte,69.16,65.54,441.2
+13,0,Énumération exacte,33.37,29.06,270.3
+13,0,Énumération exacte,49.58,43.22,315.6
+13,0,Énumération exacte,29.83,24.92,228.1
+13,0,Énumération exacte,36.68,31.52,246.2
+13,0,Énumération exacte,50.28,45.56,422.9
+13,0,Énumération exacte,34.33,29.43,359.8
+13,0,Énumération exacte,41.18,36.03,377.9
+13,0,Énumération exacte,45.07,39.19,420.6
+13,0,Énumération exacte,39.34,33.02,420.0
+13,0,Énumération exacte,55.5,51.33,349.5
+13,0,Énumération exacte,60.0,55.84,384.0
+13,0,Énumération exacte,54.27,49.67,383.4
+13,0,Énumération exacte,42.6,39.63,302.2
+13,0,Énumération exacte,49.77,45.16,347.3
+13,0,Énumération exacte,26.04,22.15,227.9
+13,0,Énumération exacte,58.65,52.65,492.7
+13,0,Énumération exacte,63.15,57.16,527.2
+13,0,Énumération exacte,57.42,50.99,526.6
+13,0,Énumération exacte,52.92,46.48,490.5
+13,0,Énumération exacte,45.79,40.45,322.7
+13,0,Énumération exacte,32.89,28.75,246.0
+13,0,Énumération exacte,30.54,26.66,359.6
+13,0,Énumération exacte,50.29,44.96,454.4
+13,0,Énumération exacte,37.39,33.26,377.7
+13,0,Énumération exacte,31.05,27.06,410.1
+13,0,Énumération exacte,57.93,51.39,625.3
+13,0,Énumération exacte,41.28,36.42,420.4
+13,0,Énumération exacte,35.55,30.25,419.8
+13,0,Énumération exacte,23.85,20.12,245.3
+13,0,Énumération exacte,40.06,34.28,290.6
+13,0,Énumération exacte,44.56,38.79,422.3
+13,0,Somme pondérée (PLNE),0.0,0.0,11.6
+13,0,Somme pondérée (PLNE),50.17,47.85,240.3
+13,0,Somme pondérée (PLNE),35.96,32.46,180.4
+13,0,Somme pondérée (PLNE),66.94,59.93,442.0
+13,0,Somme pondérée (PLNE),62.44,55.42,407.5
+13,0,Somme pondérée (PLNE),43.85,37.05,311.0
+13,0,Somme pondérée (PLNE),69.16,65.54,441.2
+13,0,Somme pondérée (recherche locale),0.0,0.0,11.6
+13,0,Somme pondérée (recherche locale),15.86,15.14,82.9
+13,0,Somme pondérée (recherche locale),36.68,31.52,246.2
+13,0,Somme pondérée (recherche locale),23.06,20.76,126.0
+13,0,Somme pondérée (recherche locale),13.62,10.76,144.8
+13,0,Somme pondérée (recherche locale),46.91,42.2,373.2
+13,0,Somme pondérée (recherche locale),56.26,53.84,549.3
+13,0,Somme pondérée (recherche locale),61.99,60.01,625.5
+13,0,Epsilon-contrainte (PLNE),0.0,0.0,11.6
+13,0,Epsilon-contrainte (PLNE),9.01,8.54,64.8
+13,0,Epsilon-contrainte (PLNE),15.86,15.14,82.9
+13,0,Epsilon-contrainte (PLNE),9.52,8.94,124.8
+13,0,Epsilon-contrainte (PLNE),20.0,16.93,152.1
+13,0,Epsilon-contrainte (PLNE),28.76,26.84,159.6
+13,0,Epsilon-contrainte (PLNE),35.96,32.46,180.4
+13,0,Epsilon-contrainte (PLNE),20.71,18.67,257.3
+13,0,Epsilon-contrainte (PLNE),30.23,27.61,258.9
+13,0,Epsilon-contrainte (PLNE),40.46,36.97,231.2
+13,0,Epsilon-contrainte (PLNE),44.44,41.68,238.1
+13,0,Epsilon-contrainte (PLNE),50.17,47.85,240.3
+13,0,Epsilon-contrainte (PLNE),31.35,28.04,301.9
+13,0,Epsilon-contrainte (PLNE),43.85,37.05,311.0
+13,0,Epsilon-contrainte (PLNE),49.91,46.32,354.7
+13,0,Epsilon-contrainte (PLNE),55.5,51.33,349.5
+13,0,Epsilon-contrainte (PLNE),51.38,45.77,365.4
+13,0,Epsilon-contrainte (PLNE),62.44,55.42,407.5
+13,0,Epsilon-contrainte (PLNE),69.16,65.54,441.2
+13,0,Epsilon-contrainte (PLNE),52.92,46.48,490.5
+13,1,Énumération exacte,5.76,6.45,58.1
+13,1,Énumération exacte,29.62,25.13,172.7
+13,1,Énumération exacte,37.3,34.92,208.7
+13,1,Énumération exacte,39.75,40.48,245.5
+13,1,Énumération exacte,49.48,48.51,266.4
+13,1,Énumération exacte,26.88,26.49,168.7
+13,1,Énumération exacte,36.14,32.28,184.4
+13,1,Énumération exacte,45.18,46.94,265.6
+13,1,Énumération exacte,57.36,60.53,323.3
+13,1,Énumération exacte,43.82,42.07,220.4
+13,1,Énumération exacte,46.27,47.63,257.2
+13,1,Énumération exacte,56.0,55.66,278.1
+13,1,Énumération exacte,60.85,65.66,427.7
+13,1,Énumération exacte,22.4,24.64,136.1
+13,1,Énumération exacte,47.44,43.21,362.2
+13,1,Énumération exacte,31.36,26.37,244.2
+13,1,Énumération exacte,41.39,38.46,250.8
+13,1,Énumération exacte,39.35,33.16,254.3
+13,1,Énumération exacte,48.39,47.82,335.5
+13,1,Énumération exacte,47.03,42.95,290.3
+13,1,Énumération exacte,45.87,40.31,266.0
+13,1,Énumération exacte,54.91,54.97,347.2
+13,1,Énumération exacte,53.55,50.1,302.0
+13,1,Énumération exacte,24.14,25.88,134.2
+13,1,Énumération exacte,47.91,45.61,274.1
+13,1,Énumération exacte,29.78,30.37,221.5
+13,1,Énumération exacte,24.75,20.27,223.5
+13,1,Énumération exacte,52.87,49.67,440.9
+13,1,Énumération exacte,56.36,54.8,486.8
+13,1,Énumération exacte,32.74,27.06,233.6
+13,1,Énumération exacte,40.42,36.85,269.6
+13,1,Énumération exacte,30.0,28.42,229.6
+13,1,Énumération exacte,39.26,34.21,245.3
+13,1,Énumération exacte,46.94,44.0,281.3
+13,1,Énumération exacte,17.53,19.78,113.5
+13,1,Énumération exacte,44.99,37.65,341.0
+13,1,Énumération exacte,51.51,44.8,352.7
+13,1,Énumération exacte,23.17,24.27,200.8
+13,1,Énumération exacte,48.48,42.78,386.9
+13,1,Énumération exacte,55.0,49.93,398.6
+13,1,Énumération exacte,42.84,38.29,326.2
+13,1,Énumération exacte,49.36,45.44,337.9
+13,1,Énumération exacte,46.35,42.52,483.0
+13,1,Énumération exacte,25.22,23.55,281.1
+13,1,Énumération exacte,40.59,36.07,408.2
+13,1,Énumération exacte,9.04,14.66,186.4
+13,1,Énumération exacte,2.04,5.3,75.8
+13,1,Énumération exacte,7.8,11.75,153.7
+13,1,Énumération exacte,11.3,11.09,198.1
+13,1,Énumération exacte,19.29,17.88,204.0
+13,1,Énumération exacte,16.55,19.24,200.0
+13,1,Énumération exacte,21.03,19.12,215.6
+13,1,Énumération exacte,41.27,36.5,333.1
+13,1,Énumération exacte,47.79,43.65,344.8
+13,1,Énumération exacte,29.5,23.17,315.6
+13,1,Énumération exacte,36.02,30.32,327.3
+13,1,Énumération exacte,31.24,24.41,387.1
+13,1,Énumération exacte,39.23,31.2,397.2
+13,1,Énumération exacte,45.75,38.35,408.9
+13,1,Énumération exacte,33.28,29.71,399.4
+13,1,Énumération exacte,7.68,9.79,175.4
+13,1,Énumération exacte,13.44,16.24,253.3
+13,1,Énumération exacte,16.94,15.58,297.7
+13,1,Énumération exacte,24.93,22.37,303.6
+13,1,Énumération exacte,26.67,23.61,315.2
+13,1,Énumération exacte,34.66,30.4,325.3
+13,1,Énumération exacte,13.85,16.5,251.1
+13,1,Énumération exacte,32.99,28.3,361.5
+13,1,Énumération exacte,39.51,35.45,373.2
+13,1,Énumération exacte,34.73,29.54,433.0
+13,1,Énumération exacte,42.72,36.33,443.1
+13,1,Énumération exacte,49.24,43.48,454.8
+13,1,Énumération exacte,8.21,12.01,168.9
+13,1,Énumération exacte,21.44,19.38,260.9
+13,1,Énumération exacte,14.22,18.89,150.9
+13,1,Énumération exacte,41.68,36.76,378.4
+13,1,Énumération exacte,27.35,23.81,205.3
+13,1,Énumération exacte,50.52,48.08,348.9
+13,1,Énumération exacte,33.87,30.96,217.0
+13,1,Énumération exacte,58.4,60.1,405.8
+13,1,Énumération exacte,58.81,60.36,433.7
+13,1,Énumération exacte,41.55,40.75,253.0
+13,1,Énumération exacte,57.04,55.23,360.6
+13,1,Énumération exacte,59.49,60.79,384.1
+13,1,Énumération exacte,57.45,55.49,388.5
+13,1,Énumération exacte,53.73,54.34,310.7
+13,1,Énumération exacte,20.13,23.32,168.7
+13,1,Énumération exacte,29.09,25.05,276.8
+13,1,Énumération exacte,37.08,31.84,286.9
+13,1,Énumération exacte,43.6,38.99,298.6
+13,1,Énumération exacte,51.28,48.78,334.6
+13,1,Énumération exacte,21.87,24.56,166.8
+13,1,Énumération exacte,14.79,16.22,260.6
+13,1,Énumération exacte,11.7,17.14,204.4
+13,1,Énumération exacte,7.98,15.99,165.5
+13,1,Énumération exacte,51.69,49.04,425.6
+13,1,Somme pondérée (PLNE),5.76,6.45,58.1
+13,1,Somme pondérée (PLNE),2.04,5.3,75.8
+13,1,Somme pondérée (PLNE),43.82,42.07,220.4
+13,1,Somme pondérée (PLNE),56.0,55.66,278.1
+13,1,Somme pondérée (PLNE),36.14,32.28,184.4
+13,1,Somme pondérée (PLNE),29.62,25.13,172.7
+13,1,Somme pondérée (PLNE),31.24,24.41,387.1
+13,1,Somme pondérée (PLNE),51.51,44.8,352.7
+13,1,Somme pondérée (PLNE),39.23,31.2,397.2
+13,1,Somme pondérée (PLNE),55.0,49.93,398.6
+13,1,Somme pondérée (PLNE),59.49,60.79,384.1
+13,1,Somme pondérée (PLNE),57.45,55.49,388.5
+13,1,Somme pondérée (PLNE),60.85,65.66,427.7
+13,1,Somme pondérée (recherche locale),5.76,6.45,58.1
+13,1,Somme pondérée (recherche locale),2.04,5.3,75.8
+13,1,Somme pondérée (recherche locale),49.24,43.48,454.8
+13,1,Somme pondérée (recherche locale),51.88,52.95,528.5
+13,1,Somme pondérée (recherche locale),54.33,58.51,604.7
+13,1,Epsilon-contrainte (PLNE),5.76,6.45,58.1
+13,1,Epsilon-contrainte (PLNE),2.04,5.3,75.8
+13,1,Epsilon-contrainte (PLNE),17.53,19.78,113.5
+13,1,Epsilon-contrainte (PLNE),8.21,12.01,168.9
+13,1,Epsilon-contrainte (PLNE),29.62,25.13,172.7
+13,1,Epsilon-contrainte (PLNE),11.3,11.09,198.1
+13,1,Epsilon-contrainte (PLNE),24.75,20.27,223.5
+13,1,Epsilon-contrainte (PLNE),33.87,30.96,217.0
+13,1,Epsilon-contrainte (PLNE),37.3,34.92,208.7
+13,1,Epsilon-contrainte (PLNE),43.82,42.07,220.4
+13,1,Epsilon-contrainte (PLNE),43.6,38.99,298.6
+13,1,Epsilon-contrainte (PLNE),47.91,45.61,274.1
+13,1,Epsilon-contrainte (PLNE),56.0,55.66,278.1
+13,1,Epsilon-contrainte (PLNE),24.93,22.37,303.6
+13,1,Epsilon-contrainte (PLNE),36.02,30.32,327.3
+13,1,Epsilon-contrainte (PLNE),44.99,37.65,341.0
+13,1,Epsilon-contrainte (PLNE),51.51,44.8,352.7
+13,1,Epsilon-contrainte (PLNE),57.04,55.23,360.6
+13,1,Epsilon-contrainte (PLNE),57.36,60.53,323.3
+13,1,Epsilon-contrainte (PLNE),45.75,38.35,408.9
+13,1,Epsilon-contrainte (PLNE),57.45,55.49,388.5
+13,1,Epsilon-contrainte (PLNE),59.49,60.79,384.1
+13,1,Epsilon-contrainte (PLNE),60.85,65.66,427.7
+13,2,Énumération exacte,18.79,15.2,196.9
+13,2,Énumération exacte,27.75,23.3,241.5
+13,2,Énumération exacte,34.87,28.88,270.9
+13,2,Énumération exacte,27.43,22.37,288.6
+13,2,Énumération exacte,36.39,30.47,333.2
+13,2,Énumération exacte,43.51,36.05,362.6
+13,2,Énumération exacte,5.65,3.5,64.3
+13,2,Énumération exacte,11.99,10.33,142.7
+13,2,Énumération exacte,39.21,31.23,233.6
+13,2,Énumération exacte,48.17,39.33,333.7
+13,2,Énumération exacte,50.99,43.48,356.7
+13,2,Énumération exacte,58.23,51.62,402.4
+13,2,Énumération exacte,57.37,51.71,396.6
+13,2,Énumération exacte,42.99,38.95,294.7
+13,2,Énumération exacte,50.11,44.53,301.6
+13,2,Énumération exacte,45.81,43.1,317.7
+13,2,Énumération exacte,57.35,52.67,343.2
+13,2,Énumération exacte,53.05,51.24,363.4
+13,2,Énumération exacte,34.05,29.89,259.6
+13,2,Énumération exacte,41.15,36.43,273.5
+13,2,Énumération exacte,45.45,41.25,292.9
+13,2,Énumération exacte,52.69,49.39,334.5
+13,2,Énumération exacte,11.0,10.11,153.5
+13,2,Énumération exacte,23.45,18.48,212.2
+13,2,Énumération exacte,46.77,40.3,327.8
+13,2,Énumération exacte,55.41,47.47,419.5
+13,2,Énumération exacte,10.31,6.78,91.2
+13,2,Énumération exacte,18.12,15.69,171.8
+13,2,Énumération exacte,30.57,24.06,230.5
+13,2,Énumération exacte,39.53,32.16,275.1
+13,2,Énumération exacte,17.43,12.36,124.9
+13,2,Énumération exacte,23.77,19.19,203.3
+13,2,Énumération exacte,52.93,48.68,369.6
+13,2,Énumération exacte,60.17,56.82,415.3
+13,2,Énumération exacte,59.31,56.91,409.5
+13,2,Énumération exacte,62.13,61.06,490.1
+13,2,Énumération exacte,33.56,27.73,195.1
+13,2,Énumération exacte,32.87,24.4,229.8
+13,2,Énumération exacte,41.83,32.5,274.4
+13,2,Énumération exacte,51.03,44.88,358.9
+13,2,Énumération exacte,26.39,20.46,202.5
+13,2,Énumération exacte,42.52,35.83,295.2
+13,2,Énumération exacte,36.01,29.48,352.5
+13,2,Énumération exacte,45.34,39.98,318.2
+13,2,Énumération exacte,44.65,36.65,352.9
+13,2,Énumération exacte,52.58,48.12,363.9
+13,2,Énumération exacte,51.89,44.79,398.6
+13,2,Énumération exacte,51.72,48.21,358.1
+13,2,Énumération exacte,19.05,16.85,247.4
+13,2,Énumération exacte,19.37,17.56,166.9
+13,2,Énumération exacte,21.21,20.08,163.5
+13,2,Énumération exacte,28.33,25.66,192.9
+13,2,Énumération exacte,44.46,41.03,263.1
+13,2,Énumération exacte,43.77,37.7,297.8
+13,2,Énumération exacte,51.7,49.17,304.7
+13,2,Énumération exacte,51.01,45.84,339.4
+13,2,Énumération exacte,53.83,49.99,393.5
+13,2,Énumération exacte,34.37,30.82,267.1
+13,2,Énumération exacte,12.27,11.02,150.0
+13,2,Énumération exacte,28.4,26.39,221.1
+13,2,Énumération exacte,27.71,23.06,255.8
+13,2,Énumération exacte,36.67,31.16,300.4
+13,2,Énumération exacte,43.79,36.74,329.8
+13,2,Énumération exacte,20.01,17.22,187.6
+13,2,Énumération exacte,35.45,29.26,292.5
+13,2,Énumération exacte,44.41,37.36,337.1
+13,2,Énumération exacte,49.07,40.64,436.8
+13,2,Énumération exacte,44.77,39.21,450.5
+13,2,Énumération exacte,60.19,55.86,493.5
+13,2,Somme pondérée (PLNE),5.65,3.5,64.3
+13,2,Somme pondérée (PLNE),57.35,52.67,343.2
+13,2,Somme pondérée (PLNE),39.21,31.23,233.6
+13,2,Somme pondérée (PLNE),17.43,12.36,124.9
+13,2,Somme pondérée (PLNE),10.31,6.78,91.2
+13,2,Somme pondérée (PLNE),41.83,32.5,274.4
+13,2,Somme pondérée (PLNE),58.23,51.62,402.4
+13,2,Somme pondérée (PLNE),60.17,56.82,415.3
+13,2,Somme pondérée (PLNE),60.19,55.86,493.5
+13,2,Somme pondérée (PLNE),62.13,61.06,490.1
+13,2,Somme pondérée (recherche locale),5.65,3.5,64.3
+13,2,Somme pondérée (recherche locale),17.43,12.36,124.9
+13,2,Somme pondérée (recherche locale),10.31,6.78,91.2
+13,2,Somme pondérée (recherche locale),26.39,20.46,202.5
+13,2,Somme pondérée (recherche locale),32.73,27.29,280.9
+13,2,Somme pondérée (recherche locale),58.23,51.62,495.3
+13,2,Somme pondérée (recherche locale),34.67,32.49,322.9
+13,2,Somme pondérée (recherche locale),41.93,39.67,403.2
+13,2,Somme pondérée (recherche locale),60.19,55.86,540.3
+13,2,Somme pondérée (recherche locale),62.13,61.06,585.6
+13,2,Epsilon-contrainte (PLNE),5.65,3.5,64.3
+13,2,Epsilon-contrainte (PLNE),10.31,6.78,91.2
+13,2,Epsilon-contrainte (PLNE),17.43,12.36,124.9
+13,2,Epsilon-contrainte (PLNE),12.27,11.02,150.0
+13,2,Epsilon-contrainte (PLNE),19.37,17.56,166.9
+13,2,Epsilon-contrainte (PLNE),21.21,20.08,163.5
+13,2,Epsilon-contrainte (PLNE),23.77,19.19,203.3
+13,2,Epsilon-contrainte (PLNE),33.56,27.73,195.1
+13,2,Epsilon-contrainte (PLNE),39.21,31.23,233.6
+13,2,Epsilon-contrainte (PLNE),42.52,35.83,295.2
+13,2,Epsilon-contrainte (PLNE),50.11,44.53,301.6
+13,2,Epsilon-contrainte (PLNE),51.7,49.17,304.7
+13,2,Epsilon-contrainte (PLNE),43.51,36.05,362.6
+13,2,Epsilon-contrainte (PLNE),50.99,43.48,356.7
+13,2,Epsilon-contrainte (PLNE),57.35,52.67,343.2
+13,2,Epsilon-contrainte (PLNE),58.23,51.62,402.4
+13,2,Epsilon-contrainte (PLNE),60.17,56.82,415.3
+13,2,Epsilon-contrainte (PLNE),62.13,61.06,490.1
+13,3,Énumération exacte,3.68,4.11,171.2
+13,3,Énumération exacte,11.36,10.61,211.6
+13,3,Énumération exacte,14.22,13.0,241.0
+13,3,Énumération exacte,20.89,20.66,269.5
+13,3,Énumération exacte,44.57,44.44,388.4
+13,3,Énumération exacte,35.19,35.3,299.5
+13,3,Énumération exacte,39.56,41.67,318.3
+13,3,Énumération exacte,52.53,52.65,415.3
+13,3,Énumération exacte,56.9,59.02,434.1
+13,3,Énumération exacte,30.94,31.94,324.9
+13,3,Énumération exacte,16.04,16.34,247.4
+13,3,Énumération exacte,46.39,47.78,397.5
+13,3,Énumération exacte,37.01,38.64,308.6
+13,3,Énumération exacte,41.38,45.01,327.4
+13,3,Énumération exacte,54.35,55.99,424.4
+13,3,Énumération exacte,58.72,62.36,443.2
+13,3,Énumération exacte,24.0,24.55,324.0
+13,3,Énumération exacte,13.18,13.95,219.2
+13,3,Énumération exacte,43.53,45.39,369.3
+13,3,Énumération exacte,47.9,51.76,388.1
+13,3,Énumération exacte,51.49,53.6,396.2
+13,3,Énumération exacte,55.86,59.97,415.0
+13,3,Énumération exacte,22.4,24.64,247.9
+13,3,Énumération exacte,6.54,6.5,178.3
+13,3,Énumération exacte,13.21,14.16,206.8
+13,3,Énumération exacte,36.89,37.94,325.7
+13,3,Énumération exacte,41.26,44.31,344.5
+13,3,Énumération exacte,27.51,28.8,236.8
+13,3,Énumération exacte,44.85,46.15,352.6
+13,3,Énumération exacte,49.22,52.52,371.4
+13,3,Énumération exacte,23.26,25.44,262.2
+13,3,Énumération exacte,8.36,9.84,184.7
+13,3,Énumération exacte,38.71,41.28,334.8
+13,3,Énumération exacte,29.33,32.14,245.9
+13,3,Énumération exacte,46.67,49.49,361.7
+13,3,Énumération exacte,51.04,55.86,380.5
+13,3,Énumération exacte,16.32,18.05,261.3
+13,3,Énumération exacte,6.67,7.66,96.5
+13,3,Énumération exacte,18.03,18.27,296.1
+13,3,Énumération exacte,27.41,27.41,339.0
+13,3,Énumération exacte,30.27,29.8,368.4
+13,3,Énumération exacte,22.59,23.3,305.7
+13,3,Énumération exacte,18.91,19.19,243.7
+13,3,Énumération exacte,8.49,11.0,149.6
+13,3,Énumération exacte,27.69,29.12,300.8
+13,3,Énumération exacte,35.37,35.62,341.2
+13,3,Énumération exacte,38.23,38.01,370.6
+13,3,Énumération exacte,30.55,31.51,307.9
+13,3,Énumération exacte,26.87,27.4,245.9
+13,3,Énumération exacte,25.83,28.35,236.5
+13,3,Énumération exacte,16.45,19.21,184.1
+13,3,Énumération exacte,1.82,3.34,91.9
+13,3,Énumération exacte,29.5,30.48,308.7
+13,3,Énumération exacte,32.36,32.87,338.1
+13,3,Énumération exacte,39.03,40.53,366.6
+13,3,Énumération exacte,21.0,22.26,213.4
+13,3,Énumération exacte,27.67,29.92,241.9
+13,3,Énumération exacte,32.17,34.78,242.0
+13,3,Énumération exacte,36.54,41.15,260.8
+13,3,Énumération exacte,22.79,25.64,153.1
+13,3,Énumération exacte,27.16,32.01,171.9
+13,3,Énumération exacte,29.78,32.19,295.2
+13,3,Énumération exacte,37.46,38.69,335.6
+13,3,Énumération exacte,40.32,41.08,365.0
+13,3,Énumération exacte,28.96,30.47,240.3
+13,3,Énumération exacte,40.13,42.99,268.9
+13,3,Énumération exacte,44.5,49.36,287.7
+13,3,Énumération exacte,10.77,13.94,161.1
+13,3,Énumération exacte,43.98,47.77,337.9
+13,3,Énumération exacte,34.6,38.63,249.0
+13,3,Énumération exacte,38.97,45.0,267.8
+13,3,Énumération exacte,51.94,55.98,364.8
+13,3,Énumération exacte,56.31,62.35,383.6
+13,3,Énumération exacte,31.29,38.5,239.4
+13,3,Énumération exacte,28.43,36.11,231.8
+13,3,Énumération exacte,14.03,14.91,100.8
+13,3,Énumération exacte,17.71,19.02,260.0
+13,3,Énumération exacte,25.39,25.52,300.4
+13,3,Énumération exacte,28.25,27.91,329.8
+13,3,Énumération exacte,20.57,21.41,267.1
+13,3,Énumération exacte,50.12,52.64,401.0
+13,3,Énumération exacte,47.26,50.25,378.4
+13,3,Énumération exacte,41.71,42.05,364.5
+13,3,Énumération exacte,33.21,33.83,269.2
+13,3,Énumération exacte,49.67,50.26,391.4
+13,3,Énumération exacte,49.08,53.59,355.9
+13,3,Énumération exacte,15.85,18.25,153.9
+13,3,Énumération exacte,35.03,37.17,275.4
+13,3,Énumération exacte,24.8,28.85,223.1
+13,3,Énumération exacte,42.73,42.87,345.5
+13,3,Énumération exacte,45.59,45.26,374.9
+13,3,Énumération exacte,47.41,48.6,381.3
+13,3,Énumération exacte,37.91,38.76,312.2
+13,3,Énumération exacte,34.23,34.65,250.2
+13,3,Énumération exacte,36.05,37.99,256.6
+13,3,Énumération exacte,33.19,35.6,240.8
+13,3,Énumération exacte,23.81,26.46,188.4
+13,3,Énumération exacte,30.94,33.72,257.5
+13,3,Énumération exacte,27.36,27.89,302.0
+13,3,Énumération exacte,35.04,34.39,342.4
+13,3,Énumération exacte,37.9,36.78,371.8
+13,3,Énumération exacte,39.72,40.12,378.2
+13,3,Énumération exacte,36.86,37.73,350.0
+13,3,Énumération exacte,46.08,48.42,378.7
+13,3,Énumération exacte,30.22,30.28,309.1
+13,3,Énumération exacte,32.04,33.62,315.5
+13,3,Énumération exacte,26.54,26.17,247.1
+13,3,Énumération exacte,28.36,29.51,253.5
+13,3,Énumération exacte,25.5,27.12,237.7
+13,3,Énumération exacte,35.32,36.1,328.9
+13,3,Énumération exacte,43.0,42.6,369.3
+13,3,Énumération exacte,45.86,44.99,398.7
+13,3,Énumération exacte,47.68,48.33,405.1
+13,3,Énumération exacte,54.04,56.63,405.6
+13,3,Énumération exacte,38.18,38.49,336.0
+13,3,Énumération exacte,40.0,41.83,342.4
+13,3,Énumération exacte,59.99,66.46,447.9
+13,3,Énumération exacte,34.5,34.38,274.0
+13,3,Énumération exacte,36.32,37.72,280.4
+13,3,Énumération exacte,45.27,48.32,349.6
+13,3,Énumération exacte,53.45,59.96,370.1
+13,3,Énumération exacte,24.08,26.19,212.2
+13,3,Énumération exacte,18.4,21.28,119.6
+13,3,Énumération exacte,39.14,41.03,362.1
+13,3,Énumération exacte,54.49,59.01,419.8
+13,3,Énumération exacte,29.6,33.76,257.4
+13,3,Énumération exacte,20.22,24.62,172.7
+13,3,Énumération exacte,47.1,49.24,364.3
+13,3,Énumération exacte,49.96,51.63,393.7
+13,3,Énumération exacte,51.78,54.97,400.1
+13,3,Énumération exacte,42.28,45.13,331.0
+13,3,Énumération exacte,38.6,41.02,269.0
+13,3,Énumération exacte,40.42,44.36,275.4
+13,3,Énumération exacte,49.37,54.96,344.6
+13,3,Énumération exacte,37.56,41.97,259.6
+13,3,Énumération exacte,28.18,32.83,207.2
+13,3,Énumération exacte,32.47,33.37,361.6
+13,3,Énumération exacte,23.97,25.15,266.3
+13,3,Énumération exacte,22.93,26.1,256.9
+13,3,Énumération exacte,21.02,21.46,288.2
+13,3,Énumération exacte,28.7,27.96,328.6
+13,3,Énumération exacte,31.56,30.35,358.0
+13,3,Énumération exacte,33.38,33.69,364.4
+13,3,Énumération exacte,30.52,31.3,336.2
+13,3,Énumération exacte,23.88,23.85,295.3
+13,3,Énumération exacte,20.2,19.74,233.3
+13,3,Énumération exacte,41.17,42.04,291.8
+13,3,Énumération exacte,45.54,48.41,310.6
+13,3,Énumération exacte,22.02,23.08,239.7
+13,3,Énumération exacte,42.99,45.38,300.9
+13,3,Énumération exacte,47.36,51.75,319.7
+13,3,Énumération exacte,38.31,39.65,269.2
+13,3,Énumération exacte,42.68,46.02,288.0
+13,3,Énumération exacte,19.16,20.69,223.9
+13,3,Énumération exacte,31.37,32.26,261.9
+13,3,Énumération exacte,9.78,11.55,171.5
+13,3,Énumération exacte,30.75,33.85,232.7
+13,3,Énumération exacte,35.12,40.22,251.5
+13,3,Énumération exacte,16.91,18.81,240.6
+13,3,Somme pondérée (PLNE),14.03,14.91,100.8
+13,3,Somme pondérée (PLNE),1.82,3.34,91.9
+13,3,Somme pondérée (PLNE),18.4,21.28,119.6
+13,3,Somme pondérée (PLNE),3.68,4.11,171.2
+13,3,Somme pondérée (PLNE),44.5,49.36,287.7
+13,3,Somme pondérée (PLNE),27.16,32.01,171.9
+13,3,Somme pondérée (PLNE),56.31,62.35,383.6
+13,3,Somme pondérée (PLNE),56.9,59.02,434.1
+13,3,Somme pondérée (PLNE),52.53,52.65,415.3
+13,3,Somme pondérée (PLNE),45.86,44.99,398.7
+13,3,Somme pondérée (PLNE),59.99,66.46,447.9
+13,3,Somme pondérée (PLNE),58.72,62.36,443.2
+13,3,Somme pondérée (recherche locale),14.03,14.91,100.8
+13,3,Somme pondérée (recherche locale),1.82,3.34,91.9
+13,3,Somme pondérée (recherche locale),18.4,21.28,119.6
+13,3,Somme pondérée (recherche locale),3.68,4.11,171.2
+13,3,Somme pondérée (recherche locale),47.36,51.75,321.3
+13,3,Somme pondérée (recherche locale),45.54,48.41,314.9
+13,3,Somme pondérée (recherche locale),41.17,42.04,296.1
+13,3,Somme pondérée (recherche locale),20.2,19.74,233.3
+13,3,Somme pondérée (recherche locale),58.72,62.36,446.0
+13,3,Somme pondérée (recherche locale),56.9,59.02,439.6
+13,3,Somme pondérée (recherche locale),59.99,66.46,563.3
+13,3,Epsilon-contrainte (PLNE),1.82,3.34,91.9
+13,3,Epsilon-contrainte (PLNE),6.67,7.66,96.5
+13,3,Epsilon-contrainte (PLNE),18.4,21.28,119.6
+13,3,Epsilon-contrainte (PLNE),9.78,11.55,171.5
+13,3,Epsilon-contrainte (PLNE),23.81,26.46,188.4
+13,3,Epsilon-contrainte (PLNE),27.16,32.01,171.9
+13,3,Epsilon-contrainte (PLNE),11.36,10.61,211.6
+13,3,Epsilon-contrainte (PLNE),20.2,19.74,233.3
+13,3,Epsilon-contrainte (PLNE),27.67,29.92,241.9
+13,3,Epsilon-contrainte (PLNE),33.19,35.6,240.8
+13,3,Epsilon-contrainte (PLNE),20.89,20.66,269.5
+13,3,Epsilon-contrainte (PLNE),28.36,29.51,253.5
+13,3,Epsilon-contrainte (PLNE),36.32,37.72,280.4
+13,3,Epsilon-contrainte (PLNE),42.68,46.02,288.0
+13,3,Epsilon-contrainte (PLNE),44.5,49.36,287.7
+13,3,Epsilon-contrainte (PLNE),30.22,30.28,309.1
+13,3,Epsilon-contrainte (PLNE),38.18,38.49,336.0
+13,3,Epsilon-contrainte (PLNE),45.54,48.41,310.6
+13,3,Epsilon-contrainte (PLNE),49.37,54.96,344.6
+13,3,Epsilon-contrainte (PLNE),31.56,30.35,358.0
+13,3,Epsilon-contrainte (PLNE),38.23,38.01,370.6
+13,3,Epsilon-contrainte (PLNE),46.08,48.42,378.7
+13,3,Epsilon-contrainte (PLNE),51.94,55.98,364.8
+13,3,Epsilon-contrainte (PLNE),56.31,62.35,383.6
+13,3,Epsilon-contrainte (PLNE),47.68,48.33,405.1
+13,3,Epsilon-contrainte (PLNE),54.35,55.99,424.4
+13,3,Epsilon-contrainte (PLNE),59.99,66.46,447.9
+13,4,Énumération exacte,59.67,51.43,362.0
+13,4,Énumération exacte,52.9,45.92,361.9
+13,4,Énumération exacte,9.65,11.16,134.8
+13,4,Énumération exacte,53.71,48.81,297.9
+13,4,Énumération exacte,46.94,43.3,297.8
+13,4,Énumération exacte,63.08,57.97,419.3
+13,4,Énumération exacte,48.28,43.88,295.6
+13,4,Énumération exacte,38.83,37.89,229.2
+13,4,Énumération exacte,22.95,20.42,114.8
+13,4,Énumération exacte,57.86,54.85,356.7
+13,4,Énumération exacte,42.98,43.93,248.5
+13,4,Énumération exacte,60.87,57.72,404.6
+13,4,Énumération exacte,64.54,61.46,464.3
+13,4,Énumération exacte,70.24,66.88,465.6
+13,4,Énumération exacte,40.93,36.02,331.8
+13,4,Énumération exacte,43.53,36.76,301.6
+13,4,Énumération exacte,53.31,45.14,440.7
+13,4,Énumération exacte,35.5,31.09,299.3
+13,4,Énumération exacte,38.1,31.83,269.1
+13,4,Énumération exacte,41.2,36.51,300.6
+13,4,Énumération exacte,28.65,25.84,176.7
+13,4,Énumération exacte,46.63,41.44,332.1
+13,4,Énumération exacte,40.85,36.28,269.7
+13,4,Énumération exacte,31.75,30.52,208.2
+13,4,Énumération exacte,47.68,42.8,316.0
+13,4,Énumération exacte,45.35,42.55,303.4
+13,4,Énumération exacte,32.8,31.88,207.8
+13,4,Énumération exacte,45.0,42.32,300.8
+13,4,Énumération exacte,50.69,45.67,363.9
+13,4,Énumération exacte,60.06,54.83,424.9
+13,4,Énumération exacte,19.28,17.81,176.6
+13,4,Énumération exacte,44.6,36.85,256.9
+13,4,Énumération exacte,50.3,42.27,318.8
+13,4,Énumération exacte,54.45,48.31,349.9
+13,4,Énumération exacte,57.46,51.18,384.2
+13,4,Énumération exacte,34.43,29.22,223.5
+13,4,Énumération exacte,44.06,37.65,256.6
+13,4,Énumération exacte,51.76,45.76,375.7
+13,4,Énumération exacte,53.97,46.01,342.3
+13,4,Énumération exacte,63.82,57.47,435.3
+13,4,Énumération exacte,66.83,60.34,469.6
+13,4,Énumération exacte,53.43,46.81,342.0
+13,4,Énumération exacte,61.13,54.92,461.1
+13,4,Énumération exacte,10.18,12.05,115.1
+13,4,Énumération exacte,48.01,43.39,278.4
+13,4,Énumération exacte,47.47,44.19,278.1
+13,4,Énumération exacte,67.23,64.01,492.8
+13,4,Énumération exacte,62.68,54.3,511.4
+13,4,Énumération exacte,25.87,22.66,251.3
+13,4,Énumération exacte,39.17,31.92,231.3
+13,4,Énumération exacte,44.87,37.34,293.2
+13,4,Énumération exacte,29.0,24.29,197.9
+13,4,Énumération exacte,38.63,32.72,231.0
+13,4,Énumération exacte,23.48,21.31,116.8
+13,4,Énumération exacte,29.18,26.73,178.7
+13,4,Énumération exacte,34.61,31.66,257.0
+13,4,Énumération exacte,48.21,43.69,318.0
+13,4,Énumération exacte,33.33,32.77,209.8
+13,4,Énumération exacte,60.59,55.72,426.9
+13,4,Énumération exacte,16.71,15.8,114.4
+13,4,Énumération exacte,47.2,40.5,469.2
+13,4,Énumération exacte,55.91,48.79,549.1
+13,4,Énumération exacte,47.07,40.52,440.3
+13,4,Énumération exacte,47.73,41.39,445.8
+13,4,Énumération exacte,56.44,49.68,525.7
+13,4,Énumération exacte,29.26,26.47,298.9
+13,4,Énumération exacte,31.86,27.21,268.7
+13,4,Énumération exacte,39.86,35.93,354.9
+13,4,Énumération exacte,56.0,50.6,455.0
+13,4,Somme pondérée (PLNE),22.95,20.42,114.8
+13,4,Somme pondérée (PLNE),10.18,12.05,115.1
+13,4,Somme pondérée (PLNE),9.65,11.16,134.8
+13,4,Somme pondérée (PLNE),16.71,15.8,114.4
+13,4,Somme pondérée (PLNE),23.48,21.31,116.8
+13,4,Somme pondérée (PLNE),53.71,48.81,297.9
+13,4,Somme pondérée (PLNE),59.67,51.43,362.0
+13,4,Somme pondérée (PLNE),50.3,42.27,318.8
+13,4,Somme pondérée (PLNE),70.24,66.88,465.6
+13,4,Somme pondérée (PLNE),62.68,54.3,511.4
+13,4,Somme pondérée (recherche locale),22.95,20.42,114.8
+13,4,Somme pondérée (recherche locale),16.71,15.8,114.4
+13,4,Somme pondérée (recherche locale),23.48,21.31,116.8
+13,4,Somme pondérée (recherche locale),50.3,42.27,362.1
+13,4,Somme pondérée (recherche locale),48.21,43.69,318.0
+13,4,Somme pondérée (recherche locale),60.59,55.72,426.9
+13,4,Somme pondérée (recherche locale),59.67,51.43,447.5
+13,4,Somme pondérée (recherche locale),64.0,62.26,513.6
+13,4,Epsilon-contrainte (PLNE),16.71,15.8,114.4
+13,4,Epsilon-contrainte (PLNE),9.65,11.16,134.8
+13,4,Epsilon-contrainte (PLNE),23.48,21.31,116.8
+13,4,Epsilon-contrainte (PLNE),19.28,17.81,176.6
+13,4,Epsilon-contrainte (PLNE),29.18,26.73,178.7
+13,4,Epsilon-contrainte (PLNE),39.17,31.92,231.3
+13,4,Epsilon-contrainte (PLNE),29.26,26.47,298.9
+13,4,Epsilon-contrainte (PLNE),44.87,37.34,293.2
+13,4,Epsilon-contrainte (PLNE),53.71,48.81,297.9
+13,4,Epsilon-contrainte (PLNE),50.3,42.27,318.8
+13,4,Epsilon-contrainte (PLNE),54.45,48.31,349.9
+13,4,Epsilon-contrainte (PLNE),59.67,51.43,362.0
+13,4,Epsilon-contrainte (PLNE),63.08,57.97,419.3
+13,4,Epsilon-contrainte (PLNE),56.0,50.6,455.0
+13,4,Epsilon-contrainte (PLNE),63.82,57.47,435.3
+13,4,Epsilon-contrainte (PLNE),70.24,66.88,465.6
+13,4,Epsilon-contrainte (PLNE),56.44,49.68,525.7

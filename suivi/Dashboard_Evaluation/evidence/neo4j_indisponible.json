@@ -1,0 +1,81 @@
+{
+ "accueil": {
+  "secondes": 10.0,
+  "alertes": [],
+  "exceptions": [],
+  "widgets": {},
+  "plots": 0,
+  "barre": [
+   "Graphe Neo4j",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté."
+  ]
+ },
+ "neo4j": {
+  "secondes": 21.4,
+  "alertes": [
+   "Base Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Démarrer : docker compose up -d neo4j. En attendant, la page affiche l'export vérifié du 2026-12-16T23:46:55 (résultats de la dernière validation), sans exploration interactive.",
+   "L'explorateur interroge la base en direct : il est désactivé tant que Neo4j est indisponible."
+  ],
+  "exceptions": [],
+  "widgets": {
+   "stSelectbox": 1,
+   "stDownloadButton": 1,
+   "stExpander": 1
+  },
+  "plots": 0,
+  "barre": [
+   "Graphe Neo4j",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté."
+  ]
+ },
+ "decision": {
+  "secondes": 8.0,
+  "alertes": [
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable) : le couplage ne peut pas être démontré. Démarrer la base : docker compose up -d neo4j."
+  ],
+  "exceptions": [],
+  "widgets": {
+   "stCheckbox": 1
+  },
+  "plots": 0,
+  "barre": [
+   "Graphe Neo4j",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté."
+  ]
+ },
+ "cartographie": {
+  "secondes": 20.4,
+  "alertes": [
+   "Neo4j est indisponible : la carte historique utilise l'instantané des mêmes requêtes (2026-12-17T11:20:58). Démarrer la base : docker compose up -d neo4j.",
+   "Neo4j est indisponible : les réseaux expérimentaux sont lus dans leurs fichiers JSON (mode hors connexion, qui ne démontre pas le couplage)."
+  ],
+  "exceptions": [],
+  "widgets": {
+   "stSelectbox": 3,
+   "stMultiSelect": 7,
+   "stSlider": 7,
+   "stRadio": 1,
+   "stCheckbox": 4,
+   "stNumberInput": 1,
+   "stExpander": 3
+  },
+  "plots": 7,
+  "barre": [
+   "Graphe Neo4j",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté."
+  ]
+ },
+ "couplage": {
+  "secondes": 10.8,
+  "alertes": [],
+  "exceptions": [],
+  "widgets": {
+   "stExpander": 1
+  },
+  "plots": 2,
+  "barre": [
+   "Graphe Neo4j",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté."
+  ]
+ }
+}

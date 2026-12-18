@@ -1,0 +1,151 @@
+{
+ "seed": 20261213,
+ "tirages": 20000,
+ "seuil": 3,
+ "scenarios": {
+  "enveloppe/principale": {
+   "classables": [
+    "E02",
+    "E05",
+    "E07",
+    "E08",
+    "E09",
+    "E12",
+    "E18",
+    "E20",
+    "E22"
+   ],
+   "non_classables": [
+    "E04",
+    "E15",
+    "E19"
+   ],
+   "paires_dominance": 1,
+   "aretes_hasse": 1,
+   "erreur_mc_max": 0.0035
+  },
+  "enveloppe/V1_sans_R4": {
+   "classables": [
+    "E02",
+    "E07",
+    "E08",
+    "E12",
+    "E18",
+    "E20"
+   ],
+   "non_classables": [
+    "E04",
+    "E05",
+    "E09",
+    "E15",
+    "E19",
+    "E22"
+   ],
+   "paires_dominance": 2,
+   "aretes_hasse": 2,
+   "erreur_mc_max": 0.0035
+  },
+  "enveloppe/V2_sans_R5": {
+   "classables": [
+    "E02",
+    "E07",
+    "E08",
+    "E12",
+    "E20"
+   ],
+   "non_classables": [
+    "E04",
+    "E05",
+    "E09",
+    "E15",
+    "E18",
+    "E19",
+    "E22"
+   ],
+   "paires_dominance": 1,
+   "aretes_hasse": 1,
+   "erreur_mc_max": 0.0035
+  },
+  "enveloppe/V3_sans_R1_batailles": {
+   "classables": [
+    "E02",
+    "E05",
+    "E07",
+    "E08",
+    "E09",
+    "E12",
+    "E18",
+    "E20",
+    "E22"
+   ],
+   "non_classables": [
+    "E04",
+    "E15",
+    "E19"
+   ],
+   "paires_dominance": 1,
+   "aretes_hasse": 1,
+   "erreur_mc_max": 0.0035
+  },
+  "arrien/principale": {
+   "classables": [
+    "E02",
+    "E05",
+    "E07",
+    "E08",
+    "E12",
+    "E20"
+   ],
+   "non_classables": [
+    "E04",
+    "E09",
+    "E15",
+    "E18",
+    "E19",
+    "E22"
+   ],
+   "paires_dominance": 2,
+   "aretes_hasse": 2,
+   "erreur_mc_max": 0.0035
+  },
+  "vulgate/principale": {
+   "classables": [
+    "E02",
+    "E07",
+    "E08",
+    "E09",
+    "E12",
+    "E20"
+   ],
+   "non_classables": [
+    "E04",
+    "E05",
+    "E15",
+    "E18",
+    "E19",
+    "E22"
+   ],
+   "paires_dominance": 1,
+   "aretes_hasse": 1,
+   "erreur_mc_max": 0.0035
+  }
+ },
+ "kendall_arrien_vulgate": {
+  "episodes": [
+   "E02",
+   "E07",
+   "E08",
+   "E12",
+   "E20"
+  ],
+  "tau": 0.8,
+  "p": 0.083,
+  "n": 5
+ },
+ "comparaisons": {
+  "contradiction": 17,
+  "compatible (bornes)": 16,
+  "incompatible (bornes)": 13,
+  "concordance": 8
+ }
+}

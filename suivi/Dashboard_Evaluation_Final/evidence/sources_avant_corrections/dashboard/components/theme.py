@@ -1,0 +1,57 @@
+"""Identité visuelle du dashboard : palette, typographie, modèle Plotly, badges de nature des résultats."""
+from __future__ import annotations
+
+import plotly.graph_objects as go
+import plotly.io as pio
+
+NUIT, OR, PARCHEMIN, VERT, BRIQUE = "#142C3D", "#B39457", "#F5F0E6", "#346B5B", "#973E35"
+GRIS, FOND = "#6B7B8C", "#FBF8F1"
+SERIES = [NUIT, BRIQUE, VERT, OR, GRIS, "#7A5C8E", "#2F7FA8"]
+
+# Nature de chaque résultat affiché : distinguer historique, synthétique, démonstration, exploratoire, confirmatoire.
+NATURES = {
+    "historique": ("Données historiques", VERT),
+    "synthetique": ("Expérience sur instances synthétiques", NUIT),
+    "demonstration": ("Démonstration mathématique (graphe fictif)", OR),
+    "exploratoire": ("Résultat exploratoire", GRIS),
+    "confirmatoire": ("Résultat confirmatoire (protocole gelé)", BRIQUE),
+}
+
+CSS = f"""
+<style>
+  .block-container {{ padding-top: 1.6rem; max-width: 1350px; }}
+  h1, h2, h3 {{ color: {NUIT}; letter-spacing: 0.01em; }}
+  h1 {{ border-bottom: 2px solid {OR}; padding-bottom: 0.35rem; }}
+  h2 {{ margin-top: 1.4rem; }}
+  .ro-sub {{ color: {GRIS}; font-size: 1.08rem; margin-top: -0.4rem; margin-bottom: 0.6rem; }}
+  .ro-badge {{ display: inline-block; padding: 0.12rem 0.55rem; margin: 0 0.35rem 0.35rem 0; border-radius: 3px;
+               font-size: 0.82rem; font-weight: 600; color: white; }}
+  .ro-box {{ border-left: 4px solid {OR}; background: #F3EDDF; padding: 0.7rem 0.95rem; margin: 0.4rem 0 0.9rem 0; }}
+  .ro-box.limite {{ border-left-color: {BRIQUE}; background: #F7ECE8; }}
+  .ro-box.lecture {{ border-left-color: {VERT}; background: #EAF1EC; }}
+  .ro-box p {{ margin: 0.15rem 0; }}
+  .ro-source {{ color: {GRIS}; font-size: 0.82rem; margin-top: -0.4rem; }}
+  .ro-kpi {{ border: 1px solid #D9CDB4; background: white; padding: 0.6rem 0.8rem; min-height: 6.1rem;
+            margin-bottom: 0.5rem; }}
+  .ro-kpi .v {{ font-size: 1.7rem; font-weight: 700; color: {NUIT}; line-height: 1.15; }}
+  .ro-kpi .l {{ font-size: 0.86rem; color: {GRIS}; }}
+  .ro-question {{ border: 1px solid #D9CDB4; background: white; padding: 0.7rem 0.9rem; height: 100%; }}
+  .ro-question b {{ color: {BRIQUE}; }}
+  div[data-testid="stMetricValue"] {{ color: {NUIT}; }}
+</style>
+"""
+
+_template = go.layout.Template()
+_template.layout = go.Layout(
+    font=dict(family="Segoe UI, Helvetica, Arial, sans-serif", size=15, color=NUIT),
+    title=dict(font=dict(family="Georgia, 'Times New Roman', serif", size=19, color=NUIT), x=0.0, xanchor="left"),
+    colorway=SERIES, paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="white",
+    xaxis=dict(gridcolor="#E6DDC9", zerolinecolor="#CFC2A6", linecolor="#CFC2A6", ticks="outside"),
+    yaxis=dict(gridcolor="#E6DDC9", zerolinecolor="#CFC2A6", linecolor="#CFC2A6", ticks="outside"),
+    legend=dict(bgcolor="rgba(255,255,255,0.75)", bordercolor="#D9CDB4", borderwidth=1),
+    hoverlabel=dict(bgcolor="white", font_size=14, font_family="Segoe UI, Helvetica, Arial, sans-serif"),
+    margin=dict(l=60, r=24, t=60, b=56),
+    separators=", ",  # virgule décimale, espace des milliers
+)
+pio.templates["ro"] = _template
+pio.templates.default = "plotly_white+ro"

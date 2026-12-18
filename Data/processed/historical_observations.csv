@@ -1,0 +1,9 @@
+obs_id,event_id,observation_type,value,unit,text_source_id,book,chapter,evidence_phrase,category,notes,evidence_phrase_found,citation
+O01,E08,durée du siège,7,mois,plutarch_perseus,,24,seven\s+months,fait documenté (texte antique),Plutarque Alex. 24 (trad. Perrin),True,Plut. Alex. 24
+O02,E08,durée du siège,7,mois,diodorus_thayer,17.0,46,seven\s+months,fait documenté (texte antique),"Diodore XVII.46 (trad. Welles, LacusCurtius) ; Arrien ne donne pas la durée",True,Diod. XVII.46
+O03,E08,date de la prise,Hécatombaion (archontat d'Anicétos),mois attique,arrian_gutenberg,2.0,24,Hecatombaion,fait documenté (texte antique),Conversion en calendrier julien = interprétation moderne (note de Chinnock : juillet–août 332),True,Arr. Anab. 2.24
+O04,E12,date de la bataille,Pyanepsion (archontat d'Aristophane),mois attique,arrian_gutenberg,3.0,15,Pyanepsion,fait documenté (texte antique),,True,Arr. Anab. 3.15
+O05,E07,date de la bataille,Maimactérion (archontat de Nicocratès),mois attique,arrian_gutenberg,2.0,11,Ma(i|e)macterion,fait documenté (texte antique),,True,Arr. Anab. 2.11
+O06,E25,durée du règne,12 ans et 8 mois,durée,arrian_gutenberg,7.0,28,twelve years\s+and\s+these\s+eight\s+months,fait documenté (texte antique),,True,Arr. Anab. 7.28
+O07,E25,âge au décès,32 ans et 8 mois,durée,arrian_gutenberg,7.0,28,thirty-two\s+years,fait documenté (texte antique),Arrien attribue l'information à Aristobule,True,Arr. Anab. 7.28
+O08,E09,durée du siège,2,mois,diodorus_thayer,17.0,48,siege\s+of\s+two\s+months,fait documenté (texte antique),Diodore XVII.48.7 ; Arrien (2.25–27) ne donne pas de durée chiffrée,True,Diod. XVII.48

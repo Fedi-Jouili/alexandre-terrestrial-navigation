@@ -1,0 +1,5 @@
+cas,arcs,duree_jours,saison,source,role
+HK,HK-a;HK-b,16,printemps 329 (neige),Diodore 17.83 : « In sixteen days he marched across this range »,calage du facteur de neige
+HK,HK-a;HK-b,17,printemps 329 (neige),Quinte-Curce 7.3 : « XVII dierum spatio Caucasum superavit exercitus »,calage du facteur de neige
+HK,HK-b;HK-a,10,fin de printemps ou été 327 (sens inverse),Arrien 4.22 : « He crossed the Caucasus in ten days »,validation sans neige
+GD,GD-c3,60,automne 325,Arrien 6.24 : « he arrived there in sixty days after starting from Ora »,ordre de grandeur

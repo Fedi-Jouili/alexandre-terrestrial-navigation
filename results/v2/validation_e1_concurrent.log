@@ -1,0 +1,58 @@
+﻿1000013 10 0.3s écarts: [] bf: True True
+1000032 10 4.1s écarts: [] bf: True True
+1000035 10 4.7s écarts: [] bf: True True
+1000102 10 4.1s écarts: [] bf: True True
+1000110 10 2.5s écarts: [] bf: True True
+1000111 10 4.4s écarts: [] bf: True True
+1000112 10 3.8s écarts: [] bf: True True
+1000130 15 5.2s écarts: [] bf: True True
+1000134 15 6.1s écarts: [] bf: True True
+1000139 15 4.5s écarts: [] bf: True True
+1000168 15 0.2s écarts: [] bf: True True
+1000225 15 3.7s écarts: [] bf: True True
+1000227 15 3.1s écarts: [] bf: True True
+1000230 15 7.6s écarts: [] bf: True True
+1000278 20 6.3s écarts: [] bf: True True
+1000288 20 0.2s écarts: [] bf: True True
+1000298 20 0.2s écarts: [] bf: True True
+1000313 20 8.5s écarts: [] bf: None None
+1000336 20 6.4s écarts: [] bf: None None
+1000347 20 7.0s écarts: [] bf: None None
+1000352 20 5.9s écarts: [] bf: None None
+1000366 30 10.4s écarts: [] bf: None None
+1000384 30 7.1s écarts: [] bf: None None
+1000387 30 3.6s écarts: [] bf: None None
+1000394 30 16.5s écarts: [] bf: None None
+1000410 30 22.6s écarts: [] bf: None None
+1000443 30 6.4s écarts: [] bf: None None
+1000478 30 7.1s écarts: [] bf: None None
+1000507 40 12.2s écarts: [] bf: None None
+1000513 40 21.6s écarts: [] bf: None None
+1000521 40 5.8s écarts: [] bf: None None
+1000546 40 20.3s écarts: [] bf: None None
+1000579 40 48.1s écarts: [] bf: None None
+1000583 40 10.2s écarts: [] bf: None None
+1000588 40 21.1s écarts: [] bf: None None
+1000603 60 6.7s écarts: [] bf: None None
+1000613 60 9.6s écarts: [] bf: None None
+1000621 60 26.0s écarts: [] bf: None None
+1000649 60 4.3s écarts: [] bf: None None
+1000686 60 4.7s écarts: [] bf: None None
+1000697 60 32.0s écarts: [] bf: None None
+1000713 60 73.1s écarts: [] bf: None None
+1000752 20 2.2s écarts: [] bf: True True
+1000786 20 0.1s écarts: [] bf: None None
+1000812 20 8.1s écarts: [] bf: None None
+1000814 20 3.3s écarts: [] bf: None None
+1000822 20 3.2s écarts: [] bf: None None
+1000824 20 3.4s écarts: [] bf: None None
+{
+ "tag": "concurrent",
+ "N": 48,
+ "instances_avec_ecart": 0,
+ "bf_verifiees": 18,
+ "bf_accord_OPC": 18,
+ "bf_accord_OPCD": 18,
+ "ratio_temps_PLNE_median": 1.06661100304128,
+ "ratio_temps_heur_median": 1.1198700308097749
+}

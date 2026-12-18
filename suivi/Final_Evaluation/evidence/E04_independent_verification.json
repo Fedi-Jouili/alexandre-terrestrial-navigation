@@ -1,0 +1,38 @@
+{
+ "rcspp": {
+  "instances": 150,
+  "concordantes": 150,
+  "faisables": 43,
+  "arcs_max": 12,
+  "horizon_max": 45,
+  "etats_ref_max": 2624,
+  "ms_plne_max": 2169.4,
+  "desaccords": []
+ },
+ "depots": {
+  "instances": 120,
+  "pl_concordants": 120,
+  "grand_M_concordants": 120,
+  "infaisables": 57,
+  "marge_stock_min": 0.0,
+  "desaccords": []
+ },
+ "mutation": {
+  "mutant_un_seul_depot_faisable": [
+   false,
+   false,
+   true
+  ],
+  "test_echouerait_sur_mutant": true,
+  "version_actuelle_un_seul_depot_faisable": [
+   false,
+   false,
+   false
+  ]
+ },
+ "supportees_prop1": {
+  "supportees_manquees_sur_grille": 0,
+  "incoherences_prop1_sommets": 37
+ },
+ "secondes": 331.0
+}

@@ -1,0 +1,425 @@
+{
+ "saison_jan_complet_vs_incomplet": {
+  "dataframes": [
+   [],
+   [],
+   [
+    "contrainte | type | description | arc | mois",
+    "K-FERM | fermeture | col fermé | c1 | 12, 1, 2",
+    "K-FERM | fermeture | col fermé | c2 | 12, 1, 2",
+    "K-NEIGE | neige | neige au col (vitesse × s) | c1 | 1, 2, 3",
+    "K-NEIGE | neige | neige au col (vitesse × s) | c2 | 1, 2, 3"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | oui | oui",
+    "arrivée | jour 10 | jour 4",
+    "jours sans eau | 2 | 0",
+    "attente | 0 j | 0 j",
+    "itinéraire | p1 → p2 | c1 → c2",
+    "ressources, 1 000 hommes (t) | 53.45 | 21.38",
+    "ressources, 1 000 animaux (t) | 335.7 | 134.28",
+    "jours de marche sous la neige | 0.0 | 0.0"
+   ],
+   [
+    "étape | état | détail | durée_ms",
+    "1. Connexion Neo4j | réussie | 19 réseaux expérimentaux (requête Q31) | 6.3",
+    "2. Requête Cypher | exécutée | Neo4j (5 requêtes Cypher) ; version du réseau : 1 | 24.6",
+    "3. Données extraites | validées | 4 nœuds, 4 arcs, 2 zones, 4 contraintes saisonnières (SUBJECT_TO) | 0",
+    "4. Paramètres du modèle | transmis | scénario 1 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': inf} ; scénario 2 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': inf} | 0",
+    "5. Résolution | terminée | étiquetage (0 ms) ; étiquetage (0 ms) | 1",
+    "6. Résultats | affichés | scénario 1 : faisable ; scénario 2 : faisable | 0",
+    "7. Comparaison des scénarios | expliquée | 1 élément(s) d'explication | 0"
+   ],
+   []
+  ],
+  "md": [
+   [
+    "point | arrivée | jours sans eau | arcs",
+    "1 | jour 10 | 2 | p1 → p2",
+    "2 | jour 68 | 0 | c1 → c2"
+   ]
+  ],
+  "boxes": [
+   "Nature\n\nLes réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel.",
+   "Pourquoi les résultats diffèrent\n\nScénario 2 : décidé SANS les contraintes saisonnières du graphe ; rejoué avec elles, le plan est irréalisable (2 arc(s) fermé(s) emprunté(s), arrivée réelle jour 8)."
+  ],
+  "alerts": [],
+  "captions": [
+   "Col saisonnier contre plaine. Le col (4 j) est fermé de décembre à février et enneigé de janvier à mars ; la plaine (10 j) est toujours ouverte."
+  ]
+ },
+ "pareto_defaut": {
+  "dataframes": [
+   [],
+   [],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | oui | oui",
+    "arrivée | jour 6 | jour 6",
+    "jours sans eau | 2 | 2",
+    "attente | 0 j | 0 j",
+    "itinéraire | a1 → a2 | a1 → a2",
+    "ressources, 1 000 hommes (t) | 32.07 | 50.07",
+    "ressources, 1 000 animaux (t) | 201.42 | 279.42",
+    "jours de marche sous la neige | 0.0 | 0.0"
+   ],
+   [
+    "étape | état | détail | durée_ms",
+    "1. Connexion Neo4j | réussie | 19 réseaux expérimentaux (requête Q31) | 9.4",
+    "2. Requête Cypher | exécutée | Neo4j (5 requêtes Cypher) ; version du réseau : 1 | 24.6",
+    "3. Données extraites | validées | 6 nœuds, 8 arcs, 1 zones, 0 contraintes saisonnières (SUBJECT_TO) | 0",
+    "4. Paramètres du modèle | transmis | scénario 1 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': inf} ; scénario 2 : {'mois': 7, 's': 0.5, 'attente': True, 'epsilon': inf} | 0",
+    "5. Résolution | terminée | étiquetage (0 ms) ; étiquetage (0 ms) | 2.2",
+    "6. Résultats | affichés | scénario 1 : faisable ; scénario 2 : faisable | 0",
+    "7. Comparaison des scénarios | expliquée | 0 élément(s) d'explication | 0"
+   ],
+   []
+  ],
+  "md": [
+   [
+    "point | arrivée | jours sans eau | arcs",
+    "1 | jour 6 | 2 | a1 → a2",
+    "2 | jour 7 | 1 | b1 → b2",
+    "3 | jour 8 | 0 | c1 → c2"
+   ]
+  ],
+  "boxes": [
+   "Nature\n\nLes réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel."
+  ],
+  "alerts": [],
+  "captions": [
+   "Plusieurs solutions efficaces. Front (arrivée, jours sans eau) à trois points : par A (6 ; 2), par B (7 ; 1), par C (8 ; 0) ; par D dominé.",
+   "Aucune contrainte saisonnière sur ce réseau (seulement les autonomies du véhicule)."
+  ]
+ },
+ "pareto_eps0_eps1": {
+  "dataframes": [
+   [],
+   [],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | oui | oui",
+    "arrivée | jour 8 | jour 7",
+    "jours sans eau | 0 | 1",
+    "attente | 0 j | 0 j",
+    "itinéraire | c1 → c2 | b1 → b2",
+    "ressources, 1 000 hommes (t) | 42.76 | 58.415",
+    "ressources, 1 000 animaux (t) | 268.56 | 325.99",
+    "jours de marche sous la neige | 0.0 | 0.0"
+   ],
+   [
+    "étape | état | détail | durée_ms",
+    "1. Connexion Neo4j | réussie | 19 réseaux expérimentaux (requête Q31) | 5.6",
+    "2. Requête Cypher | exécutée | Neo4j (5 requêtes Cypher) ; version du réseau : 1 | 23.4",
+    "3. Données extraites | validées | 6 nœuds, 8 arcs, 1 zones, 0 contraintes saisonnières (SUBJECT_TO) | 0",
+    "4. Paramètres du modèle | transmis | scénario 1 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': 0.0} ; scénario 2 : {'mois': 7, 's': 0.5, 'attente': True, 'epsilon': 1.0} | 0",
+    "5. Résolution | terminée | étiquetage (0 ms) ; étiquetage (0 ms) | 1.7",
+    "6. Résultats | affichés | scénario 1 : faisable ; scénario 2 : faisable | 0",
+    "7. Comparaison des scénarios | expliquée | 0 élément(s) d'explication | 0"
+   ],
+   []
+  ],
+  "md": [
+   [
+    "point | arrivée | jours sans eau | arcs",
+    "1 | jour 6 | 2 | a1 → a2",
+    "2 | jour 7 | 1 | b1 → b2",
+    "3 | jour 8 | 0 | c1 → c2"
+   ]
+  ],
+  "boxes": [
+   "Nature\n\nLes réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel."
+  ],
+  "alerts": [],
+  "captions": [
+   "Plusieurs solutions efficaces. Front (arrivée, jours sans eau) à trois points : par A (6 ; 2), par B (7 ; 1), par C (8 ; 0) ; par D dominé.",
+   "Aucune contrainte saisonnière sur ce réseau (seulement les autonomies du véhicule)."
+  ]
+ },
+ "incompatible": {
+  "dataframes": [
+   [],
+   [],
+   [
+    "contrainte | type | description | arc | mois",
+    "K-FERM-X | fermeture | passage par X interdit toute l'année | x1 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | non | non",
+    "arrivée | — | —",
+    "jours sans eau | — | —",
+    "attente | — | —",
+    "itinéraire | — | —",
+    "ressources, 1 000 hommes (t) | — | —",
+    "ressources, 1 000 animaux (t) | — | —",
+    "jours de marche sous la neige | — | —"
+   ],
+   [
+    "étape | état | détail | durée_ms",
+    "1. Connexion Neo4j | réussie | 19 réseaux expérimentaux (requête Q31) | 5.9",
+    "2. Requête Cypher | exécutée | Neo4j (5 requêtes Cypher) ; version du réseau : 1 | 28.7",
+    "3. Données extraites | validées | 4 nœuds, 4 arcs, 1 zones, 1 contraintes saisonnières (SUBJECT_TO) | 0",
+    "4. Paramètres du modèle | transmis | scénario 1 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': inf} ; scénario 2 : {'mois': 7, 's': 0.5, 'attente': True, 'epsilon': inf} | 0",
+    "5. Résolution | terminée | étiquetage (1 ms) ; étiquetage (0 ms) | 3",
+    "6. Résultats | affichés | scénario 1 : infaisable ; scénario 2 : infaisable | 0",
+    "7. Comparaison des scénarios | expliquée | 3 élément(s) d'explication | 0"
+   ],
+   []
+  ],
+  "md": [
+   [
+    "arc | coût marginal d'un jour de besoin (jour·km)",
+    "x1 | 0",
+    "x2 | 0"
+   ],
+   [
+    "dépôts autorisés | coût (grand M)",
+    "0 | 0"
+   ]
+  ],
+  "boxes": [
+   "Nature\n\nLes réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel.",
+   "Pourquoi les résultats diffèrent\n\nScénario 1 infaisable. Causes par itinéraire : S → X → T : arc(s) fermé(s) au départ : x1 (mois 1) ; S → Y → T : arc(s) plus long(s) que l'autonomie en vivres (30 j) : y1\nScénario 2 infaisable. Causes par itinéraire : S → X → T : arc(s) fermé(s) au départ : x1 (mois 7) ; S → Y → T : arc(s) plus long(s) que l'autonomie en vivres (30 j) : y1\nLes mois de départ diffèrent : les fermetures et la neige lues dans le graphe ne s'appliquent pas aux mêmes dates."
+  ],
+  "alerts": [],
+  "captions": [
+   "Contraintes incompatibles. Itinéraire par X fermé toute l'année ; itinéraire par Y : un arc de 40 jours sans vivres (> 30 j d'autonomie)."
+  ]
+ },
+ "ressources": {
+  "dataframes": [
+   [],
+   [],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | non | non",
+    "arrivée | — | —",
+    "jours sans eau | — | —",
+    "attente | — | —",
+    "itinéraire | — | —",
+    "ressources, 1 000 hommes (t) | — | —",
+    "ressources, 1 000 animaux (t) | — | —",
+    "jours de marche sous la neige | — | —"
+   ],
+   [
+    "étape | état | détail | durée_ms",
+    "1. Connexion Neo4j | réussie | 19 réseaux expérimentaux (requête Q31) | 5.8",
+    "2. Requête Cypher | exécutée | Neo4j (5 requêtes Cypher) ; version du réseau : 1 | 23.4",
+    "3. Données extraites | validées | 5 nœuds, 4 arcs, 1 zones, 0 contraintes saisonnières (SUBJECT_TO) | 0",
+    "4. Paramètres du modèle | transmis | scénario 1 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': inf} ; scénario 2 : {'mois': 7, 's': 0.5, 'attente': True, 'epsilon': inf} | 0",
+    "5. Résolution | terminée | étiquetage (1 ms) ; étiquetage (1 ms) | 3.2",
+    "6. Résultats | affichés | scénario 1 : infaisable ; scénario 2 : infaisable | 0",
+    "7. Comparaison des scénarios | expliquée | 2 élément(s) d'explication | 0"
+   ],
+   []
+  ],
+  "md": [
+   [
+    "arc | coût marginal d'un jour de besoin (jour·km)",
+    "r1 | 300",
+    "r2 | 750",
+    "r3 | 750",
+    "r4 | 750"
+   ],
+   [
+    "dépôts autorisés | coût (grand M)",
+    "0 | infaisable",
+    "1 | 15750",
+    "2 | 11250",
+    "3 | 11250"
+   ]
+  ],
+  "boxes": [
+   "Nature\n\nLes réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel.",
+   "Pourquoi les résultats diffèrent\n\nScénario 1 infaisable. Causes par itinéraire : S → A → B → C → T : 21 jour(s) sans vivres sans ravitaillement intermédiaire\nScénario 2 infaisable. Causes par itinéraire : S → A → B → C → T : 21 jour(s) sans vivres sans ravitaillement intermédiaire"
+  ],
+  "alerts": [],
+  "captions": [
+   "Chaîne à ravitaillement (dépôts). Exemple M3 : 10 + 15 + 12 + 14 = 51 jours de besoin, 30 emportés : sans dépôt, infaisable ; PL des dépôts.",
+   "Aucune contrainte saisonnière sur ce réseau (seulement les autonomies du véhicule)."
+  ]
+ },
+ "saison_sensibilite": {
+  "dataframes": [
+   [],
+   [],
+   [
+    "contrainte | type | description | arc | mois",
+    "K-FERM | fermeture | col fermé | c1 | 12, 1, 2",
+    "K-FERM | fermeture | col fermé | c2 | 12, 1, 2",
+    "K-NEIGE | neige | neige au col (vitesse × s) | c1 | 1, 2, 3",
+    "K-NEIGE | neige | neige au col (vitesse × s) | c2 | 1, 2, 3"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | oui | oui",
+    "arrivée | jour 10 | jour 4",
+    "jours sans eau | 2 | 0",
+    "attente | 0 j | 0 j",
+    "itinéraire | p1 → p2 | c1 → c2",
+    "ressources, 1 000 hommes (t) | 53.45 | 26.18",
+    "ressources, 1 000 animaux (t) | 335.7 | 134.28",
+    "jours de marche sous la neige | 0.0 | 0.0"
+   ],
+   [
+    "étape | état | détail | durée_ms",
+    "1. Connexion Neo4j | réussie | 19 réseaux expérimentaux (requête Q31) | 6.8",
+    "2. Requête Cypher | exécutée | Neo4j (5 requêtes Cypher) ; version du réseau : 1 | 20.8",
+    "3. Données extraites | validées | 4 nœuds, 4 arcs, 2 zones, 4 contraintes saisonnières (SUBJECT_TO) | 0",
+    "4. Paramètres du modèle | transmis | scénario 1 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': inf} ; scénario 2 : {'mois': 7, 's': 0.5, 'attente': True, 'epsilon': inf} | 0",
+    "5. Résolution | terminée | étiquetage (0 ms) ; étiquetage (0 ms) | 1.1",
+    "6. Résultats | affichés | scénario 1 : faisable ; scénario 2 : faisable | 0",
+    "7. Comparaison des scénarios | expliquée | 1 élément(s) d'explication | 0"
+   ],
+   [
+    "mois | faisable | arrivee | deficit | attente | arcs",
+    "janvier | true | 10 | 2 | 0 | p1 ; p2",
+    "février | true | 10 | 2 | 0 | p1 ; p2",
+    "mars | true | 8 | 0 | 0 | c1 ; c2",
+    "avril | true | 4 | 0 | 0 | c1 ; c2",
+    "mai | true | 4 | 0 | 0 | c1 ; c2",
+    "juin | true | 4 | 0 | 0 | c1 ; c2",
+    "juillet | true | 4 | 0 | 0 | c1 ; c2",
+    "août | true | 4 | 0 | 0 | c1 ; c2",
+    "septembre | true | 4 | 0 | 0 | c1 ; c2",
+    "octobre | true | 4 | 0 | 0 | c1 ; c2",
+    "novembre | true | 4 | 0 | 0 | c1 ; c2",
+    "décembre | true | 10 | 2 | 0 | p1 ; p2"
+   ]
+  ],
+  "md": [
+   [
+    "point | arrivée | jours sans eau | arcs",
+    "1 | jour 10 | 2 | p1 → p2",
+    "2 | jour 68 | 0 | c1 → c2"
+   ]
+  ],
+  "boxes": [
+   "Nature\n\nLes réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel.",
+   "Pourquoi les résultats diffèrent\n\nLes mois de départ diffèrent : les fermetures et la neige lues dans le graphe ne s'appliquent pas aux mêmes dates."
+  ],
+  "alerts": [],
+  "captions": [
+   "Col saisonnier contre plaine. Le col (4 j) est fermé de décembre à février et enneigé de janvier à mars ; la plaine (10 j) est toujours ouverte."
+  ]
+ },
+ "g16_2_etiquetage": {
+  "dataframes": [
+   [],
+   [],
+   [
+    "contrainte | type | description | arc | mois",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e001 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e002 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e004 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e005 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e006 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e007 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e011 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e012 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e013 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e016 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e018 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e019 | 12, 1, 2, 3"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | oui | oui",
+    "arrivée | jour 21 | jour 15",
+    "jours sans eau | 9 | 9",
+    "attente | 0 j | 0 j",
+    "itinéraire | e003 → e008 → e014 → e022 → e032 | e002 → e013 → e024 → e030",
+    "ressources, 1 000 hommes (t) | 122.745 | 98.175",
+    "ressources, 1 000 animaux (t) | 704.97 | 503.55",
+    "jours de marche sous la neige | 0.0 | 0.0"
+   ],
+   [
+    "étape | état | détail | durée_ms",
+    "1. Connexion Neo4j | réussie | 19 réseaux expérimentaux (requête Q31) | 6",
+    "2. Requête Cypher | exécutée | Neo4j (5 requêtes Cypher) ; version du réseau : 1 | 31.3",
+    "3. Données extraites | validées | 16 nœuds, 32 arcs, 3 zones, 33 contraintes saisonnières (SUBJECT_TO) | 0",
+    "4. Paramètres du modèle | transmis | scénario 1 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': inf} ; scénario 2 : {'mois': 7, 's': 0.5, 'attente': True, 'epsilon': inf} | 0",
+    "5. Résolution | terminée | étiquetage (1 ms) ; étiquetage (1 ms) | 5.6",
+    "6. Résultats | affichés | scénario 1 : faisable ; scénario 2 : faisable | 0",
+    "7. Comparaison des scénarios | expliquée | 1 élément(s) d'explication | 0"
+   ],
+   []
+  ],
+  "md": [
+   [
+    "point | arrivée | jours sans eau | arcs",
+    "1 | jour 21 | 9 | e003 → e008 → e014 → e022 → e032",
+    "2 | jour 97 | 8 | e003 → e010 → e017 → e029 → e030"
+   ]
+  ],
+  "boxes": [
+   "Nature\n\nLes réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel.",
+   "Pourquoi les résultats diffèrent\n\nLes mois de départ diffèrent : les fermetures et la neige lues dans le graphe ne s'appliquent pas aux mêmes dates."
+  ],
+  "alerts": [],
+  "captions": [
+   "Réseau généré de 16 nœuds (graine 16002). Graphe en 4 couches, 32 arcs ; contraintes saisonnières tirées avec la graine."
+  ]
+ },
+ "g16_2_plne_secondes": 71.6,
+ "g16_2_plne": {
+  "dataframes": [
+   [],
+   [],
+   [
+    "contrainte | type | description | arc | mois",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e001 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e002 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e004 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e005 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e006 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e007 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e011 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e012 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e013 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e016 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e018 | 12, 1, 2, 3",
+    "K-NEIGE | neige | neige sur les arcs d'altitude | e019 | 12, 1, 2, 3"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | oui | oui",
+    "arrivée | jour 21 | jour 15",
+    "jours sans eau | 9 | 9",
+    "attente | 0 j | 0 j",
+    "itinéraire | e003 → e008 → e014 → e022 → e032 | e002 → e013 → e024 → e030",
+    "ressources, 1 000 hommes (t) | 122.745 | 98.175",
+    "ressources, 1 000 animaux (t) | 704.97 | 503.55",
+    "jours de marche sous la neige | 0.0 | 0.0"
+   ],
+   [
+    "étape | état | détail | durée_ms",
+    "1. Connexion Neo4j | réussie | 19 réseaux expérimentaux (requête Q31) | 4.6",
+    "2. Requête Cypher | exécutée | Neo4j (5 requêtes Cypher) ; version du réseau : 1 | 37.2",
+    "3. Données extraites | validées | 16 nœuds, 32 arcs, 3 zones, 33 contraintes saisonnières (SUBJECT_TO) | 0",
+    "4. Paramètres du modèle | transmis | scénario 1 : {'mois': 1, 's': 0.5, 'attente': True, 'epsilon': inf} ; scénario 2 : {'mois': 7, 's': 0.5, 'attente': True, 'epsilon': inf} | 0",
+    "5. Résolution | terminée | PLNE (SCIP) (68907 ms) ; étiquetage (1 ms) | 68910.4",
+    "6. Résultats | affichés | scénario 1 : faisable ; scénario 2 : faisable | 0",
+    "7. Comparaison des scénarios | expliquée | 1 élément(s) d'explication | 0"
+   ],
+   []
+  ],
+  "md": [
+   [
+    "point | arrivée | jours sans eau | arcs",
+    "1 | jour 21 | 9 | e003 → e008 → e014 → e022 → e032",
+    "2 | jour 97 | 8 | e003 → e010 → e017 → e029 → e030"
+   ]
+  ],
+  "boxes": [
+   "Nature\n\nLes réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel.",
+   "Pourquoi les résultats diffèrent\n\nLes mois de départ diffèrent : les fermetures et la neige lues dans le graphe ne s'appliquent pas aux mêmes dates."
+  ],
+  "alerts": [],
+  "captions": [
+   "Réseau généré de 16 nœuds (graine 16002). Graphe en 4 couches, 32 arcs ; contraintes saisonnières tirées avec la graine."
+  ]
+ }
+}

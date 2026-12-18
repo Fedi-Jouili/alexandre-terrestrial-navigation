@@ -1,0 +1,681 @@
+{
+ "exclusions": {
+  "total": 0,
+  "par_cellule": {}
+ },
+ "N_couples_analyses": 1440,
+ "N_instances": 720,
+ "trivialite_globale": {
+  "OP-C": 0.1792,
+  "OP-CD": 0.3528
+ },
+ "D_active_OPCD": 0.8083333333333333,
+ "taux": [
+  {
+   "strate": "global",
+   "problem": "OP-C",
+   "method": "glouton",
+   "N": 720,
+   "taux": 0.3583,
+   "ic_bas": 0.3241,
+   "ic_haut": 0.394
+  },
+  {
+   "strate": "global",
+   "problem": "OP-C",
+   "method": "recherche_locale",
+   "N": 720,
+   "taux": 0.3972,
+   "ic_bas": 0.3621,
+   "ic_haut": 0.4334
+  },
+  {
+   "strate": "global",
+   "problem": "OP-C",
+   "method": "recuit",
+   "N": 720,
+   "taux": 0.5214,
+   "ic_bas": 0.4867,
+   "ic_haut": 0.5569
+  },
+  {
+   "strate": "global",
+   "problem": "OP-C",
+   "method": "PLNE (optimum prouvé)",
+   "N": 720,
+   "taux": 1.0,
+   "ic_bas": NaN,
+   "ic_haut": NaN
+  },
+  {
+   "strate": "global",
+   "problem": "OP-CD",
+   "method": "glouton",
+   "N": 720,
+   "taux": 0.5028,
+   "ic_bas": 0.4663,
+   "ic_haut": 0.5392
+  },
+  {
+   "strate": "global",
+   "problem": "OP-CD",
+   "method": "recherche_locale",
+   "N": 720,
+   "taux": 0.575,
+   "ic_bas": 0.5386,
+   "ic_haut": 0.6106
+  },
+  {
+   "strate": "global",
+   "problem": "OP-CD",
+   "method": "recuit",
+   "N": 720,
+   "taux": 0.6928,
+   "ic_bas": 0.6604,
+   "ic_haut": 0.7247
+  },
+  {
+   "strate": "global",
+   "problem": "OP-CD",
+   "method": "PLNE (optimum prouvé)",
+   "N": 720,
+   "taux": 1.0,
+   "ic_bas": NaN,
+   "ic_haut": NaN
+  },
+  {
+   "strate": "triviales",
+   "problem": "OP-C",
+   "method": "glouton",
+   "N": 129,
+   "taux": 1.0,
+   "ic_bas": 0.9711,
+   "ic_haut": 1.0
+  },
+  {
+   "strate": "triviales",
+   "problem": "OP-C",
+   "method": "recherche_locale",
+   "N": 129,
+   "taux": 1.0,
+   "ic_bas": 0.9711,
+   "ic_haut": 1.0
+  },
+  {
+   "strate": "triviales",
+   "problem": "OP-C",
+   "method": "recuit",
+   "N": 129,
+   "taux": 1.0,
+   "ic_bas": 1.0,
+   "ic_haut": 1.0
+  },
+  {
+   "strate": "triviales",
+   "problem": "OP-C",
+   "method": "PLNE (optimum prouvé)",
+   "N": 129,
+   "taux": 1.0,
+   "ic_bas": NaN,
+   "ic_haut": NaN
+  },
+  {
+   "strate": "triviales",
+   "problem": "OP-CD",
+   "method": "glouton",
+   "N": 254,
+   "taux": 1.0,
+   "ic_bas": 0.9851,
+   "ic_haut": 1.0
+  },
+  {
+   "strate": "triviales",
+   "problem": "OP-CD",
+   "method": "recherche_locale",
+   "N": 254,
+   "taux": 1.0,
+   "ic_bas": 0.9851,
+   "ic_haut": 1.0
+  },
+  {
+   "strate": "triviales",
+   "problem": "OP-CD",
+   "method": "recuit",
+   "N": 254,
+   "taux": 1.0,
+   "ic_bas": 1.0,
+   "ic_haut": 1.0
+  },
+  {
+   "strate": "triviales",
+   "problem": "OP-CD",
+   "method": "PLNE (optimum prouvé)",
+   "N": 254,
+   "taux": 1.0,
+   "ic_bas": NaN,
+   "ic_haut": NaN
+  },
+  {
+   "strate": "non_triviales",
+   "problem": "OP-C",
+   "method": "glouton",
+   "N": 591,
+   "taux": 0.2183,
+   "ic_bas": 0.1868,
+   "ic_haut": 0.2533
+  },
+  {
+   "strate": "non_triviales",
+   "problem": "OP-C",
+   "method": "recherche_locale",
+   "N": 591,
+   "taux": 0.2657,
+   "ic_bas": 0.2316,
+   "ic_haut": 0.3027
+  },
+  {
+   "strate": "non_triviales",
+   "problem": "OP-C",
+   "method": "recuit",
+   "N": 591,
+   "taux": 0.4169,
+   "ic_bas": 0.3797,
+   "ic_haut": 0.4555
+  },
+  {
+   "strate": "non_triviales",
+   "problem": "OP-C",
+   "method": "PLNE (optimum prouvé)",
+   "N": 591,
+   "taux": 1.0,
+   "ic_bas": NaN,
+   "ic_haut": NaN
+  },
+  {
+   "strate": "non_triviales",
+   "problem": "OP-CD",
+   "method": "glouton",
+   "N": 466,
+   "taux": 0.2318,
+   "ic_bas": 0.1957,
+   "ic_haut": 0.2722
+  },
+  {
+   "strate": "non_triviales",
+   "problem": "OP-CD",
+   "method": "recherche_locale",
+   "N": 466,
+   "taux": 0.3433,
+   "ic_bas": 0.3017,
+   "ic_haut": 0.3876
+  },
+  {
+   "strate": "non_triviales",
+   "problem": "OP-CD",
+   "method": "recuit",
+   "N": 466,
+   "taux": 0.5253,
+   "ic_bas": 0.4822,
+   "ic_haut": 0.5695
+  },
+  {
+   "strate": "non_triviales",
+   "problem": "OP-CD",
+   "method": "PLNE (optimum prouvé)",
+   "N": 466,
+   "taux": 1.0,
+   "ic_bas": NaN,
+   "ic_haut": NaN
+  }
+ ],
+ "E1A": [
+  {
+   "problem": "OP-C",
+   "A": "glouton",
+   "B": "recherche_locale",
+   "N": 720,
+   "diff_moy": -0.03888888888888889,
+   "ic_bas": -0.05416666666666667,
+   "ic_haut": -0.025,
+   "p": 7.450580596923828e-09,
+   "discordants_A": 0,
+   "discordants_B": 28,
+   "test": "McNemar exact (= permutation de signes)",
+   "equivalence_pm005": false,
+   "p_holm": 3.725290298461914e-08,
+   "significatif_holm": true
+  },
+  {
+   "problem": "OP-C",
+   "A": "glouton",
+   "B": "recuit",
+   "N": 720,
+   "diff_moy": -0.16305555555555556,
+   "ic_bas": -0.18861111111111112,
+   "ic_haut": -0.13777777777777778,
+   "p": 4.9999750001249995e-06,
+   "discordants_A": 1,
+   "discordants_B": 148,
+   "test": "permutation de signes",
+   "equivalence_pm005": false,
+   "p_holm": 1.9999900000499998e-05,
+   "significatif_holm": true
+  },
+  {
+   "problem": "OP-C",
+   "A": "recherche_locale",
+   "B": "recuit",
+   "N": 720,
+   "diff_moy": -0.12416666666666668,
+   "ic_bas": -0.14694444444444446,
+   "ic_haut": -0.10194444444444445,
+   "p": 4.9999750001249995e-06,
+   "discordants_A": 4,
+   "discordants_B": 120,
+   "test": "permutation de signes",
+   "equivalence_pm005": false,
+   "p_holm": 1.9999900000499998e-05,
+   "significatif_holm": true
+  },
+  {
+   "problem": "OP-CD",
+   "A": "glouton",
+   "B": "recherche_locale",
+   "N": 720,
+   "diff_moy": -0.07222222222222222,
+   "ic_bas": -0.09166666666666666,
+   "ic_haut": -0.05416666666666667,
+   "p": 4.440892098500626e-16,
+   "discordants_A": 0,
+   "discordants_B": 52,
+   "test": "McNemar exact (= permutation de signes)",
+   "equivalence_pm005": false,
+   "p_holm": 2.6645352591003757e-15,
+   "significatif_holm": true
+  },
+  {
+   "problem": "OP-CD",
+   "A": "glouton",
+   "B": "recuit",
+   "N": 720,
+   "diff_moy": -0.19,
+   "ic_bas": -0.21763888888888888,
+   "ic_haut": -0.16291666666666665,
+   "p": 4.9999750001249995e-06,
+   "discordants_A": 4,
+   "discordants_B": 171,
+   "test": "permutation de signes",
+   "equivalence_pm005": false,
+   "p_holm": 1.9999900000499998e-05,
+   "significatif_holm": true
+  },
+  {
+   "problem": "OP-CD",
+   "A": "recherche_locale",
+   "B": "recuit",
+   "N": 720,
+   "diff_moy": -0.11777777777777777,
+   "ic_bas": -0.14097222222222222,
+   "ic_haut": -0.09555555555555555,
+   "p": 4.9999750001249995e-06,
+   "discordants_A": 6,
+   "discordants_B": 119,
+   "test": "permutation de signes",
+   "equivalence_pm005": false,
+   "p_holm": 1.9999900000499998e-05,
+   "significatif_holm": true
+  }
+ ],
+ "E1A_non_triviales": [
+  {
+   "problem": "OP-C",
+   "A": "glouton",
+   "B": "recherche_locale",
+   "N": 591,
+   "diff_moy": -0.047377326565143825,
+   "ic_bas": -0.06598984771573604,
+   "ic_haut": -0.030456852791878174
+  },
+  {
+   "problem": "OP-C",
+   "A": "glouton",
+   "B": "recuit",
+   "N": 591,
+   "diff_moy": -0.19864636209813877,
+   "ic_bas": -0.228595600676819,
+   "ic_haut": -0.16920050761421326
+  },
+  {
+   "problem": "OP-C",
+   "A": "recherche_locale",
+   "B": "recuit",
+   "N": 591,
+   "diff_moy": -0.15126903553299492,
+   "ic_bas": -0.1788536379018612,
+   "ic_haut": -0.12470389170896785
+  },
+  {
+   "problem": "OP-CD",
+   "A": "glouton",
+   "B": "recherche_locale",
+   "N": 466,
+   "diff_moy": -0.11158798283261803,
+   "ic_bas": -0.14163090128755365,
+   "ic_haut": -0.08369098712446352
+  },
+  {
+   "problem": "OP-CD",
+   "A": "glouton",
+   "B": "recuit",
+   "N": 466,
+   "diff_moy": -0.2935622317596567,
+   "ic_bas": -0.33369098712446355,
+   "ic_haut": -0.253642703862661
+  },
+  {
+   "problem": "OP-CD",
+   "A": "recherche_locale",
+   "B": "recuit",
+   "N": 466,
+   "diff_moy": -0.18197424892703862,
+   "ic_bas": -0.21630901287553647,
+   "ic_haut": -0.14870708154506443
+  }
+ ],
+ "E1B": [
+  {
+   "facteur": "log2n",
+   "OR": 0.5097450768056407,
+   "OR_bas": 0.39490915493642825,
+   "OR_haut": 0.6579742203480118,
+   "p": 2.2903085479772735e-07,
+   "p_holm": 9.161234191909094e-07,
+   "OR_independance": 0.4905990381018781
+  },
+  {
+   "facteur": "dens",
+   "OR": 89.0323820615465,
+   "OR_bas": 5.875520244900119,
+   "OR_haut": 1349.1171377434239,
+   "p": 0.001208795102044067,
+   "p_holm": 0.002417590204088134,
+   "OR_independance": 35.954404134278015
+  },
+  {
+   "facteur": "rho",
+   "OR": 1.7274271282250577,
+   "OR_bas": 0.9826380323256071,
+   "OR_haut": 3.0367280577016076,
+   "p": 0.05754933262808012,
+   "p_holm": 0.05754933262808012,
+   "OR_independance": 1.5404976277450695
+  },
+  {
+   "facteur": "beta",
+   "OR": 0.18381041010198299,
+   "OR_bas": 0.07999024745220804,
+   "OR_haut": 0.422379826766326,
+   "p": 6.600457738529288e-05,
+   "p_holm": 0.00019801373215587865,
+   "OR_independance": 0.20070843702407468
+  },
+  {
+   "facteur": "opcd",
+   "OR": 2.2613315889450494,
+   "OR_bas": 1.9379921775548334,
+   "OR_haut": 2.638617747989365,
+   "p": 3.600324869162973e-25,
+   "p_holm": 1.8001624345814864e-24,
+   "OR_independance": 2.261094659178983
+  }
+ ],
+ "secondaire_r_emp": {
+  "r_emp": {
+   "OR": 1.9715176906209946,
+   "p": 0.016581682409954307
+  },
+  "r_emp:opcd": {
+   "OR": 0.9891344461656771,
+   "p": 0.9557048039179279
+  }
+ },
+ "correlation_empirique": [
+  {
+   "n": 10,
+   "rho": 0.0,
+   "mean": 0.029,
+   "std": 0.375,
+   "count": 40
+  },
+  {
+   "n": 10,
+   "rho": 0.5,
+   "mean": 0.475,
+   "std": 0.26,
+   "count": 40
+  },
+  {
+   "n": 10,
+   "rho": 0.9,
+   "mean": 0.898,
+   "std": 0.057,
+   "count": 40
+  },
+  {
+   "n": 15,
+   "rho": 0.0,
+   "mean": 0.053,
+   "std": 0.305,
+   "count": 40
+  },
+  {
+   "n": 15,
+   "rho": 0.5,
+   "mean": 0.476,
+   "std": 0.249,
+   "count": 40
+  },
+  {
+   "n": 15,
+   "rho": 0.9,
+   "mean": 0.901,
+   "std": 0.044,
+   "count": 40
+  },
+  {
+   "n": 20,
+   "rho": 0.0,
+   "mean": 0.008,
+   "std": 0.234,
+   "count": 40
+  },
+  {
+   "n": 20,
+   "rho": 0.5,
+   "mean": 0.451,
+   "std": 0.178,
+   "count": 40
+  },
+  {
+   "n": 20,
+   "rho": 0.9,
+   "mean": 0.896,
+   "std": 0.04,
+   "count": 40
+  },
+  {
+   "n": 30,
+   "rho": 0.0,
+   "mean": -0.042,
+   "std": 0.161,
+   "count": 40
+  },
+  {
+   "n": 30,
+   "rho": 0.5,
+   "mean": 0.483,
+   "std": 0.136,
+   "count": 40
+  },
+  {
+   "n": 30,
+   "rho": 0.9,
+   "mean": 0.895,
+   "std": 0.028,
+   "count": 40
+  },
+  {
+   "n": 40,
+   "rho": 0.0,
+   "mean": -0.017,
+   "std": 0.169,
+   "count": 40
+  },
+  {
+   "n": 40,
+   "rho": 0.5,
+   "mean": 0.513,
+   "std": 0.132,
+   "count": 40
+  },
+  {
+   "n": 40,
+   "rho": 0.9,
+   "mean": 0.906,
+   "std": 0.021,
+   "count": 40
+  },
+  {
+   "n": 60,
+   "rho": 0.0,
+   "mean": -0.04,
+   "std": 0.152,
+   "count": 40
+  },
+  {
+   "n": 60,
+   "rho": 0.5,
+   "mean": 0.502,
+   "std": 0.1,
+   "count": 40
+  },
+  {
+   "n": 60,
+   "rho": 0.9,
+   "mean": 0.895,
+   "std": 0.018,
+   "count": 40
+  }
+ ],
+ "ecarts": [
+  {
+   "problem": "OP-C",
+   "method": "glouton",
+   "ecart_median": 0.2605535087705686,
+   "ecart_moyen": 0.2991306392990458,
+   "q90": 0.693973536662285
+  },
+  {
+   "problem": "OP-C",
+   "method": "recherche_locale",
+   "ecart_median": 0.20326343163919675,
+   "ecart_moyen": 0.26420972874465054,
+   "q90": 0.6525420091831369
+  },
+  {
+   "problem": "OP-C",
+   "method": "recuit",
+   "ecart_median": 0.014778495157650015,
+   "ecart_moyen": 0.18009909462894905,
+   "q90": 0.5884878648567455
+  },
+  {
+   "problem": "OP-CD",
+   "method": "glouton",
+   "ecart_median": 0.0,
+   "ecart_moyen": 0.1701724617546421,
+   "q90": 0.5201433305306273
+  },
+  {
+   "problem": "OP-CD",
+   "method": "recherche_locale",
+   "ecart_median": 0.0,
+   "ecart_moyen": 0.13150769303685417,
+   "q90": 0.4449130598920744
+  },
+  {
+   "problem": "OP-CD",
+   "method": "recuit",
+   "ecart_median": 0.0,
+   "ecart_moyen": 0.08089996648128597,
+   "q90": 0.31376552751996967
+  }
+ ],
+ "temps_PLNE_max": 56.68292720000318,
+ "recuit_variabilite": {
+  "part_instances_desaccord": 0.09375,
+  "taux_moyen": 0.6070833333333334,
+  "taux_run0": 0.5965277777777778,
+  "taux_meilleur_des_10": 0.6520833333333333
+ },
+ "cas_OPCD_n10": {
+  "N": 120,
+  "trivialite": 0.6166666666666667,
+  "taux_par_strate": {
+   "False": {
+    "glouton": 0.43478260869565216,
+    "recherche_locale": 0.6086956521739131,
+    "recuit": 0.6956521739130435
+   },
+   "True": {
+    "glouton": 1.0,
+    "recherche_locale": 1.0,
+    "recuit": 1.0
+   }
+  },
+  "gain_profit_opt_vs_pcc_median": 0.0
+ },
+ "robustesse": [
+  {
+   "problem": "OP-C",
+   "method": "glouton",
+   "N": 120,
+   "taux": 0.35
+  },
+  {
+   "problem": "OP-C",
+   "method": "recherche_locale",
+   "N": 120,
+   "taux": 0.44166666666666665
+  },
+  {
+   "problem": "OP-C",
+   "method": "recuit",
+   "N": 120,
+   "taux": 0.515
+  },
+  {
+   "problem": "OP-CD",
+   "method": "glouton",
+   "N": 120,
+   "taux": 0.6
+  },
+  {
+   "problem": "OP-CD",
+   "method": "recherche_locale",
+   "N": 120,
+   "taux": 0.7333333333333333
+  },
+  {
+   "problem": "OP-CD",
+   "method": "recuit",
+   "N": 120,
+   "taux": 0.8166666666666667
+  }
+ ],
+ "v1_orienteering": {
+  "Glouton": 0.1833,
+  "Recherche locale": 0.2333,
+  "Recuit simulé": 0.3833
+ }
+}

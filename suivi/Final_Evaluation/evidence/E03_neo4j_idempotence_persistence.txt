@@ -1,0 +1,3 @@
+réimport complet (MERGE) en 10.9 s ; comptes identiques : True ; nœuds 10273 relations 35571
+après redémarrage : healthy 2026-12-16T11:11:41.917682486Z
+persistance : comptes identiques après redémarrage : True

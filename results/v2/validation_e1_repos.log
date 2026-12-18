@@ -1,0 +1,58 @@
+1000013 10 0.1s écarts: [] bf: None None
+1000032 10 1.2s écarts: [] bf: None None
+1000035 10 1.4s écarts: [] bf: None None
+1000102 10 1.2s écarts: [] bf: None None
+1000110 10 0.8s écarts: [] bf: None None
+1000111 10 1.3s écarts: [] bf: None None
+1000112 10 1.2s écarts: [] bf: None None
+1000130 15 1.5s écarts: [] bf: None None
+1000134 15 1.7s écarts: [] bf: None None
+1000139 15 1.5s écarts: [] bf: None None
+1000168 15 0.0s écarts: [] bf: None None
+1000225 15 1.2s écarts: [] bf: None None
+1000227 15 1.0s écarts: [] bf: None None
+1000230 15 2.4s écarts: [] bf: None None
+1000278 20 2.0s écarts: [] bf: None None
+1000288 20 0.1s écarts: [] bf: None None
+1000298 20 0.1s écarts: [] bf: None None
+1000313 20 2.6s écarts: [] bf: None None
+1000336 20 2.1s écarts: [] bf: None None
+1000347 20 2.4s écarts: [] bf: None None
+1000352 20 2.2s écarts: [] bf: None None
+1000366 30 3.4s écarts: [] bf: None None
+1000384 30 2.9s écarts: [] bf: None None
+1000387 30 1.3s écarts: [] bf: None None
+1000394 30 5.5s écarts: [] bf: None None
+1000410 30 8.0s écarts: [] bf: None None
+1000443 30 2.5s écarts: [] bf: None None
+1000478 30 2.5s écarts: [] bf: None None
+1000507 40 4.3s écarts: [] bf: None None
+1000513 40 7.0s écarts: [] bf: None None
+1000521 40 1.8s écarts: [] bf: None None
+1000546 40 6.1s écarts: [] bf: None None
+1000579 40 16.8s écarts: [] bf: None None
+1000583 40 3.6s écarts: [] bf: None None
+1000588 40 8.9s écarts: [] bf: None None
+1000603 60 2.6s écarts: [] bf: None None
+1000613 60 3.4s écarts: [] bf: None None
+1000621 60 9.9s écarts: [] bf: None None
+1000649 60 1.7s écarts: [] bf: None None
+1000686 60 1.9s écarts: [] bf: None None
+1000697 60 14.3s écarts: [] bf: None None
+1000713 60 31.0s écarts: [] bf: None None
+1000752 20 1.1s écarts: [] bf: None None
+1000786 20 0.1s écarts: [] bf: None None
+1000812 20 3.4s écarts: [] bf: None None
+1000814 20 1.3s écarts: [] bf: None None
+1000822 20 1.4s écarts: [] bf: None None
+1000824 20 1.4s écarts: [] bf: None None
+{
+ "tag": "repos",
+ "N": 48,
+ "instances_avec_ecart": 0,
+ "bf_verifiees": 0,
+ "bf_accord_OPC": 0,
+ "bf_accord_OPCD": 0,
+ "ratio_temps_PLNE_median": 0.36950127125887844,
+ "ratio_temps_heur_median": 0.39081929112490776
+}

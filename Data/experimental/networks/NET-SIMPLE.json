@@ -1,0 +1,140 @@
+{
+ "arcs": [
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 90.0,
+   "leg_id": "a1",
+   "option": "par A",
+   "vers": "A",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "A",
+   "km": 90.0,
+   "leg_id": "a2",
+   "option": "par A",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 150.0,
+   "leg_id": "a3",
+   "option": "par B",
+   "vers": "B",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "B",
+   "km": 60.0,
+   "leg_id": "a4",
+   "option": "par B",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 240.0,
+   "leg_id": "a5",
+   "option": "direct",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  }
+ ],
+ "contraintes": [],
+ "description": "Exemple M1 calculable à la main : par A (6 j, 2 j sans eau), par B (7 j, 1 j), direct (8 j, 4 j, dominé).",
+ "destination": "T",
+ "generateur": "src/logistics/networks.py",
+ "horizon": 30,
+ "mois": 1,
+ "nature": "expérimental abstrait (aucun lieu réel)",
+ "net_id": "NET-SIMPLE",
+ "noeuds": [
+  {
+   "eau": "oui",
+   "node_id": "S",
+   "vivres": "oui",
+   "x": 0,
+   "y": 0,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "non",
+   "node_id": "A",
+   "vivres": "non",
+   "x": 1,
+   "y": 0.8,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "B",
+   "vivres": "non",
+   "x": 1,
+   "y": -0.8,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "T",
+   "vivres": "oui",
+   "x": 2,
+   "y": 0,
+   "zone_id": "Z-T"
+  }
+ ],
+ "nom": "Réseau simple à trois itinéraires",
+ "origine": "S",
+ "role": "exemple manuel M1",
+ "topologie": "simple",
+ "vehicule": {
+  "autonomie_eau_j": 4,
+  "autonomie_vivres_j": 30,
+  "autonomie_vivres_legere_j": 2,
+  "cheval_eau_bas_l": 26.0,
+  "cheval_eau_haut_l": 39.0,
+  "eau_25_l": 6.0,
+  "eau_max_l": 25.0,
+  "eau_min_l": 4.5,
+  "nom": "convoi générique (abstrait)",
+  "note": "ordres de grandeur de référence déclarés (protocole v3, section B), pour un véhicule abstrait",
+  "orge_kg": 7.57,
+  "ration_kg": 0.845,
+  "vitesse_km_j": 30.0
+ },
+ "zones": [
+  {
+   "nom": "zone tempérée (synthétique)",
+   "tmax": [
+    14.0,
+    15.1,
+    18.0,
+    22.0,
+    26.0,
+    28.9,
+    30.0,
+    28.9,
+    26.0,
+    22.0,
+    18.0,
+    15.1
+   ],
+   "zone_id": "Z-T"
+  }
+ ]
+}

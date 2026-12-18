@@ -1,0 +1,11 @@
+poster : références/bibliographie -> True ; auteurs -> False
+rapport : problématique contient « testab » -> False ; « optimal » occurrences 11
+rapport : date de génération (métadonnées) -> D:20261216113745+01'00'
+databases
+dbms
+server_id
+backups
+data
+queries
+schema
+validation

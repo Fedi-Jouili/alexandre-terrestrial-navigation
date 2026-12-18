@@ -1,0 +1,13 @@
+# Contexte de construction Docker : on n'envoie ni l'environnement local ni les données lourdes ou sensibles.
+.env
+.venv/
+**/__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+Data/raw/
+notebooks/Data/
+neo4j/data/
+neo4j/backups/
+results/archive_v1/
+reports/latex/
+*.pdf

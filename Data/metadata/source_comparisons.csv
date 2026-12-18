@@ -1,0 +1,87 @@
+groupe,sujet,condition,a,valeur_a,perimetre_a,tradition_a,b,valeur_b,perimetre_b,tradition_b,ecart_relatif,verdict,independantes
+X01,Granique : pertes macédoniennes,D,K0002,115,tués,"Arrien (Ptolémée, Aristobule)",A004,34,tués,"Arrien (Ptolémée, Aristobule)",0.704,contradiction,False
+X01,Granique : pertes macédoniennes,D,K0002,115,tués,"Arrien (Ptolémée, Aristobule)",A005,129,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.109,contradiction,True
+X01,Granique : pertes macédoniennes,D,A004,34,tués,"Arrien (Ptolémée, Aristobule)",A005,129,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.736,contradiction,True
+X02,Granique : pertes perses,D,K0001,1000,cavaliers tués,"Arrien (Ptolémée, Aristobule)",A002,12000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.917,différence de contexte,True
+X02,Granique : pertes perses,D,K0001,1000,cavaliers tués,"Arrien (Ptolémée, Aristobule)",A003,22500,tués (total),Plutarque (sources multiples),0.956,différence de contexte,True
+X02,Granique : pertes perses,D,A002,12000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",A003,22500,tués (total),Plutarque (sources multiples),0.467,contradiction,True
+X03,Issos : pertes perses,D,A017,100000,tués (total),"Arrien (Ptolémée, Aristobule)",A018,110000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.091,concordance,True
+X03,Issos : pertes perses,D,A017,100000,tués (total),"Arrien (Ptolémée, Aristobule)",A020,110000,tués (total),Plutarque (sources multiples),0.091,concordance,True
+X03,Issos : pertes perses,D,A017,100000,tués (total),"Arrien (Ptolémée, Aristobule)",A021,110000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.091,concordance,True
+X03,Issos : pertes perses,D,A017,100000,tués (total),"Arrien (Ptolémée, Aristobule)",A023,71000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.29,contradiction,True
+X03,Issos : pertes perses,D,A018,110000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",A020,110000,tués (total),Plutarque (sources multiples),0.0,concordance,True
+X03,Issos : pertes perses,D,A018,110000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",A021,110000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X03,Issos : pertes perses,D,A018,110000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",A023,71000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.355,contradiction,False
+X03,Issos : pertes perses,D,A020,110000,tués (total),Plutarque (sources multiples),A021,110000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,True
+X03,Issos : pertes perses,D,A020,110000,tués (total),Plutarque (sources multiples),A023,71000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.355,contradiction,True
+X03,Issos : pertes perses,D,A021,110000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",A023,71000,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.355,contradiction,False
+X04,Issos : pertes macédoniennes,D,A016,120,hommes de marque,"Arrien (Ptolémée, Aristobule)",A019,450,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.733,différence de contexte,True
+X04,Issos : pertes macédoniennes,D,A016,120,hommes de marque,"Arrien (Ptolémée, Aristobule)",A022,452,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.735,différence de contexte,True
+X04,Issos : pertes macédoniennes,D,A016,120,hommes de marque,"Arrien (Ptolémée, Aristobule)",A024,280,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.571,différence de contexte,True
+X04,Issos : pertes macédoniennes,D,A019,450,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",A022,452,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.004,concordance,False
+X04,Issos : pertes macédoniennes,D,A019,450,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",A024,280,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.378,contradiction,False
+X04,Issos : pertes macédoniennes,D,A022,452,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",A024,280,tués (total),"vulgate (Diodore, Quinte-Curce, Justin)",0.381,contradiction,False
+X05,Issos : trésor saisi,P,K0026,3000,camp de Darius,"Arrien (Ptolémée, Aristobule)",A025,2600,Damas,"vulgate (Diodore, Quinte-Curce, Justin)",0.133,différence de contexte,True
+X06,Tyr : durée du siège,D,O01,7,mois,Plutarque (sources multiples),O02,7,mois,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,True
+X06,Tyr : durée du siège,D,O01,7,mois,Plutarque (sources multiples),A029,7,mois,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,True
+X06,Tyr : durée du siège,D,O02,7,mois,"vulgate (Diodore, Quinte-Curce, Justin)",A029,7,mois,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X07,Gaza → Égypte : durée de marche,C-seg,A032,7,jours,"Arrien (Ptolémée, Aristobule)",A033,7,jours,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,True
+X08,Gaugamèles : pertes macédoniennes,D,K0043,100,tués,"Arrien (Ptolémée, Aristobule)",A037,500,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.8,contradiction,True
+X08,Gaugamèles : pertes macédoniennes,D,K0043,100,tués,"Arrien (Ptolémée, Aristobule)",A039,300,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.667,contradiction,True
+X08,Gaugamèles : pertes macédoniennes,D,A037,500,tués,"vulgate (Diodore, Quinte-Curce, Justin)",A039,300,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.4,contradiction,False
+X09,Gaugamèles : pertes perses,D,K0044,300000,tués,"Arrien (Ptolémée, Aristobule)",A036,90000,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.7,contradiction,True
+X09,Gaugamèles : pertes perses,D,K0044,300000,tués,"Arrien (Ptolémée, Aristobule)",A038,40000,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.867,contradiction,True
+X09,Gaugamèles : pertes perses,D,A036,90000,tués,"vulgate (Diodore, Quinte-Curce, Justin)",A038,40000,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.556,contradiction,False
+X10,Arbèles : trésor,P,A041,3000,talents,"vulgate (Diodore, Quinte-Curce, Justin)",A042,4000,talents,"vulgate (Diodore, Quinte-Curce, Justin)",0.25,contradiction,False
+X11,Suse : trésor,P,K0046,50000,talents (tout),"Arrien (Ptolémée, Aristobule)",A045,49000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",0.02,concordance,True
+X11,Suse : trésor,P,K0046,50000,talents (tout),"Arrien (Ptolémée, Aristobule)",A046,40000,talents monnayés,Plutarque (sources multiples),0.2,différence de contexte,True
+X11,Suse : trésor,P,K0046,50000,talents (tout),"Arrien (Ptolémée, Aristobule)",A047,50000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,True
+X11,Suse : trésor,P,K0046,50000,talents (tout),"Arrien (Ptolémée, Aristobule)",A048,40000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",0.2,contradiction,True
+X11,Suse : trésor,P,K0046,50000,talents (tout),"Arrien (Ptolémée, Aristobule)",A095,40000,Suse et Perside,Strabon (sources non précisées),0.2,différence de contexte,True
+X11,Suse : trésor,P,A045,49000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",A046,40000,talents monnayés,Plutarque (sources multiples),0.184,différence de contexte,True
+X11,Suse : trésor,P,A045,49000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",A047,50000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",0.02,concordance,False
+X11,Suse : trésor,P,A045,49000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",A048,40000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",0.184,contradiction,False
+X11,Suse : trésor,P,A045,49000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",A095,40000,Suse et Perside,Strabon (sources non précisées),0.184,différence de contexte,True
+X11,Suse : trésor,P,A046,40000,talents monnayés,Plutarque (sources multiples),A047,50000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",0.2,différence de contexte,True
+X11,Suse : trésor,P,A046,40000,talents monnayés,Plutarque (sources multiples),A048,40000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",0.0,différence de contexte,True
+X11,Suse : trésor,P,A046,40000,talents monnayés,Plutarque (sources multiples),A095,40000,Suse et Perside,Strabon (sources non précisées),0.0,différence de contexte,True
+X11,Suse : trésor,P,A047,50000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",A048,40000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",0.2,contradiction,False
+X11,Suse : trésor,P,A047,50000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",A095,40000,Suse et Perside,Strabon (sources non précisées),0.2,différence de contexte,True
+X11,Suse : trésor,P,A048,40000,talents (tout),"vulgate (Diodore, Quinte-Curce, Justin)",A095,40000,Suse et Perside,Strabon (sources non précisées),0.0,différence de contexte,True
+X12,Persépolis : trésor,P,A051,120000,talents,"vulgate (Diodore, Quinte-Curce, Justin)",A052,120000,talents,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X13,Ecbatane : trésors réunis,P,A096,180000,talents,Strabon (sources non précisées),A057,190000,talents,"vulgate (Diodore, Quinte-Curce, Justin)",0.053,concordance,True
+X13,Ecbatane : trésors réunis,P,A096,180000,talents,Strabon (sources non précisées),A113,180000,talents,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,True
+X13,Ecbatane : trésors réunis,P,A057,190000,talents,"vulgate (Diodore, Quinte-Curce, Justin)",A113,180000,talents,"vulgate (Diodore, Quinte-Curce, Justin)",0.053,concordance,False
+X32,Hyrcanie : étape,C-seg,A114,150,stades,"vulgate (Diodore, Quinte-Curce, Justin)",A115,150,stades,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X33,Poursuite de Darius : durée,C-seg,K0066,11,jours jusqu'à Rhagae,"Arrien (Ptolémée, Aristobule)",A112,11,jours de poursuite,Plutarque (sources multiples),0.0,différence de contexte,True
+X14,Trésor emporté par Darius,P,A056,7000,talents,"Arrien (Ptolémée, Aristobule)",A097,8000,talents,Strabon (sources non précisées),0.125,contradiction,True
+X15,Rocher sogdien : prime du premier grimpeur,P,A063,12,talents,"Arrien (Ptolémée, Aristobule)",A064,10,talents,"vulgate (Diodore, Quinte-Curce, Justin)",0.167,contradiction,True
+X16,Hydaspe : pertes macédoniennes,D,A070,310,tués,"Arrien (Ptolémée, Aristobule)",A072,980,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.684,contradiction,True
+X17,Hydaspe : pertes indiennes,D,K0105,23000,tués,"Arrien (Ptolémée, Aristobule)",A071,12000,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.478,contradiction,True
+X18,Au-delà de l'Hyphase : désert à traverser,C-alt,A075,12,jours,"vulgate (Diodore, Quinte-Curce, Justin)",A076,12,jours,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X19,Au-delà de l'Hyphase : cavalerie annoncée,C-alt,A077,20000,cavaliers,"vulgate (Diodore, Quinte-Curce, Justin)",A078,80000,cavaliers,Plutarque (sources multiples),0.75,contradiction,True
+X20,Descente des fleuves jusqu'à la mer,C-seg,A083,7,mois depuis le départ,Plutarque (sources multiples),A103,10,mois depuis le départ,"Arrien (Ptolémée, Aristobule)",0.3,contradiction,True
+X20,Descente des fleuves jusqu'à la mer,C-seg,A083,7,mois depuis le départ,Plutarque (sources multiples),A110,5,mois sur l'Indus seulement,"bématistes (via Ératosthène–Strabon, Pline)",0.286,différence de contexte,True
+X20,Descente des fleuves jusqu'à la mer,C-seg,A103,10,mois depuis le départ,"Arrien (Ptolémée, Aristobule)",A110,5,mois sur l'Indus seulement,"bématistes (via Ératosthène–Strabon, Pline)",0.5,différence de contexte,True
+X21,Pays de Musicanos et Sambos : tués,D,A084,80000,tués,"vulgate (Diodore, Quinte-Curce, Justin)",A085,80000,tués,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X22,Gédrosie : durée de la traversée,D,K0127,60,jours,"Arrien (Ptolémée, Aristobule)",X020,60,jours,Plutarque (sources multiples),0.0,concordance,True
+X23,Gédrosie : jours le long du rivage,C-seg,K0129,7,jours,"Arrien (Ptolémée, Aristobule)",A101,7,jours,Strabon (sources non précisées),0.0,concordance,True
+X24,Carmanie : jours de procession,C-seg,A087,7,jours,"vulgate (Diodore, Quinte-Curce, Justin)",A088,7,jours,Plutarque (sources multiples),0.0,concordance,True
+X24,Carmanie : jours de procession,C-seg,A087,7,jours,"vulgate (Diodore, Quinte-Curce, Justin)",A089,7,jours,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X24,Carmanie : jours de procession,C-seg,A088,7,jours,Plutarque (sources multiples),A089,7,jours,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,True
+X26,Portes Caspiennes → Hécatompylos (stades / milles × 8),C-unit,A104,1960,stades,"bématistes (via Ératosthène–Strabon, Pline)",A105,1064,stades,"bématistes (via Ératosthène–Strabon, Pline)",0.457,contradiction,False
+X27,Hécatompylos → Alexandrie d'Arie (stades / milles × 8),C-unit,A104,4530,stades,"bématistes (via Ératosthène–Strabon, Pline)",A107,4600,stades,"bématistes (via Ératosthène–Strabon, Pline)",0.015,concordance,False
+X28,Alexandrie d'Arie → Prophthasia (stades / milles × 8),C-unit,A104,1600,stades,"bématistes (via Ératosthène–Strabon, Pline)",A107,1592,stades,"bématistes (via Ératosthène–Strabon, Pline)",0.005,concordance,False
+X29,Prophthasia → Arachosie (stades / milles × 8),C-unit,A104,4120,stades,"bématistes (via Ératosthène–Strabon, Pline)",A107,4520,stades,"bématistes (via Ératosthène–Strabon, Pline)",0.088,concordance,False
+X30,Portes Caspiennes → frontière de l'Inde,C-unit,A104,15300,stades,"bématistes (via Ératosthène–Strabon, Pline)",A106,15680,stades,"bématistes (via Ératosthène–Strabon, Pline)",0.024,concordance,False
+X31,Ecbatane → Portes Caspiennes,C-seg,A111,20,milles,"bématistes (via Ératosthène–Strabon, Pline)",K0066,11,jours jusqu'à Rhagae,"Arrien (Ptolémée, Aristobule)",0.45,différence de contexte,True
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A132,10000,offre de 332 (siège de Tyr),"Arrien (Ptolémée, Aristobule)",A133,10000,offre de 331,Plutarque (sources multiples),0.0,différence de contexte,True
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A132,10000,offre de 332 (siège de Tyr),"Arrien (Ptolémée, Aristobule)",A134,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.667,différence de contexte,True
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A132,10000,offre de 332 (siège de Tyr),"Arrien (Ptolémée, Aristobule)",A135,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.667,différence de contexte,True
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A132,10000,offre de 332 (siège de Tyr),"Arrien (Ptolémée, Aristobule)",A136,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.667,différence de contexte,True
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A133,10000,offre de 331,Plutarque (sources multiples),A134,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.667,contradiction,True
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A133,10000,offre de 331,Plutarque (sources multiples),A135,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.667,contradiction,True
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A133,10000,offre de 331,Plutarque (sources multiples),A136,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.667,contradiction,True
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A134,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",A135,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A134,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",A136,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False
+X34,"Offres de Darius : rançon proposée (option rejetée, D03)",P,A135,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",A136,30000,offre de 331,"vulgate (Diodore, Quinte-Curce, Justin)",0.0,concordance,False

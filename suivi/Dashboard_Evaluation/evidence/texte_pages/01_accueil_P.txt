@@ -1,0 +1,73 @@
+Aide à la navigation terrestre par la recherche opérationnelle
+Alexandre le Grand (334–323 av. J.-C.) : graphes de connaissances, climat et optimisation multicritère · Fedi Jouili, 2e année, groupe A — ESSAI, Université de Carthage
+Problématique
+
+Problématique (formulation de travail, sous réserve de validation par l'enseignant)
+
+Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il d'intégrer les contraintes de navigation terrestre et de comparer des scénarios abstraits de déplacement afin d'éclairer la prise de décision ?
+
+Parcours conseillé : Fiche historique de l'armée et Logistique et climat (données et contraintes) → Graphe Neo4j → Aide à la décision sur réseaux expérimentaux (Neo4j → Cypher → solveurs → scénarios comparés) → Valeur ajoutée du couplage (expérience A/B/C, banc d'essai). Les pages E1, E2 et Testabilité présentent les contributions complémentaires sur la testabilité d'un choix historique.
+
+Question complémentaire étudiée (testabilité historique)
+
+À quelles conditions l'optimisation multicritère permet-elle de tester si un itinéraire historique résulte d'un compromis optimal entre valeur, difficulté et coût — et les sources satisfont-elles ces conditions ? Réponse : non testable avec les sources disponibles (pages E2 et Testabilité historique).
+
+Q1
+Que documentent réellement les sources historiques ?
+Pages : Contexte historique · Données
+Q2
+Que signifie être optimal dans un problème à trois critères ?
+Pages : Modélisation · Laboratoire · E1
+Q3
+Dans quelles conditions un test d'optimalité est-il concluant ?
+Pages : E2 · Incertitude
+Q4
+Ces conditions sont-elles réunies pour la campagne ?
+Pages : Testabilité historique
+Les trois critères d'un itinéraire
+
+P — valeur des lieux atteints (à maximiser) : ce qu'un lieu rapporte au décideur.
+
+D — difficulté des lieux atteints (à minimiser) : résistance, pertes, obstacles.
+
+C — coût de déplacement des arcs parcourus (à minimiser) : distance ou durée.
+
+Un itinéraire est un chemin de s à t dans un graphe orienté ; P et D portent sur les sommets, C sur les arcs. Dans les expériences E1 et E2, ces valeurs sont synthétiques : aucune n'est attribuée à une ville réelle.
+
+Démarche
+Modéliser l'itinéraire comme un chemin tri-objectif (programme linéaire en nombres entiers).
+E1 — algorithmes : avec une information parfaite, des méthodes simples atteignent-elles l'optimum ?
+E2 — testabilité (contribution principale) : sur des graphes où la vérité est connue, un test d'optimalité appliqué à un chemin observé distingue-t-il un décideur qui optimise ?
+Confronter les conditions mesurées par E2 à ce que contiennent réellement les sources.
+Le projet en chiffres
+3
+auteurs antiques lus (Arrien, Diodore, Plutarque)
+10 / 34
+sources de données obtenues / inventoriées
+160
+mentions chiffrées lues et vérifiées une à une
+24 / 25
+événements du corpus localisés dans Pleiades
+9 040
+lieux Pleiades de contexte (emprise et dates compatibles, filtre large)
+10 974 / 38 299
+nœuds / relations Neo4j (base en service)
+840 · 1 680 PLNE
+instances E1 · résolutions exactes (20 160 exécutions d'heuristiques)
+1 440 · 825
+instances E2 · groupes de décisions multiples (bloc principal)
+Source : results/v2/e1/e1_raw.jsonl, results/v2/e2/analysis/summary.json, Data/metadata, Data/processed, Neo4j
+Principaux résultats vérifiés
+Un chemin efficace est un indice faible d'optimisation. Observer qu'un chemin est Pareto-efficace multiplie la cote « optimisateur » par 5,6 en médiane contre un tirage au hasard, et par seulement 2,3 contre une marche au hasard.
+L'efficacité ne distingue pas un optimisateur d'une règle myope : rapport de vraisemblance médian 1,29 (hypothèse H2c retenue).
+Le test « somme pondérée » rejette à tort un vrai optimisateur sous budgets : 38,3 % de ses choix ne sont pas supportés (H2d retenue).
+Conditions d'un test concluant : au moins ≈ 1 101 alternatives connues (contre un tirage uniforme), des mesures à ±5 % près, au moins 4 décisions indépendantes de mêmes préférences.
+Dans les sources lues, aucune de ces conditions n'est disponible (0 condition « disponible » sur 12) : l'optimalité de l'itinéraire n'est ni confirmée ni réfutée ; elle n'est pas testable avec ces données.
+Source : results/v2/e2/analysis/summary.json, Data/processed/availability_matrix.csv
+Contributions
+Les tests d'optimalité évalués comme des tests statistiques (fausses alarmes, puissance, rapport de vraisemblance) sur des graphes dont on connaît la vérité.
+Une Proposition sur les intervalles (efficacité possible et nécessaire par deux scénarios extrêmes), adaptée de résultats classiques et vérifiée numériquement.
+Un inventaire vérifié des informations chiffrées des sources, consultable avec sa provenance dans Neo4j.
+Une comparaison rigoureuse des algorithmes (protocole gelé, tests corrigés, intervalles).
+
+Parcours de soutenance conseillé : Contexte → Données → Modélisation → Laboratoire → E1 → E2 → Incertitude → Testabilité historique → Conclusions.

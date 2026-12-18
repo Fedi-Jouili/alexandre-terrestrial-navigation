@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17T00:24:37",
+ "python": "3.14.2",
+ "notebooks": [
+  {
+   "notebook": "15_Navigation_Optimization_and_Neo4j_Integration.ipynb",
+   "statut": "ok",
+   "secondes": 7.2,
+   "cellules_code": 15,
+   "cellules_en_erreur": 0,
+   "message": ""
+  }
+ ],
+ "fichiers_modifies": [
+  "results/final/evidence/notebook15_execution.log"
+ ],
+ "pdf_date_de_creation_seulement": [],
+ "fichiers_crees": [],
+ "fichiers_supprimes": [],
+ "anciennes_versions_archivees": "results/archive_runs/20261217T002429/",
+ "data_raw_modifie": false,
+ "fichiers_surveilles": 1139
+}

@@ -1,0 +1,143 @@
+{"event": "launch", "jobs": 71, "workers": 8, "time": "2026-12-11T21:24:05", "pid": 8888}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 29, "time": "2026-12-11T21:24:08", "pid": 27720}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 29, "time": "2026-12-11T21:24:09", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 28, "time": "2026-12-11T21:24:09", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 29, "time": "2026-12-11T21:24:09", "pid": 21724}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 28, "time": "2026-12-11T21:24:10", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 28, "time": "2026-12-11T21:24:10", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 27, "time": "2026-12-11T21:24:10", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 27, "time": "2026-12-11T21:24:11", "pid": 20932}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 28, "seconds": 66.89336210000329, "n_paths": 7183, "time": "2026-12-11T21:25:17", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 27, "time": "2026-12-11T21:25:17", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 28, "seconds": 173.22519399999874, "n_paths": 15321, "time": "2026-12-11T21:27:03", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 26, "time": "2026-12-11T21:27:03", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 28, "seconds": 236.87046980000014, "n_paths": 19392, "time": "2026-12-11T21:28:07", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 26, "time": "2026-12-11T21:28:07", "pid": 10836}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 27, "seconds": 227.0645341999989, "n_paths": 19789, "time": "2026-12-11T21:29:04", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 26, "time": "2026-12-11T21:29:04", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 27, "seconds": 359.91547460000584, "n_paths": 26732, "time": "2026-12-11T21:30:11", "pid": 20932}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 25, "time": "2026-12-11T21:30:11", "pid": 20932}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 29, "seconds": 406.48188339999615, "n_paths": 28743, "time": "2026-12-11T21:30:56", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 25, "time": "2026-12-11T21:30:56", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 29, "seconds": 417.3488462000023, "n_paths": 34445, "time": "2026-12-11T21:31:06", "pid": 27720}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 25, "time": "2026-12-11T21:31:06", "pid": 27720}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 25, "seconds": 144.88506269999925, "n_paths": 12889, "time": "2026-12-11T21:33:21", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 24, "time": "2026-12-11T21:33:21", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 26, "seconds": 352.58819100000255, "n_paths": 3202, "time": "2026-12-11T21:34:00", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 24, "time": "2026-12-11T21:34:00", "pid": 10836}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 26, "seconds": 339.3163741000026, "n_paths": 27119, "time": "2026-12-11T21:34:43", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 24, "time": "2026-12-11T21:34:44", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 25, "seconds": 272.3036126999941, "n_paths": 22175, "time": "2026-12-11T21:35:38", "pid": 27720}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 23, "time": "2026-12-11T21:35:38", "pid": 27720}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 24, "seconds": 204.89222320000408, "n_paths": 18646, "time": "2026-12-11T21:36:46", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 23, "time": "2026-12-11T21:36:46", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 29, "seconds": 1007.2723355999988, "n_paths": 61416, "time": "2026-12-11T21:40:57", "pid": 21724}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 23, "time": "2026-12-11T21:40:57", "pid": 21724}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 24, "seconds": 458.0844719000015, "n_paths": 32427, "time": "2026-12-11T21:42:22", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 22, "time": "2026-12-11T21:42:22", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 27, "seconds": 1174.1616114999997, "n_paths": 76377, "time": "2026-12-11T21:43:44", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 22, "time": "2026-12-11T21:43:45", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 23, "seconds": 425.39276200000313, "n_paths": 30289, "time": "2026-12-11T21:43:51", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 22, "time": "2026-12-11T21:43:51", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 23, "seconds": 177.53279200000543, "n_paths": 14643, "time": "2026-12-11T21:43:55", "pid": 21724}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 21, "time": "2026-12-11T21:43:55", "pid": 21724}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 22, "seconds": 181.19221529999777, "n_paths": 16280, "time": "2026-12-11T21:46:53", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 21, "time": "2026-12-11T21:46:53", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 22, "seconds": 295.33407420000003, "n_paths": 26112, "time": "2026-12-11T21:47:17", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 21, "time": "2026-12-11T21:47:17", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 22, "seconds": 234.9027427999972, "n_paths": 22263, "time": "2026-12-11T21:47:40", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 20, "time": "2026-12-11T21:47:40", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 26, "seconds": 1238.2078129000001, "n_paths": 71697, "time": "2026-12-11T21:47:41", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 20, "time": "2026-12-11T21:47:42", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 21, "seconds": 62.34155140000075, "n_paths": 6163, "time": "2026-12-11T21:47:56", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 20, "time": "2026-12-11T21:47:56", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 21, "seconds": 232.18945830000303, "n_paths": 23401, "time": "2026-12-11T21:51:10", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 19, "time": "2026-12-11T21:51:10", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 21, "seconds": 442.10860559999855, "n_paths": 34897, "time": "2026-12-11T21:51:17", "pid": 21724}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 19, "time": "2026-12-11T21:51:17", "pid": 21724}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 19, "seconds": 82.76336460000311, "n_paths": 9426, "time": "2026-12-11T21:52:32", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 19, "time": "2026-12-11T21:52:33", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 20, "seconds": 639.430944599997, "n_paths": 45429, "time": "2026-12-11T21:58:19", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 18, "time": "2026-12-11T21:58:20", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 19, "seconds": 464.0588915999979, "n_paths": 37781, "time": "2026-12-11T22:00:17", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 18, "time": "2026-12-11T22:00:17", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 24, "seconds": 1798.6408328000034, "n_paths": 101727, "time": "2026-12-11T22:03:59", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 18, "time": "2026-12-11T22:03:59", "pid": 10836}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 20, "seconds": 996.2856746999969, "n_paths": 59403, "time": "2026-12-11T22:04:32", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 17, "time": "2026-12-11T22:04:33", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 17, "seconds": 78.86696150000353, "n_paths": 9345, "time": "2026-12-11T22:05:52", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 17, "time": "2026-12-11T22:05:52", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 18, "seconds": 368.0770324999976, "n_paths": 32363, "time": "2026-12-11T22:06:25", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 17, "time": "2026-12-11T22:06:25", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 18, "seconds": 168.64004159999604, "n_paths": 17263, "time": "2026-12-11T22:06:48", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 16, "time": "2026-12-11T22:06:48", "pid": 10836}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 17, "seconds": 57.766961100001936, "n_paths": 5962, "time": "2026-12-11T22:07:23", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 16, "time": "2026-12-11T22:07:23", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 16, "seconds": 135.78046619999805, "n_paths": 15179, "time": "2026-12-11T22:09:39", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 16, "time": "2026-12-11T22:09:39", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 17, "seconds": 244.79676360000303, "n_paths": 23593, "time": "2026-12-11T22:09:56", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 15, "time": "2026-12-11T22:09:56", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 16, "seconds": 188.61140770000202, "n_paths": 19059, "time": "2026-12-11T22:09:57", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 15, "time": "2026-12-11T22:09:57", "pid": 10836}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 16, "seconds": 121.47511980000127, "n_paths": 13967, "time": "2026-12-11T22:11:40", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 15, "time": "2026-12-11T22:11:41", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 20, "seconds": 1491.5860943000007, "n_paths": 101935, "time": "2026-12-11T22:12:34", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 14, "time": "2026-12-11T22:12:34", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 14, "seconds": 84.86003509999864, "n_paths": 10477, "time": "2026-12-11T22:13:59", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 14, "time": "2026-12-11T22:13:59", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 15, "seconds": 252.5006136000011, "n_paths": 22866, "time": "2026-12-11T22:14:09", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 14, "time": "2026-12-11T22:14:09", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 18, "seconds": 1025.2588757000049, "n_paths": 79743, "time": "2026-12-11T22:15:25", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.0", "rep": 13, "time": "2026-12-11T22:15:25", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 13, "seconds": 185.20367509999778, "n_paths": 18861, "time": "2026-12-11T22:18:31", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 13, "time": "2026-12-11T22:18:31", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 15, "seconds": 617.4223920000004, "n_paths": 43962, "time": "2026-12-11T22:20:14", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 13, "time": "2026-12-11T22:20:14", "pid": 10836}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 14, "seconds": 378.3005774999983, "n_paths": 33618, "time": "2026-12-11T22:20:17", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 12, "time": "2026-12-11T22:20:17", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 13, "seconds": 169.158010500003, "n_paths": 17591, "time": "2026-12-11T22:21:20", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 12, "time": "2026-12-11T22:21:20", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 15, "seconds": 672.6923845999991, "n_paths": 47462, "time": "2026-12-11T22:22:54", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 11, "time": "2026-12-11T22:22:54", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 12, "seconds": 232.25739520000207, "n_paths": 26699, "time": "2026-12-11T22:24:10", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 11, "time": "2026-12-11T22:24:10", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 14, "seconds": 605.2812534000041, "n_paths": 45695, "time": "2026-12-11T22:24:16", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 10, "time": "2026-12-11T22:24:16", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 13, "seconds": 472.31399589999637, "n_paths": 41723, "time": "2026-12-11T22:28:07", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 10, "time": "2026-12-11T22:28:07", "pid": 10836}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 10, "seconds": 381.91347929999756, "n_paths": 37521, "time": "2026-12-11T22:30:38", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 9, "time": "2026-12-11T22:30:38", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 10, "seconds": 200.14776150000398, "n_paths": 20545, "time": "2026-12-11T22:31:28", "pid": 10836}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 9, "time": "2026-12-11T22:31:28", "pid": 10836}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 12, "seconds": 785.2114299000023, "n_paths": 52397, "time": "2026-12-11T22:34:26", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 8, "time": "2026-12-11T22:34:26", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 9, "seconds": 466.69509890000336, "n_paths": 40340, "time": "2026-12-11T22:38:25", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 8, "time": "2026-12-11T22:38:25", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 8, "seconds": 65.10714129999542, "n_paths": 7300, "time": "2026-12-11T22:39:30", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 7, "time": "2026-12-11T22:39:30", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 7, "seconds": 71.23626220000006, "n_paths": 8161, "time": "2026-12-11T22:40:41", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 7, "time": "2026-12-11T22:40:41", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 7, "seconds": 89.39366159999918, "n_paths": 8574, "time": "2026-12-11T22:42:11", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 6, "time": "2026-12-11T22:42:11", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 11, "seconds": 1323.3131156000018, "n_paths": 89762, "time": "2026-12-11T22:44:58", "pid": 6384}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 6, "time": "2026-12-11T22:44:58", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 11, "seconds": 1297.3004609000054, "n_paths": 80948, "time": "2026-12-11T22:45:48", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 5, "time": "2026-12-11T22:45:48", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 25, "seconds": 4645.108686600004, "n_paths": 150006, "time": "2026-12-11T22:47:37", "pid": 20932}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 5, "time": "2026-12-11T22:47:38", "pid": 20932}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 8, "seconds": 813.4597011000005, "n_paths": 55579, "time": "2026-12-11T22:48:00", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.5", "rep": 4, "time": "2026-12-11T22:48:00", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 6, "seconds": 465.2560300999976, "n_paths": 41437, "time": "2026-12-11T22:49:56", "pid": 9632}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 4, "time": "2026-12-11T22:49:56", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 5, "seconds": 305.30478530000255, "n_paths": 28999, "time": "2026-12-11T22:50:53", "pid": 19056}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 3, "time": "2026-12-11T22:50:53", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 4, "seconds": 246.73837239999557, "n_paths": 2696, "time": "2026-12-11T22:52:07", "pid": 19744}
+{"event": "start", "cell": "geo_n14_d0.35_r0.9", "rep": 2, "time": "2026-12-11T22:52:07", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 3, "seconds": 121.59287449999829, "n_paths": 14019, "time": "2026-12-11T22:52:55", "pid": 19056}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 4, "seconds": 319.3638451000006, "n_paths": 34344, "time": "2026-12-11T22:55:16", "pid": 9632}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 2, "seconds": 252.41198440000153, "n_paths": 24911, "time": "2026-12-11T22:56:19", "pid": 19744}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 6, "seconds": 813.9930234999993, "n_paths": 65898, "time": "2026-12-11T22:58:32", "pid": 6384}
+{"event": "end", "cell": "geo_n14_d0.35_r0.5", "rep": 19, "seconds": 4131.616950699994, "n_paths": 141426, "time": "2026-12-11T23:00:09", "pid": 21724}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 5, "seconds": 1081.046894399995, "n_paths": 98875, "time": "2026-12-11T23:05:39", "pid": 20932}
+{"event": "end", "cell": "geo_n14_d0.35_r0.0", "rep": 23, "seconds": 5817.555903799999, "n_paths": 204596, "time": "2026-12-11T23:12:36", "pid": 27720}
+{"event": "end", "cell": "geo_n14_d0.35_r0.9", "rep": 9, "seconds": 3931.6626077000037, "n_paths": 222327, "time": "2026-12-11T23:37:00", "pid": 10836}

@@ -1,0 +1,9 @@
+{
+ "exceptions": [],
+ "titre": "Cartographie et comparaison des trajectoires",
+ "cartes": 1,
+ "barre_laterale": [
+  "Instance : Docker (conteneur ro-alexandre-dashboard) · version 2026-12-17 · révision finale (corrections de l’évaluation)",
+  "Code modifié pendant le fonctionnement du serveur : modules rechargés 1 fois (dernière à 11:23:27 : cartes, cartographie)."
+ ]
+}

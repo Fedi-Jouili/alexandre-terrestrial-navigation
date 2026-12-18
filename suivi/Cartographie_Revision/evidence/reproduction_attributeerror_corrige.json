@@ -1,0 +1,27 @@
+{
+ "corrige": true,
+ "pids": {
+  "none": 17188,
+  "auto": 12884
+ },
+ "avant_modification": {
+  "none": {
+   "exceptions": [],
+   "texte": "Cartographie (reproduction)\n\nPAGE VERSION 1 : version 1 de cartes.py"
+  },
+  "auto": {
+   "exceptions": [],
+   "texte": "Cartographie (reproduction)\n\nPAGE VERSION 1 : version 1 de cartes.py"
+  }
+ },
+ "apres_modification": {
+  "none": {
+   "exceptions": [],
+   "texte": "Cartographie (reproduction)\n\nPAGE VERSION 2 : version 2 de cartes.py\n\ncible : cible"
+  },
+  "auto": {
+   "exceptions": [],
+   "texte": "Cartographie (reproduction)\n\nPAGE VERSION 2 : version 2 de cartes.py\n\ncible : cible"
+  }
+ }
+}

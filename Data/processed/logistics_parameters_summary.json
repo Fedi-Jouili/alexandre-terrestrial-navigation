@@ -1,0 +1,31 @@
+{
+ "effectifs": 16,
+ "ravitaillement": 19,
+ "parametres": 22,
+ "densite_ble_kg_l": 0.7723,
+ "densite_orge_kg_l": 0.6178,
+ "besoin_energetique_kcal": [
+  3191,
+  4191
+ ],
+ "hypotheses": [
+  "masse corporelle 60–70 kg (aucune source antique)",
+  "mois de 30 jours",
+  "densité de la farine d'orge = densité du grain (approximation)",
+  "niveau d'activité « vigoureux » 2,00–2,40 pour une armée en campagne"
+ ],
+ "stade_m": [
+  177.4,
+  199.8
+ ],
+ "orge_cavalier_kg_jour": 7.57,
+ "eau_homme_L": {
+  "moderee_25C": 4.5,
+  "dure_25C_ou_30C": 6.0,
+  "extreme_max": 25.0
+ },
+ "eau_cheval_L": [
+  26,
+  39
+ ]
+}

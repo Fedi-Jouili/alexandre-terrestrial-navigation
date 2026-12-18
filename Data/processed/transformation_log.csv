@@ -1,0 +1,6 @@
+step,table,rows_in,rows_out,loss_pct,note
+filtre emprise+période,places,9040,9040,0.0,"emprise 15–80°E / 20–48°N ; période compatible 334–323 ou datation incertaine (conservée, marquée)"
+dédoublonnage par identifiant,places,9040,9040,0.0,0 doublons d'identifiant
+noms des lieux retenus,place_names,44744,14034,68.63,jointure sur pid
+localisation des événements,historical_events,25,24,4.0,événements sans lieu Pleiades unique conservés avec place_id vide
+ports avec coordonnées numériques,ports,3174,3173,0.03,coordonnées absentes ou non numériques (ex. 'void') écartées

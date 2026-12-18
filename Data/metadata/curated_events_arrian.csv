@@ -1,0 +1,26 @@
+event_id,label_fr,event_type,year_bce,date_certainty,place_label,toponym_variants,arrian_book,arrian_ch_from,arrian_ch_to,notes,pleiades_variants
+E01,Passage de l'Hellespont et visite d'Ilion,déplacement,334,année conventionnelle,Ilion (Troie),Ilium|Troy,1,11,12,Date: chronologie conventionnelle (Bosworth 1988),Ilion|Ilium|Troia
+E02,Bataille du Granique,bataille,334,année conventionnelle,Granique (fleuve),Granicus,1,13,16,,Granikos|Granicus
+E03,Reddition de Sardes,reddition,334,année conventionnelle,Sardes,Sardis,1,17,17,,Sardeis|Sardis
+E04,Siège de Milet,siège,334,année conventionnelle,Milet,Miletus,1,18,19,,Miletos|Miletus
+E05,Siège d'Halicarnasse,siège,334,année conventionnelle,Halicarnasse,Halicarnassus,1,20,23,,Halikarnassos|Halicarnassus
+E06,Séjour à Gordion (nœud gordien),séjour,333,année conventionnelle,Gordion,Gordium,2,3,3,,Gordion|Gordium
+E07,Bataille d'Issos,bataille,333,année conventionnelle,Issos,Issus,2,7,11,,Issos|Issus
+E08,Siège de Tyr,siège,332,année conventionnelle,Tyr,Tyre,2,16,24,Durée du siège : observations O01 (Plutarque) et O02 (Diodore) ; Arrien donne le mois de la prise (O03),Tyros|Tyrus
+E09,Siège de Gaza,siège,332,année conventionnelle,Gaza,Gaza,2,25,27,Durée : voir observation O08 (Diodore),Gaza
+E10,Arrivée à Memphis,séjour,332,année conventionnelle,Memphis,Memphis,3,1,1,,Memphis
+E11,Visite de l'oracle d'Ammon (Siwa),déplacement,331,année conventionnelle,Siwa (Ammon),Ammon,3,3,4,,Ammon|Siwa
+E12,Bataille de Gaugamèles,bataille,331,année conventionnelle,Gaugamèles,Gaugamela|Arbela,3,8,15,Arrien précise que la bataille eut lieu à Gaugamèles et non à Arbèles,Gaugamela
+E13,Entrée à Babylone,reddition,331,année conventionnelle,Babylone,Babylon,3,16,16,,Babylon
+E14,Prise de Suse,reddition,331,année conventionnelle,Suse,Susa,3,16,16,,Susa
+E15,Portes persiques,bataille,330,année conventionnelle,Portes persiques,Persian Gates,3,18,18,,Persides Pylae|Persides?/Susidae? Pylae
+E16,Persépolis,séjour,330,année conventionnelle,Persépolis,Persepolis,3,18,18,,Persepolis
+E17,Ecbatane,séjour,330,année conventionnelle,Ecbatane,Ecbatana,3,19,19,,Ekbatana|Ecbatana
+E18,Rocher sogdien,siège,327,année conventionnelle,Rocher sogdien,rock,4,18,19,Localisation inconnue (débattue),
+E19,Rocher d'Aornos,siège,326,année conventionnelle,Aornos,Aornus,4,28,30,Localisation débattue,Aornos
+E20,Bataille de l'Hydaspe,bataille,326,année conventionnelle,Hydaspe (fleuve),Hydaspes,5,9,19,,Hydaspes
+E21,Refus de l'armée sur l'Hyphase,décision,326,année conventionnelle,Hyphase (fleuve),Hyphasis,5,25,29,,Hyphasis
+E22,Campagne contre les Malles,siège,325,année conventionnelle,Territoire des Malles,Malli|Mallians,6,9,11,Lieu exact inconnu,Malloi
+E23,Traversée de la Gédrosie,déplacement,325,année conventionnelle,Gédrosie,Gadrosia|Gadrosians|Gedrosia,6,22,26,,Gedrosia
+E24,Mutinerie d'Opis,décision,324,année conventionnelle,Opis,Opis,7,8,11,,Opis
+E25,Retour à Babylone et mort,mort,323,année conventionnelle,Babylone,Babylon,7,16,28,Babylone nommée en 7.16–23 ; le récit de la mort (7.24–28) ne répète pas le nom,Babylon

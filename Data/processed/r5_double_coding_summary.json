@@ -1,0 +1,25 @@
+{
+ "nature_des_codeurs": "agents d'IA aveugles (sans accès aux cotes d'origine) ; un second codeur humain reste recommandé",
+ "episodes": 12,
+ "codeurs": [
+  1,
+  2
+ ],
+ "extraits_verifies": 24,
+ "extraits": 24,
+ "accord_brut": {
+  "codeur_1_contre_origine": 1.0,
+  "codeur_2_contre_origine": 1.0
+ },
+ "kappa_pondere": {
+  "codeur_1_contre_origine": 1.0,
+  "codeur_2_contre_origine": 1.0,
+  "codeur_1_contre_codeur_2": 1.0
+ },
+ "desaccords": [],
+ "confiance_moyenne_ou_faible": [
+  "E07",
+  "E09",
+  "E20"
+ ]
+}

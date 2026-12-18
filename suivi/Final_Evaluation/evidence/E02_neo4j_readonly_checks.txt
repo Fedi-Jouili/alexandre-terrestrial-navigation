@@ -1,0 +1,105 @@
+statut {'version': '5.26.35', 'edition': 'community', 'nodes': 10273, 'relationships': 35571}
+nœuds 10273 relations 35571
+                   label     n
+0                  Place  9041
+1    VerifiedObservation   360
+2                Passage   210
+3       HistoricalPeriod   182
+4            Observation   100
+5         InformationGap    71
+6    ResistanceCriterion    60
+7            WeatherZone    43
+8        HistoricalEvent    25
+9                 Source    24
+10      NarrativeSegment    24
+11                Author    23
+12             Parameter    22
+13    ConditionComponent    20
+14                   Leg    14
+15  TestabilityCondition    12
+16    DocumentedDecision    10
+17          ArmyDivision     8
+18             Tradition     7
+19            Constraint     7
+20                 Route     5
+21              Resource     4
+22                  Army     1
+                     type      n
+0       BELONGS_TO_PERIOD  30161
+1   GEOGRAPHIC_CONNECTION   3160
+2          EXTRACTED_FROM    360
+3                 INFORMS    255
+4            IN_TRADITION    214
+5               IN_SOURCE    210
+6               DOCUMENTS    189
+7         HAS_OBSERVATION    100
+8            MENTIONED_IN    100
+9             MISSING_FOR     71
+10               CONCERNS     62
+11               MEASURES     61
+12               ASSESSES     60
+13             SUBJECT_TO     44
+14           DUPLICATE_OF     40
+15           EVIDENCED_BY     36
+16             LOCATED_AT     36
+17                CROSSES     34
+18           HAS_RESOURCE     34
+19          DIVERGES_FROM     31
+20            AGREES_WITH     31
+21          DOCUMENTED_BY     25
+22             WRITTEN_BY     24
+23            OCCURRED_AT     24
+24             FROM_EVENT     24
+25               TO_EVENT     24
+26    NOT_COMPARABLE_WITH     24
+27            FOLLOWED_BY     23
+28            FROM_SOURCE     22
+29           COMPONENT_OF     20
+30           DEPARTS_FROM     14
+31             ARRIVES_AT     14
+32                HAS_LEG     14
+33             AT_SEGMENT     13
+34             APPLIES_TO      7
+35               AT_EVENT      5
+36               FOR_ARMY      5
+contraintes 23 index 27
+              name           labelsOrTypes       properties
+0          army_id                  [Army]        [army_id]
+1      author_name                [Author]           [name]
+2     component_id    [ConditionComponent]   [component_id]
+3        cond_code  [TestabilityCondition]           [code]
+4    constraint_id            [Constraint]  [constraint_id]
+5          crit_id   [ResistanceCriterion]        [crit_id]
+6      decision_id    [DocumentedDecision]            [did]
+7      division_id          [ArmyDivision]            [uid]
+8         event_id       [HistoricalEvent]       [event_id]
+9           gap_id        [InformationGap]         [gap_id]
+10          leg_id                   [Leg]         [leg_id]
+11          obs_id           [Observation]         [obs_id]
+12        param_id             [Parameter]       [param_id]
+13     passage_cit               [Passage]       [citation]
+14     period_name      [HistoricalPeriod]           [name]
+15        place_id                 [Place]       [place_id]
+16     resource_id              [Resource]         [res_id]
+17        route_id                 [Route]       [route_id]
+18      segment_id      [NarrativeSegment]        [segment]
+19       source_id                [Source]      [source_id]
+20  tradition_name             [Tradition]           [name]
+21    verified_obs   [VerifiedObservation]        [cand_id]
+22         zone_id           [WeatherZone]        [zone_id]
+DEPARTS_FROM [{'de': 'Leg', 'vers': 'Place', 'n': 14}]
+ARRIVES_AT [{'de': 'Leg', 'vers': 'Place', 'n': 14}]
+CROSSES [{'de': 'Leg', 'vers': 'WeatherZone', 'n': 34}]
+SUBJECT_TO [{'de': 'Leg', 'vers': 'Constraint', 'n': 44}]
+APPLIES_TO [{'de': 'Constraint', 'vers': 'Army', 'n': 7}]
+              route                             nature                          arcs
+0            DOC-HK  itinéraire décrit par les sources      [HK-a, HK-b, HK-c, HK-d]
+1       DOC-GD-COTE  itinéraire décrit par les sources  [GD-c1, GD-c2, GD-c3, GD-c4]
+2  DOC-GD-INTERIEUR  itinéraire décrit par les sources         [GD-i1, GD-i2, GD-i3]
+3     DOC-PG-PORTES  itinéraire décrit par les sources                  [PG-1, PG-2]
+4   DOC-PG-CHARIOTS  itinéraire décrit par les sources                        [PG-3]
+Leg sans DEPARTS_FROM 0
+Constraint sans APPLIES_TO 0
+orphelins par type [{'t': 'Place', 'n': 673}]
+Q24 (DOC-PG-PORTES) [{'arc': 'PG-2', 'contrainte': 'eau emportée', 'mois': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}, {'arc': 'PG-2', 'contrainte': 'vivres emportés', 'mois': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}, {'arc': 'PG-2', 'contrainte': 'chaleur', 'mois': [6, 7, 8]}, {'arc': 'PG-1', 'contrainte': 'vivres emportés', 'mois': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}, {'arc': 'PG-1', 'contrainte': 'chaleur', 'mois': [5, 6, 7, 8, 9, 10]}, {'arc': 'PG-1', 'contrainte': 'eau emportée', 'mois': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}]
+abstrait dans Neo4j ? 0

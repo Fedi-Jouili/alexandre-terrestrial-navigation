@@ -1,0 +1,96 @@
+cle,valeur,unite,denominateur,contexte,methode,fichier_source,statut,interpretation,limite
+raw_files,278,fichiers,,données brutes téléchargées,inventaire de Data/raw,results/key_numbers.json,"vérifié (SHA-256, test)",toutes les sources brutes sont journalisées,—
+sources_downloaded,29,sources,,sources distinctes téléchargées,journal des téléchargements,results/key_numbers.json,vérifié,,
+observations_total,220,observations,,observations historiques unifiées,extraits vérifiés dans le chapitre cité,Data/processed/availability_v2_summary.json,vérifié,chaque nombre historique a sa preuve textuelle,une absence de mention n'est pas une absence de fait
+observations_retenues,214,observations,220,après retrait des doublons,doublons signalés,Data/processed/availability_v2_summary.json,vérifié,,
+army_rows,16,lignes,,effectifs et renforts rapportés,extraits vérifiés,Data/metadata/army_strength.csv,vérifié,données descriptives,n'alimentent aucune optimisation réelle
+supply_rows,19,lignes,,observations de ravitaillement,extraits vérifiés,Data/metadata/supply_observations.csv,vérifié,données descriptives,n'alimentent aucune optimisation réelle
+weather_rows,15,lignes,,épisodes météo rapportés,extraits vérifiés,Data/metadata/weather_observations.csv,vérifié,données descriptives,n'alimentent aucune optimisation réelle
+param_rows,22,lignes,,paramètres de besoins,extraits vérifiés,Data/metadata/logistics_parameters.csv,vérifié,données descriptives,n'alimentent aucune optimisation réelle
+climate_points,43,points,,climat moderne NASA POWER 2001–2025,moyenne des maxima journaliers (séries journalières),Data/processed/climate_monthly.csv,vérifié,contexte climatique des étapes,"approximation moderne, pas le climat antique"
+climate_alerts,152,mois-points,,"alertes chaleur, neige, pluie, altitude",seuils déclarés,Data/processed/climate_alerts.csv,vérifié,,
+heat_alerts,116,mois-points,,alertes chaleur (≥ 35 °C),moyenne des maxima journaliers,Data/processed/climate_alerts.csv,vérifié,,le maximum absolu aurait donné 274
+tmax_gap,9.0,°C,,écart maximum absolu − moyenne des maxima journaliers,moyenne sur 516 mois-points,Data/processed/climate_monthly.csv,vérifié,justifie la correction de variable,
+neo4j_nodes,10974,nœuds,,graphe Neo4j complet,MATCH (n) RETURN count(n),neo4j/validation/validation_report.json,vérifié,,
+neo4j_rels,38299,relations,,graphe Neo4j complet,MATCH ()-[r]->() RETURN count(r),neo4j/validation/validation_report.json,vérifié,,
+neo4j_exp_nodes,701,nœuds,10974,"réseaux expérimentaux (Network, Net*)",comptes par étiquette,neo4j/validation/validation_report.json,vérifié,espace expérimental séparé de l'historique,
+neo4j_checks_ok,15,contrôles,15,validation avec réimport,tools/neo4j_validate.py --reimport,neo4j/validation/validation_report.json,vérifié,"comptes base = fichiers, provenance, idempotence, séparation",
+cypher_queries,35,requêtes,,catalogue documenté,src/graphs/queries.py,src/graphs/queries.py,exécutées par la validation,,
+networks,19,réseaux,,réseaux expérimentaux abstraits,définitions + JSON + Neo4j,Data/experimental/networks/manifest.json,vérifié,,aucun lieu réel
+abc_cases,76,cas,,19 réseaux × 4 mois,protocole figé,results/final/summary.json,confirmatoire,,
+abc_bc_equal,76,cas,76,solutions B (fichiers) = C (Neo4j),"même solveur, mêmes données",results/final/abc.csv,confirmatoire,le support ne change pas l'optimum,
+abc_a_announced,72,plans,76,plans A annoncés faisables,étiquetage sans SUBJECT_TO saisonnier,results/final/abc.csv,confirmatoire,,
+abc_a_unrealizable,11,plans,72,plans A irréalisables une fois rejoués,rejeu sous les contraintes complètes,results/final/abc.csv,confirmatoire,effet de l'information transmise par le graphe,réseaux abstraits ; contraintes saisonnières déclarées
+abc_a_violations,14,arcs fermés empruntés,,plans A,rejeu,results/final/abc.csv,confirmatoire,,
+abc_a_delay_max,14,jours,,retard maximal d'un plan A rejoué,arrivée réelle − annoncée,results/final/abc.csv,confirmatoire,,
+abc_extract_files_ms,0.8,ms,,"extraction médiane, fichiers",chronométrage,results/final/abc.csv,mesuré,,dépend de la machine
+abc_extract_cypher_ms,230.7,ms,,"extraction médiane, Cypher (5 requêtes)",chronométrage,results/final/abc.csv,mesuré,le graphe coûte du temps d'extraction,dépend de la machine
+abc_labeling_milp,58,cas,58,"étiquetage = PLNE sur B, cas conclus par la PLNE","PLNE SCIP, limite 120 s ; même (arrivée, déficit) ou infaisabilité prouvée par les deux",results/final/abc.csv,confirmatoire,aucun désaccord,les cas non conclus ne comptent ni comme accord ni comme désaccord
+abc_milp_disagree,0,cas,58,désaccords étiquetage–PLNE,,results/final/abc.csv,confirmatoire,,
+abc_milp_optimal,50,cas,76,PLNE conclue : optimum prouvé,SCIP,results/final/abc.csv,confirmatoire,,
+abc_milp_infeasible,8,cas,76,PLNE conclue : infaisabilité prouvée,SCIP,results/final/abc.csv,confirmatoire,,
+abc_milp_timeouts,18,cas,76,PLNE non conclue dans la limite de 120 s,SCIP,results/final/abc.csv,confirmatoire,"rapportés, non retirés",machine chargée pendant la mesure
+abc_a_unreal_winter,7,plans,17,"plans A irréalisables au départ de janvier, hors fermeture permanente",rejeu sous les contraintes complètes,results/final/abc.csv,confirmatoire,effet des contraintes saisonnières,
+abc_a_unreal_other,0,plans,51,"plans A irréalisables au départ d'avril, juillet ou octobre, hors fermeture permanente",rejeu,results/final/abc.csv,confirmatoire,conforme au résultat attendu par le protocole,
+abc_a_permanent,4,plans,72,"plans A irréalisables à cause d'une fermeture permanente (NET-INCOMPATIBLE, chaque mois)",rejeu,results/final/abc.csv,confirmatoire,A ignore aussi les fermetures permanentes : l'attendu « 0 en été » ne vaut que hors ce cas,
+abc_a_food,4,plans,11,plans A irréalisables comptant des jours sans vivres,rejeu,results/final/abc.csv,confirmatoire,,
+abc_b_infeasible_a_feasible,4,cas,76,cas où B prouve l'infaisabilité alors que A annonce un plan,,results/final/abc.csv,confirmatoire,,
+dyn_ok,7,contrôles,7,mise à jour dynamique NET-DYN,modification → Cypher → solveur → restauration,results/final/dynamique.json,confirmatoire,,réseau isolé
+bench_cases,100,cas,,banc complémentaire RCSPP (6 à 22 nœuds),protocole figé,results/final/banc_rcspp.csv,confirmatoire,,
+bench_feasible,92,cas,100,cas faisables,,results/final/banc_rcspp.csv,confirmatoire,,
+bench_lab_milp,83,cas,83,"étiquetage = PLNE, cas conclus par la PLNE","comparaison (arrivée, déficit) ou infaisabilité prouvée",results/final/banc_rcspp.csv,confirmatoire,,
+bench_milp_timeouts,17,cas,100,PLNE non conclue dans la limite de 120 s,SCIP,results/final/banc_rcspp.csv,confirmatoire,"rapportés, non retirés",machine chargée pendant la mesure
+bench_verified,99,cas,100,étiquetage confirmé par la PLNE ou par l'exploration exhaustive,,results/final/banc_rcspp.csv,confirmatoire,,
+compl_cases,19,cas,,cas non conclus repris après l'expérience,tools/verif_complementaire.py,results/final/complement_non_conclus.csv,complémentaire (hors protocole),,ne modifie pas les résultats confirmatoires
+compl_confirmed,19,cas,19,étiquetage confirmé par l'exploration exhaustive (≤ 1 000 000 d'états) ou la PLNE (≤ 600 s),,results/final/complement_non_conclus.csv,complémentaire (hors protocole),,
+compl_disagree,0,cas,19,désaccords,,results/final/complement_non_conclus.csv,complémentaire (hors protocole),,
+compl_milp_concluded,19,cas,19,PLNE conclue avec une limite de 600 s,,results/final/complement_non_conclus.csv,complémentaire (hors protocole),,
+compl_milp_under_120,15,cas,19,PLNE conclue en moins de 120 s sur la machine moins chargée,,results/final/complement_non_conclus.csv,complémentaire (hors protocole),une partie des limites atteintes tenait à la charge de la machine,2 processus en parallèle : temps indicatifs
+compl_exh_concluded,17,cas,19,exploration exhaustive conclue,,results/final/complement_non_conclus.csv,complémentaire (hors protocole),,
+bench_exh_run,56,cas,100,exploration exhaustive exécutée (≤ 400 000 états),,results/final/banc_rcspp.csv,confirmatoire,,"au-delà : non exécutée, jamais comptée comme accord"
+bench_exh_cap,44,cas,100,exploration exhaustive plafonnée (> 400 000 états),,results/final/banc_rcspp.csv,confirmatoire,,non exécutée : jamais comptée comme accord
+bench_lab_exh,56,cas,56,étiquetage = exploration exhaustive,,results/final/banc_rcspp.csv,confirmatoire,,
+bench_dep_cases,50,chaînes,,banc dépôts (4 à 12 arcs),,results/final/banc_depots.csv,confirmatoire,,
+bench_dep_feasible,32,chaînes,50,PL faisable,,results/final/banc_depots.csv,confirmatoire,,
+bench_dep_bigm,32,chaînes,32,grand M = énumération,,results/final/banc_depots.csv,confirmatoire,,
+bench_dep_dual,32,chaînes,32,dualité forte et écarts complémentaires,dual écrit explicitement (HiGHS),results/final/banc_depots.csv,confirmatoire,,
+v3_rcspp_agree,300,instances,300,étiquetage = PLNE = force brute,"petits réseaux, graine 20261216",results/v3/abstract/banc_rcspp.csv,vérifié,,réseaux de 3 à 4 nœuds
+v3_dep_agree,60,instances,60,grand M = énumération,graine 20261217,results/v3/abstract/banc_depots.csv,vérifié,,
+audit_rcspp,150,instances,150,contrôle indépendant : explorateur écrit à part,audit indépendant,suivi/Final_Evaluation/evidence/E04_independent_verification.json,vérifié,,
+audit_depots,120,instances,120,contrôle indépendant PL et grand M,audit indépendant,suivi/Final_Evaluation/evidence/E04_independent_verification.json,vérifié,,
+m3_cost,11250,jour·km,,"exemple des dépôts, coût du PL (modèle M2, NET-RESSOURCES)",simplexe GLOP = dual = calcul manuel,results/v3/abstract/exemples_manuels.json,vérifié,,
+e2_instances,1440,instances,,expérience de testabilité (protocole gelé),,results/v2/e2/analysis/summary.json,confirmatoire (gelé),,instances synthétiques
+e2_lr_r1,5.63,rapport de vraisemblance,,"T-PE, O-WS contre R1 (médiane)",,results/v2/e2/analysis/summary.json,confirmatoire (gelé),,
+e2_lr_r2,2.31,rapport de vraisemblance,,"T-PE, O-WS contre R2 (médiane)",,results/v2/e2/analysis/summary.json,confirmatoire (gelé),,
+e2_unsupported_pct,75.0,%,,chemins efficaces non supportés,,results/v2/e2/analysis/summary.json,confirmatoire (gelé),invisibles à toute somme pondérée,
+e1_couples,1440,couples,,"comparaison d'algorithmes (instance, problème)",,results/v2/e1/analysis/summary.json,confirmatoire (gelé),,
+res_classables,9,épisodes,12,résistance rapportée (≥ 3 critères sur 5),,Data/processed/resistance_summary.json,vérifié,"description, pas une prédiction",
+res_tau,0.8,τ,,accord Arrien / vulgate (n = 5),τ de Kendall,Data/processed/resistance_summary.json,vérifié,,p = 0.083
+hk_min,8,jours,,Hindou Kouch 327 : calcul minimal (rapporté : 10 j),distance / vitesse,results/v3/historical/retrospective_validation.json,concordance descriptive,,plage large
+hk_max,20,jours,,Hindou Kouch 327 : calcul maximal,,results/v3/historical/retrospective_validation.json,concordance descriptive,,
+gd_speed_lo,5.2,km/j,,Gédrosie : vitesse implicite des 60 jours,distance / 60,results/v3/historical/retrospective_validation.json,désaccord,,Pura non localisée
+gd_speed_hi,6.5,km/j,,Gédrosie : vitesse implicite (borne haute),,results/v3/historical/retrospective_validation.json,désaccord,,
+enr_alt_points,5,points,43,écart d'altitude point – maille POWER ≥ 500 m,Copernicus DEM contre altitude de la maille MERRA-2,Data/processed/climate_geography_enrichment_summary.json,"amélioration (descriptive, hors protocole)",les cols sont mal résolus par la maille,
+enr_alt_max,1631,m,,écart d'altitude maximal,,Data/processed/climate_geography_enrichment_summary.json,"amélioration (descriptive, hors protocole)",,
+enr_heat_corr,126,mois-points,,alertes chaleur après correction d'altitude,"gradient −6,5 °C/km (sensibilité −5 à −8)",Data/processed/climate_geography_enrichment_summary.json,"amélioration (descriptive, hors protocole)",à comparer aux 116 alertes sans correction,gradient de l'atmosphère type : hypothèse déclarée
+enr_era5_points,15,points,,"contrôle croisé ERA5 (Open-Meteo, 1991–2020)",,Data/processed/climate_geography_enrichment_summary.json,"amélioration (descriptive, hors protocole)",,
+enr_era5_abs,1.65,°C,,écart absolu moyen ERA5 – POWER (moyenne des maxima),moyenne sur 15 points × 12 mois,Data/processed/climate_geography_enrichment_summary.json,"amélioration (descriptive, hors protocole)",incertitude du climat MODERNE,deux réanalyses ; aucune n'est le climat antique
+enr_awmc_10km,3,étapes,15,étapes à moins de 10 km d'une eau intérieure AWMC,polygones dérivés du Barrington Atlas,Data/processed/climate_geography_enrichment_summary.json,"amélioration (descriptive, hors protocole)",,"indication géographique, pas une preuve d'eau disponible"
+bema_calc,12,segments,17,distances des bématistes rattachées à deux lieux localisés,Pleiades ; orthodromie WGS84,Data/processed/bematist_detour.csv,"amélioration (descriptive, hors protocole)",,extrémités non localisées ou fluviales : non calculées
+bema_fmin,0.745,,,facteur de détour implicite minimal,,Data/processed/bematist_detour.csv,"amélioration (descriptive, hors protocole)",inférieur à 1 : identification ou nombre douteux,
+bema_fmax,2.416,,,facteur de détour implicite maximal,,Data/processed/bematist_detour.csv,"amélioration (descriptive, hors protocole)",,
+bema_in_range,4,segments,12,"segments compatibles avec f ∈ [1,2 ; 1,5]",,Data/processed/bematist_detour.csv,"amélioration (descriptive, hors protocole)",le texte transmis n'étaye que partiellement la plage du protocole,
+r5_coders,2,codeurs,,double codage aveugle de R5 (agents d'IA),,Data/processed/r5_double_coding.csv,"amélioration (descriptive, hors protocole)",,codeurs non humains : mesure surtout la clarté de l'échelle
+r5_kappa_min,1.0,,,κ pondéré minimal (codeurs contre origine et entre eux),poids quadratiques,Data/processed/r5_double_coding.csv,"amélioration (descriptive, hors protocole)",,
+r5_extracts,24,extraits,24,extraits des codeurs vérifiés mot pour mot,,Data/processed/r5_double_coding.csv,"amélioration (descriptive, hors protocole)",,
+ext_obs,18,observations,,observations retenues pour 4 épisodes ajoutés,extraits vérifiés mot pour mot,Data/processed/resistance_extension/,"amélioration (descriptive, hors protocole)",,relevé par un agent d'IA
+ext_classables,13,épisodes,16,épisodes classables sur 16,"SMAA-2, même graine",Data/processed/resistance_extension/,"amélioration (descriptive, hors protocole)",,les résultats à 12 épisodes ne sont pas modifiés
+ext_tau,0.889,,,τ de Kendall : ordre des 12 épisodes avant / après extension,,Data/processed/resistance_extension/,"amélioration (descriptive, hors protocole)",classement stable,
+equip_rows,122,mentions,,"mentions d'équipement, bêtes, chariots et vivres (extraits vérifiés ; 101 chiffrées)",relevé puis vérification mécanique,Data/metadata/army_equipment_observations.csv,"amélioration (descriptive, hors protocole)",,descriptif
+carto_located,24,épisodes,25,épisodes datés localisés sur la carte (Pleiades),requêtes Cypher de l'espace historique,Data/processed/cartographie/historique_instantane.json,vérifié,"le Rocher sogdien, non localisé, n'est pas placé",
+carto_routes,5,itinéraires,,itinéraires décrits par les sources (Route),,Data/processed/cartographie/historique_instantane.json,vérifié,,"segments schématiques, tracé inconnu"
+carto_legs,14,tronçons,,tronçons des itinéraires décrits (Leg),,Data/processed/cartographie/historique_instantane.json,vérifié,,
+carto_segments,22,segments,24,segments narratifs entre deux épisodes localisés,,Data/processed/cartographie/historique_instantane.json,vérifié,,les autres ne sont pas tracés
+tests_passed,336,tests,,suite complète,python -m pytest tests dashboard/tests,results/final/evidence/pytest_final.log,exécuté,,des tests verts n'excluent pas toute erreur
+tests_failed,0,tests,,suite complète,,results/final/evidence/pytest_final.log,exécuté,,
+tests_skipped,0,tests,,suite complète,,results/final/evidence/pytest_final.log,exécuté,,

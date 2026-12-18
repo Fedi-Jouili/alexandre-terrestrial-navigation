@@ -1,0 +1,68 @@
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+C:\Users\MSI\Desktop\RO\tools\enrich_climate_geography.py:137: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  d = box.geometry.apply(lambda g: transform(tr, g).distance(pt))
+{
+ "telechargements": {
+  "telecharges": 47,
+  "echecs": [
+   "climate/era5_openmeteo_P59668.json",
+   "climate/era5_openmeteo_P971746.json",
+   "climate/era5_openmeteo_P971696.json",
+   "climate/era5_openmeteo_P961886.json",
+   "climate/era5_openmeteo_P59987.json",
+   "climate/era5_openmeteo_P59690.json",
+   "climate/era5_openmeteo_P59675.json",
+   "climate/era5_openmeteo_P29517.json",
+   "climate/era5_openmeteo_P630721027.json",
+   "climate/era5_openmeteo_P29718.json",
+   "climate/era5_openmeteo_HK4.json"
+  ]
+ },
+ "points": 43,
+ "points_ecart_altitude_500m": 5,
+ "ecart_altitude_max_m": 1631.1,
+ "alertes_chaleur_avant": 116,
+ "alertes_chaleur_corrigees": 126,
+ "era5_points": 4,
+ "era5_ecart_tmax_moyen_c": -1.7,
+ "era5_ecart_tmax_abs_moyen_c": 1.94,
+ "etapes": 15,
+ "etapes_riviere_moins_10km": 2,
+ "arcs": 14,
+ "arcs_coupant_un_cours_d_eau": 3
+}

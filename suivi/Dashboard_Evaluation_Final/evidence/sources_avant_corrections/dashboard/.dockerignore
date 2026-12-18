@@ -1,0 +1,4 @@
+# Contexte de construction réduit au strict nécessaire : seul requirements.txt est copié dans l'image.
+# Le code et les résultats sont montés en lecture seule par compose.yaml (./:/app:ro).
+*
+!requirements.txt

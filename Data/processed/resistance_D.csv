@@ -1,0 +1,13 @@
+episode,libelle,annee,classable,D_bas,D_haut,source
+E02,Bataille du Granique,334,True,0.167,0.617,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E04,Siège de Milet,334,False,0.0,1.0,non classable : D inconnu dans [0 ; 1]
+E05,Siège d'Halicarnasse,334,True,0.285,0.756,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E07,Bataille d'Issos,333,True,0.327,0.885,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E08,Siège de Tyr,332,True,0.562,0.92,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E09,Siège de Gaza,332,True,0.359,0.735,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E12,Bataille de Gaugamèles,331,True,0.173,0.804,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E15,Portes persiques,330,False,0.0,1.0,non classable : D inconnu dans [0 ; 1]
+E18,Rocher sogdien,327,True,0.117,0.722,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E19,Rocher d'Aornos,326,False,0.0,1.0,non classable : D inconnu dans [0 ; 1]
+E20,Bataille de l'Hydaspe,326,True,0.235,0.758,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E22,Campagne contre les Malles,325,True,0.32,0.724,"SMAA, enveloppe, quantiles 5 % et 95 %"

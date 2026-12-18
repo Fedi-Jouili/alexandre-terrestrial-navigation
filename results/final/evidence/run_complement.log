@@ -1,0 +1,42 @@
+19 cas à reprendre (plafond 1000000 états, limite PLNE 600 s)
+[1/19] NET-G08-1 mois 1 : étiquetage (18, 15), exhaustif (18, 15), PLNE optimal (18, 15) en 86.9 s
+[2/19] NET-G08-2 mois 1 : étiquetage (13, 4), exhaustif (13, 4), PLNE optimal (13, 4) en 101.7 s
+[3/19] NET-G12-2 mois 4 : étiquetage (14, 11), exhaustif (14, 11), PLNE optimal (14, 11) en 28.0 s
+[4/19] NET-G12-2 mois 7 : étiquetage (14, 11), exhaustif (14, 11), PLNE optimal (14, 11) en 26.4 s
+[5/19] NET-G12-2 mois 1 : étiquetage (15, 12), exhaustif (15, 12), PLNE optimal (15, 12) en 77.6 s
+[6/19] NET-G16-1 mois 7 : étiquetage (20, 9), exhaustif (20, 9), PLNE optimal (20, 9) en 50.0 s
+[7/19] NET-G12-2 mois 10 : étiquetage (14, 11), exhaustif (14, 11), PLNE optimal (14, 11) en 66.9 s
+[8/19] NET-G16-1 mois 10 : étiquetage (20, 9), exhaustif (20, 9), PLNE optimal (20, 9) en 28.8 s
+[9/19] NET-G16-2 mois 4 : étiquetage (15, 9), exhaustif plafond, PLNE optimal (15, 9) en 20.6 s
+[10/19] NET-G16-2 mois 1 : étiquetage (21, 9), exhaustif (21, 9), PLNE optimal (21, 9) en 65.8 s
+[11/19] NET-G16-2 mois 7 : étiquetage (15, 9), exhaustif plafond, PLNE optimal (15, 9) en 19.0 s
+[12/19] NET-G16-2 mois 10 : étiquetage (15, 9), exhaustif (15, 9), PLNE optimal (15, 9) en 31.8 s
+[13/19] NET-G16-3 mois 1 : étiquetage (19, 11), exhaustif (19, 11), PLNE optimal (19, 11) en 70.4 s
+[14/19] NET-G20-1 mois 4 : étiquetage (17, 7), exhaustif (17, 7), PLNE optimal (17, 7) en 129.5 s
+[15/19] NET-G20-1 mois 1 : étiquetage (76, 19), exhaustif (76, 19), PLNE optimal (76, 19) en 238.9 s
+[16/19] NET-G20-1 mois 7 : étiquetage (17, 7), exhaustif (17, 7), PLNE optimal (17, 7) en 124.1 s
+[17/19] NET-G20-1 mois 10 : étiquetage (17, 7), exhaustif (17, 7), PLNE optimal (17, 7) en 95.5 s
+[18/19] NET-G20-2 mois 1 : étiquetage (20, 5), exhaustif (20, 5), PLNE optimal (20, 5) en 65.3 s
+[19/19] BANC-18-2 mois 1 : étiquetage (34, 19), exhaustif (34, 19), PLNE optimal (34, 19) en 183.3 s
+{
+ "statut": "vérification complémentaire hors protocole ; les résultats confirmatoires ne sont pas modifiés",
+ "cas": 19,
+ "cas_abc": 18,
+ "cas_banc": 1,
+ "plafond_exhaustif": 1000000,
+ "limite_plne_s": 600,
+ "etiquetage_deterministe": 19,
+ "exhaustif_conclus": 17,
+ "exhaustif_accord": 17,
+ "plne_conclus": 19,
+ "plne_accord": 19,
+ "plne_s_median_conclus": 66.9,
+ "plne_s_max_conclus": 238.9,
+ "plne_conclus_sous_120_s": 15,
+ "confirmes_par_au_moins_une_methode": 19,
+ "desaccords": 0,
+ "non_confirmes": 0,
+ "secondes": 865.5,
+ "conditions": "2 processus en parallèle ; machine sans le service tiers observé pendant l'expérience, mémoire chargée à plus de 90 % : temps indicatifs"
+}
+exit 0

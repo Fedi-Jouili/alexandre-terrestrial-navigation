@@ -1,0 +1,1 @@
+première exécution interrompue le 2026-12-16T13:31:11+01:00 : plne ne distinguait pas la limite de temps de l'infaisabilité ; statut ajouté, relance en deux processus (abc, banc)

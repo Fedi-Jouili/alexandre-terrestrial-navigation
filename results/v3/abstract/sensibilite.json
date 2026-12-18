@@ -1,0 +1,494 @@
+{
+ "itineraires": [
+  {
+   "vitesse": 20,
+   "autonomie_eau": 2,
+   "arrivee": 10,
+   "deficit": 8,
+   "itineraire": "par A",
+   "front": [
+    [
+     10,
+     8
+    ],
+    [
+     11,
+     7
+    ]
+   ]
+  },
+  {
+   "vitesse": 20,
+   "autonomie_eau": 3,
+   "arrivee": 10,
+   "deficit": 7,
+   "itineraire": "par A",
+   "front": [
+    [
+     10,
+     7
+    ],
+    [
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "vitesse": 20,
+   "autonomie_eau": 4,
+   "arrivee": 10,
+   "deficit": 6,
+   "itineraire": "par A",
+   "front": [
+    [
+     10,
+     6
+    ],
+    [
+     11,
+     4
+    ]
+   ]
+  },
+  {
+   "vitesse": 20,
+   "autonomie_eau": 5,
+   "arrivee": 10,
+   "deficit": 5,
+   "itineraire": "par A",
+   "front": [
+    [
+     10,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ]
+  },
+  {
+   "vitesse": 20,
+   "autonomie_eau": 6,
+   "arrivee": 10,
+   "deficit": 4,
+   "itineraire": "par A",
+   "front": [
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     2
+    ]
+   ]
+  },
+  {
+   "vitesse": 25,
+   "autonomie_eau": 2,
+   "arrivee": 8,
+   "deficit": 6,
+   "itineraire": "par A",
+   "front": [
+    [
+     8,
+     6
+    ],
+    [
+     9,
+     5
+    ]
+   ]
+  },
+  {
+   "vitesse": 25,
+   "autonomie_eau": 3,
+   "arrivee": 8,
+   "deficit": 5,
+   "itineraire": "par A",
+   "front": [
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     3
+    ]
+   ]
+  },
+  {
+   "vitesse": 25,
+   "autonomie_eau": 4,
+   "arrivee": 8,
+   "deficit": 4,
+   "itineraire": "par A",
+   "front": [
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "vitesse": 25,
+   "autonomie_eau": 5,
+   "arrivee": 8,
+   "deficit": 3,
+   "itineraire": "par A",
+   "front": [
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     1
+    ]
+   ]
+  },
+  {
+   "vitesse": 25,
+   "autonomie_eau": 6,
+   "arrivee": 8,
+   "deficit": 2,
+   "itineraire": "par A",
+   "front": [
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "vitesse": 30,
+   "autonomie_eau": 2,
+   "arrivee": 6,
+   "deficit": 4,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     3
+    ]
+   ]
+  },
+  {
+   "vitesse": 30,
+   "autonomie_eau": 3,
+   "arrivee": 6,
+   "deficit": 3,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     2
+    ]
+   ]
+  },
+  {
+   "vitesse": 30,
+   "autonomie_eau": 4,
+   "arrivee": 6,
+   "deficit": 2,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     1
+    ]
+   ]
+  },
+  {
+   "vitesse": 30,
+   "autonomie_eau": 5,
+   "arrivee": 6,
+   "deficit": 1,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "vitesse": 30,
+   "autonomie_eau": 6,
+   "arrivee": 6,
+   "deficit": 0,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "vitesse": 35,
+   "autonomie_eau": 2,
+   "arrivee": 6,
+   "deficit": 4,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     3
+    ]
+   ]
+  },
+  {
+   "vitesse": 35,
+   "autonomie_eau": 3,
+   "arrivee": 6,
+   "deficit": 3,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     2
+    ]
+   ]
+  },
+  {
+   "vitesse": 35,
+   "autonomie_eau": 4,
+   "arrivee": 6,
+   "deficit": 2,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     1
+    ]
+   ]
+  },
+  {
+   "vitesse": 35,
+   "autonomie_eau": 5,
+   "arrivee": 6,
+   "deficit": 1,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "vitesse": 35,
+   "autonomie_eau": 6,
+   "arrivee": 6,
+   "deficit": 0,
+   "itineraire": "par A",
+   "front": [
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "vitesse": 40,
+   "autonomie_eau": 2,
+   "arrivee": 6,
+   "deficit": 2,
+   "itineraire": "par B",
+   "front": [
+    [
+     6,
+     2
+    ]
+   ]
+  },
+  {
+   "vitesse": 40,
+   "autonomie_eau": 3,
+   "arrivee": 6,
+   "deficit": 1,
+   "itineraire": "par B",
+   "front": [
+    [
+     6,
+     1
+    ]
+   ]
+  },
+  {
+   "vitesse": 40,
+   "autonomie_eau": 4,
+   "arrivee": 6,
+   "deficit": 0,
+   "itineraire": "par B",
+   "front": [
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "vitesse": 40,
+   "autonomie_eau": 5,
+   "arrivee": 6,
+   "deficit": 0,
+   "itineraire": "par B",
+   "front": [
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "vitesse": 40,
+   "autonomie_eau": 6,
+   "arrivee": 6,
+   "deficit": 0,
+   "itineraire": "direct",
+   "front": [
+    [
+     6,
+     0
+    ]
+   ]
+  }
+ ],
+ "capacite": [
+  {
+   "capacite": 26,
+   "faisable": true,
+   "cout": 14250.0,
+   "somme_duaux_capacite": -1110.0
+  },
+  {
+   "capacite": 27,
+   "faisable": true,
+   "cout": 13500.000000000002,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 28,
+   "faisable": true,
+   "cout": 12749.999999999998,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 29,
+   "faisable": true,
+   "cout": 11999.999999999998,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 30,
+   "faisable": true,
+   "cout": 11249.999999999998,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 31,
+   "faisable": true,
+   "cout": 10499.999999999996,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 32,
+   "faisable": true,
+   "cout": 9749.999999999996,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 33,
+   "faisable": true,
+   "cout": 8999.999999999996,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 34,
+   "faisable": true,
+   "cout": 8249.999999999996,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 35,
+   "faisable": true,
+   "cout": 7499.999999999997,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 36,
+   "faisable": true,
+   "cout": 6749.999999999997,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 37,
+   "faisable": true,
+   "cout": 5999.999999999997,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 38,
+   "faisable": true,
+   "cout": 5249.999999999997,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 39,
+   "faisable": true,
+   "cout": 4499.999999999997,
+   "somme_duaux_capacite": -750.0
+  },
+  {
+   "capacite": 40,
+   "faisable": true,
+   "cout": 3749.9999999999973,
+   "somme_duaux_capacite": -750.0
+  }
+ ],
+ "pente_egale_somme_des_duaux": true
+}

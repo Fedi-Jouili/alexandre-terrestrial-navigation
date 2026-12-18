@@ -1,0 +1,129 @@
+== requirements.txt
+# Dépendances effectivement importées par src/, experiments/, tools/, tests/ et les notebooks (versions de
+# l'environnement d'exécution du protocole DM2 v1.0, Python 3.14.2). Corrige P1-01 : PuLP, highspy, networkx,
+# neo4j, lxml, openpyxl, nbformat, nbclient, nbconvert, ipykernel, statsmodels et pytest manquaient.
+# Optionnels, non installés : rasterio, xarray, folium (notebook 01, importés seulement s'ils sont présents).
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+requests==2.34.2
+tqdm==4.70.1
+beautifulsoup4==4.15.0
+tabulate==0.10.0
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0
+pyarrow==26.0.1
+lxml==6.2.1
+openpyxl==3.1.5
+# optimisation
+PuLP==4.3.1
+highspy==1.16.1
+networkx==3.7
+# statistiques (DM2.9)
+statsmodels==0.15.0
+patsy==1.0.3
+# base de graphe (mot de passe lu dans la variable d'environnement, jamais dans le code)
+neo4j==6.4.1
+# dashboard (dashboard/, voir aussi dashboard/requirements.txt pour l'image Docker)
+streamlit==1.68.0
+plotly==7.2.0
+# notebooks et tests
+nbformat==5.11.1
+nbclient==0.11.0
+nbconvert==7.18.0
+ipykernel==7.4.0
+pytest==9.2.0
+# journalisation des ressources (optionnel)
+psutil==7.2.2
+
+== paquets importés par src/ tools/ dashboard/ absents de requirements.txt
+  shapely : déclaré
+  matplotlib : déclaré
+  networkx : déclaré
+  scipy : déclaré
+  pulp : déclaré
+  statsmodels : déclaré
+  streamlit : déclaré
+  plotly : déclaré
+
+== chemins absolus dans le code
+
+== .env.example (sans secret)
+# Copier ce fichier en .env (jamais versionné : voir .gitignore), puis choisir un mot de passe
+# d'au moins 8 caractères. Le même fichier sert à Docker Compose, aux scripts Python et au dashboard.
+NEO4J_URI=bolt://localhost:7687
+NEO4J_USER=neo4j
+NEO4J_PASSWORD=changez-moi
+
+== ports compose
+9:# Les ports ne sont ouverts que sur 127.0.0.1 : la base n'est pas accessible depuis le réseau.
+14:    image: neo4j:5.26.35-community            # version fixée (branche 5.26 à support long)
+17:    ports:
+18:      - "127.0.0.1:7474:7474"                 # interface web Neo4j Browser
+19:      - "127.0.0.1:7687:7687"                 # protocole Bolt (Python, dashboard)
+26:    volumes:
+29:    healthcheck:
+45:    image: ro-alexandre-dashboard:1.1           # 1.1 : ortools (démonstrations v3)
+51:    ports:
+52:      - "127.0.0.1:8501:8501"
+58:    volumes:
+61:    healthcheck:
+72:volumes:
+
+== .gitignore protège .env ?
+1:.env
+
+== README : démarrage
+31:.venv\Scripts\python -m pip install -r requirements.txt
+33:docker compose up -d                    # Neo4j 5.26.35 puis le dashboard
+34:.venv\Scripts\python tools\neo4j_import.py
+40:- Mode local du dashboard, sans Docker : `.venv\Scripts\python -m streamlit run dashboard\app.py`.
+60:├── tests/                tests unitaires et de validation (pytest)
+72:.venv\Scripts\python -m pytest tests dashboard\tests -q        # 131 tests (projet + dashboard)
+
+== notebooks couvrant la v3 ?
+notebooks/01_Data_Collection_and_Exploration.ipynb
+notebooks/03_Historical_Indicators.ipynb
+notebooks/04_Graph_Modeling_and_Neo4j.ipynb
+notebooks/05_Mathematical_Modeling.ipynb
+notebooks/06_Optimization_Algorithms.ipynb
+notebooks/07_Multiobjective_Optimization.ipynb
+notebooks/08_Experiments_and_Benchmarking.ipynb
+notebooks/09_Historical_Analysis_and_Sensitivity.ipynb
+notebooks/10_Final_Results_and_Visualizations.ipynb
+notebooks/11_E1_Algorithm_Comparison_v2.ipynb
+notebooks/12_E2_Testability_Experiment.ipynb
+notebooks/14_RO_Methods_Toy_Example.ipynb
+(aucun si vide)
+== CLAUDE.md
+ls: cannot access 'CLAUDE.md': No such file or directory
+== imports indentés (dans des fonctions)
+  ortools : 2 import(s), déclaré dans requirements.txt : 0
+  pypdf : 1 import(s), déclaré dans requirements.txt : 0
+  fitz : 0 import(s), déclaré dans requirements.txt : 0
+  pymupdf : 0 import(s), déclaré dans requirements.txt : 0
+src/logistics/model.py:306:    from ortools.linear_solver import pywraplp
+src/logistics/model.py:466:    from ortools.linear_solver import pywraplp
+tools/verified_army_resources.py:227:        import pypdf
+
+== notebooks : mentions de la v3 réelle
+  01_Data_Collection_and_Exploration.ipynb : 0
+  02_Data_Preprocessing_and_Integration.ipynb : 0
+  03_Historical_Indicators.ipynb : 0
+  04_Graph_Modeling_and_Neo4j.ipynb : 0
+  05_Mathematical_Modeling.ipynb : 0
+  06_Optimization_Algorithms.ipynb : 0
+  07_Multiobjective_Optimization.ipynb : 0
+  08_Experiments_and_Benchmarking.ipynb : 0
+  09_Historical_Analysis_and_Sensitivity.ipynb : 0
+  10_Final_Results_and_Visualizations.ipynb : 0
+  11_E1_Algorithm_Comparison_v2.ipynb : 0
+  12_E2_Testability_Experiment.ipynb : 0
+  13_Historical_Information_Availability.ipynb : 0
+  14_RO_Methods_Toy_Example.ipynb : 0
+
+== README : décompte de tests annoncé
+72:.venv\Scripts\python -m pytest tests dashboard\tests -q        # 131 tests (projet + dashboard)

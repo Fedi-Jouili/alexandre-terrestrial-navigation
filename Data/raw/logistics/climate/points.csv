@@ -1,0 +1,44 @@
+point_id,nom,place_id,lat,lon,type
+E01,Passage de l'Hellespont et visite d'Ilion,pleiades:550595,39.9574,26.2385,étape (épisode)
+E02,Bataille du Granique,pleiades:511260,40.1071,27.127,étape (épisode)
+E03,Reddition de Sardes,pleiades:550867,38.4883,28.0403,étape (épisode)
+E04,Siège de Milet,pleiades:599799,37.5305,27.2788,étape (épisode)
+E05,Siège d'Halicarnasse,pleiades:599636,37.0404,27.4222,étape (épisode)
+E06,Séjour à Gordion (nœud gordien),pleiades:609393,39.6503,31.9785,étape (épisode)
+E07,Bataille d'Issos,pleiades:658490,36.8537,36.157,étape (épisode)
+E08,Siège de Tyr,pleiades:678437,33.2693,35.2018,étape (épisode)
+E09,Siège de Gaza,pleiades:687902,31.5202,34.4517,étape (épisode)
+E10,Arrivée à Memphis,pleiades:736963,29.8495,31.2551,étape (épisode)
+E11,Visite de l'oracle d'Ammon (Siwa),pleiades:716520,29.2052,25.5435,étape (épisode)
+E12,Bataille de Gaugamèles,pleiades:874478,36.5733,43.4943,étape (épisode)
+E13,Entrée à Babylone,pleiades:893951,32.5373,44.425,étape (épisode)
+E14,Prise de Suse,pleiades:912936,32.1899,48.2535,étape (épisode)
+E15,Portes persiques,pleiades:922697,30.0932,51.9099,étape (épisode)
+E16,Persépolis,pleiades:922695,29.9352,52.8904,étape (épisode)
+E17,Ecbatane,pleiades:903021,34.8056,48.5164,étape (épisode)
+E19,Rocher d'Aornos,pleiades:59687,34.7219,73.2846,étape (épisode)
+E20,Bataille de l'Hydaspe,pleiades:59837,33.2566,73.6335,étape (épisode)
+E21,Refus de l'armée sur l'Hyphase,pleiades:59839,31.7301,75.5472,étape (épisode)
+E22,Campagne contre les Malles,pleiades:59911,30.5606,72.6074,étape (épisode)
+E23,Traversée de la Gédrosie,pleiades:29573,26.6083,63.8958,étape (épisode)
+E24,Mutinerie d'Opis,pleiades:894056,33.1844,44.7015,étape (épisode)
+E25,Retour à Babylone et mort,pleiades:893951,32.5373,44.425,étape (épisode)
+P59668,Alexandrie du Caucase (Kapisa),pleiades:59668,34.9925,69.3105,lieu de passage
+P971746,Drapsaka,pleiades:971746,36.7169,68.8607,lieu de passage
+P971696,Aornos (Bactriane),pleiades:971696,36.6833,67.6833,lieu de passage
+P961886,Bactres (Zariaspa),pleiades:961886,36.7679,66.9011,lieu de passage
+P59987,Patala,pleiades:59987,24.7224,68.0651,lieu de passage
+P59690,Arabis (fleuve),pleiades:59690,24.9698,66.813,lieu de passage
+P59675,Rhambakia (Orites),pleiades:59675,26.1307,66.4597,lieu de passage
+P59881,Kokala,pleiades:59881,25.6558,66.4551,lieu de passage
+P29586,Harmozeia,pleiades:29586,27.1616,56.2224,lieu de passage
+P29517,Carmanie (région),pleiades:29517,27.4993,57.0291,lieu de passage
+P630721027,Vieux Kandahar (Arachosie),pleiades:630721027,31.6026,65.6589,lieu de passage
+P29718,Prophthasia (Drangiane),pleiades:29718,32.3821,62.1117,lieu de passage
+HK1,"corridor Kapisa → Drapsaka, point 1",,35.2081,69.2543,point d'échantillonnage (corridor modélisé)
+HK2,"corridor Kapisa → Drapsaka, point 2",,35.4236,69.1981,point d'échantillonnage (corridor modélisé)
+HK3,"corridor Kapisa → Drapsaka, point 3",,35.6392,69.1418,point d'échantillonnage (corridor modélisé)
+HK4,"corridor Kapisa → Drapsaka, point 4",,35.8547,69.0856,point d'échantillonnage (corridor modélisé)
+HK5,"corridor Kapisa → Drapsaka, point 5",,36.0703,69.0294,point d'échantillonnage (corridor modélisé)
+HK6,"corridor Kapisa → Drapsaka, point 6",,36.2858,68.9732,point d'échantillonnage (corridor modélisé)
+HK7,"corridor Kapisa → Drapsaka, point 7",,36.5014,68.917,point d'échantillonnage (corridor modélisé)

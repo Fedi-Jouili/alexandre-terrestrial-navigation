@@ -1,0 +1,21 @@
+code,composante,nature,statut,disponible,type_de_limite
+G,réseau des routes en 334–323,indicateur indirect,Partiellement documenté,"Route royale (Hdt.), route de Cyrus (Xén.) ; AWMC : 5 tronçons avant 330 sur 732 ; Pleiades : 1 relation datée avant 330",lacune comblable en partie (géographie achéménide : tablettes de Persépolis)
+G,alternatives nommées à un point de décision,donnée observable,Partiellement documenté,"10 décisions, 7/24 segments",inventaire non exhaustif
+G,ensemble des options connues du décideur (𝒫),paramètre latent,Non identifiable,aucune source,limite historique fondamentale
+C-seg,coût complet d'un segment,donnée observable,Partiellement documenté,2/24 segments,limite des sources
+C-seg,"portions chiffrées (jours, stades, étapes)",donnée observable,Partiellement documenté,18/24 segments,lacune en partie comblée
+C-seg,"indicateurs indirects (autres voyages, distances géographiques)",indicateur indirect,Partiellement documenté,9 observations,ne remplacent pas un coût observé
+C-alt,coût d'une option rejetée,donnée observable,Partiellement documenté,partiel : 1/10 décisions ; complet : 0/10,limite historique fondamentale
+C-alt,coût d'une route documentée non suivie,indicateur indirect,Partiellement documenté,Route royale (Hdt. 5.52–53),"autre époque, autre voyageur"
+C-unit,stade ↔ mille,indicateur indirect,Partiellement documenté,4/5 étapes concordantes (× 8),—
+C-unit,parasange ↔ stade,donnée observable,Documenté,"30 stades (Hdt. 5.53, au conditionnel)",une seule source
+C-unit,jours ↔ distance (vitesse),indicateur indirect,Incertain,40 à 600 stades par jour (× 15.0),limite fondamentale : la vitesse dépend du contexte
+C-unit,longueur absolue du stade,hypothèse mathématique,Hypothèse non vérifiable,facteur commun,sans effet (Cor. 6)
+D,indicateurs par épisode,indicateur indirect,Partiellement documenté,11/25 épisodes,lacune en partie comblée
+D,difficulté D_i sur une échelle commune,paramètre latent,Non identifiable,exige une règle d'agrégation,limite du modèle
+P,"indicateurs économiques (trésors, butin, primes)",indicateur indirect,Partiellement documenté,7/25 épisodes,"ex post, pas la valeur attendue"
+P,valeur d'une option rejetée (offres de Darius),donnée observable,Contradictoire,"10 000 (Arrien, Plutarque) ou 30 000 talents (vulgate)",une seule décision
+P,valeur pour le décideur (préférence),paramètre latent,Non identifiable,aucune source,limite historique fondamentale
+B,bornes données par les sources,donnée observable,Partiellement documenté,19/156 observations,—
+B,enveloppes entre sources,indicateur indirect,Partiellement documenté,30 grandeurs,bornes prudentes seulement (Cor. 1)
+B,bornes sûres pour tous les paramètres,donnée observable,Non documenté,—,non comblable par les sources ; le régime sans borne (Cor. 4–5) s'en passe

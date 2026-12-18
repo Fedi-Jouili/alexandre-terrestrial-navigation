@@ -1,0 +1,76 @@
+{
+ "p16_avant": [
+  [
+   "indicateur | scénario 1 | scénario 2",
+   "faisable | oui | oui",
+   "arrivée | jour 6 | jour 6",
+   "jours sans eau | 0 | 0",
+   "attente | 0 j | 0 j",
+   "itinéraire | d1 → d2 | d1 → d2",
+   "ressources, 1 000 hommes (t) | 32.07 | 50.07",
+   "ressources, 1 000 animaux (t) | 201.42 | 279.42",
+   "jours de marche sous la neige | 0.0 | 0.0"
+  ]
+ ],
+ "p17_message_modification": [
+  "Fermeture ajoutée ; version du réseau : 78. Ouvrir la page « Aide à la décision », réseau NET-DYN : l'itinéraire change."
+ ],
+ "p16_apres": [
+  [
+   "indicateur | scénario 1 | scénario 2",
+   "faisable | oui | oui",
+   "arrivée | jour 10 | jour 10",
+   "jours sans eau | 2 | 2",
+   "attente | 0 j | 0 j",
+   "itinéraire | d3 → d4 | d3 → d4",
+   "ressources, 1 000 hommes (t) | 53.45 | 83.45",
+   "ressources, 1 000 animaux (t) | 335.7 | 465.7",
+   "jours de marche sous la neige | 0.0 | 0.0"
+  ],
+  "Pourquoi les résultats diffèrent\n\nLes mois de départ diffèrent : les fermetures et la neige lues dans le graphe ne s'appliquent pas aux mêmes dates."
+ ],
+ "p18_apres": [
+  [
+   "critère | durée minimale | déficit minimal | front, point 1",
+   "durée (jour d'arrivée) | 10 | 10 | 10",
+   "jours sans eau (déficit) | 2 | 2 | 2",
+   "ressources, 1 000 hommes (t) | 53.45 | 53.45 | 53.45",
+   "faisabilité | oui | oui | oui",
+   "contraintes violées (rejeu) | 0 | 0 | 0"
+  ],
+  [
+   "indicateur | scénario 1 | scénario 2",
+   "faisable | oui | oui",
+   "arrivée | jour 10 | jour 10",
+   "déficit | 2 j | 2 j",
+   "itinéraire | d3 → d4 | d3 → d4",
+   "rejeu | — | —"
+  ],
+  "Une fermeture K-DYN-FERMETURE est enregistrée dans Neo4j : référence jour 6 par d1 → d2 ; état actuel jour 10 par d3 → d4."
+ ],
+ "p16_netroute_message": [
+  "Route NET-DYN:DASH:20261217T153618 enregistrée (NetRoute -HAS_LEG-> NetLeg) ; requête Q35 de la page Neo4j."
+ ],
+ "p04_Q35": [
+  [
+   "route | reseau | arrivee | methode | arcs",
+   "NET-DYN:DASH:20261217T153618 | NET-DYN | 10 | étiquetage | d3,d4"
+  ]
+ ],
+ "p17_message_restauration": [
+  "Restauré ; version : 79."
+ ],
+ "p16_apres_restauration": [
+  [
+   "indicateur | scénario 1 | scénario 2",
+   "faisable | oui | oui",
+   "arrivée | jour 6 | jour 6",
+   "jours sans eau | 0 | 0",
+   "attente | 0 j | 0 j",
+   "itinéraire | d1 → d2 | d1 → d2",
+   "ressources, 1 000 hommes (t) | 32.07 | 50.07",
+   "ressources, 1 000 animaux (t) | 201.42 | 279.42",
+   "jours de marche sous la neige | 0.0 | 0.0"
+  ]
+ ]
+}

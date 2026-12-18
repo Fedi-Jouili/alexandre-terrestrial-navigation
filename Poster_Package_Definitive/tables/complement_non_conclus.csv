@@ -1,0 +1,20 @@
+source,reseau,mois,etiquetage_csv,etiquetage,etiquetage_deterministe,s_etiquetage,exhaustif,etats_exhaustif,s_exhaustif,accord_exhaustif,plne,plne_statut,s_plne,variables_plne,accord_plne
+A/B/C (configuration B),NET-G08-1,1,"(18, 15)","(18, 15)",True,0.001,"(18, 15)",327110,6.2,True,"(18, 15)",optimal,86.9,6706,True
+A/B/C (configuration B),NET-G08-2,1,"(13, 4)","(13, 4)",True,0.0,"(13, 4)",168619,1.2,True,"(13, 4)",optimal,101.7,6831,True
+A/B/C (configuration B),NET-G12-2,1,"(15, 12)","(15, 12)",True,0.003,"(15, 12)",281716,1.9,True,"(15, 12)",optimal,77.6,13835,True
+A/B/C (configuration B),NET-G12-2,4,"(14, 11)","(14, 11)",True,0.001,"(14, 11)",304671,1.5,True,"(14, 11)",optimal,28.0,13979,True
+A/B/C (configuration B),NET-G12-2,7,"(14, 11)","(14, 11)",True,0.002,"(14, 11)",304671,1.7,True,"(14, 11)",optimal,26.4,13979,True
+A/B/C (configuration B),NET-G12-2,10,"(14, 11)","(14, 11)",True,0.002,"(14, 11)",260083,1.2,True,"(14, 11)",optimal,66.9,13704,True
+A/B/C (configuration B),NET-G16-1,7,"(20, 9)","(20, 9)",True,0.003,"(20, 9)",160821,1.0,True,"(20, 9)",optimal,50.0,17717,True
+A/B/C (configuration B),NET-G16-1,10,"(20, 9)","(20, 9)",True,0.001,"(20, 9)",132320,0.4,True,"(20, 9)",optimal,28.8,12855,True
+A/B/C (configuration B),NET-G16-2,1,"(21, 9)","(21, 9)",True,0.001,"(21, 9)",945192,5.7,True,"(21, 9)",optimal,65.8,16999,True
+A/B/C (configuration B),NET-G16-2,4,"(15, 9)","(15, 9)",True,0.001,plafond,1000001,7.1,,"(15, 9)",optimal,20.6,18629,True
+A/B/C (configuration B),NET-G16-2,7,"(15, 9)","(15, 9)",True,0.001,plafond,1000001,7.4,,"(15, 9)",optimal,19.0,18629,True
+A/B/C (configuration B),NET-G16-2,10,"(15, 9)","(15, 9)",True,0.002,"(15, 9)",851979,4.7,True,"(15, 9)",optimal,31.8,14544,True
+A/B/C (configuration B),NET-G16-3,1,"(19, 11)","(19, 11)",True,0.001,"(19, 11)",85116,0.5,True,"(19, 11)",optimal,70.4,17205,True
+A/B/C (configuration B),NET-G20-1,1,"(76, 19)","(76, 19)",True,0.026,"(76, 19)",469087,3.5,True,"(76, 19)",optimal,238.9,17270,True
+A/B/C (configuration B),NET-G20-1,4,"(17, 7)","(17, 7)",True,0.002,"(17, 7)",537181,4.4,True,"(17, 7)",optimal,129.5,23458,True
+A/B/C (configuration B),NET-G20-1,7,"(17, 7)","(17, 7)",True,0.001,"(17, 7)",537181,2.4,True,"(17, 7)",optimal,124.1,23458,True
+A/B/C (configuration B),NET-G20-1,10,"(17, 7)","(17, 7)",True,0.001,"(17, 7)",404023,1.6,True,"(17, 7)",optimal,95.5,19377,True
+A/B/C (configuration B),NET-G20-2,1,"(20, 5)","(20, 5)",True,0.002,"(20, 5)",233246,1.6,True,"(20, 5)",optimal,65.3,20442,True
+banc d'essai,BANC-18-2,1,"(34, 19)","(34, 19)",True,0.004,"(34, 19)",664398,4.2,True,"(34, 19)",optimal,183.3,18184,True

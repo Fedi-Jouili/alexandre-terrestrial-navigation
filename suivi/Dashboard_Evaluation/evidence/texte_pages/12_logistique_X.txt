@@ -1,0 +1,126 @@
+Logistique et climat
+Étapes des trois cas d'étude, eau et vivres disponibles, normales climatiques mensuelles et épisodes météo rapportés par les sources
+
+Données historiquesWeatherZone
+
+Cas d'étude
+
+Hindou Kouch (329)
+
+Gédrosie (325)
+
+Portes persiques (330)
+
+Mois
+
+mars
+
+janv.
+
+déc.
+
+1. Étapes, eau et vivres (aucun trait entre les lieux)
+KAP
+DRA
+AOR
+BAC
+HK4
+eau : oui
+eau : inconnu
+Source : Lieux Pleiades (ou point de région déclaré ; HK4 : point d'échantillonnage du corridor, pas un lieu attesté). « inconnu » : ni les sources ni la géographie ne l'indiquent (jamais converti en « non »).
+2. Contraintes climatiques par arc et par mois (relations SUBJECT_TO)
+1
+3
+8
+14
+19
+24
+26
+25
+22
+16
+9
+4
+9
+11
+18
+23
+29
+34
+36
+34
+30
+23
+15
+10
+9
+12
+19
+24
+30
+35
+37
+35
+30
+24
+16
+11
+9
+12
+19
+25
+31
+36
+38
+36
+31
+24
+16
+11
+janv.
+févr.
+mars
+avr.
+mai
+juin
+juil.
+août
+sept.
+oct.
+nov.
+déc.
+HK-a (traversée)
+HK-b (traversée)
+HK-c (Bactriane)
+HK-d (Bactriane)
+Source : Chiffre : moyenne des maxima journaliers (°C) des zones traversées. Orange : chaleur (une zone ≥ 35 °C) ; bleu : neige (une zone ≥ 1 mm/jour). Normales NASA POWER (MERRA-2) 2001–2025 : approximation déclarée du climat de l'Antiquité.
+3. Ce que rapportent les sources, à côté des normales
+observation	passage	phénomène	saison	extrait
+WX01	Arr. Anab. 3.28	neige profonde	début du printemps 329 (traversée de l'Hindou Kouch)	« both on account of the deep snow and from the want of necessaries »
+WX02	Diod. XVII.82	neige et froid extrême	329 (Paropamisades)	« it is snow-covered and not easily approached by other tribe because of the extreme cold »
+WX08	Arr. Anab. 4.4	chaleur excessive	été 329 (Iaxarte)	« fatiguing on account of the excessive heat, the entire army was seized with thirst »
+
+Normales et sources
+
+Les normales ne signalent de neige (≥ 1 mm/j) que de janvier à mars sur le versant de Kapisa ; les sources décrivent une neige profonde au début du printemps 329. Le facteur de neige du modèle est donc calé sur la durée rapportée, pas déduit des normales.
+
+Limites
+
+Correctif du 2026-12-13 : la variable T2M_MAX de la climatologie POWER est le maximum absolu de 2001–2025, et T2M_MAX_AVG la moyenne des maxima mensuels. Les températures affichées sont les moyennes des maxima JOURNALIERS, recalculées sur les séries journalières. Les alertes chaleur sont passées de 274 à 116 mois-points (voir experiments/PROTOCOL_v3_ecarts.md).
+
+4. Durées rapportées par les sources et simple calcul distance / vitesse (rétrospectif)
+
+Nature
+
+Comparaison descriptive des ordres de grandeur : aucun itinéraire n'est optimisé ni recommandé ; la distance est la droite entre deux étapes attestées allongée d'un facteur de détour f ∈ [1,2 ; 1,5] (hypothèse).
+
+cas	source	rapporté	calcul	lecture
+traversée de 327 (validation)	Arrien 4.22 (10 jours, sens inverse, sans neige)	10 jours	8 à 20 jours (f, facteur de montagne m)	dans la plage
+traversée de 329 (calage)	Diodore 17.83 (16 jours) ; Quinte-Curce 7.3 (17 jours) ; neige rapportée (WX01, WX02)	16–17 jours	facteur de neige s ∈ [0.51, 0.71]	calage, pas une validation
+
+hypothèse : même tracé, même f et même m en 329 et en 327 (non documentée).
+
+Contrôles complémentaires des données (ajoutés après la finalisation)
+keyboard_arrow_right
+
+Altitude, seconde réanalyse (ERA5), hydrographie et distances des bématistes

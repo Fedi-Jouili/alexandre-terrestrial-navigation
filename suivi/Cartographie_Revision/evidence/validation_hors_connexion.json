@@ -1,0 +1,46 @@
+{
+ "exceptions": [],
+ "alertes": [
+  "Neo4j est indisponible : la carte historique utilise l'instantané des mêmes requêtes (2026-12-17T11:20:58). Démarrer la base : docker compose up -d neo4j.",
+  "Neo4j est indisponible : les réseaux expérimentaux sont lus dans leurs fichiers JSON (mode hors connexion, qui ne démontre pas le couplage).",
+  "Solution optimale. Étiquetage (programmation dynamique) : la solution de durée minimale est optimale ; le front (arrivée, jours sans eau) est exact."
+ ],
+ "barre_laterale": [
+  "Neo4j et Cypher",
+  "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté.",
+  "Instance : locale, Neo4j injoignable (test) · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+ ],
+ "mesures": {
+  "carte": true,
+  "largeur": 1190,
+  "hauteur": 700,
+  "zoom": 3.88,
+  "objets_cliquables": 56,
+  "objets_cliquables_visibles": 56,
+  "part_du_cadre_occupee": 0.479,
+  "etiquettes_demandees": 107,
+  "etiquettes_rendues": 81,
+  "episodes": 24,
+  "couches_image": 1
+ },
+ "clics": [
+  {
+   "cible": "E07",
+   "fiche": [
+    "n° 7 · Bataille d'Issos — 333 av. J.-C."
+   ],
+   "exceptions": []
+  },
+  {
+   "cible": "E20",
+   "fiche": [
+    "n° 20 · Bataille de l'Hydaspe — 326 av. J.-C."
+   ],
+   "exceptions": []
+  }
+ ],
+ "vue_ensemble": {
+  "exceptions": [],
+  "graphiques": 8
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "tout_ok": true,
+ "controles": {
+  "1_modification_enregistree": true,
+  "2_cypher_recupere": true,
+  "3_modele_recoit": true,
+  "4_solveur_applique": true,
+  "5_resultat_recalcule": true,
+  "7_provenance": true,
+  "restauration": true
+ },
+ "arrivees": [
+  [
+   "avant",
+   6,
+   [
+    "d1",
+    "d2"
+   ]
+  ],
+  [
+   "après modification",
+   10,
+   [
+    "d3",
+    "d4"
+   ]
+  ],
+  [
+   "après restauration",
+   6,
+   [
+    "d1",
+    "d2"
+   ]
+  ]
+ ]
+}

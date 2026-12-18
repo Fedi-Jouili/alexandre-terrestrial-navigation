@@ -1,0 +1,47 @@
+{
+ "profil_temperature_synthetique": [
+  13.0,
+  14.6,
+  19.0,
+  25.0,
+  31.0,
+  35.4,
+  37.0,
+  35.4,
+  31.0,
+  25.0,
+  19.0,
+  14.6
+ ],
+ "alternatives": 36,
+ "scenarios_grille": 216,
+ "verdicts": {
+  "P": 36
+ },
+ "coherence_prop1_echantillonnage": true,
+ "echantillons": 400,
+ "epsilon_contrainte": [
+  {
+   "epsilon": 13.0,
+   "alternative": "désert (direct) — départ en janvier",
+   "duree": 17.0,
+   "deficit": 13.0
+  },
+  {
+   "epsilon": 17.0,
+   "alternative": "désert (direct) — départ en janvier",
+   "duree": 17.0,
+   "deficit": 13.0
+  },
+  {
+   "epsilon": 40.0,
+   "alternative": "désert (direct) — départ en janvier",
+   "duree": 17.0,
+   "deficit": 13.0
+  }
+ ],
+ "efficaces_prudent": 5,
+ "supportees_prudent": 5,
+ "efficaces_favorable": 10,
+ "supportees_favorable": 10
+}

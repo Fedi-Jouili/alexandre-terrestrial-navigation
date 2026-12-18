@@ -1,0 +1,95 @@
+{
+ "url": "http://127.0.0.1:8501",
+ "1280": {
+  "exceptions": [],
+  "mesures": {
+   "carte": true,
+   "largeur": 820,
+   "hauteur": 700,
+   "points": 175,
+   "points_visibles": 171,
+   "part_cadre_occupee_par_les_donnees": 0.695,
+   "zoom": 3.34,
+   "centre": {
+    "lng": 50.545349999999985,
+    "lat": 32.7457
+   },
+   "traces": [
+    "tronçons des itinéraires décrits (survol, clic)",
+    "contour des étapes",
+    "étapes des itinéraires décrits",
+    "noms : fleuve",
+    "noms : désert",
+    "noms : relief",
+    "noms : mer",
+    "noms : région antique",
+    "localisation incertaine (halo de taille symbolique)",
+    "contour des épisodes",
+    "épisodes datés (cliquer pour la fiche)"
+   ],
+   "etiquettes": {
+    "couches": 11,
+    "rendues": 71
+   }
+  }
+ },
+ "1920": {
+  "exceptions": [],
+  "mesures": {
+   "carte": true,
+   "largeur": 1190,
+   "hauteur": 700,
+   "points": 175,
+   "points_visibles": 170,
+   "part_cadre_occupee_par_les_donnees": 0.982,
+   "zoom": 3.88,
+   "centre": {
+    "lng": 50.54534999999987,
+    "lat": 32.7457
+   },
+   "traces": [
+    "tronçons des itinéraires décrits (survol, clic)",
+    "contour des étapes",
+    "étapes des itinéraires décrits",
+    "noms : fleuve",
+    "noms : désert",
+    "noms : relief",
+    "noms : mer",
+    "noms : région antique",
+    "localisation incertaine (halo de taille symbolique)",
+    "contour des épisodes",
+    "épisodes datés (cliquer pour la fiche)"
+   ],
+   "etiquettes": {
+    "couches": 11,
+    "rendues": 81
+   }
+  }
+ },
+ "clics_1920": [
+  {
+   "episode": "E05",
+   "libelle": "5",
+   "exceptions": [],
+   "fiche": [
+    "n° 5 · Siège d'Halicarnasse — 334 av. J.-C."
+   ]
+  },
+  {
+   "episode": "E10",
+   "libelle": "10",
+   "exceptions": [],
+   "fiche": [
+    "n° 10 · Arrivée à Memphis — 332 av. J.-C."
+   ]
+  },
+  {
+   "episode": "E15",
+   "libelle": "15",
+   "exceptions": [],
+   "fiche": [
+    "n° 15 · Portes persiques — 330 av. J.-C."
+   ]
+  }
+ ]
+}

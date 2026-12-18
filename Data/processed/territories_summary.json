@@ -1,0 +1,232 @@
+{
+ "avertissement": "Reconstructions cartographiques modernes (AWMC, d'après le Barrington Atlas) : limites simplifiées, non attestées ; date de référence non précisée dans les fichiers ; attributs AREA et PERIMETER des sources périmés, non utilisés.",
+ "sources": {
+  "empire_perse": {
+   "fichier": "Data/raw/awmc/Cultural-Data__political_shading__persian_extent__extent_of_the_persian_empire.geojson",
+   "sha256": "85e8b75e2f040dd54915abb207041db21072443d4c9f9f529c9a2d979083d133",
+   "entites": 24,
+   "sommets": 2402,
+   "emprise_lon_lat": [
+    16.55,
+    20.23,
+    86.55,
+    45.45
+   ],
+   "licence": "ODbL-1.0"
+  },
+  "empire_alexandre": {
+   "fichier": "Data/raw/awmc/Cultural-Data__political_shading__alexanders_empire__alexanders_empire.geojson",
+   "sha256": "cf8286de4e4c35e5bfb5c0854491883817349135e37f7d3d7f90e58dd15da247",
+   "entites": 41,
+   "sommets": 2701,
+   "emprise_lon_lat": [
+    19.34,
+    22.9,
+    74.03,
+    45.45
+   ],
+   "licence": "ODbL-1.0"
+  }
+ },
+ "noms": {
+  "fichier": "Data/raw/awmc/Cultural-Data__regional_name_linework__regional_names_linework.geojson",
+  "sha256": "54e8c1f4557d6327f7aeb3a6d92111f2c7d7bf6c52df19ca19f265ba8801e766",
+  "periode": "334–323 av. J.-C.",
+  "critere": "attesté par Pleiades à une période classique, achéménide ou hellénistique ; à défaut, dates de la couche AWMC recouvrant 334–323 ; les noms non datés sont écartés",
+  "datation_pleiades": 617,
+  "retenus": 628,
+  "par_epoque": {
+   "hellénistique seulement (après 330)": 344,
+   "classique ou achéménide": 284
+  },
+  "par_type": {
+   "peuple": 321,
+   "région": 307
+  }
+ },
+ "lieux_episodes": {
+  "localises": 24,
+  "dans_empire_alexandre": 20,
+  "dans_empire_perse": 22,
+  "detail": [
+   {
+    "event_id": "E01",
+    "localise": true,
+    "lieu": "Ilium/Troia",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E02",
+    "localise": true,
+    "lieu": "Granicus (river)",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E03",
+    "localise": true,
+    "lieu": "Sardis/Hyde?",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E04",
+    "localise": true,
+    "lieu": "Miletus",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E05",
+    "localise": true,
+    "lieu": "Halicarnassus/Halikarnassos",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E06",
+    "localise": true,
+    "lieu": "Gordion/Vindia?",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E07",
+    "localise": true,
+    "lieu": "Issus/Nikopolis",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E08",
+    "localise": true,
+    "lieu": "Tyrus/Col. Septimia Severa",
+    "empire_perse": false,
+    "empire_perse_distance_km": 0.4,
+    "empire_alexandre": false,
+    "empire_alexandre_distance_km": 0.5
+   },
+   {
+    "event_id": "E09",
+    "localise": true,
+    "lieu": "Gaza",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E10",
+    "localise": true,
+    "lieu": "Memphis",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E11",
+    "localise": true,
+    "lieu": "Ammon",
+    "empire_perse": false,
+    "empire_perse_distance_km": 370.7,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E12",
+    "localise": true,
+    "lieu": "Gaugamela",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E13",
+    "localise": true,
+    "lieu": "Babylon",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E14",
+    "localise": true,
+    "lieu": "Susa/Seleucia ad Eulaeum",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E15",
+    "localise": true,
+    "lieu": "Persides?/Susidae? Pylae",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E16",
+    "localise": true,
+    "lieu": "Persepolis/Parsa/Persai/Sat Setun",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E17",
+    "localise": true,
+    "lieu": "Ecbatana/Hagmatana/Achmeta/Epiphaneia/Ahmadan",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E18",
+    "localise": false
+   },
+   {
+    "event_id": "E19",
+    "localise": true,
+    "lieu": "Aornos",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E20",
+    "localise": true,
+    "lieu": "Hydaspes/Bidaspes (river)",
+    "empire_perse": true,
+    "empire_alexandre": false,
+    "empire_alexandre_distance_km": 24.3
+   },
+   {
+    "event_id": "E21",
+    "localise": true,
+    "lieu": "Vipās/Hyp(h)asis/Bibasis/Hypanis (river)",
+    "empire_perse": true,
+    "empire_alexandre": false,
+    "empire_alexandre_distance_km": 271.6
+   },
+   {
+    "event_id": "E22",
+    "localise": true,
+    "lieu": "Malloi",
+    "empire_perse": true,
+    "empire_alexandre": false,
+    "empire_alexandre_distance_km": 154.7
+   },
+   {
+    "event_id": "E23",
+    "localise": true,
+    "lieu": "Gedrosia",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E24",
+    "localise": true,
+    "lieu": "Opis",
+    "empire_perse": true,
+    "empire_alexandre": true
+   },
+   {
+    "event_id": "E25",
+    "localise": true,
+    "lieu": "Babylon",
+    "empire_perse": true,
+    "empire_alexandre": true
+   }
+  ]
+ }
+}

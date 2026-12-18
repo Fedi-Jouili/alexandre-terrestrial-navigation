@@ -1,0 +1,776 @@
+[
+ {
+  "nom": "Dacht-e Kavir",
+  "type": "désert",
+  "lon": 55.018,
+  "lat": 34.526,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Kavir Desert"
+ },
+ {
+  "nom": "Dasht-e Lut",
+  "type": "désert",
+  "lon": 57.801,
+  "lat": 31.709,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "LUT DESERT"
+ },
+ {
+  "nom": "Désert Arabique",
+  "type": "désert",
+  "lon": 33.049,
+  "lat": 26.373,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Eastern Desert"
+ },
+ {
+  "nom": "Désert occidental",
+  "type": "désert",
+  "lon": 28.022,
+  "lat": 27.655,
+  "rang": 3,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "WESTERN DESERT"
+ },
+ {
+  "nom": "Margo Desert",
+  "type": "désert",
+  "lon": 62.868,
+  "lat": 31.276,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Margo Desert"
+ },
+ {
+  "nom": "Néfoud",
+  "type": "désert",
+  "lon": 42.643,
+  "lat": 28.76,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "An Nafud Desert"
+ },
+ {
+  "nom": "Néguev",
+  "type": "désert",
+  "lon": 34.891,
+  "lat": 30.417,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Negev Desert"
+ },
+ {
+  "nom": "Sarïr Kalanshiyu ar Ramli al Kabi",
+  "type": "désert",
+  "lon": 22.512,
+  "lat": 28.186,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Sarïr Kalanshiyu ar Ramli al Kabi"
+ },
+ {
+  "nom": "Wahiba Sands",
+  "type": "désert",
+  "lon": 58.751,
+  "lat": 21.831,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Wahiba Sands"
+ },
+ {
+  "nom": "désert de Syrie",
+  "type": "désert",
+  "lon": 40.199,
+  "lat": 32.354,
+  "rang": 3,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "SYRIAN DESERT"
+ },
+ {
+  "nom": "désert du Registan",
+  "type": "désert",
+  "lon": 65.125,
+  "lat": 30.921,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Rigestan"
+ },
+ {
+  "nom": "désert du Thar",
+  "type": "désert",
+  "lon": 71.615,
+  "lat": 27.46,
+  "rang": 3,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "THAR DESERT"
+ },
+ {
+  "nom": "Amou-Daria",
+  "type": "fleuve",
+  "lon": 63.007,
+  "lat": 39.372,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Amou-Daria"
+ },
+ {
+  "nom": "Ceyhan",
+  "type": "fleuve",
+  "lon": 36.494,
+  "lat": 37.464,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Ceyhan"
+ },
+ {
+  "nom": "Chenab",
+  "type": "fleuve",
+  "lon": 74.806,
+  "lat": 33.154,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Chenab"
+ },
+ {
+  "nom": "Euphrate",
+  "type": "fleuve",
+  "lon": 43.248,
+  "lat": 33.461,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Euphrate"
+ },
+ {
+  "nom": "Helmand",
+  "type": "fleuve",
+  "lon": 63.086,
+  "lat": 30.276,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Helmand"
+ },
+ {
+  "nom": "Indus",
+  "type": "fleuve",
+  "lon": 69.756,
+  "lat": 28.504,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Indus"
+ },
+ {
+  "nom": "Jhelum",
+  "type": "fleuve",
+  "lon": 72.677,
+  "lat": 32.436,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Jhelum"
+ },
+ {
+  "nom": "Karkheh",
+  "type": "fleuve",
+  "lon": 47.42,
+  "lat": 33.181,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Karkheh"
+ },
+ {
+  "nom": "Kızılırmak",
+  "type": "fleuve",
+  "lon": 33.405,
+  "lat": 39.527,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Kızılırmak"
+ },
+ {
+  "nom": "Maritsa",
+  "type": "fleuve",
+  "lon": 25.894,
+  "lat": 42.003,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Maritsa"
+ },
+ {
+  "nom": "Méandre",
+  "type": "fleuve",
+  "lon": 28.876,
+  "lat": 37.947,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Méandre"
+ },
+ {
+  "nom": "Nil",
+  "type": "fleuve",
+  "lon": 31.646,
+  "lat": 26.642,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Nil"
+ },
+ {
+  "nom": "Piandj",
+  "type": "fleuve",
+  "lon": 70.596,
+  "lat": 38.323,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Piandj"
+ },
+ {
+  "nom": "Qezel Ozan",
+  "type": "fleuve",
+  "lon": 47.757,
+  "lat": 37.185,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Qezel Ozan"
+ },
+ {
+  "nom": "Ravi",
+  "type": "fleuve",
+  "lon": 73.12,
+  "lat": 30.867,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Ravi"
+ },
+ {
+  "nom": "Sutlej",
+  "type": "fleuve",
+  "lon": 73.893,
+  "lat": 30.396,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Sutlej"
+ },
+ {
+  "nom": "Tigre",
+  "type": "fleuve",
+  "lon": 44.436,
+  "lat": 33.87,
+  "rang": 0,
+  "source": "Natural Earth 1:10 m (rivers_lake_centerlines, name_fr)",
+  "nom_source": "Tigre"
+ },
+ {
+  "nom": "Golfe d'Oman",
+  "type": "mer",
+  "lon": 58.851,
+  "lat": 24.403,
+  "rang": 3,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Gulf of Oman"
+ },
+ {
+  "nom": "Golfe de Kutch",
+  "type": "mer",
+  "lon": 69.578,
+  "lat": 22.666,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Gulf of Kutch"
+ },
+ {
+  "nom": "golfe Persique",
+  "type": "mer",
+  "lon": 51.068,
+  "lat": 27.255,
+  "rang": 1,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Persian Gulf"
+ },
+ {
+  "nom": "mer Caspienne",
+  "type": "mer",
+  "lon": 50.506,
+  "lat": 41.865,
+  "rang": 1,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Caspian Sea"
+ },
+ {
+  "nom": "mer Ionienne",
+  "type": "mer",
+  "lon": 18.819,
+  "lat": 38.491,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Ionian Sea"
+ },
+ {
+  "nom": "mer Méditerranée",
+  "type": "mer",
+  "lon": 23.863,
+  "lat": 34.343,
+  "rang": 1,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Mediterranean Sea"
+ },
+ {
+  "nom": "mer Noire",
+  "type": "mer",
+  "lon": 33.804,
+  "lat": 44.136,
+  "rang": 1,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Black Sea"
+ },
+ {
+  "nom": "mer d'Arabie",
+  "type": "mer",
+  "lon": 63.492,
+  "lat": 16.808,
+  "rang": 1,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Arabian Sea"
+ },
+ {
+  "nom": "mer Égée",
+  "type": "mer",
+  "lon": 25.279,
+  "lat": 38.753,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_marine_polys, name_fr)",
+  "nom_source": "Aegean Sea"
+ },
+ {
+  "nom": "Al Jabal al Akhdar",
+  "type": "relief",
+  "lon": 20.611,
+  "lat": 32.17,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Al Jabal al Akhdar"
+ },
+ {
+  "nom": "Alpes de Transylvanie",
+  "type": "relief",
+  "lon": 24.132,
+  "lat": 45.249,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Transylvanian Alps"
+ },
+ {
+  "nom": "Aravalli",
+  "type": "relief",
+  "lon": 73.272,
+  "lat": 25.833,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Arvalli Ra."
+ },
+ {
+  "nom": "Asir Mountains",
+  "type": "relief",
+  "lon": 37.938,
+  "lat": 25.753,
+  "rang": 3,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "HEJAZ MTS."
+ },
+ {
+  "nom": "Caucase",
+  "type": "relief",
+  "lon": 44.334,
+  "lat": 42.718,
+  "rang": 1,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "CAUCASUS MTS."
+ },
+ {
+  "nom": "Central Bruhui Range",
+  "type": "relief",
+  "lon": 67.016,
+  "lat": 29.477,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Central Bruhui Range"
+ },
+ {
+  "nom": "Chaîne du Paropamisus",
+  "type": "relief",
+  "lon": 64.114,
+  "lat": 34.833,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Paropamisus Ra."
+ },
+ {
+  "nom": "Elbourz",
+  "type": "relief",
+  "lon": 53.861,
+  "lat": 36.609,
+  "rang": 3,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "ELBURZ MTS."
+ },
+ {
+  "nom": "Gilf al-Kabir",
+  "type": "relief",
+  "lon": 26.418,
+  "lat": 24.191,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Jilf al Kabir Plateau"
+ },
+ {
+  "nom": "Grand Balkan",
+  "type": "relief",
+  "lon": 25.008,
+  "lat": 43.216,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Balkan Mts."
+ },
+ {
+  "nom": "Himalaya",
+  "type": "relief",
+  "lon": 80.47,
+  "lat": 30.543,
+  "rang": 1,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "HIMALAYAS"
+ },
+ {
+  "nom": "Hindou Kouch",
+  "type": "relief",
+  "lon": 71.201,
+  "lat": 35.838,
+  "rang": 2,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "HINDU KUSH"
+ },
+ {
+  "nom": "Karakoram",
+  "type": "relief",
+  "lon": 77.632,
+  "lat": 35.523,
+  "rang": 2,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "KARAKORAM RA."
+ },
+ {
+  "nom": "Kirthar Mountains",
+  "type": "relief",
+  "lon": 66.922,
+  "lat": 26.854,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Kirthar Ra."
+ },
+ {
+  "nom": "Kopet-Dag",
+  "type": "relief",
+  "lon": 57.987,
+  "lat": 37.794,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Kopet Dag Mts ."
+ },
+ {
+  "nom": "Kūh-e Do Rūd",
+  "type": "relief",
+  "lon": 52.753,
+  "lat": 31.776,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "KUH RUD MOUNTAINS"
+ },
+ {
+  "nom": "Libyan Plateau",
+  "type": "relief",
+  "lon": 24.773,
+  "lat": 30.914,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Libyan Plateau"
+ },
+ {
+  "nom": "Makran central",
+  "type": "relief",
+  "lon": 64.25,
+  "lat": 27.194,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Central Makran"
+ },
+ {
+  "nom": "Mont-Liban",
+  "type": "relief",
+  "lon": 35.838,
+  "lat": 33.886,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Lebanon Mts."
+ },
+ {
+  "nom": "Monts Hajar",
+  "type": "relief",
+  "lon": 56.402,
+  "lat": 24.232,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Al Hajar Mts."
+ },
+ {
+  "nom": "Pamir",
+  "type": "relief",
+  "lon": 74.071,
+  "lat": 38.293,
+  "rang": 2,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "PAMIRS"
+ },
+ {
+  "nom": "Petit Caucase",
+  "type": "relief",
+  "lon": 45.252,
+  "lat": 40.658,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Lesser Caucasus"
+ },
+ {
+  "nom": "Pinde",
+  "type": "relief",
+  "lon": 20.713,
+  "lat": 39.934,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Pindus Mts."
+ },
+ {
+  "nom": "Salt Range",
+  "type": "relief",
+  "lon": 73.951,
+  "lat": 33.658,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Salt Ra."
+ },
+ {
+  "nom": "Zagros",
+  "type": "relief",
+  "lon": 50.496,
+  "lat": 31.458,
+  "rang": 2,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "ZAGROS MOUNTAINS"
+ },
+ {
+  "nom": "chaîne pontique",
+  "type": "relief",
+  "lon": 36.383,
+  "lat": 41.027,
+  "rang": 4,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "PONTIC MOUNTAINS"
+ },
+ {
+  "nom": "monts Sulaiman",
+  "type": "relief",
+  "lon": 69.896,
+  "lat": 31.527,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Sulaiman Ra."
+ },
+ {
+  "nom": "monts Taurus",
+  "type": "relief",
+  "lon": 33.073,
+  "lat": 36.957,
+  "rang": 5,
+  "source": "Natural Earth 1:10 m (geography_regions_polys, name_fr)",
+  "nom_source": "Taurus Mts."
+ },
+ {
+  "nom": "Arachosia",
+  "type": "région antique",
+  "lon": 67.269,
+  "lat": 30.898,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Arachosia",
+  "periode": "-330 / 640"
+ },
+ {
+  "nom": "Armenia",
+  "type": "région antique",
+  "lon": 43.144,
+  "lat": 39.404,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Armenia",
+  "periode": "-550 / 640"
+ },
+ {
+  "nom": "Babylonia",
+  "type": "région antique",
+  "lon": 45.479,
+  "lat": 31.604,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Babylonia",
+  "periode": "non datée dans AWMC"
+ },
+ {
+  "nom": "Bactria",
+  "type": "région antique",
+  "lon": 68.428,
+  "lat": 37.167,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Bactria",
+  "periode": "-550 / 640"
+ },
+ {
+  "nom": "Cappadocia",
+  "type": "région antique",
+  "lon": 35.747,
+  "lat": 38.932,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Cappadocia",
+  "periode": "-550 / 640"
+ },
+ {
+  "nom": "Caria",
+  "type": "région antique",
+  "lon": 28.052,
+  "lat": 37.45,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Caria",
+  "periode": "-750 / 640"
+ },
+ {
+  "nom": "Cilicia",
+  "type": "région antique",
+  "lon": 35.59,
+  "lat": 37.267,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Cilicia",
+  "periode": "-330 / 300"
+ },
+ {
+  "nom": "Gandaris",
+  "type": "région antique",
+  "lon": 71.612,
+  "lat": 34.259,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Gandaris",
+  "periode": "-330 / -30"
+ },
+ {
+  "nom": "Ionia",
+  "type": "région antique",
+  "lon": 26.793,
+  "lat": 38.284,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Ionia",
+  "periode": "-750 / 640"
+ },
+ {
+  "nom": "Lydia",
+  "type": "région antique",
+  "lon": 28.137,
+  "lat": 38.516,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Lydia/Maionia",
+  "periode": "-750 / 640"
+ },
+ {
+  "nom": "Margiana",
+  "type": "région antique",
+  "lon": 62.281,
+  "lat": 36.845,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Margiana/Margush/Merv",
+  "periode": "-330 / 640"
+ },
+ {
+  "nom": "Media",
+  "type": "région antique",
+  "lon": 48.913,
+  "lat": 35.096,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Media/Mad(aya)",
+  "periode": "non datée dans AWMC"
+ },
+ {
+  "nom": "Mesopotamia",
+  "type": "région antique",
+  "lon": 40.646,
+  "lat": 37.67,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Mesopotamia",
+  "periode": "-750 / 640"
+ },
+ {
+  "nom": "Persis",
+  "type": "région antique",
+  "lon": 52.487,
+  "lat": 30.085,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Persis/Pars",
+  "periode": "non datée dans AWMC"
+ },
+ {
+  "nom": "Phoenice",
+  "type": "région antique",
+  "lon": 36.019,
+  "lat": 34.491,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Phoenice",
+  "periode": "-750 / 640"
+ },
+ {
+  "nom": "Phrygia",
+  "type": "région antique",
+  "lon": 30.473,
+  "lat": 38.783,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Phrygia",
+  "periode": "-550 / 300"
+ },
+ {
+  "nom": "Sogdiana",
+  "type": "région antique",
+  "lon": 66.807,
+  "lat": 38.962,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Sogdiana",
+  "periode": "-550 / 640"
+ },
+ {
+  "nom": "Susiana",
+  "type": "région antique",
+  "lon": 48.507,
+  "lat": 32.338,
+  "rang": 0,
+  "source": "AWMC, regional_names_linework (Barrington Atlas), ODbL",
+  "nom_source": "Elymais/Susiana",
+  "periode": "non datée dans AWMC"
+ }
+]

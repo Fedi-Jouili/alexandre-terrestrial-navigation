@@ -1,0 +1,16 @@
+cas,node_id,nom,point_id,eau,vivres,justification,place_id,lat,lon,altitude_m
+HK,KAP,Alexandrie du Caucase (Kapisa),P59668,oui,oui,ville fondée et quartiers d'hiver (Arrien 3.28) ; fleuve,pleiades:59668,34.9925,69.3105,1481.0
+HK,HK4,Col (milieu du corridor modélisé),HK4,inconnu,non,"point d'échantillonnage, pas un lieu attesté",,35.8547,69.0856,2134.0
+HK,DRA,Drapsaka,P971746,oui,oui,« having there given his army a rest » (Arrien 3.29),pleiades:971746,36.7169,68.8607,409.0
+HK,AOR,Aornos (Bactriane),P971696,oui,oui,« the largest cities in the land of the Bactrians » (Arrien 3.29),pleiades:971696,36.6833,67.6833,515.0
+HK,BAC,Bactres,P961886,oui,oui,idem,pleiades:961886,36.7679,66.9011,344.0
+GD,PAT,Patala,P59987,oui,oui,delta de l'Indus ; base de départ,pleiades:59987,24.7224,68.0651,9.0
+GD,ARA,Arabis (fleuve),P59690,oui,inconnu,fleuve,pleiades:59690,24.9698,66.813,8.0
+GD,RHA,"Rhambakia (Orites, « Ora »)",P59675,inconnu,inconnu,point de départ des 60 jours (Arrien 6.24 : « from Ora »),pleiades:59675,26.1307,66.4597,111.0
+GD,GED,"Gédrosie (point de région, pour Pura non localisée)",E23,non,non,« in many places there was no water for the army » (Arrien 6.23) ; Pura n'est pas localisée dans Pleiades,pleiades:29573,26.6083,63.8958,909.0
+GD,CAR,Carmanie (point de région),P29517,oui,oui,vivres demandés « to the gates of Carmania » (Diodore 17.105),pleiades:29517,27.4993,57.0291,461.0
+GD,KAN,Vieux Kandahar (Arachosie),P630721027,inconnu,inconnu,route de Cratère (Arrien 6.17 : « Arachotians »),pleiades:630721027,31.6026,65.6589,1000.0
+GD,PRO,Prophthasia (Drangiane),P29718,inconnu,inconnu,route de Cratère (Arrien 6.17 : « Zarangians »),pleiades:29718,32.3821,62.1117,659.0
+PG,SUS,Suse,E14,oui,oui,prise de Suse ; trésor et vivres,pleiades:912936,32.1899,48.2535,83.0
+PG,PGA,Portes persiques,E15,inconnu,non,défilé barré d'un mur (Arrien 3.18),pleiades:922697,30.0932,51.9099,2054.0
+PG,PER,Persépolis,E16,oui,oui,capitale ; quatre mois de séjour (Plutarque 37),pleiades:922695,29.9352,52.8904,1625.0

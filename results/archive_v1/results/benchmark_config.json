@@ -1,0 +1,46 @@
+{
+ "sizes": [
+  10,
+  15,
+  20,
+  30,
+  40,
+  60
+ ],
+ "densities": [
+  0.15,
+  0.3
+ ],
+ "correlations": [
+  0.0,
+  0.7
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "milp_time_limit": 30,
+ "sa_iters": 3000,
+ "front_sizes": [
+  9,
+  11,
+  13
+ ],
+ "front_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "front_density": 0.35,
+ "w_steps": 11,
+ "eps_steps": 8,
+ "python": "3.14.2",
+ "machine": "Windows-11-10.0.26300-SP0",
+ "started": "2026-12-10T17:00:01",
+ "nature": "SYNTHETIC"
+}

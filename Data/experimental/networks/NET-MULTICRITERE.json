@@ -1,0 +1,205 @@
+{
+ "arcs": [
+  {
+   "alt": 2500.0,
+   "de": "S",
+   "km": 150.0,
+   "leg_id": "m1",
+   "option": "col (par A)",
+   "vers": "A",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "A",
+   "km": 120.0,
+   "leg_id": "m2",
+   "option": "col (par A)",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 240.0,
+   "leg_id": "m3",
+   "option": "plaine (par B)",
+   "vers": "B",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "B",
+   "km": 180.0,
+   "leg_id": "m4",
+   "option": "plaine (par B)",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 330.0,
+   "leg_id": "m5",
+   "option": "désert (direct)",
+   "vers": "T",
+   "zones": [
+    "Z-C"
+   ]
+  }
+ ],
+ "contraintes": [
+  {
+   "arcs": {
+    "m1": [
+     1,
+     2,
+     3
+    ]
+   },
+   "c_id": "K-NEIGE",
+   "description": "neige au col",
+   "type": "neige",
+   "valeur": null
+  },
+  {
+   "arcs": {
+    "m5": [
+     6,
+     7,
+     8
+    ]
+   },
+   "c_id": "K-CHAUD",
+   "description": "chaleur sur le désert (alerte, consommation d'eau)",
+   "type": "chaleur",
+   "valeur": null
+  }
+ ],
+ "description": "Trois itinéraires, profils de température synthétiques, neige au col de janvier à mars, difficulté D ∈ [0,2 ; 0,6] en A.",
+ "destination": "T",
+ "generateur": "src/logistics/networks.py",
+ "horizon": 60,
+ "mois": 1,
+ "nature": "expérimental abstrait (aucun lieu réel)",
+ "net_id": "NET-MULTICRITERE",
+ "noeuds": [
+  {
+   "eau": "oui",
+   "node_id": "S",
+   "vivres": "oui",
+   "x": 0,
+   "y": 0,
+   "zone_id": "Z-T"
+  },
+  {
+   "D_bas": 0.2,
+   "D_haut": 0.6,
+   "eau": "inconnu",
+   "node_id": "A",
+   "vivres": "non",
+   "x": 1,
+   "y": 0.8,
+   "zone_id": "Z-F"
+  },
+  {
+   "eau": "oui",
+   "node_id": "B",
+   "vivres": "inconnu",
+   "x": 1,
+   "y": 0,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "T",
+   "vivres": "oui",
+   "x": 2,
+   "y": 0,
+   "zone_id": "Z-T"
+  }
+ ],
+ "nom": "Col, plaine et désert sur douze périodes",
+ "origine": "S",
+ "role": "multicritère et Proposition 1",
+ "topologie": "multicritère",
+ "vehicule": {
+  "autonomie_eau_j": 4,
+  "autonomie_vivres_j": 30,
+  "autonomie_vivres_legere_j": 2,
+  "cheval_eau_bas_l": 26.0,
+  "cheval_eau_haut_l": 39.0,
+  "eau_25_l": 6.0,
+  "eau_max_l": 25.0,
+  "eau_min_l": 4.5,
+  "nom": "convoi générique (abstrait)",
+  "note": "ordres de grandeur de référence déclarés (protocole v3, section B), pour un véhicule abstrait",
+  "orge_kg": 7.57,
+  "ration_kg": 0.845,
+  "vitesse_km_j": 30.0
+ },
+ "zones": [
+  {
+   "nom": "zone tempérée (synthétique)",
+   "tmax": [
+    14.0,
+    15.1,
+    18.0,
+    22.0,
+    26.0,
+    28.9,
+    30.0,
+    28.9,
+    26.0,
+    22.0,
+    18.0,
+    15.1
+   ],
+   "zone_id": "Z-T"
+  },
+  {
+   "nom": "zone d'altitude (synthétique)",
+   "tmax": [
+    0.0,
+    1.6,
+    6.0,
+    12.0,
+    18.0,
+    22.4,
+    24.0,
+    22.4,
+    18.0,
+    12.0,
+    6.0,
+    1.6
+   ],
+   "zone_id": "Z-F"
+  },
+  {
+   "nom": "zone chaude (synthétique)",
+   "tmax": [
+    25.0,
+    26.1,
+    29.0,
+    33.0,
+    37.0,
+    39.9,
+    41.0,
+    39.9,
+    37.0,
+    33.0,
+    29.0,
+    26.1
+   ],
+   "zone_id": "Z-C"
+  }
+ ]
+}

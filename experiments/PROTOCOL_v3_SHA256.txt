@@ -1,0 +1,3 @@
+2026-12-13T15:23:25  section A figée  e8df6b2ab2163e424ca0879d9e05f9df29f870e012107903d71793352b0bd971  PROTOCOL_v3_logistique_resistance.md
+2026-12-13T15:27:25  section A seule (de « ## A. » à la section suivante)  50bef6a4f1946f9093138d0b5099035749f9a99722f6c67304dc656c1fb85cc1
+2026-12-13T15:44:02  sections B à G (de « ## B. » à la fin)  2c2a1e88c4551069d02599387b0cc1536f78cd8d20b9f6b01e43539d0407d1e6

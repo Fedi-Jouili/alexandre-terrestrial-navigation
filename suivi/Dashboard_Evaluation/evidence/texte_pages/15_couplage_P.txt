@@ -1,0 +1,87 @@
+Valeur ajoutée du couplage et validation des modèles
+Expérience A/B/C (protocole figé), mise à jour dynamique dans Neo4j, exemples calculés à la main et banc d'essai complémentaire — réseaux abstraits
+
+Démonstration mathématique (graphe fictif)Résultat confirmatoire (protocole gelé)validation
+
+1. Expérience A/B/C : ce que le graphe apporte à la décision
+configuration	solveur_reçoit	source
+A	topologie, distances, véhicule, ressources ; SANS contraintes saisonnières	fichiers JSON
+B	toutes les informations	fichiers JSON
+C	toutes les informations	Neo4j (Cypher)
+76/76
+cas où B et C donnent la même solution (même solveur, mêmes données)
+11/72
+plans A irréalisables une fois rejoués sous les vraies contraintes
+14
+arcs fermés empruntés par les plans A
+231 contre 1 ms
+extraction médiane : Cypher contre fichier
+8/18
+1/18
+1/18
+1/18
+janvier
+avril
+juillet
+octobre
+0
+0,2
+0,4
+0,6
+0,8
+1
+contraintes saisonnières
+fermeture permanente (NET-INCOMPATIBLE)
+part des plans A irréalisables
+
+Lecture
+
+Effet de l'information (A contre B) : sans les contraintes saisonnières du graphe, 11 plans sur 72 annoncés faisables sont en réalité irréalisables (retard maximal 14 jours). 4 d'entre eux viennent de NET-INCOMPATIBLE, dont la fermeture permanente est elle aussi ignorée par A (un plan par mois) ; les autres partent tous en janvier (7), aucun en avril, juillet ou octobre. Effet du support (B contre C) : avec les mêmes informations, Neo4j donne exactement les mêmes données et les mêmes solutions (76/76) ; il ne change pas l'optimum et l'extraction est plus lente. Son apport est ailleurs : contraintes typées et reliées aux arcs et au véhicule, provenance interrogeable, mise à jour sans modifier le code.
+
+Limites
+
+Neo4j n'est pas un solveur : il fournit des données. Les configurations A, B et C utilisent le même solveur. Protocole figé : experiments/PROTOCOL_couplage_ABC.md (empreinte SHA-256 vérifiée avant le calcul). Contrôle PLNE sur B : 58 accords sur 58 cas conclus (50 optimums, 8 infaisabilités prouvées) ; 18 cas non conclus dans la limite de 120 s, rapportés tels quels.
+
+2. Mise à jour dynamique dans Neo4j (réseau isolé NET-DYN)
+étape	arrivée	itinéraire
+avant	jour 6	d1 → d2
+après modification	jour 10	d3 → d4
+après restauration	jour 6	d1 → d2
+
+Contrôles : modification enregistree ✔, cypher recupere ✔, modele recoit ✔, solveur applique ✔, resultat recalcule ✔, provenance ✔, restauration ✔
+
+3. Exemples calculés à la main (réseaux NET-SIMPLE, NET-SAISON, NET-RESSOURCES)
+exemple	calcul_manuel	solveurs	accord
+1. M1 : plus court chemin sous ressources (NET-SIMPLE)	(6 ; 2) par A, (7 ; 1) par B	[[6, 2], [7, 1]]	oui
+2. M1 avec fenêtre saisonnière (attente)	40 j sans attente ; jour 34 après 30 j d'attente	jour 34	oui
+3. M2 : PL des dépôts et dual (NET-RESSOURCES)	11 250 jour·km ; duaux 300/750/750/750	11250 ; dual 11250	oui
+3 bis. M3 : PLNE à grand M (NET-RESSOURCES)	0 dépôt infaisable ; 1 → 15 750 ; 2 → 11 250	0 → infaisable ; 1 → 15750 ; 2 → 11250 ; 3 → 11250	oui
+4. Banc d'essai complémentaire (exactitude et taille)
+83/83
+étiquetage = PLNE sur les cas conclus en 120 s (17 non conclus)
+56/56
+étiquetage = exploration exhaustive (cas sous le plafond de 400 000 états)
+32/32
+grand M = énumération (chaînes de 4 à 12 arcs)
+32/32
+PL : dualité forte et écarts complémentaires
+6
+8
+10
+12
+14
+16
+18
+20
+22
+1
+100
+10k
+étiquetage
+PLNE (SCIP)
+nœuds du réseau
+temps médian (ms)
+Source : 100 cas (92 faisables) ; exploration exhaustive exécutée sur 56 cas, plafonnée sur 44 (au-delà de 400 000 états : non exécutée, jamais comptée comme accord). L'étiquetage est confirmé par au moins une méthode dans 99 cas sur 100, sans aucun désaccord ; il est beaucoup plus rapide. Le temps de la PLNE ne croît pas avec le nombre de nœuds. Les temps ont été mesurés sur une machine chargée : ils sont indicatifs.
+keyboard_arrow_right
+
+Vérification complémentaire des cas non conclus (hors protocole)

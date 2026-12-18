@@ -1,0 +1,21 @@
+{
+ "secondes": 139.5,
+ "resultats": [
+  [
+   "indicateur | scénario 1 | scénario 2",
+   "faisable | non | oui",
+   "arrivée | — | jour 17",
+   "jours sans eau | — | 7",
+   "attente | — | 0 j",
+   "itinéraire | — | e001 → e010 → e023 → e030 → e040",
+   "ressources, 1 000 hommes (t) | — | 111.265",
+   "ressources, 1 000 animaux (t) | — | 570.69",
+   "jours de marche sous la neige | — | 0.0"
+  ]
+ ],
+ "explications": [
+  "Pourquoi les résultats diffèrent\n\nScénario 1 infaisable. Causes par itinéraire : S → N08 → N05 → N10 → N07 → T : arc(s) fermé(s) au départ : e001 (mois 1), e008 (mois 1), 10 jour(s) sans vivres sans ravitaillement intermédiaire ; S → N08 → N05 → N10 → N15 → T : arc(s) fermé(s) au départ : e001 (mois 1), e008 (mois 1), 9 jour(s) sans vivres sans ravitaillement intermédiaire ; S → N08 → N01 → N14 → N07 → T : arc(s) fermé(s) au départ : e001 (mois 1), arc(s) plus long(s) que l'autonomie en vivres (12 j) : e009 ; S → N08 → N01 → N14 → N15 → T : arc(s) fermé(s) au départ : e001 (mois 1), arc(s) plus long(s) que l'autonomie en vivres (12 j) : e009\nLes mois de départ diffèrent : les fermetures et l"
+ ],
+ "alertes": [],
+ "note": "exécuté pendant la suite de tests (machine chargée)"
+}

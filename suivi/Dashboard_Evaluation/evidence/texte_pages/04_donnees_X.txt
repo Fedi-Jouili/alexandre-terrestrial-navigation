@@ -1,0 +1,129 @@
+Données et qualité
+Ce qui a été collecté, ce qui est exploitable, et ce qui manque
+
+Données historiquesQ1 · Q4
+
+1. Inventaire des sources de données
+11
+9
+9
+2
+1
+1
+1
+0
+2
+4
+6
+8
+10
+Accessible mais non téléchargeable automatiquement
+Déjà disponible localement
+Source utile uniquement pour la méthodologie
+Authentification nécessaire
+Non tenté
+Téléchargé et validé
+Lien indisponible
+34 sources inventoriées
+nombre de sources
+
+Lecture
+
+10 sources sur 34 ont été obtenues. Les autres demandent une authentification, ne se téléchargent pas automatiquement, ou ne servent qu'à la méthodologie. Aucune donnée n'a été inventée pour combler ces manques.
+
+Source : Data/metadata/data_inventory.csv
+2. Tables traitées : dimensions, pertes, valeurs manquantes, doublons
+
+Pertes de chaque transformation (journal du pipeline) :
+
+connects_with
+min_date
+max_date
+time_periods
+place_id
+pleiades_id
+feature_types
+lon
+lat
+title
+location_precision
+temporal_status
+source_id
+source_uri
+0%
+20%
+40%
+60%
+Valeurs manquantes des lieux Pleiades retenus
+colonne de places.csv
+part manquante
+
+Lecture
+
+Aucun identifiant n'est dupliqué dans les tables traitées. Les valeurs manquantes sont conservées comme telles : une absence n'est jamais remplacée par zéro.
+
+3. Ce que mesurent les mentions chiffrées des sources
+0
+5
+10
+15
+20
+25
+30
+35
+40
+hors_sujet
+doublon
+dimension_locale
+trajet_partiel
+sejour
+duree_evenement
+hors_corpus
+expedition_annexe
+pertes_ennemies
+pertes_propres
+conteste
+divergence
+butin
+segment_complet
+auteur
+Arrien
+Diodore
+Plutarque
+160 mentions chiffrées repérées automatiquement puis lues une à une
+mentions
+portée de la mention (verdict de lecture)
+
+Lecture
+
+Le repérage automatique surestime fortement l'information utile : sur 137 mentions d'Arrien, 1 seule mesure un segment complet entre deux événements consécutifs. Les autres sont des doublons, des dimensions locales (largeur d'un fleuve…), des portions de trajet, des séjours ou des mentions hors sujet. C'est ce qui justifie la lecture individuelle de chaque mention.
+
+Limites
+
+Lecture en traduction anglaise ; seules les mentions chiffrées sont repérées ; les verdicts de lecture ont été établis par l'assistant d'IA et doivent être relus par l'équipe. Quinte-Curce n'est pas dans le corpus.
+
+Source : Data/metadata/verified_segment_observations.csv, Data/metadata/verified_cross_source_observations.csv
+4. Couverture des 24 segments du récit
+1
+8
+15
+0
+2
+4
+6
+8
+10
+12
+14
+coût complet
+portions seulement
+rien
+Coût de déplacement documenté par segment narratif
+segments
+
+Lecture
+
+Le coût complet d'un segment n'est documenté que pour 1 segment sur 24 ; 8 n'ont que des portions de trajet et 15 n'ont rien. Aucune alternative (itinéraire non emprunté) n'est chiffrée : c'est la condition C-A d'E2 qui manque (Q4).
+
+Source : Data/processed/segment_information_coverage.csv
+5. Versions des fichiers lus par le dashboard

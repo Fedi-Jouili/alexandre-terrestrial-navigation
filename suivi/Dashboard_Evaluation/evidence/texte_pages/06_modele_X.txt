@@ -1,0 +1,515 @@
+Modélisation mathématique
+Du récit au graphe, du graphe au programme linéaire en nombres entiers, et ce que veut dire « optimal » avec trois critères
+
+Démonstration mathématique (graphe fictif)Q2
+
+1. Le graphe
+
+Un graphe orienté 
+𝐺
+=
+(
+𝑉
+,
+𝐴
+)
+G=(V,A) : les sommets 
+𝑉
+V sont des lieux ou étapes, les arcs 
+𝐴
+A des déplacements possibles. Chaque sommet 
+𝑣
+v porte une valeur 
+𝑃
+𝑣
+P
+v
+	​
+
+ et une difficulté 
+𝐷
+𝑣
+D
+v
+	​
+
+ ; chaque arc 
+𝑎
+a porte un coût de déplacement 
+𝐶
+𝑎
+C
+a
+	​
+
+. Un itinéraire est un chemin élémentaire de 
+𝑠
+s (départ) à 
+𝑡
+t (arrivée), sans repasser par un sommet.
+
+2. Variables de décision et objectifs
+𝑥
+𝑖
+𝑗
+=
+{
+1
+	
+si l’arc 
+(
+𝑖
+,
+𝑗
+)
+ est emprunt
+e
+ˊ
+
+
+0
+	
+sinon
+𝑦
+𝑣
+=
+{
+1
+	
+si le sommet 
+𝑣
+ est visit
+e
+ˊ
+
+
+0
+	
+sinon
+x
+ij
+	​
+
+={
+1
+0
+	​
+
+si l’arc (i,j) est emprunt
+e
+ˊ
+sinon
+	​
+
+y
+v
+	​
+
+={
+1
+0
+	​
+
+si le sommet v est visit
+e
+ˊ
+sinon
+	​
+
+max
+⁡
+ 
+𝑃
+=
+∑
+𝑣
+∈
+𝑉
+𝑃
+𝑣
+ 
+𝑦
+𝑣
+min
+⁡
+ 
+𝐷
+=
+∑
+𝑣
+∈
+𝑉
+𝐷
+𝑣
+ 
+𝑦
+𝑣
+min
+⁡
+ 
+𝐶
+=
+∑
+(
+𝑖
+,
+𝑗
+)
+∈
+𝐴
+𝐶
+𝑖
+𝑗
+ 
+𝑥
+𝑖
+𝑗
+max P=
+v∈V
+∑
+	​
+
+P
+v
+	​
+
+y
+v
+	​
+
+min D=
+v∈V
+∑
+	​
+
+D
+v
+	​
+
+y
+v
+	​
+
+min C=
+(i,j)∈A
+∑
+	​
+
+C
+ij
+	​
+
+x
+ij
+	​
+
+
+Trois objectifs en conflit : les lieux précieux sont souvent difficiles, et les visiter allonge le trajet.
+
+3. Contraintes
+∑
+𝑗
+𝑥
+𝑠
+𝑗
+=
+1
+,
+∑
+𝑖
+𝑥
+𝑖
+𝑡
+=
+1
+,
+∑
+𝑖
+𝑥
+𝑖
+𝑣
+=
+∑
+𝑗
+𝑥
+𝑣
+𝑗
+=
+𝑦
+𝑣
+(
+𝑣
+≠
+𝑠
+,
+𝑡
+)
+j
+∑
+	​
+
+x
+sj
+	​
+
+=1,
+i
+∑
+	​
+
+x
+it
+	​
+
+=1,
+i
+∑
+	​
+
+x
+iv
+	​
+
+=
+j
+∑
+	​
+
+x
+vj
+	​
+
+=y
+v
+	​
+
+(v
+
+=s,t)
+
+Conservation du flot : on sort une fois de 
+𝑠
+s, on entre une fois en 
+𝑡
+t, et en tout autre sommet on entre autant qu'on sort (1 si le sommet est visité, 0 sinon).
+
+𝑢
+𝑖
+−
+𝑢
+𝑗
++
+1
+≤
+(
+𝑛
+−
+1
+)
+ 
+(
+1
+−
+𝑥
+𝑖
+𝑗
+)
+∀
+(
+𝑖
+,
+𝑗
+)
+∈
+𝐴
+,
+ 
+𝑗
+≠
+𝑠
+u
+i
+	​
+
+−u
+j
+	​
+
++1≤(n−1)(1−x
+ij
+	​
+
+)∀(i,j)∈A, j
+
+=s
+
+Contraintes MTZ (Miller–Tucker–Zemlin) : 
+𝑢
+𝑖
+u
+i
+	​
+
+ est le rang de visite. Si l'arc 
+(
+𝑖
+,
+𝑗
+)
+(i,j) est emprunté, 
+𝑢
+𝑗
+≥
+𝑢
+𝑖
++
+1
+u
+j
+	​
+
+≥u
+i
+	​
+
++1 ; sinon, le terme 
+(
+𝑛
+−
+1
+)
+(n−1) — un « grand M » — rend la contrainte inactive. Elles interdisent les circuits détachés du chemin (sous-tours).
+
+4. Cas particuliers étudiés
+
+Ces problèmes sont des programmes linéaires en nombres entiers (PLNE), résolus par séparation et évaluation (solveur HiGHS ; illustration pas à pas dans le notebook 14).
+
+5. Dominance et efficacité de Pareto
+𝑞
+≻
+𝑝
+  
+⟺
+  
+𝑃
+(
+𝑞
+)
+≥
+𝑃
+(
+𝑝
+)
+,
+ 
+𝐷
+(
+𝑞
+)
+≤
+𝐷
+(
+𝑝
+)
+,
+ 
+𝐶
+(
+𝑞
+)
+≤
+𝐶
+(
+𝑝
+)
+ 
+ avec au moins une in
+e
+ˊ
+galit
+e
+ˊ
+ stricte
+q≻p⟺P(q)≥P(p), D(q)≤D(p), C(q)≤C(p)  avec au moins une in
+e
+ˊ
+galit
+e
+ˊ
+ stricte
+
+Un chemin est efficace (Pareto-optimal) si aucun autre ne le domine. Exemple : A = (P 10, D 6, C 8) et B = (10, 5, 8) : même valeur, même coût, B moins difficile, donc B domine A. Piège classique : « meilleur sur les trois critères à la fois » est trop exigeant ; B n'est pas meilleur en valeur, et pourtant il domine A.
+
+6. Solutions supportées et non supportées — l'exemple jouet
+
+Un chemin efficace est supporté s'il est le meilleur pour au moins une pondération strictement positive 
+𝑤
+=
+(
+𝑤
+𝑃
+,
+𝑤
+𝐷
+,
+𝑤
+𝐶
+)
+w=(w
+P
+	​
+
+,w
+D
+	​
+
+,w
+C
+	​
+
+). Ici 0-2-3-4 est efficace mais non supporté : le mélange à parts égales de 0-1-2-4 (7, 3, 9) et 0-1-2-3-4 (13, 8, 7) vaut (10 ; 5,5 ; 8), même valeur et même coût, moins difficile. Pour toute pondération, l'un des deux bat donc 0-2-3-4.
+
+0-2-4
+0-1-2-4
+0-1-2-3-4
+Régions W(p) dans le triangle des poids
+Valeur P
+Difficulté D
+Coût C
+7. Optimisation directe et optimisation inverse
+Directe : on connaît les poids 
+𝑤
+w, on cherche le meilleur chemin.
+Inverse : on observe un chemin choisi et l'on cherche les poids qui le rendent optimal. Leur ensemble est la région compatible 
+𝑊
+(
+𝑝
+)
+=
+{
+𝑤
+∈
+Δ
+:
+𝑤
+⋅
+𝑔
+(
+𝑝
+)
+≥
+𝑤
+⋅
+𝑔
+(
+𝑞
+)
+ 
+∀
+𝑞
+}
+W(p)={w∈Δ:w⋅g(p)≥w⋅g(q) ∀q}, un polygone du triangle des poids. Son aire mesure ce qu'une observation apprend des préférences : grande aire, peu d'information. C'est aussi l'analyse de sensibilité classique des coefficients de l'objectif, en dimension deux.
+
+Limites
+
+La région dépend de la normalisation r des critères (fixe dans E2). L'aire n'est une probabilité que si l'on suppose les poids tirés uniformément. Le modèle suppose des critères additifs (hypothèse H1), un seul décideur et un seul chemin : ces hypothèses ne sont pas vérifiables pour la campagne (page Testabilité).

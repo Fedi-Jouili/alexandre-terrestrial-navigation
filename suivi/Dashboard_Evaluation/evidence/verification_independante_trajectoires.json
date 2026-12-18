@@ -1,0 +1,355 @@
+[
+ {
+  "reseau": "NET-SIMPLE",
+  "mois": 1,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    6,
+    2
+   ],
+   [
+    7,
+    1
+   ]
+  ],
+  "chemin_duree_min": [
+   "a1",
+   "a2"
+  ],
+  "chemin_deficit_min": [
+   "a3",
+   "a4"
+  ],
+  "faisable": true,
+  "secondes": 0.0
+ },
+ {
+  "reseau": "NET-SAISON",
+  "mois": 1,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    10,
+    2
+   ],
+   [
+    68,
+    0
+   ]
+  ],
+  "chemin_duree_min": [
+   "p1",
+   "p2"
+  ],
+  "chemin_deficit_min": [
+   "c1",
+   "c2"
+  ],
+  "faisable": true,
+  "secondes": 0.03
+ },
+ {
+  "reseau": "NET-SAISON",
+  "mois": 3,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    8,
+    0
+   ]
+  ],
+  "chemin_duree_min": [
+   "c1",
+   "c2"
+  ],
+  "chemin_deficit_min": [
+   "c1",
+   "c2"
+  ],
+  "faisable": true,
+  "secondes": 0.05
+ },
+ {
+  "reseau": "NET-SAISON",
+  "mois": 7,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    4,
+    0
+   ]
+  ],
+  "chemin_duree_min": [
+   "c1",
+   "c2"
+  ],
+  "chemin_deficit_min": [
+   "c1",
+   "c2"
+  ],
+  "faisable": true,
+  "secondes": 0.04
+ },
+ {
+  "reseau": "NET-SAISON",
+  "mois": 1,
+  "contraintes_retirees": [
+   "K-FERM"
+  ],
+  "front": [
+   [
+    8,
+    0
+   ]
+  ],
+  "chemin_duree_min": [
+   "c1",
+   "c2"
+  ],
+  "chemin_deficit_min": [
+   "c1",
+   "c2"
+  ],
+  "faisable": true,
+  "secondes": 0.05
+ },
+ {
+  "reseau": "NET-PARETO",
+  "mois": 1,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    6,
+    2
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    8,
+    0
+   ]
+  ],
+  "chemin_duree_min": [
+   "a1",
+   "a2"
+  ],
+  "chemin_deficit_min": [
+   "c1",
+   "c2"
+  ],
+  "faisable": true,
+  "secondes": 0.03
+ },
+ {
+  "reseau": "NET-INCOMPATIBLE",
+  "mois": 1,
+  "contraintes_retirees": [],
+  "front": [],
+  "chemin_duree_min": null,
+  "chemin_deficit_min": null,
+  "faisable": false,
+  "secondes": 0.0
+ },
+ {
+  "reseau": "NET-INCOMPATIBLE",
+  "mois": 1,
+  "contraintes_retirees": [
+   "K-FERM-X"
+  ],
+  "front": [
+   [
+    6,
+    0
+   ]
+  ],
+  "chemin_duree_min": [
+   "x1",
+   "x2"
+  ],
+  "chemin_deficit_min": [
+   "x1",
+   "x2"
+  ],
+  "faisable": true,
+  "secondes": 0.01
+ },
+ {
+  "reseau": "NET-RESSOURCES",
+  "mois": 1,
+  "contraintes_retirees": [],
+  "front": [],
+  "chemin_duree_min": null,
+  "chemin_deficit_min": null,
+  "faisable": false,
+  "secondes": 0.0
+ },
+ {
+  "reseau": "NET-DYN",
+  "mois": 1,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    6,
+    0
+   ]
+  ],
+  "chemin_duree_min": [
+   "d1",
+   "d2"
+  ],
+  "chemin_deficit_min": [
+   "d1",
+   "d2"
+  ],
+  "faisable": true,
+  "secondes": 0.01
+ },
+ {
+  "reseau": "NET-G16-2",
+  "mois": 1,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    21,
+    9
+   ],
+   [
+    97,
+    8
+   ]
+  ],
+  "chemin_duree_min": [
+   "e003",
+   "e008",
+   "e014",
+   "e022",
+   "e032"
+  ],
+  "chemin_deficit_min": [
+   "e003",
+   "e010",
+   "e017",
+   "e029",
+   "e030"
+  ],
+  "faisable": true,
+  "secondes": 23.01
+ },
+ {
+  "reseau": "NET-G16-2",
+  "mois": 7,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    15,
+    9
+   ],
+   [
+    20,
+    8
+   ]
+  ],
+  "chemin_duree_min": [
+   "e002",
+   "e013",
+   "e024",
+   "e030"
+  ],
+  "chemin_deficit_min": [
+   "e003",
+   "e010",
+   "e017",
+   "e029",
+   "e030"
+  ],
+  "faisable": true,
+  "secondes": 20.39
+ },
+ {
+  "reseau": "NET-G20-1",
+  "mois": 1,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    76,
+    19
+   ],
+   [
+    93,
+    16
+   ],
+   [
+    96,
+    14
+   ],
+   [
+    99,
+    12
+   ],
+   [
+    107,
+    7
+   ]
+  ],
+  "chemin_duree_min": [
+   "e005",
+   "e015",
+   "e023",
+   "e030",
+   "e040"
+  ],
+  "chemin_deficit_min": [
+   "e001",
+   "e010",
+   "e023",
+   "e030",
+   "e040"
+  ],
+  "faisable": true,
+  "secondes": 7.52
+ },
+ {
+  "reseau": "NET-G20-1",
+  "mois": 7,
+  "contraintes_retirees": [],
+  "front": [
+   [
+    17,
+    7
+   ]
+  ],
+  "chemin_duree_min": [
+   "e001",
+   "e010",
+   "e023",
+   "e030",
+   "e040"
+  ],
+  "chemin_deficit_min": [
+   "e001",
+   "e010",
+   "e023",
+   "e030",
+   "e040"
+  ],
+  "faisable": true,
+  "secondes": 8.82
+ },
+ {
+  "reseau": "NET-DYN + fermeture d1 (en mémoire)",
+  "mois": 1,
+  "front": [
+   [
+    10,
+    2
+   ]
+  ],
+  "chemin_duree_min": [
+   "d3",
+   "d4"
+  ]
+ }
+]

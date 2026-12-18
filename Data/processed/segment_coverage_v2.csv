@@ -1,0 +1,25 @@
+segment,de,vers,statut,n_directes,n_indirectes,complet,unites,auteurs,traditions,observations
+E01->E02,E01,E02,non documenté,0,0,—,—,—,0,—
+E02->E03,E02,E03,non documenté,0,0,—,—,—,0,—
+E03->E04,E03,E04,portions documentées,1,1,—,"jours, stades","Arrien, Hérodote",2,"A006, A125"
+E04->E05,E04,E05,non documenté,0,0,—,—,—,0,—
+E05->E06,E05,E06,portions documentées,1,0,—,jours,Arrien,1,A011
+E06->E07,E06,E07,portions documentées,2,4,—,"jours, parasanges, stades","Arrien, Justin, Xénophon",3,"A012, A014, A126, A127, A128, A129"
+E07->E08,E07,E08,indicateur indirect seulement,0,2,—,parasanges,Xénophon,1,"A130, A131"
+E08->E09,E08,E09,non documenté,0,0,—,—,—,0,—
+E09->E10,E09,E10,portions documentées,2,0,—,jours,"Arrien, Quinte-Curce",2,"A032, A033"
+E10->E11,E10,E11,portions documentées,3,0,—,"jours, stades","Arrien, Diodore de Sicile",2,"K0034, X003, A035"
+E11->E12,E11,E12,portions documentées,1,0,—,stades,Quinte-Curce,1,A121
+E12->E13,E12,E13,portions documentées,1,0,—,stades,Arrien,1,K0042
+E13->E14,E13,E14,coût complet documenté,2,0,20 jours (Arr. Anab. 3.16),jours,"Arrien, Diodore de Sicile",2,"K0045, A044"
+E14->E15,E14,E15,portions documentées,2,1,—,"jours, stades","Diodore de Sicile, Strabon",2,"X006, A049, A098"
+E15->E16,E15,E16,indicateur indirect seulement,0,1,—,stades,Strabon,1,A098
+E16->E17,E16,E17,portions documentées,1,0,—,jours,Arrien,1,K0058
+E17->E18,E17,E18,portions documentées,17,1,—,"jours, milles, stades","Arrien, Diodore de Sicile, Pline l'Ancien, Plutarque, Quinte-Curce, Strabon",5,"K0066, K0068, K0071, K0075, K0083, X008, A102, A104, A105, A106, A107, A112, A114, A115, A117, A118, A120, A111"
+E18->E19,E18,E19,portions documentées,3,0,—,"jours, milles","Arrien, Pline l'Ancien",2,"K0093, A066, A107"
+E19->E20,E19,E20,portions documentées,1,0,—,milles,Pline l'Ancien,1,A108
+E20->E21,E20,E21,coût complet documenté,2,0,290 milles et 390 pas (Hydaspe → Hyphase) (Plin. NH 6.62),"jours, milles","Arrien, Pline l'Ancien",2,"A073, A109"
+E21->E22,E21,E22,portions documentées,4,0,—,"jours, stades","Arrien, Quinte-Curce",2,"K0115, K0116, A080, A082"
+E22->E23,E22,E23,portions documentées,3,0,—,"jours, mois, stades","Pline l'Ancien, Plutarque, Strabon",3,"A083, A103, A110"
+E23->E24,E23,E24,portions documentées,3,0,—,jours,"Diodore de Sicile, Plutarque, Quinte-Curce",2,"A087, A088, A089"
+E24->E25,E24,E25,portions documentées,1,0,—,jours,Diodore de Sicile,1,A090

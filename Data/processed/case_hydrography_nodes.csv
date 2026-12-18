@@ -1,0 +1,16 @@
+cas,node_id,nom,eau_documentee,riviere_la_plus_proche,distance_riviere_km,lac_le_plus_proche,distance_lac_km,distance_eau_awmc_km,type_eau_awmc
+HK,KAP,Alexandrie du Caucase (Kapisa),oui,Helmand,88.5,Tarbela Dam,319.7,71.2,lake
+HK,HK4,Col (milieu du corridor modélisé),inconnu,Panj,139.4,Tarbela Dam,362.9,142.0,lake
+HK,DRA,Drapsaka,oui,Panj,54.8,Obanbori Qayroqum,400.4,52.5,inundation area
+HK,AOR,Aornos (Bactriane),oui,Amu Darya,40.1,Aydar Ko‘l,423.4,39.0,inundation area
+HK,BAC,Bactres,oui,Amu Darya,55.8,Aydar Ko‘l,418.5,9.8,dry lake
+GD,PAT,Patala,oui,Indus,6.0,,,183.7,lake
+GD,ARA,Arabis (fleuve),oui,Indus,120.5,,,72.0,inundation area
+GD,RHA,"Rhambakia (Orites, « Ora »)",inconnu,Indus,145.6,,,3.2,inundation area
+GD,GED,"Gédrosie (point de région, pour Pura non localisée)",non,Indus,396.7,,,4.5,dry lake
+GD,CAR,Carmanie (point de région),oui,,,,,92.2,dry lake
+GD,KAN,Vieux Kandahar (Arachosie),inconnu,Helmand,89.4,,,228.9,lake
+GD,PRO,Prophthasia (Drangiane),inconnu,Helmand,139.2,,,95.0,lake
+PG,SUS,Suse,oui,Karkheh,2.9,Lake Hammar,168.5,51.1,swamp
+PG,PGA,Portes persiques,inconnu,Shatt al-Arab,326.2,,,101.7,dry lake
+PG,PER,Persépolis,oui,,,,,49.0,dry lake

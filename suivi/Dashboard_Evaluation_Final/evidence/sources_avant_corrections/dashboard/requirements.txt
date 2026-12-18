@@ -1,0 +1,13 @@
+# Dépendances du dashboard seul (image Docker ro-alexandre-dashboard). Mêmes versions que requirements.txt
+# (environnement du protocole, Python 3.14.2). Le dashboard n'importe ni PuLP, ni HiGHS, ni statsmodels : il lit
+# les résultats définitifs. Seule exception (v3, 2026-12-16) : la page des démonstrations résout en direct de petits
+# réseaux ABSTRAITS (étiquetage et PLNE OR-Tools/SCIP), d'où ortools.
+streamlit==1.68.0
+plotly==7.2.0
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+networkx==3.7
+neo4j==6.4.1
+pyarrow==26.0.1
+ortools==9.15.6755

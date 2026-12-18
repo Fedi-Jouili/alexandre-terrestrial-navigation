@@ -1,0 +1,7 @@
+sous_ensemble,methode,v1_N,v1_taux,v1_ic,v2_N,v2_taux_moyen,v2_taux_recuit_graine0,v2_trivialite
+v1 c=0.0 / v2 rho=0.0,glouton,60,0.1833,"(np.float64(0.106), np.float64(0.299))",120,0.2,,0.1
+v1 c=0.0 / v2 rho=0.0,recherche_locale,60,0.2333,"(np.float64(0.144), np.float64(0.354))",120,0.2417,,0.1
+v1 c=0.0 / v2 rho=0.0,recuit,60,0.3833,"(np.float64(0.271), np.float64(0.51))",120,0.4058,0.4,0.1
+v1 c=0.7 / v2 rho=0.9,glouton,60,0.1833,"(np.float64(0.106), np.float64(0.299))",120,0.2833,,0.1167
+v1 c=0.7 / v2 rho=0.9,recherche_locale,60,0.2333,"(np.float64(0.144), np.float64(0.354))",120,0.3083,,0.1167
+v1 c=0.7 / v2 rho=0.9,recuit,60,0.3833,"(np.float64(0.271), np.float64(0.51))",120,0.4458,0.4333,0.1167

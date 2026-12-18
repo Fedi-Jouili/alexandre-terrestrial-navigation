@@ -1,0 +1,265 @@
+Cartographie et comparaison des trajectoires
+À gauche, les déplacements documentés d'Alexandre (334–323 av. J.-C.), descriptifs. À droite, les trajectoires calculées par les solveurs sur les réseaux expérimentaux abstraits. Les deux espaces ne sont jamais mélangés.
+
+Données historiquesDémonstration mathématique (graphe fictif)carte des routes et des étapes
+
+trajectoire historique documentée (schématique)
+durée minimale (réseau abstrait)
+déficit en eau minimal (abstrait)
+solution choisie sur le front de Pareto
+arcs non sélectionnés
+arcs fermés ou contraintes incompatibles
+24/25
+épisodes datés localisés (Pleiades)
+5 · 14
+itinéraires décrits · tronçons (Neo4j)
+43
+points de climat moderne (NASA POWER)
+19
+réseaux expérimentaux abstraits
+oui
+chronologie et coordonnées cohérentes
+Carte historique (descriptive)
+keyboard_arrow_down
+
+Couches, fond de carte et filtres
+
+couches affichées
+
+épisodes et lieux
+itinéraires décrits (5)
+succession chronologique
+étendue de l'empire d'Alexandre
+incertitudes géographiques
+sources documentaires (taille ∝ observations)
+
+fond de carte
+
+période (av. J.-C.)
+
+323
+
+334
+
+323
+
+334
+
+mois (climat moderne)
+
+juillet
+
+janvier
+
+décembre
+
+type d'épisode
+
+bataille
+décision
+déplacement
+mort
+reddition
+siège
+séjour
+
+itinéraires décrits
+
+route côtière (Alexandre, 325)
+route intérieure (Cratère, 325)
+traversée de l'Hindou Kouch puis Bactriane (Alexandre, 329)
+route des chariots (Parménion, hiver 331–330)
+par les Portes persiques (Alexandre, hiver 331–330)
+
+région (étiquette AWMC la plus proche)
+
+noms des épisodes sur la carte
+
+chronologie : afficher les épisodes jusqu'à l'année
+
+323 av. J.-C.
+
+334 av. J.-C.
+
+323 av. J.-C.
+
+itinéraires décrits (survol)
+étapes des itinéraires décrits
+localisation incertaine (fleuve, région, peuple, col)
+épisodes datés (cliquer pour la fiche)
+Source : Fond « hors ligne » : terres et eaux de Natural Earth (domaine public) et AWMC (ODbL), aucune connexion requise. Les fonds Carto et OpenTopoMap demandent Internet. Tirets : droites schématiques entre lieux attestés ; le tracé suivi n'est pas connu.
+
+fiche d'un épisode (ou cliquer sur la carte)
+
+Passage de l'Hellespont et visite d'Ilion — 334 av. J.-C. (année conventionnelle)
+
+Lieu : Ilium/Troia · 39.9574° N, 26.2385° E · localisation precise · région la plus proche : Troas
+
+Type : déplacement · Date: chronologie conventionnelle (Bosworth 1988) · sources : Anabase d'Alexandre (trad. Chinnock, 1884)
+
+Climat moderne au même point (juillet, NASA POWER 2001–2025) : Tmax moyenne 30.3 °C, pluie 0.43 mm/j, neige 0.00 mm/j ; altitude 31 m. Pas le climat antique.
+
+Aucune observation chiffrée vérifiée pour cet épisode (absence de mention ≠ valeur nulle).
+
+Non localisé(s), donc absent(s) de la carte : Rocher sogdien (327). Aucune coordonnée n'est inventée.
+
+Réseau expérimental (trajectoires calculées)
+
+réseau (lu dans Neo4j)
+
+méthode
+
+étiquetage
+
+PLNE (SCIP)
+
+keyboard_arrow_down
+
+Paramètres et contraintes du scénario
+
+mois de départ
+
+janvier
+
+janvier
+
+décembre
+
+facteur de neige s
+
+0.50
+
+0.20
+
+1.00
+
+budget ε (j sans eau ; −1 = aucun)
+
+transmettre les contraintes SUBJECT_TO au solveur
+
+attente permise aux étapes
+
+contraintes actives (désactiver = recalcul en mémoire, rien n'est écrit)
+
+K-FERM
+K-NEIGE
+
+trajectoires affichées
+
+durée minimale (rouge)
+déficit minimal (vert)
+point choisi du front (orange)
+
+point du front de Pareto
+
+1 : jour 10, 2 j sans eau
+
+1 : jour 10, 2 j sans eau
+
+2 : jour 68, 0 j sans eau
+
+L
+P
+S
+T
+zone fictive tempérée
+zone fictive froide
+arc fermé (contrainte du graphe)
+arc non sélectionné
+déficit minimal : jour 68, 0 j sans eau
+durée minimale : jour 10, 2 j sans eau
+front, point 1 : jour 10, 2 j sans eau
+étapes abstraites
+Source : Réseau abstrait (pas une carte) : sommets, arcs, zones climatiques fictives. Les solutions viennent directement des solveurs (étiquetage ou PLNE ; front par ε-contrainte) ; rien n'est projeté sur des lieux réels.
+
+critères comparés (critères des modèles du projet)
+
+durée (jour d'arrivée)
+jours sans eau (déficit)
+ressources, 1 000 hommes (t)
+faisabilité
+contraintes violées (rejeu)
+20
+40
+60
+0
+1
+2
+front exact (ε-contrainte)
+durée minimale
+déficit minimal
+point choisi
+arrivée (jour)
+jours sans eau
+
+Contrôles automatiques : durée minimale = premier point du front ✔ ; front strictement décroissant ✔ ; déficit minimal sur le front ✔.
+
+Comparer deux scénarios sur le même réseau
+
+Scénario 1 : janvier, contraintes transmises
+
+L
+P
+S
+T
+zone fictive tempérée
+zone fictive froide
+arc fermé (contrainte du graphe)
+arc non sélectionné
+déficit minimal : jour 68, 0 j sans eau
+durée minimale : jour 10, 2 j sans eau
+étapes abstraites
+
+scénario 2 : mois de départ
+
+juillet
+
+janvier
+
+décembre
+
+scénario 2 : transmettre les contraintes SUBJECT_TO
+
+L
+P
+S
+T
+zone fictive tempérée
+zone fictive froide
+arc non sélectionné
+déficit minimal : jour 4, 0 j sans eau
+durée minimale : jour 4, 0 j sans eau
+étapes abstraites
+Avant et après une modification dans Neo4j (réseau isolé NET-DYN)
+S
+A
+B
+T
+zone fictive tempérée
+arc non sélectionné
+durée minimale : jour 6, 0 j sans eau
+étapes abstraites
+référence (fichier, version 1)
+A
+B
+S
+T
+zone fictive tempérée
+arc non sélectionné
+durée minimale : jour 6, 0 j sans eau
+étapes abstraites
+état actuel dans Neo4j (version 77)
+
+Aucune modification en cours : référence jour 6 par d1 → d2 ; état actuel jour 6 par d1 → d2.
+
+Fermer d1 toute l'année dans Neo4j (NET-DYN)
+
+Restaurer NET-DYN
+
+keyboard_arrow_right
+
+Requêtes Cypher, chaîne exécutée et provenance
+
+Limites
+
+Carte historique : descriptive. Les segments sont des droites schématiques entre lieux attestés, jamais un tracé reconstitué ; le climat est moderne ; la proximité d'un cours d'eau n'est pas une preuve d'eau disponible. Réseaux expérimentaux : abstraits ; aucune solution n'est transposée sur des lieux réels et aucun itinéraire militaire n'est optimisé.

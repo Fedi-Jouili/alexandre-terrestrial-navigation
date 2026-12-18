@@ -1,0 +1,302 @@
+﻿[
+    {
+        "Id": "b644893371e70094f8771c34e622ebbfe1d64233a4f012d2bfa8041c5d521deb",
+        "Created": "2026-12-16T10:42:00.244387491Z",
+        "Path": "streamlit",
+        "Args": [
+            "run",
+            "dashboard/app.py",
+            "--server.address=0.0.0.0",
+            "--server.port=8501"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 6391,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-17T10:20:59.699176429Z",
+            "FinishedAt": "2026-12-17T10:20:59.423130218Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-12-17T15:54:23.091740011Z",
+                        "End": "2026-12-17T15:54:23.365472276Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-17T15:54:38.364820121Z",
+                        "End": "2026-12-17T15:54:38.630321566Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-17T15:54:53.631633842Z",
+                        "End": "2026-12-17T15:54:53.932380402Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-17T15:55:08.931690654Z",
+                        "End": "2026-12-17T15:55:09.203246288Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-12-17T15:55:24.203695502Z",
+                        "End": "2026-12-17T15:55:24.468047857Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:d0e8b38184c6c3f272839c7a286422cdd5eb34fc30b1fd1c72a59fcaca4da8e1",
+        "ResolvConfPath": "/var/lib/docker/containers/b644893371e70094f8771c34e622ebbfe1d64233a4f012d2bfa8041c5d521deb/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/b644893371e70094f8771c34e622ebbfe1d64233a4f012d2bfa8041c5d521deb/hostname",
+        "HostsPath": "/var/lib/docker/containers/b644893371e70094f8771c34e622ebbfe1d64233a4f012d2bfa8041c5d521deb/hosts",
+        "LogPath": "/var/lib/docker/containers/b644893371e70094f8771c34e622ebbfe1d64233a4f012d2bfa8041c5d521deb/b644893371e70094f8771c34e622ebbfe1d64233a4f012d2bfa8041c5d521deb-json.log",
+        "Name": "/ro-alexandre-dashboard",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "C:\\Users\\MSI\\Desktop\\RO:/app:ro"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "ro-alexandre_default",
+            "PortBindings": {
+                "8501/tcp": [
+                    {
+                        "HostIp": "127.0.0.1",
+                        "HostPort": "8501"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": [],
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 1073741824,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 2147483648,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "C:\\Users\\MSI\\Desktop\\RO",
+                "Destination": "/app",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "b644893371e7",
+            "Domainname": "",
+            "User": "dashboard",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "8501/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "NEO4J_PASSWORD=<masqué (valeur dans .env, non versionné)>",
+                "STREAMLIT_SERVER_FILE_WATCHER_TYPE=none",
+                "NEO4J_URI=bolt://neo4j:7687",
+                "NEO4J_USER=neo4j",
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "PYTHON_VERSION=3.14.2",
+                "PYTHON_SHA256=ce543ab854bc256b61b71e9b27f831ffd1bfd60a479d639f8be7f9757cf573e9",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "PIP_NO_CACHE_DIR=1",
+                "PIP_DISABLE_PIP_VERSION_CHECK=1",
+                "STREAMLIT_BROWSER_GATHER_USAGE_STATS=false",
+                "STREAMLIT_SERVER_HEADLESS=true"
+            ],
+            "Cmd": [
+                "streamlit",
+                "run",
+                "dashboard/app.py",
+                "--server.address=0.0.0.0",
+                "--server.port=8501"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD",
+                    "python",
+                    "-c",
+                    "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health', timeout=4)"
+                ],
+                "Interval": 15000000000,
+                "Timeout": 6000000000,
+                "StartPeriod": 30000000000,
+                "Retries": 8
+            },
+            "Image": "ro-alexandre-dashboard:1.1",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "727827a3c3cf61590a32799c72175989bf2ab5d5573650b6bb898ca7d4f86aa8",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "neo4j:service_healthy:false",
+                "com.docker.compose.image": "sha256:d0e8b38184c6c3f272839c7a286422cdd5eb34fc30b1fd1c72a59fcaca4da8e1",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "ro-alexandre",
+                "com.docker.compose.project.config_files": "C:\\Users\\MSI\\Desktop\\RO\\compose.yaml",
+                "com.docker.compose.project.working_dir": "C:\\Users\\MSI\\Desktop\\RO",
+                "com.docker.compose.replace": "ro-alexandre-dashboard",
+                "com.docker.compose.service": "dashboard",
+                "com.docker.compose.version": "5.0.1"
+            },
+            "StopTimeout": 1
+        },
+        "NetworkSettings": {
+            "SandboxID": "fee839022b0f19cfbcbbc692dda589fdba0aabb5956e8041a0613354e52eec06",
+            "SandboxKey": "/var/run/docker/netns/fee839022b0f",
+            "Ports": {
+                "8501/tcp": []
+            },
+            "Networks": {
+                "ro-alexandre_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "ro-alexandre-dashboard",
+                        "dashboard"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "44e7e52f71d211e5da28ee6d45f4f0902809e53ac4e2f17a16692df5aea681c3",
+                    "EndpointID": "3609acc15d91c5126e045739fd65136e717a1aeb16a064a8a05e192d2757241b",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.2",
+                    "MacAddress": "b6:34:83:0f:f2:63",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "ro-alexandre-dashboard",
+                        "dashboard",
+                        "b644893371e7"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:1182cb091f23c21a2825d1bf8ed0e2ee7ca705a51b49bfcba652aa22689abd55",
+            "size": 1624,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

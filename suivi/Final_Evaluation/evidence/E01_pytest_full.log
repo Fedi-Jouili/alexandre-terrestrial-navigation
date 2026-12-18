@@ -1,0 +1,540 @@
+2026-12-16T12:10:59+01:00
+Python 3.14.2
+........................................................................ [ 39%]
+........................................................................ [ 78%]
+.......................................                                  [100%]
+============================== warnings summary ===============================
+tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[0]
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[0]
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[0]
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=================================== PASSES ====================================
+_________________ test_cartes_sans_trait_entre_les_lieux[p02] _________________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:42.905 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:42.906 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:45.977 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:45.978 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________________ test_cartes_sans_trait_entre_les_lieux[p12] _________________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:46.873 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:46.874 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:48.449 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:48.449 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________________ test_cartes_sans_trait_entre_les_lieux[p15] _________________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:50.043 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:50.043 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:50.941 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:50.942 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____________ test_page_sans_exception[p01_accueil-Pr\xe9sentation] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:51.942 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:51.942 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+______________ test_page_sans_exception[p01_accueil-Exploration] ______________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:54.909 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:54.910 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+______ test_page_sans_exception[p02_contexte_historique-Pr\xe9sentation] ______
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:57.565 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:57.565 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+________ test_page_sans_exception[p02_contexte_historique-Exploration] ________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:58.252 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:58.252 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+________ test_page_sans_exception[p03_donnees_qualite-Pr\xe9sentation] ________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:58.900 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:58.901 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________ test_page_sans_exception[p03_donnees_qualite-Exploration] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:11:59.923 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:11:59.923 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_page_sans_exception[p04_graphe_neo4j-Pr\xe9sentation] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:00.800 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:00.800 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+___________ test_page_sans_exception[p04_graphe_neo4j-Exploration] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:03.506 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:03.507 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_page_sans_exception[p05_modelisation-Pr\xe9sentation] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:15.572 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:15.573 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+___________ test_page_sans_exception[p05_modelisation-Exploration] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:16.048 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:16.049 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________ test_page_sans_exception[p06_laboratoire-Pr\xe9sentation] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:16.498 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:16.498 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____________ test_page_sans_exception[p06_laboratoire-Exploration] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:17.178 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:17.178 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_page_sans_exception[p07_resultats_e1-Pr\xe9sentation] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:17.784 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:17.784 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+___________ test_page_sans_exception[p07_resultats_e1-Exploration] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:18.820 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:18.820 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_page_sans_exception[p08_resultats_e2-Pr\xe9sentation] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:20.079 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:20.080 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+___________ test_page_sans_exception[p08_resultats_e2-Exploration] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:21.115 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:21.115 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________ test_page_sans_exception[p09_incertitude-Pr\xe9sentation] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:22.032 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:22.032 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____________ test_page_sans_exception[p09_incertitude-Exploration] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:22.677 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:22.678 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____ test_page_sans_exception[p10_testabilite_historique-Pr\xe9sentation] _____
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:23.432 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:23.433 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+______ test_page_sans_exception[p10_testabilite_historique-Exploration] _______
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:25.089 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:25.089 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________ test_page_sans_exception[p11_conclusions-Pr\xe9sentation] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:26.080 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:26.081 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____________ test_page_sans_exception[p11_conclusions-Exploration] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:26.649 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:26.650 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_____________ test_page_sans_exception[p12_atlas-Pr\xe9sentation] _____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:27.111 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:27.111 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_______________ test_page_sans_exception[p12_atlas-Exploration] _______________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:28.104 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:28.104 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________ test_page_sans_exception[p13_fiche_armee-Pr\xe9sentation] __________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:29.183 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:29.183 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____________ test_page_sans_exception[p13_fiche_armee-Exploration] ____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:29.698 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:29.698 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________ test_page_sans_exception[p14_resistance-Pr\xe9sentation] ___________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:30.201 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:30.201 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____________ test_page_sans_exception[p14_resistance-Exploration] _____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:31.392 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:31.393 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_______ test_page_sans_exception[p15_logistique_climat-Pr\xe9sentation] _______
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:31.893 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:31.893 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_________ test_page_sans_exception[p15_logistique_climat-Exploration] _________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:32.495 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:32.495 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+___________ test_page_sans_exception[p16_scenarios-Pr\xe9sentation] ___________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:33.213 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:33.214 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_____________ test_page_sans_exception[p16_scenarios-Exploration] _____________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:34.186 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:34.186 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+________________ test_application_navigation_et_barre_laterale ________________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:34.894 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_______________ test_mode_exploration_affiche_plus_de_controles _______________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:35.377 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:35.377 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:36.642 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:36.643 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________________ test_neo4j_en_service_annonce_et_utilise ___________________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:37.809 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:37.809 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+____________________ test_neo4j_indisponible_est_explicite ____________________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:39.357 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:39.358 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:41.827 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+__________________________ test_page_testabilite_v2 ___________________________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:44.502 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:44.502 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_______________ test_donnees_manquantes_signalees_sans_plantage _______________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:47.561 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:47.561 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+______________________ test_atlas_segments_v2_sans_trace ______________________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:50.347 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:50.347 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+_______ test_demonstrations_sans_carte_reelle_et_resultats_concordants ________
+---------------------------- Captured stderr call -----------------------------
+2026-12-16 12:12:51.604 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:51.605 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:52.551 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-16 12:12:52.551 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+============================ slowest 15 durations =============================
+12.06s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p04_graphe_neo4j-Exploration]
+6.48s call     tests/test_testability.py::test_proposition1_against_all_box_vertices
+5.00s call     dashboard/tests/test_dashboard.py::test_neo4j_indisponible_est_explicite
+4.51s call     tests/test_integration_v2.py::test_e2_groups_contain_true_weights
+3.97s call     dashboard/tests/test_dashboard.py::test_cartes_sans_trait_entre_les_lieux[p02]
+3.17s call     dashboard/tests/test_dashboard.py::test_cartes_sans_trait_entre_les_lieux[p12]
+3.05s call     dashboard/tests/test_dashboard.py::test_page_testabilite_v2
+2.97s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p01_accueil-Pr\xe9sentation]
+2.70s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p04_graphe_neo4j-Pr\xe9sentation]
+2.65s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p01_accueil-Exploration]
+2.43s call     dashboard/tests/test_dashboard.py::test_mode_exploration_affiche_plus_de_controles
+2.28s call     tests/test_testability.py::test_generate_v2_keeps_v1_structure_and_rho
+2.22s call     tests/test_logistics.py::test_proposition1_contre_echantillonnage
+2.15s call     dashboard/tests/test_dashboard.py::test_client_requetes_et_sous_graphe
+1.88s call     dashboard/tests/test_dashboard.py::test_cartes_sans_trait_entre_les_lieux[p15]
+=========================== short test summary info ===========================
+PASSED tests/test_data.py::test_raw_files_match_logged_sha256
+PASSED tests/test_data.py::test_places_ids_and_coordinates
+PASSED tests/test_data.py::test_events_are_cited_verified_and_chronological
+PASSED tests/test_data.py::test_event_places_exist_and_resolutions_are_candidates
+PASSED tests/test_data.py::test_observations_all_verified_in_text
+PASSED tests/test_data.py::test_connections_reference_known_events
+PASSED tests/test_data.py::test_haversine_known_distance
+PASSED tests/test_data.py::test_name_normalisation
+PASSED tests/test_data.py::test_report_and_poster_quote_current_key_numbers
+PASSED tests/test_data.py::test_figure_catalog_one_row_per_existing_figure
+PASSED tests/test_integration_v2.py::test_e2_instance_invariants[geo_n8_d0.35_r0.5]
+PASSED tests/test_integration_v2.py::test_e2_instance_invariants[lay_q0.3_r0.0]
+PASSED tests/test_integration_v2.py::test_e2_groups_contain_true_weights
+PASSED tests/test_integration_v2.py::test_e1_instance_consistency
+PASSED tests/test_logistics.py::test_besoins_et_durees
+PASSED tests/test_logistics.py::test_ressource_inconnue_absente_ou_presente
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[0]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[1]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[2]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[3]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[4]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[5]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[6]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[7]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[8]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[9]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[10]
+PASSED tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[11]
+PASSED tests/test_logistics.py::test_attente_avant_la_fin_de_la_neige
+PASSED tests/test_logistics.py::test_front_epsilon_contrainte_concorde
+PASSED tests/test_logistics.py::test_vivres_contrainte_dure
+PASSED tests/test_logistics.py::test_depots_pl_duaux_differences_finies
+PASSED tests/test_logistics.py::test_depots_grand_M_contre_force_brute
+PASSED tests/test_logistics.py::test_depots_arc_trop_long
+PASSED tests/test_logistics.py::test_efficaces_et_supportees
+PASSED tests/test_logistics.py::test_proposition1_contre_echantillonnage
+PASSED tests/test_logistics.py::test_evaluer_et_analyse_sur_petit_reseau
+PASSED tests/test_logistics.py::test_depots_pas_de_stock_negatif_en_route
+PASSED tests/test_optimization.py::test_toy_enumeration_matches_hand_count
+PASSED tests/test_optimization.py::test_toy_objective_values
+PASSED tests/test_optimization.py::test_invalid_paths_rejected
+PASSED tests/test_optimization.py::test_shortest_paths_agree_with_networkx[0]
+PASSED tests/test_optimization.py::test_shortest_paths_agree_with_networkx[1]
+PASSED tests/test_optimization.py::test_shortest_paths_agree_with_networkx[2]
+PASSED tests/test_optimization.py::test_shortest_paths_agree_with_networkx[3]
+PASSED tests/test_optimization.py::test_shortest_paths_agree_with_networkx[4]
+PASSED tests/test_optimization.py::test_dominance_and_filter
+PASSED tests/test_optimization.py::test_hypervolume_simple
+PASSED tests/test_optimization.py::test_milp_equals_enumeration[0]
+PASSED tests/test_optimization.py::test_milp_equals_enumeration[1]
+PASSED tests/test_optimization.py::test_milp_equals_enumeration[2]
+PASSED tests/test_optimization.py::test_milp_equals_enumeration[3]
+PASSED tests/test_optimization.py::test_heuristics_feasible_and_bounded[0]
+PASSED tests/test_optimization.py::test_heuristics_feasible_and_bounded[1]
+PASSED tests/test_optimization.py::test_heuristics_feasible_and_bounded[2]
+PASSED tests/test_optimization.py::test_exact_front_is_mutually_nondominated
+PASSED tests/test_optimization.py::test_instance_roundtrip
+PASSED tests/test_optimization.py::test_generation_reproducible
+PASSED tests/test_optimization.py::test_toy_pareto_front_by_hand
+PASSED tests/test_optimization.py::test_exact_front_vectors_unique
+PASSED tests/test_optimization.py::test_weighted_sum_solutions_are_pareto
+PASSED tests/test_resistance.py::test_section_A_du_protocole_inchangee
+PASSED tests/test_resistance.py::test_bornes_inconnues_non_imputees
+PASSED tests/test_resistance.py::test_seuil_non_classable
+PASSED tests/test_resistance.py::test_smaa_acceptabilites_et_reproductibilite
+PASSED tests/test_resistance.py::test_dominance_ordre_partiel
+PASSED tests/test_resistance.py::test_smaa_force_brute_cas_evident
+PASSED tests/test_resistance.py::test_sorties_coherentes
+PASSED tests/test_resistance.py::test_sections_B_a_G_du_protocole_inchangees
+PASSED tests/test_simplex.py::test_primal_simplex_matches_highs_on_random_lps
+PASSED tests/test_simplex.py::test_duals_satisfy_strong_duality_and_sign_conditions
+PASSED tests/test_simplex.py::test_dual_simplex_reoptimisation_equals_cold_solve
+PASSED tests/test_simplex.py::test_branch_and_bound_matches_scipy_milp
+PASSED tests/test_simplex.py::test_bigm_arithmetic_is_lexicographic
+PASSED tests/test_simplex.py::test_total_unimodularity_check
+PASSED tests/test_simplex.py::test_toy_shortest_path_lp_is_integral_and_duals_are_dijkstra_labels
+PASSED tests/test_simplex.py::test_toy_cost_ranging_matches_enumeration
+PASSED tests/test_simplex.py::test_toy_supported_lp_and_farkas_certificate
+PASSED tests/test_simplex.py::test_toy_branch_and_bound_matches_milp
+PASSED tests/test_stats_utils.py::test_holm_known_values
+PASSED tests/test_stats_utils.py::test_wilson_reference_value
+PASSED tests/test_stats_utils.py::test_sign_flip_equals_exact_mcnemar_on_binary
+PASSED tests/test_stats_utils.py::test_sign_flip_monte_carlo_close_to_exact
+PASSED tests/test_stats_utils.py::test_clopper_pearson_zero_events
+PASSED tests/test_stats_utils.py::test_bootstrap_ci_contains_mean
+PASSED tests/test_testability.py::test_toy_efficient_set_by_hand
+PASSED tests/test_testability.py::test_dominance_definition_is_not_weak
+PASSED tests/test_testability.py::test_toy_supported_and_areas
+PASSED tests/test_testability.py::test_single_efficient_path_degenerate_case
+PASSED tests/test_testability.py::test_region_shapes_point_and_segment
+PASSED tests/test_testability.py::test_normalisation_preserves_emptiness_and_dimension
+PASSED tests/test_testability.py::test_enumeration_matches_v1_and_r2_sums_to_one[0]
+PASSED tests/test_testability.py::test_enumeration_matches_v1_and_r2_sums_to_one[1]
+PASSED tests/test_testability.py::test_enumeration_matches_v1_and_r2_sums_to_one[2]
+PASSED tests/test_testability.py::test_enumeration_matches_v1_and_r2_sums_to_one[3]
+PASSED tests/test_testability.py::test_enumeration_matches_v1_and_r2_sums_to_one[4]
+PASSED tests/test_testability.py::test_enumeration_matches_v1_and_r2_sums_to_one[5]
+PASSED tests/test_testability.py::test_r2_probabilities_match_simulation
+PASSED tests/test_testability.py::test_efficient_mask_equals_brute_force[0]
+PASSED tests/test_testability.py::test_efficient_mask_equals_brute_force[1]
+PASSED tests/test_testability.py::test_efficient_mask_equals_brute_force[2]
+PASSED tests/test_testability.py::test_efficient_mask_equals_brute_force[3]
+PASSED tests/test_testability.py::test_efficient_mask_equals_brute_force[4]
+PASSED tests/test_testability.py::test_proposition1_against_all_box_vertices
+PASSED tests/test_testability.py::test_proposition1_random_realisations[0]
+PASSED tests/test_testability.py::test_proposition1_random_realisations[1]
+PASSED tests/test_testability.py::test_proposition1_random_realisations[2]
+PASSED tests/test_testability.py::test_proposition1_random_realisations[3]
+PASSED tests/test_testability.py::test_corollary4_total_ignorance_rule
+PASSED tests/test_testability.py::test_corollary5_verdicts_independent_of_M_beyond_threshold
+PASSED tests/test_testability.py::test_corollary6_common_scale_factor
+PASSED tests/test_testability.py::test_corollary3_region_inclusions
+PASSED tests/test_testability.py::test_decision_makers_choices_are_consistent
+PASSED tests/test_testability.py::test_twins_choice_goes_to_smallest_path_index
+PASSED tests/test_testability.py::test_mixing_for_rho_inverts_population_rho
+PASSED tests/test_testability.py::test_generate_v2_keeps_v1_structure_and_rho
+PASSED tests/test_testability.py::test_layered_generator[0.3]
+PASSED tests/test_testability.py::test_layered_generator[0.5]
+PASSED tests/test_testability.py::test_layered_generator[0.75]
+PASSED tests/test_testability.py::test_layered_generator[1.0]
+PASSED tests/test_v3_demos.py::test_exemples_manuels_concordent
+PASSED tests/test_v3_demos.py::test_petits_bancs
+PASSED tests/test_v3_demos.py::test_sensibilite_pente_capacite
+PASSED tests/test_v3_demos.py::test_aucun_lieu_reel_dans_les_demos
+PASSED dashboard/tests/test_dashboard.py::test_les_seize_pages_existent
+PASSED dashboard/tests/test_dashboard.py::test_cartes_sans_trait_entre_les_lieux[p02]
+PASSED dashboard/tests/test_dashboard.py::test_cartes_sans_trait_entre_les_lieux[p12]
+PASSED dashboard/tests/test_dashboard.py::test_cartes_sans_trait_entre_les_lieux[p15]
+PASSED dashboard/tests/test_dashboard.py::test_couches_territoriales
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p01_accueil-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p01_accueil-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p02_contexte_historique-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p02_contexte_historique-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p03_donnees_qualite-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p03_donnees_qualite-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p04_graphe_neo4j-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p04_graphe_neo4j-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p05_modelisation-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p05_modelisation-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p06_laboratoire-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p06_laboratoire-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p07_resultats_e1-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p07_resultats_e1-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p08_resultats_e2-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p08_resultats_e2-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p09_incertitude-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p09_incertitude-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p10_testabilite_historique-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p10_testabilite_historique-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p11_conclusions-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p11_conclusions-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p12_atlas-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p12_atlas-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p13_fiche_armee-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p13_fiche_armee-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p14_resistance-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p14_resistance-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p15_logistique_climat-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p15_logistique_climat-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p16_scenarios-Pr\xe9sentation]
+PASSED dashboard/tests/test_dashboard.py::test_page_sans_exception[p16_scenarios-Exploration]
+PASSED dashboard/tests/test_dashboard.py::test_application_navigation_et_barre_laterale
+PASSED dashboard/tests/test_dashboard.py::test_mode_exploration_affiche_plus_de_controles
+PASSED dashboard/tests/test_dashboard.py::test_neo4j_en_service_annonce_et_utilise
+PASSED dashboard/tests/test_dashboard.py::test_neo4j_indisponible_est_explicite
+PASSED dashboard/tests/test_dashboard.py::test_laboratoire_resultats_connus_du_graphe_jouet
+PASSED dashboard/tests/test_dashboard.py::test_laboratoire_somme_ponderee_dans_sa_region
+PASSED dashboard/tests/test_dashboard.py::test_verdicts_sous_incertitude_graphe_jouet
+PASSED dashboard/tests/test_dashboard.py::test_plusieurs_decisions_resserrent_la_region
+PASSED dashboard/tests/test_dashboard.py::test_laboratoire_refuse_les_grandes_instances
+PASSED dashboard/tests/test_dashboard.py::test_fichiers_de_resultats_presents
+PASSED dashboard/tests/test_dashboard.py::test_coherence_des_chargeurs
+PASSED dashboard/tests/test_dashboard.py::test_matrice_v2
+PASSED dashboard/tests/test_dashboard.py::test_page_testabilite_v2
+PASSED dashboard/tests/test_dashboard.py::test_donnees_manquantes_signalees_sans_plantage
+PASSED dashboard/tests/test_dashboard.py::test_bibliographie_sans_syntaxe_bibtex
+PASSED dashboard/tests/test_dashboard.py::test_client_refuse_un_libelle_non_autorise
+PASSED dashboard/tests/test_dashboard.py::test_client_requetes_et_sous_graphe
+PASSED dashboard/tests/test_dashboard.py::test_chemin_observe_contre_optimal_abstrait
+PASSED dashboard/tests/test_dashboard.py::test_atlas_segments_v2_sans_trace
+PASSED dashboard/tests/test_dashboard.py::test_v3_quatre_pages_dans_la_navigation
+PASSED dashboard/tests/test_dashboard.py::test_demonstrations_sans_carte_reelle_et_resultats_concordants
+PASSED dashboard/tests/test_dashboard.py::test_v3_resultats_abstraits_et_retrospectifs
+183 passed, 3 warnings in 112.53s (0:01:52)
+exit 0

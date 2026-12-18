@@ -1,0 +1,48 @@
+{
+ "protocol": "DM2 v1.0",
+ "pilot": false,
+ "sizes": [
+  10,
+  15,
+  20,
+  30,
+  40,
+  60
+ ],
+ "densities": [
+  0.15,
+  0.3
+ ],
+ "rhos": [
+  0.0,
+  0.5,
+  0.9
+ ],
+ "betas": [
+  0.5,
+  1.0
+ ],
+ "reps": 10,
+ "sa_runs": 10,
+ "sa": {
+  "iters": 3000,
+  "t0": 0.5,
+  "alpha": 0.998
+ },
+ "time_limit": 60,
+ "threads": 1,
+ "tie_break": 0.0,
+ "B_D": "(D(pcc)+D*)/2",
+ "python": "3.14.2",
+ "pulp": "4.3.1",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+ "cpu": 16,
+ "code_sha256": {
+  "src/optimization/heuristics.py": "f1fc0b5c1e6fd7b52b445ac02f163478bc78c34a697c64479097bceb06005ca4",
+  "src/optimization/exact.py": "41a9a2f92205a111860f99aaf9d648140b14cc8e39d40e77f0940958e600a80e",
+  "src/optimization/instance.py": "674e52ad97ab33ebce0a68b552cbe49d17d7437f9aee2f708fc69ed4964b1d8b",
+  "src/optimization/scalar.py": "f95f667c9d8490007dbfbbba4548589da65ebf1abc19e8ba242681a9a568f2fe",
+  "experiments/run_e1.py": "3a06b2585aa714d9e49c03c07f43d082bf956b97c9c6391ca21aabf589bc57c0"
+ }
+}

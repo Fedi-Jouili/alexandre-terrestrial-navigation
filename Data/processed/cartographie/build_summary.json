@@ -1,0 +1,41 @@
+{
+ "couches_ko": {
+  "land": 410,
+  "mer": 408,
+  "lakes": 47,
+  "rivers": 151,
+  "awmc_eau": 451,
+  "empires": 46
+ },
+ "lieux": 34,
+ "controles": {
+  "evenements": 25,
+  "localises": 24,
+  "non_localises": [
+   "E18"
+  ],
+  "chronologie_croissante": true,
+  "coordonnees_valides": true,
+  "segments": 24,
+  "segments_entre_lieux_localises": 22,
+  "segments_tous_localises": false,
+  "itineraires": 5,
+  "troncons": 14,
+  "zones_climat": 43
+ },
+ "instantane": {
+  "source": "Neo4j (5 requêtes Cypher, espace historique)",
+  "temps_s": {
+   "evenements": 0.0127,
+   "segments": 0.0069,
+   "itineraires": 0.0072,
+   "zones_climat": 0.0147,
+   "observations": 0.013
+  },
+  "date": "2026-12-17T11:20:58"
+ },
+ "licences": {
+  "natural_earth": "domaine public",
+  "awmc": "ODbL-1.0"
+ }
+}

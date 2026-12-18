@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-17T14:44:57",
+ "version": [
+  {
+   "name": "Neo4j Kernel",
+   "v": "5.26.35",
+   "edition": "community"
+  }
+ ],
+ "noeuds": 10974,
+ "relations": 38299,
+ "labels": {
+  "Place": 9041,
+  "VerifiedObservation": 360,
+  "NetLeg": 345,
+  "Passage": 210,
+  "NetNode": 199,
+  "HistoricalPeriod": 182,
+  "Observation": 100,
+  "NetConstraint": 73,
+  "InformationGap": 71,
+  "ResistanceCriterion": 60,
+  "NetZone": 46,
+  "WeatherZone": 43,
+  "HistoricalEvent": 25,
+  "Source": 24,
+  "NarrativeSegment": 24,
+  "Author": 23,
+  "Parameter": 22,
+  "ConditionComponent": 20,
+  "Network": 19,
+  "NetVehicle": 19,
+  "Leg": 14,
+  "TestabilityCondition": 12,
+  "DocumentedDecision": 10,
+  "ArmyDivision": 8,
+  "Tradition": 7,
+  "Constraint": 7,
+  "Route": 5,
+  "Resource": 4,
+  "Army": 1
+ },
+ "types_relations": {
+  "BELONGS_TO_PERIOD": 30161,
+  "GEOGRAPHIC_CONNECTION": 3160,
+  "SUBJECT_TO": 982,
+  "IN_NETWORK": 682,
+  "CROSSES": 379,
+  "EXTRACTED_FROM": 360,
+  "DEPARTS_FROM": 359,
+  "ARRIVES_AT": 359,
+  "INFORMS": 255,
+  "IN_TRADITION": 214,
+  "IN_SOURCE": 210,
+  "DOCUMENTS": 189,
+  "HAS_OBSERVATION": 100,
+  "MENTIONED_IN": 100,
+  "APPLIES_TO": 80,
+  "MISSING_FOR": 71,
+  "CONCERNS": 62,
+  "MEASURES": 61,
+  "ASSESSES": 60,
+  "DUPLICATE_OF": 40,
+  "EVIDENCED_BY": 36,
+  "LOCATED_AT": 36,
+  "HAS_RESOURCE": 34,
+  "DIVERGES_FROM": 31,
+  "AGREES_WITH": 31,
+  "DOCUMENTED_BY": 25,
+  "WRITTEN_BY": 24,
+  "OCCURRED_AT": 24,
+  "FROM_EVENT": 24,
+  "TO_EVENT": 24,
+  "NOT_COMPARABLE_WITH": 24,
+  "FOLLOWED_BY": 23,
+  "FROM_SOURCE": 22,
+  "COMPONENT_OF": 20,
+  "HAS_LEG": 14,
+  "AT_SEGMENT": 13,
+  "AT_EVENT": 5,
+  "FOR_ARMY": 5
+ },
+ "labels_du_sujet": {
+  "Ship": 0,
+  "Port": 0,
+  "Regulation": 0,
+  "WeatherZone": 43,
+  "Route": 5,
+  "Leg": 14
+ },
+ "equivalents_experimentaux": {
+  "Network": 19,
+  "NetVehicle": 19,
+  "NetNode": 199,
+  "NetLeg": 345,
+  "NetRoute": 0,
+  "NetZone": 46,
+  "NetConstraint": 73
+ },
+ "relations_du_sujet": {
+  "DEPARTS_FROM": 359,
+  "ARRIVES_AT": 359,
+  "CROSSES": 379,
+  "SUBJECT_TO": 982,
+  "APPLIES_TO": 80
+ },
+ "relations_du_sujet_par_paire": [
+  {
+   "rel": "APPLIES_TO",
+   "de": "NetConstraint",
+   "vers": "NetVehicle",
+   "n": 73
+  },
+  {
+   "rel": "APPLIES_TO",
+   "de": "Constraint",
+   "vers": "Army",
+   "n": 7
+  },
+  {
+   "rel": "ARRIVES_AT",
+   "de": "NetLeg",
+   "vers": "NetNode",
+   "n": 345
+  },
+  {
+   "rel": "ARRIVES_AT",
+   "de": "Leg",
+   "vers": "Place",
+   "n": 14
+  },
+  {
+   "rel": "CROSSES",
+   "de": "NetLeg",
+   "vers": "NetZone",
+   "n": 345
+  },
+  {
+   "rel": "CROSSES",
+   "de": "Leg",
+   "vers": "WeatherZone",
+   "n": 34
+  },
+  {
+   "rel": "DEPARTS_FROM",
+   "de": "NetLeg",
+   "vers": "NetNode",
+   "n": 345
+  },
+  {
+   "rel": "DEPARTS_FROM",
+   "de": "Leg",
+   "vers": "Place",
+   "n": 14
+  },
+  {
+   "rel": "SUBJECT_TO",
+   "de": "NetLeg",
+   "vers": "NetConstraint",
+   "n": 938
+  },
+  {
+   "rel": "SUBJECT_TO",
+   "de": "Leg",
+   "vers": "Constraint",
+   "n": 44
+  }
+ ],
+ "reseaux": [
+  {
+   "net_id": "NET-DYN",
+   "nom": "Réseau isolé pour la mise à jour dynamique",
+   "version": 77,
+   "topologie": "mise à jour dynamique",
+   "membres": 12
+  },
+  {
+   "net_id": "NET-G08-1",
+   "nom": "Réseau généré de 8 nœuds (graine 8001)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 29
+  },
+  {
+   "net_id": "NET-G08-2",
+   "nom": "Réseau généré de 8 nœuds (graine 8002)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 28
+  },
+  {
+   "net_id": "NET-G08-3",
+   "nom": "Réseau généré de 8 nœuds (graine 8003)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 25
+  },
+  {
+   "net_id": "NET-G12-1",
+   "nom": "Réseau généré de 12 nœuds (graine 12001)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 41
+  },
+  {
+   "net_id": "NET-G12-2",
+   "nom": "Réseau généré de 12 nœuds (graine 12002)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 43
+  },
+  {
+   "net_id": "NET-G12-3",
+   "nom": "Réseau généré de 12 nœuds (graine 12003)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 45
+  },
+  {
+   "net_id": "NET-G16-1",
+   "nom": "Réseau généré de 16 nœuds (graine 16001)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 55
+  },
+  {
+   "net_id": "NET-G16-2",
+   "nom": "Réseau généré de 16 nœuds (graine 16002)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 57
+  },
+  {
+   "net_id": "NET-G16-3",
+   "nom": "Réseau généré de 16 nœuds (graine 16003)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 58
+  },
+  {
+   "net_id": "NET-G20-1",
+   "nom": "Réseau généré de 20 nœuds (graine 20001)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 70
+  },
+  {
+   "net_id": "NET-G20-2",
+   "nom": "Réseau généré de 20 nœuds (graine 20002)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 66
+  },
+  {
+   "net_id": "NET-G20-3",
+   "nom": "Réseau généré de 20 nœuds (graine 20003)",
+   "version": 1,
+   "topologie": "couches",
+   "membres": 64
+  },
+  {
+   "net_id": "NET-INCOMPATIBLE",
+   "nom": "Contraintes incompatibles",
+   "version": 1,
+   "topologie": "contraintes incompatibles",
+   "membres": 13
+  },
+  {
+   "net_id": "NET-MULTICRITERE",
+   "nom": "Col, plaine et désert sur douze périodes",
+   "version": 1,
+   "topologie": "multicritère",
+   "membres": 17
+  },
+  {
+   "net_id": "NET-PARETO",
+   "nom": "Plusieurs solutions efficaces",
+   "version": 1,
+   "topologie": "compromis",
+   "membres": 18
+  },
+  {
+   "net_id": "NET-RESSOURCES",
+   "nom": "Chaîne à ravitaillement (dépôts)",
+   "version": 1,
+   "topologie": "ressources limitées",
+   "membres": 13
+  },
+  {
+   "net_id": "NET-SAISON",
+   "nom": "Col saisonnier contre plaine",
+   "version": 1,
+   "topologie": "contraintes saisonnières",
+   "membres": 15
+  },
+  {
+   "net_id": "NET-SIMPLE",
+   "nom": "Réseau simple à trois itinéraires",
+   "version": 1,
+   "topologie": "simple",
+   "membres": 13
+  }
+ ],
+ "netdyn_contraintes": [
+  {
+   "arc": "d1",
+   "c": "K-AUTO-VIVRES",
+   "mois": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "arc": "d1",
+   "c": "K-AUTO-EAU",
+   "mois": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "arc": "d2",
+   "c": "K-AUTO-VIVRES",
+   "mois": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "arc": "d2",
+   "c": "K-AUTO-EAU",
+   "mois": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "arc": "d3",
+   "c": "K-AUTO-EAU",
+   "mois": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "arc": "d3",
+   "c": "K-AUTO-VIVRES",
+   "mois": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "arc": "d4",
+   "c": "K-AUTO-VIVRES",
+   "mois": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "arc": "d4",
+   "c": "K-AUTO-EAU",
+   "mois": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ ],
+ "netroutes": [],
+ "melange_hist_exp": []
+}

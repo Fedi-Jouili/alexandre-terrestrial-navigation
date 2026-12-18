@@ -1,0 +1,25 @@
+segment,de,vers,cout_segment_complet,cout_partiel_n,sejours_n,citations,D_pertes_propres,D_durees,P_butin
+E01->E02,E01,E02,non documenté,0,0,—,1,0,0
+E02->E03,E02,E03,non documenté,0,0,—,0,0,0
+E03->E04,E03,E04,non documenté,0,0,—,0,0,0
+E04->E05,E04,E05,non documenté,0,0,—,2,0,0
+E05->E06,E05,E06,non documenté,0,1,Arr. Anab. 1.29,0,0,0
+E06->E07,E06,E07,non documenté,0,0,Arr. Anab. 2.5,0,0,1
+E07->E08,E07,E08,non documenté,0,0,—,0,2,0
+E08->E09,E08,E09,non documenté,0,0,—,0,1,0
+E09->E10,E09,E10,non documenté,0,0,—,0,0,0
+E10->E11,E10,E11,non documenté,2,0,"Arr. Anab. 3.3, Diod. XVII.49",0,0,0
+E11->E12,E11,E12,non documenté,0,1,Arr. Anab. 3.9,1,0,0
+E12->E13,E12,E13,non documenté,1,0,Arr. Anab. 3.15,0,0,0
+E13->E14,E13,E14,20 jours (Arr. Anab. 3.16),0,0,Arr. Anab. 3.16,0,0,1
+E14->E15,E14,E15,non documenté,1,0,"Arr. Anab. 3.17, Diod. XVII.67",0,0,0
+E15->E16,E15,E16,non documenté,0,0,—,0,0,0
+E16->E17,E16,E17,non documenté,1,0,Arr. Anab. 3.19,0,0,0
+E17->E18,E17,E18,non documenté,6,3,"Arr. Anab. 3.20, Arr. Anab. 3.21, Arr. Anab. 3.23, Arr. Anab. 3.25, Arr. Anab. 3.29, Arr. Anab. 4.6, Diod. XVII.83",0,0,0
+E18->E19,E18,E19,non documenté,1,0,Arr. Anab. 4.22,0,1,0
+E19->E20,E19,E20,non documenté,0,0,—,0,0,0
+E20->E21,E20,E21,non documenté,0,0,—,0,0,0
+E21->E22,E21,E22,non documenté,2,1,"Arr. Anab. 6.4, Arr. Anab. 6.5, Arr. Anab. 6.6",0,0,0
+E22->E23,E22,E23,non documenté,0,0,—,0,1,0
+E23->E24,E23,E24,non documenté,2,1,"Diod. XVII.110, Plut. Alex.",0,0,0
+E24->E25,E24,E25,non documenté,0,0,—,0,0,0

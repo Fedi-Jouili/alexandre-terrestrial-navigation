@@ -1,0 +1,155 @@
+{"event": "cell_start", "cell": "geo_n12_d0.5_r0.0", "pid": 28744, "time": "2026-12-11T18:29:08"}
+{"event": "cell_start", "cell": "geo_n12_d0.5_r0.5", "pid": 7760, "time": "2026-12-11T18:29:09"}
+{"event": "cell_start", "cell": "geo_n12_d0.5_r0.9", "pid": 24952, "time": "2026-12-11T18:29:09"}
+{"event": "cell_start", "cell": "lay_q0.3_r0.0", "pid": 26684, "time": "2026-12-11T18:29:09"}
+{"event": "cell_start", "cell": "lay_q0.3_r0.5", "pid": 28376, "time": "2026-12-11T18:29:09"}
+{"event": "cell_start", "cell": "lay_q0.3_r0.9", "pid": 25568, "time": "2026-12-11T18:29:09"}
+{"event": "cell_start", "cell": "lay_q0.5_r0.0", "pid": 6276, "time": "2026-12-11T18:29:09"}
+{"event": "cell_start", "cell": "lay_q0.5_r0.5", "pid": 28144, "time": "2026-12-11T18:29:09"}
+{"event": "cell_start", "cell": "lay_q0.5_r0.9", "pid": 19096, "time": "2026-12-11T18:29:10"}
+{"event": "cell_start", "cell": "lay_q0.75_r0.0", "pid": 10608, "time": "2026-12-11T18:29:10"}
+{"event": "cell_start", "cell": "lay_q0.75_r0.5", "pid": 28336, "time": "2026-12-11T18:29:10"}
+{"event": "cell_error", "cell": "lay_q0.5_r0.0", "error": "TypeError(\"float() argument must be a string or a real number, not 'NoneType'\")", "tb": "Traceback (most recent call last):\n  File \"C:\\Users\\MSI\\Desktop\\RO\\experiments\\run_e2.py\", line 367, in run_cell\n    row, gd = process_instance(cell, rep, r)\n              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"C:\\Users\\MSI\\Desktop\\RO\\experiments\\run_e2.py\", line 221, in process_instance\n    cache_d[i] = dW(i)\n                 ~~^^^\n  File \"C:\\Users\\MSI\\Desktop\\RO\\experiments\\run_e2.py\", line 215, in dW\n    return T.delta_w(np.delete(Ge, k, axis=0), Ge[k])\n           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MSI\\Desktop\\RO\\src\\optimization\\testability.py\", line 361, in delta_w\n    return max(0.0, float(res.fun))\n                    ~~~~~^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'NoneType'\n", "time": "2026-12-11T18:30:34"}
+{"event": "cell_start", "cell": "lay_q0.75_r0.9", "pid": 6276, "time": "2026-12-11T18:30:34"}
+{"event": "cell_end", "cell": "lay_q0.3_r0.0", "seconds": 145.4, "rss_mb": 77.7, "time": "2026-12-11T18:31:34"}
+{"event": "cell_start", "cell": "lay_q1.0_r0.0", "pid": 26684, "time": "2026-12-11T18:31:34"}
+{"event": "cell_end", "cell": "lay_q0.3_r0.5", "seconds": 149.5, "rss_mb": 77.7, "time": "2026-12-11T18:31:40"}
+{"event": "cell_start", "cell": "lay_q1.0_r0.5", "pid": 28376, "time": "2026-12-11T18:31:40"}
+{"event": "cell_end", "cell": "lay_q0.3_r0.9", "seconds": 157.3, "rss_mb": 77.9, "time": "2026-12-11T18:31:49"}
+{"event": "cell_start", "cell": "lay_q1.0_r0.9", "pid": 25568, "time": "2026-12-11T18:31:49"}
+{"event": "cell_end", "cell": "lay_q0.5_r0.5", "seconds": 205.4, "rss_mb": 78.1, "time": "2026-12-11T18:32:37"}
+{"event": "cell_start", "cell": "geo_n10_d0.5_r0.0", "pid": 28144, "time": "2026-12-11T18:32:37"}
+{"event": "cell_end", "cell": "lay_q0.5_r0.9", "seconds": 221.0, "rss_mb": 78.7, "time": "2026-12-11T18:32:51"}
+{"event": "cell_start", "cell": "geo_n10_d0.5_r0.5", "pid": 19096, "time": "2026-12-11T18:32:51"}
+{"event": "cell_end", "cell": "lay_q0.75_r0.0", "seconds": 362.5, "rss_mb": 79.0, "time": "2026-12-11T18:35:12"}
+{"event": "cell_start", "cell": "geo_n10_d0.5_r0.9", "pid": 10608, "time": "2026-12-11T18:35:12"}
+{"event": "cell_end", "cell": "lay_q0.75_r0.5", "seconds": 390.8, "rss_mb": 79.7, "time": "2026-12-11T18:35:41"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.0", "pid": 28336, "time": "2026-12-11T18:35:41"}
+{"event": "cell_end", "cell": "lay_q0.75_r0.9", "seconds": 422.6, "rss_mb": 80.4, "time": "2026-12-11T18:37:40"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.5", "pid": 6276, "time": "2026-12-11T18:37:40"}
+{"event": "cell_end", "cell": "lay_q1.0_r0.0", "seconds": 801.9, "rss_mb": 80.4, "time": "2026-12-11T18:44:56"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.9", "pid": 26684, "time": "2026-12-11T18:44:56"}
+{"event": "cell_end", "cell": "lay_q1.0_r0.5", "seconds": 848.6, "rss_mb": 81.3, "time": "2026-12-11T18:45:49"}
+{"event": "cell_start", "cell": "geo_n12_d0.35_r0.0", "pid": 28376, "time": "2026-12-11T18:45:49"}
+{"event": "cell_end", "cell": "lay_q1.0_r0.9", "seconds": 974.2, "rss_mb": 82.1, "time": "2026-12-11T18:48:03"}
+{"event": "cell_start", "cell": "geo_n12_d0.35_r0.5", "pid": 25568, "time": "2026-12-11T18:48:03"}
+{"event": "cell_end", "cell": "geo_n10_d0.5_r0.5", "seconds": 2911.0, "rss_mb": 61.2, "time": "2026-12-11T19:21:22"}
+{"event": "cell_start", "cell": "geo_n12_d0.35_r0.9", "pid": 19096, "time": "2026-12-11T19:21:22"}
+{"event": "cell_end", "cell": "geo_n10_d0.5_r0.0", "seconds": 3252.1, "rss_mb": 42.3, "time": "2026-12-11T19:26:50"}
+{"event": "cell_start", "cell": "exp_n12_d0.35_r0.0", "pid": 28144, "time": "2026-12-11T19:26:50"}
+{"event": "cell_end", "cell": "geo_n10_d0.5_r0.9", "seconds": 3347.6, "rss_mb": 47.6, "time": "2026-12-11T19:31:00"}
+{"event": "cell_start", "cell": "exp_n12_d0.35_r0.5", "pid": 10608, "time": "2026-12-11T19:31:00"}
+{"event": "cell_end", "cell": "geo_n12_d0.35_r0.5", "seconds": 4650.2, "rss_mb": 64.4, "time": "2026-12-11T20:05:33"}
+{"event": "cell_start", "cell": "exp_n12_d0.35_r0.9", "pid": 25568, "time": "2026-12-11T20:05:33"}
+{"event": "cell_end", "cell": "geo_n12_d0.35_r0.0", "seconds": 5141.9, "rss_mb": 49.4, "time": "2026-12-11T20:11:31"}
+{"event": "cell_start", "cell": "geo_n8_d0.5_r0.0", "pid": 28376, "time": "2026-12-11T20:11:31"}
+{"event": "cell_end", "cell": "exp_n12_d0.35_r0.0", "seconds": 2948.3, "rss_mb": 47.7, "time": "2026-12-11T20:15:58"}
+{"event": "cell_start", "cell": "geo_n8_d0.5_r0.5", "pid": 28144, "time": "2026-12-11T20:15:58"}
+{"event": "cell_end", "cell": "geo_n8_d0.5_r0.0", "seconds": 400.7, "rss_mb": 44.3, "time": "2026-12-11T20:18:12"}
+{"event": "cell_start", "cell": "geo_n8_d0.5_r0.9", "pid": 28376, "time": "2026-12-11T20:18:12"}
+{"event": "cell_end", "cell": "geo_n8_d0.5_r0.5", "seconds": 431.9, "rss_mb": 47.4, "time": "2026-12-11T20:23:10"}
+{"event": "cell_start", "cell": "geo_n10_d0.35_r0.0", "pid": 28144, "time": "2026-12-11T20:23:10"}
+{"event": "cell_end", "cell": "geo_n8_d0.5_r0.9", "seconds": 458.7, "rss_mb": 44.1, "time": "2026-12-11T20:25:51"}
+{"event": "cell_start", "cell": "geo_n10_d0.35_r0.5", "pid": 28376, "time": "2026-12-11T20:25:51"}
+{"event": "cell_end", "cell": "geo_n10_d0.35_r0.0", "seconds": 710.7, "rss_mb": 47.3, "time": "2026-12-11T20:35:01"}
+{"event": "cell_start", "cell": "geo_n10_d0.35_r0.9", "pid": 28144, "time": "2026-12-11T20:35:01"}
+{"event": "cell_end", "cell": "geo_n12_d0.5_r0.0", "seconds": 7629.2, "rss_mb": 251.9, "time": "2026-12-11T20:36:18"}
+{"event": "cell_start", "cell": "geo_n14_d0.2_r0.0", "pid": 28744, "time": "2026-12-11T20:36:18"}
+{"event": "cell_end", "cell": "geo_n12_d0.5_r0.5", "seconds": 7662.2, "rss_mb": 257.6, "time": "2026-12-11T20:36:51"}
+{"event": "cell_start", "cell": "geo_n14_d0.2_r0.5", "pid": 7760, "time": "2026-12-11T20:36:51"}
+{"event": "cell_end", "cell": "geo_n10_d0.35_r0.5", "seconds": 672.1, "rss_mb": 44.7, "time": "2026-12-11T20:37:03"}
+{"event": "cell_start", "cell": "geo_n14_d0.2_r0.9", "pid": 28376, "time": "2026-12-11T20:37:03"}
+{"event": "cell_end", "cell": "exp_n12_d0.35_r0.5", "seconds": 4300.4, "rss_mb": 79.1, "time": "2026-12-11T20:42:40"}
+{"event": "cell_start", "cell": "geo_n8_d0.35_r0.0", "pid": 10608, "time": "2026-12-11T20:42:40"}
+{"event": "cell_end", "cell": "geo_n10_d0.35_r0.9", "seconds": 638.0, "rss_mb": 47.6, "time": "2026-12-11T20:45:39"}
+{"event": "cell_start", "cell": "geo_n8_d0.35_r0.5", "pid": 28144, "time": "2026-12-11T20:45:39"}
+{"event": "cell_end", "cell": "geo_n8_d0.35_r0.0", "seconds": 239.0, "rss_mb": 50.5, "time": "2026-12-11T20:46:40"}
+{"event": "cell_start", "cell": "geo_n8_d0.35_r0.9", "pid": 10608, "time": "2026-12-11T20:46:40"}
+{"event": "cell_end", "cell": "geo_n8_d0.35_r0.5", "seconds": 282.7, "rss_mb": 34.9, "time": "2026-12-11T20:50:22"}
+{"event": "cell_start", "cell": "geo_n12_d0.2_r0.0", "pid": 28144, "time": "2026-12-11T20:50:22"}
+{"event": "cell_end", "cell": "geo_n8_d0.35_r0.9", "seconds": 283.6, "rss_mb": 31.3, "time": "2026-12-11T20:51:23"}
+{"event": "cell_start", "cell": "geo_n12_d0.2_r0.5", "pid": 10608, "time": "2026-12-11T20:51:23"}
+{"event": "cell_end", "cell": "geo_n12_d0.35_r0.9", "seconds": 5537.5, "rss_mb": 50.6, "time": "2026-12-11T20:53:39"}
+{"event": "cell_start", "cell": "geo_n12_d0.2_r0.9", "pid": 19096, "time": "2026-12-11T20:53:40"}
+{"event": "cell_end", "cell": "geo_n12_d0.2_r0.0", "seconds": 674.8, "rss_mb": 37.8, "time": "2026-12-11T21:01:36"}
+{"event": "cell_start", "cell": "geo_n10_d0.2_r0.0", "pid": 28144, "time": "2026-12-11T21:01:37"}
+{"event": "cell_start", "cell": "lay_q0.5_r0.0", "pid": 23256, "time": "2026-12-11T21:01:38"}
+{"event": "cell_end", "cell": "geo_n12_d0.2_r0.9", "seconds": 572.0, "rss_mb": 37.8, "time": "2026-12-11T21:03:12"}
+{"event": "cell_start", "cell": "geo_n10_d0.2_r0.5", "pid": 19096, "time": "2026-12-11T21:03:12"}
+{"event": "cell_end", "cell": "geo_n12_d0.2_r0.5", "seconds": 746.1, "rss_mb": 31.9, "time": "2026-12-11T21:03:49"}
+{"event": "cell_start", "cell": "geo_n10_d0.2_r0.9", "pid": 10608, "time": "2026-12-11T21:03:49"}
+{"event": "cell_end", "cell": "lay_q0.5_r0.0", "seconds": 170.6, "rss_mb": 79.3, "time": "2026-12-11T21:04:28"}
+{"event": "cell_end", "cell": "geo_n10_d0.2_r0.0", "seconds": 273.2, "rss_mb": 37.8, "time": "2026-12-11T21:06:10"}
+{"event": "cell_start", "cell": "geo_n8_d0.2_r0.0", "pid": 28144, "time": "2026-12-11T21:06:10"}
+{"event": "cell_end", "cell": "geo_n10_d0.2_r0.9", "seconds": 256.4, "rss_mb": 31.9, "time": "2026-12-11T21:08:06"}
+{"event": "cell_start", "cell": "geo_n8_d0.2_r0.5", "pid": 10608, "time": "2026-12-11T21:08:06"}
+{"event": "cell_end", "cell": "geo_n10_d0.2_r0.5", "seconds": 297.4, "rss_mb": 36.1, "time": "2026-12-11T21:08:09"}
+{"event": "cell_start", "cell": "geo_n8_d0.2_r0.9", "pid": 19096, "time": "2026-12-11T21:08:09"}
+{"event": "cell_error", "cell": "geo_n8_d0.2_r0.9", "error": "TypeError(\"float() argument must be a string or a real number, not 'NoneType'\")", "tb": "Traceback (most recent call last):\n  File \"C:\\Users\\MSI\\Desktop\\RO\\experiments\\run_e2.py\", line 367, in run_cell\n    row, gd = process_instance(cell, rep, r)\n              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"C:\\Users\\MSI\\Desktop\\RO\\experiments\\run_e2.py\", line 221, in process_instance\n    cache_d[i] = dW(i)\n                 ~~^^^\n  File \"C:\\Users\\MSI\\Desktop\\RO\\experiments\\run_e2.py\", line 215, in dW\n    return T.delta_w(np.delete(Ge, k, axis=0), Ge[k])\n           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\MSI\\Desktop\\RO\\src\\optimization\\testability.py\", line 361, in delta_w\n    res = linprog(c=[0, 0, 0, 1], A_ub=A_ub, b_ub=np.zeros(len(diff)), A_eq=[[1, 1, 1, 0]], b_eq=[1],\n                    ^^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'NoneType'\n", "time": "2026-12-11T21:08:16"}
+{"event": "cell_end", "cell": "geo_n8_d0.2_r0.0", "seconds": 205.5, "rss_mb": 37.9, "time": "2026-12-11T21:09:35"}
+{"event": "cell_end", "cell": "geo_n8_d0.2_r0.5", "seconds": 197.4, "rss_mb": 29.2, "time": "2026-12-11T21:11:23"}
+{"event": "cell_end", "cell": "geo_n14_d0.2_r0.0", "seconds": 2172.2, "rss_mb": 40.3, "time": "2026-12-11T21:12:30"}
+{"event": "cell_end", "cell": "geo_n12_d0.5_r0.9", "seconds": 10072.3, "rss_mb": 75.9, "time": "2026-12-11T21:17:02"}
+{"event": "cell_end", "cell": "exp_n12_d0.35_r0.9", "seconds": 4300.8, "rss_mb": 33.1, "time": "2026-12-11T21:17:14"}
+{"event": "cell_end", "cell": "geo_n14_d0.2_r0.5", "seconds": 2440.1, "rss_mb": 35.4, "time": "2026-12-11T21:17:31"}
+{"event": "cell_end", "cell": "geo_n14_d0.2_r0.9", "seconds": 2499.2, "rss_mb": 30.1, "time": "2026-12-11T21:18:42"}
+{"event": "cell_start", "cell": "geo_n8_d0.2_r0.9", "pid": 23936, "time": "2026-12-11T21:32:24"}
+{"event": "cell_end", "cell": "geo_n8_d0.2_r0.9", "seconds": 257.1, "rss_mb": 78.7, "time": "2026-12-11T21:36:43"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.0", "pid": 23480, "time": "2026-12-11T23:27:47"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.5", "pid": 26268, "time": "2026-12-11T23:27:47"}
+{"event": "cell_end", "cell": "geo_n14_d0.35_r0.5", "seconds": 313.8, "rss_mb": 478.3, "time": "2026-12-11T23:33:01"}
+{"event": "cell_end", "cell": "geo_n14_d0.35_r0.0", "seconds": 328.2, "rss_mb": 508.6, "time": "2026-12-11T23:33:15"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.9", "pid": 31568, "time": "2026-12-11T23:37:16"}
+{"event": "cell_end", "cell": "geo_n14_d0.35_r0.9", "seconds": 343.3, "rss_mb": 492.9, "time": "2026-12-11T23:43:00"}
+{"event": "cell_start", "cell": "geo_n12_d0.5_r0.0", "pid": 20600, "time": "2026-12-12T02:17:51"}
+{"event": "cell_start", "cell": "geo_n12_d0.5_r0.5", "pid": 26168, "time": "2026-12-12T02:17:51"}
+{"event": "cell_start", "cell": "geo_n12_d0.5_r0.9", "pid": 30120, "time": "2026-12-12T02:17:51"}
+{"event": "cell_start", "cell": "lay_q0.75_r0.5", "pid": 28436, "time": "2026-12-12T02:17:51"}
+{"event": "cell_end", "cell": "lay_q0.75_r0.5", "seconds": 73.4, "rss_mb": 78.8, "time": "2026-12-12T02:19:05"}
+{"event": "cell_start", "cell": "lay_q0.75_r0.9", "pid": 28436, "time": "2026-12-12T02:19:05"}
+{"event": "cell_end", "cell": "lay_q0.75_r0.9", "seconds": 78.2, "rss_mb": 79.6, "time": "2026-12-12T02:20:23"}
+{"event": "cell_start", "cell": "lay_q1.0_r0.9", "pid": 28436, "time": "2026-12-12T02:20:23"}
+{"event": "cell_end", "cell": "geo_n12_d0.5_r0.0", "seconds": 184.4, "rss_mb": 308.3, "time": "2026-12-12T02:20:55"}
+{"event": "cell_start", "cell": "geo_n10_d0.5_r0.0", "pid": 20600, "time": "2026-12-12T02:20:56"}
+{"event": "cell_end", "cell": "geo_n12_d0.5_r0.5", "seconds": 202.6, "rss_mb": 328.9, "time": "2026-12-12T02:21:14"}
+{"event": "cell_start", "cell": "geo_n10_d0.5_r0.5", "pid": 26168, "time": "2026-12-12T02:21:14"}
+{"event": "cell_end", "cell": "geo_n12_d0.5_r0.9", "seconds": 220.0, "rss_mb": 324.4, "time": "2026-12-12T02:21:31"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.0", "pid": 30120, "time": "2026-12-12T02:21:31"}
+{"event": "cell_end", "cell": "lay_q1.0_r0.9", "seconds": 19187.0, "rss_mb": 81.7, "time": "2026-12-12T07:40:10"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.5", "pid": 28436, "time": "2026-12-12T07:40:10"}
+{"event": "cell_end", "cell": "geo_n10_d0.5_r0.0", "seconds": 19277.5, "rss_mb": 181.6, "time": "2026-12-12T07:42:13"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.9", "pid": 20600, "time": "2026-12-12T07:42:13"}
+{"event": "cell_start", "cell": "geo_n10_d0.5_r0.5", "pid": 1480, "time": "2026-12-12T10:42:34"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.0", "pid": 19344, "time": "2026-12-12T10:42:34"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.5", "pid": 6896, "time": "2026-12-12T10:42:34"}
+{"event": "cell_start", "cell": "geo_n14_d0.35_r0.9", "pid": 7744, "time": "2026-12-12T10:42:34"}
+{"event": "cell_end", "cell": "geo_n10_d0.5_r0.5", "seconds": 83.8, "rss_mb": 89.5, "time": "2026-12-12T10:43:58"}
+{"event": "cell_start", "cell": "geo_n12_d0.35_r0.0", "pid": 1480, "time": "2026-12-12T10:43:58"}
+{"event": "cell_end", "cell": "geo_n12_d0.35_r0.0", "seconds": 82.9, "rss_mb": 112.7, "time": "2026-12-12T10:45:21"}
+{"event": "cell_start", "cell": "geo_n12_d0.35_r0.5", "pid": 1480, "time": "2026-12-12T10:45:21"}
+{"event": "cell_end", "cell": "geo_n14_d0.35_r0.5", "seconds": 213.9, "rss_mb": 556.5, "time": "2026-12-12T10:46:08"}
+{"event": "cell_start", "cell": "geo_n12_d0.35_r0.9", "pid": 6896, "time": "2026-12-12T10:46:08"}
+{"event": "cell_end", "cell": "geo_n14_d0.35_r0.0", "seconds": 221.4, "rss_mb": 558.5, "time": "2026-12-12T10:46:15"}
+{"event": "cell_start", "cell": "exp_n12_d0.35_r0.5", "pid": 19344, "time": "2026-12-12T10:46:15"}
+{"event": "cell_end", "cell": "geo_n12_d0.35_r0.5", "seconds": 77.9, "rss_mb": 110.9, "time": "2026-12-12T10:46:38"}
+{"event": "cell_start", "cell": "exp_n12_d0.35_r0.9", "pid": 1480, "time": "2026-12-12T10:46:39"}
+{"event": "cell_end", "cell": "geo_n14_d0.35_r0.9", "seconds": 259.2, "rss_mb": 493.5, "time": "2026-12-12T10:46:53"}
+{"event": "cell_start", "cell": "geo_n8_d0.5_r0.5", "pid": 7744, "time": "2026-12-12T10:46:53"}
+{"event": "cell_end", "cell": "exp_n12_d0.35_r0.5", "seconds": 108.8, "rss_mb": 189.8, "time": "2026-12-12T10:48:04"}
+{"event": "cell_start", "cell": "geo_n8_d0.5_r0.9", "pid": 19344, "time": "2026-12-12T10:48:04"}
+{"event": "cell_end", "cell": "geo_n8_d0.5_r0.5", "seconds": 94.9, "rss_mb": 204.7, "time": "2026-12-12T10:48:28"}
+{"event": "cell_start", "cell": "geo_n10_d0.35_r0.0", "pid": 7744, "time": "2026-12-12T10:48:28"}
+{"event": "cell_end", "cell": "geo_n12_d0.35_r0.9", "seconds": 142.6, "rss_mb": 187.0, "time": "2026-12-12T10:48:31"}
+{"event": "cell_start", "cell": "geo_n10_d0.35_r0.5", "pid": 6896, "time": "2026-12-12T10:48:31"}
+{"event": "cell_end", "cell": "exp_n12_d0.35_r0.9", "seconds": 152.6, "rss_mb": 111.5, "time": "2026-12-12T10:49:11"}
+{"event": "cell_start", "cell": "geo_n10_d0.35_r0.9", "pid": 1480, "time": "2026-12-12T10:49:11"}
+{"event": "cell_end", "cell": "geo_n8_d0.5_r0.9", "seconds": 753.6, "rss_mb": 180.1, "time": "2026-12-12T11:00:38"}
+{"event": "cell_start", "cell": "geo_n14_d0.2_r0.0", "pid": 19344, "time": "2026-12-12T11:00:38"}
+{"event": "cell_end", "cell": "geo_n10_d0.35_r0.0", "seconds": 745.9, "rss_mb": 203.9, "time": "2026-12-12T11:00:54"}
+{"event": "cell_start", "cell": "geo_n14_d0.2_r0.9", "pid": 7744, "time": "2026-12-12T11:00:54"}
+{"event": "cell_end", "cell": "geo_n10_d0.35_r0.5", "seconds": 743.9, "rss_mb": 180.1, "time": "2026-12-12T11:00:55"}
+{"event": "cell_start", "cell": "geo_n8_d0.35_r0.5", "pid": 6896, "time": "2026-12-12T11:00:55"}
+{"event": "cell_end", "cell": "geo_n10_d0.35_r0.9", "seconds": 727.4, "rss_mb": 102.7, "time": "2026-12-12T11:01:18"}
+{"event": "cell_end", "cell": "geo_n8_d0.35_r0.5", "seconds": 39.4, "rss_mb": 180.3, "time": "2026-12-12T11:01:34"}
+{"event": "cell_end", "cell": "geo_n14_d0.2_r0.0", "seconds": 62.0, "rss_mb": 186.2, "time": "2026-12-12T11:01:40"}
+{"event": "cell_end", "cell": "geo_n14_d0.2_r0.9", "seconds": 65.0, "rss_mb": 209.7, "time": "2026-12-12T11:01:59"}

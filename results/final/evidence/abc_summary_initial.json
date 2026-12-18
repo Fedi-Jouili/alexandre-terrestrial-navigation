@@ -1,0 +1,47 @@
+{
+ "protocole_sha256": "5f969af6b8c0f660ae77f236c82a50774ddfc90360cebbe199d9e739f03249e0",
+ "cas": 76,
+ "reseaux": 19,
+ "donnees_B_egales_C": 76,
+ "solutions_B_egales_C": 76,
+ "B_faisables": 68,
+ "etiquetage_egal_plne": 50,
+ "plne_limite_atteinte": 18,
+ "A_faisables_annonces": 72,
+ "A_irrealisables": 11,
+ "A_meme_plan_que_B": 59,
+ "A_violations_total": 14,
+ "A_retard_max": 14,
+ "A_irrealisables_par_mois": [
+  {
+   "mois": 1,
+   "cas": 18,
+   "irrealisables": 8,
+   "retard_moyen": 4.333333333333333
+  },
+  {
+   "mois": 4,
+   "cas": 18,
+   "irrealisables": 1,
+   "retard_moyen": 0.0
+  },
+  {
+   "mois": 7,
+   "cas": 18,
+   "irrealisables": 1,
+   "retard_moyen": 0.0
+  },
+  {
+   "mois": 10,
+   "cas": 18,
+   "irrealisables": 1,
+   "retard_moyen": 0.0
+  }
+ ],
+ "B_infaisables_A_faisables": 4,
+ "extraction_s_fichiers_mediane": 0.0008,
+ "extraction_s_cypher_mediane": 0.2307,
+ "resolution_s_B_mediane": 0.0019,
+ "plne_s_max": 133.02,
+ "figure": "results/final/figures/abc_comparaison.png"
+}

@@ -1,0 +1,9 @@
+scenario,variante,domine,est_domine,criteres_communs,arete_hasse
+enveloppe,principale,E07,E02,5,True
+enveloppe,V1_sans_R4,E07,E02,4,True
+enveloppe,V1_sans_R4,E08,E02,3,True
+enveloppe,V2_sans_R5,E07,E02,4,True
+enveloppe,V3_sans_R1_batailles,E07,E02,4,True
+arrien,principale,E07,E02,3,True
+arrien,principale,E07,E20,4,True
+vulgate,principale,E07,E02,5,True

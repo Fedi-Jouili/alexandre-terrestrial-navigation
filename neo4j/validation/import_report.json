@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-16T13:08:35",
+ "neo4j": "5.26.35 community",
+ "avant": {
+  "noeuds": 10273,
+  "relations": 35571
+ },
+ "apres": {
+  "noeuds": 10974,
+  "relations": 38299
+ },
+ "lignes_envoyees_v1": {
+  "places": 9040,
+  "events": 25,
+  "sources": 7,
+  "periods": 30136,
+  "event_obs": 8,
+  "place_obs": 92,
+  "succession": 23,
+  "connects": 3160,
+  "connexions_pleiades": 4468,
+  "extremite_hors_lieux_retenus": 1294,
+  "paires_en_double": 14,
+  "connexions_importees": 3160,
+  "observations_de_lieu_valeur_inconnue_non_importees": 23
+ },
+ "lignes_envoyees_dm2": {
+  "passages": 71,
+  "verified": 137,
+  "duplicates": 34,
+  "segments": 24,
+  "obs_segment": 23,
+  "obs_event": 31,
+  "conditions": 12,
+  "obs_condition": 47,
+  "cross_source": 13
+ },
+ "lignes_envoyees_revision": {
+  "sources": 6,
+  "passages": 138,
+  "traditions": 7,
+  "observations": 135,
+  "anciennes": 85,
+  "doublons": 6,
+  "in_tradition": 214,
+  "documents_segment": 68,
+  "documents_event": 67,
+  "informs": 249,
+  "comparaisons": 86,
+  "decisions": 10,
+  "divisions": 8,
+  "preuves": 36,
+  "conditions": 12,
+  "composantes": 20,
+  "lacunes": 71
+ },
+ "lignes_envoyees_logistique": {
+  "sources": 12,
+  "resources": 4,
+  "passages": 75,
+  "observations": 75,
+  "has_resource": 34,
+  "places": 36,
+  "zones": 43,
+  "legs": 14,
+  "stages": 15,
+  "crosses": 34,
+  "located": 36,
+  "constraints": 7,
+  "subject_to": 44,
+  "params": 22,
+  "criteria": 60,
+  "measures": 61,
+  "assessments": 12,
+  "routes": 5
+ },
+ "reseaux_experimentaux": {
+  "NET-SIMPLE": {
+   "nodes": 4,
+   "legs": 5,
+   "zones": 1,
+   "constraints": 2,
+   "subject_to": 10
+  },
+  "NET-SAISON": {
+   "nodes": 4,
+   "legs": 4,
+   "zones": 2,
+   "constraints": 4,
+   "subject_to": 12
+  },
+  "NET-RESSOURCES": {
+   "nodes": 5,
+   "legs": 4,
+   "zones": 1,
+   "constraints": 2,
+   "subject_to": 8
+  },
+  "NET-INCOMPATIBLE": {
+   "nodes": 4,
+   "legs": 4,
+   "zones": 1,
+   "constraints": 3,
+   "subject_to": 9
+  },
+  "NET-PARETO": {
+   "nodes": 6,
+   "legs": 8,
+   "zones": 1,
+   "constraints": 2,
+   "subject_to": 16
+  },
+  "NET-MULTICRITERE": {
+   "nodes": 4,
+   "legs": 5,
+   "zones": 3,
+   "constraints": 4,
+   "subject_to": 12
+  },
+  "NET-DYN": {
+   "nodes": 4,
+   "legs": 4,
+   "zones": 1,
+   "constraints": 2,
+   "subject_to": 8
+  },
+  "NET-G08-1": {
+   "nodes": 8,
+   "legs": 12,
+   "zones": 3,
+   "constraints": 5,
+   "subject_to": 37
+  },
+  "NET-G08-2": {
+   "nodes": 8,
+   "legs": 11,
+   "zones": 3,
+   "constraints": 5,
+   "subject_to": 28
+  },
+  "NET-G08-3": {
+   "nodes": 8,
+   "legs": 10,
+   "zones": 3,
+   "constraints": 3,
+   "subject_to": 24
+  },
+  "NET-G12-1": {
+   "nodes": 12,
+   "legs": 21,
+   "zones": 3,
+   "constraints": 4,
+   "subject_to": 56
+  },
+  "NET-G12-2": {
+   "nodes": 12,
+   "legs": 23,
+   "zones": 3,
+   "constraints": 4,
+   "subject_to": 59
+  },
+  "NET-G12-3": {
+   "nodes": 12,
+   "legs": 24,
+   "zones": 3,
+   "constraints": 5,
+   "subject_to": 71
+  },
+  "NET-G16-1": {
+   "nodes": 16,
+   "legs": 30,
+   "zones": 3,
+   "constraints": 5,
+   "subject_to": 77
+  },
+  "NET-G16-2": {
+   "nodes": 16,
+   "legs": 32,
+   "zones": 3,
+   "constraints": 5,
+   "subject_to": 97
+  },
+  "NET-G16-3": {
+   "nodes": 16,
+   "legs": 33,
+   "zones": 3,
+   "constraints": 5,
+   "subject_to": 105
+  },
+  "NET-G20-1": {
+   "nodes": 20,
+   "legs": 41,
+   "zones": 3,
+   "constraints": 5,
+   "subject_to": 124
+  },
+  "NET-G20-2": {
+   "nodes": 20,
+   "legs": 37,
+   "zones": 3,
+   "constraints": 5,
+   "subject_to": 108
+  },
+  "NET-G20-3": {
+   "nodes": 20,
+   "legs": 37,
+   "zones": 3,
+   "constraints": 3,
+   "subject_to": 77
+  }
+ },
+ "noeuds_par_type": {
+  "Army": 1,
+  "ArmyDivision": 8,
+  "Author": 23,
+  "ConditionComponent": 20,
+  "Constraint": 7,
+  "DocumentedDecision": 10,
+  "HistoricalEvent": 25,
+  "HistoricalPeriod": 182,
+  "InformationGap": 71,
+  "Leg": 14,
+  "NarrativeSegment": 24,
+  "NetConstraint": 73,
+  "NetLeg": 345,
+  "NetNode": 199,
+  "NetVehicle": 19,
+  "NetZone": 46,
+  "Network": 19,
+  "Observation": 100,
+  "Parameter": 22,
+  "Passage": 210,
+  "Place": 9041,
+  "ResistanceCriterion": 60,
+  "Resource": 4,
+  "Route": 5,
+  "Source": 24,
+  "TestabilityCondition": 12,
+  "Tradition": 7,
+  "VerifiedObservation": 360,
+  "WeatherZone": 43
+ },
+ "relations_par_type": {
+  "AGREES_WITH": 31,
+  "APPLIES_TO": 80,
+  "ARRIVES_AT": 359,
+  "ASSESSES": 60,
+  "AT_EVENT": 5,
+  "AT_SEGMENT": 13,
+  "BELONGS_TO_PERIOD": 30161,
+  "COMPONENT_OF": 20,
+  "CONCERNS": 62,
+  "CROSSES": 379,
+  "DEPARTS_FROM": 359,
+  "DIVERGES_FROM": 31,
+  "DOCUMENTED_BY": 25,
+  "DOCUMENTS": 189,
+  "DUPLICATE_OF": 40,
+  "EVIDENCED_BY": 36,
+  "EXTRACTED_FROM": 360,
+  "FOLLOWED_BY": 23,
+  "FOR_ARMY": 5,
+  "FROM_EVENT": 24,
+  "FROM_SOURCE": 22,
+  "GEOGRAPHIC_CONNECTION": 3160,
+  "HAS_LEG": 14,
+  "HAS_OBSERVATION": 100,
+  "HAS_RESOURCE": 34,
+  "INFORMS": 255,
+  "IN_NETWORK": 682,
+  "IN_SOURCE": 210,
+  "IN_TRADITION": 214,
+  "LOCATED_AT": 36,
+  "MEASURES": 61,
+  "MENTIONED_IN": 100,
+  "MISSING_FOR": 71,
+  "NOT_COMPARABLE_WITH": 24,
+  "OCCURRED_AT": 24,
+  "SUBJECT_TO": 982,
+  "TO_EVENT": 24,
+  "WRITTEN_BY": 24
+ },
+ "secondes": 60.6
+}

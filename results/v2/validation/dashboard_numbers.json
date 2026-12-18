@@ -1,0 +1,418 @@
+{
+ "date": "2026-12-13T13:01:23",
+ "controles": 44,
+ "reussis": 44,
+ "statut": "VALIDÉ",
+ "detail": [
+  {
+   "page": "p01",
+   "quoi": "sources obtenues / inventoriées",
+   "attendu": "10 / 34",
+   "valeur_recalculee": 10,
+   "source": "Data/metadata/data_inventory.csv",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "mentions chiffrées lues",
+   "attendu": "160",
+   "valeur_recalculee": 160,
+   "source": "verified_segment_observations.csv + verified_cross_source_observations.csv",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "événements localisés / total",
+   "attendu": "24 / 25",
+   "valeur_recalculee": 24,
+   "source": "Data/processed/historical_events.csv",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "lieux candidats Pleiades",
+   "attendu": "9 040",
+   "valeur_recalculee": 9040,
+   "source": "Data/processed/places.csv",
+   "affiche": true
+  },
+  {
+   "page": "p03",
+   "quoi": "mentions d'Arrien mesurant un segment complet",
+   "attendu": "sur 137 mentions d'Arrien, 1 seule",
+   "valeur_recalculee": 1,
+   "source": "verified_segment_observations.csv (portee)",
+   "affiche": true
+  },
+  {
+   "page": "p03",
+   "quoi": "segments au coût complet / portions / rien",
+   "attendu": "1 segment sur 24 ; 8 n'ont que des portions de trajet et 15 n'ont rien",
+   "valeur_recalculee": [
+    1,
+    8,
+    15
+   ],
+   "source": "Data/processed/segment_information_coverage.csv",
+   "affiche": true
+  },
+  {
+   "page": "p10",
+   "quoi": "statut v2 « Partiellement documenté »",
+   "attendu": "**Partiellement documenté** | ",
+   "valeur_recalculee": 4,
+   "source": "availability_matrix_v2.csv (présence dans le tableau)",
+   "affiche": true
+  },
+  {
+   "page": "p10",
+   "quoi": "statut v2 « Hypothèse non vérifiable »",
+   "attendu": "**Hypothèse non vérifiable** | ",
+   "valeur_recalculee": 3,
+   "source": "availability_matrix_v2.csv (présence dans le tableau)",
+   "affiche": true
+  },
+  {
+   "page": "p10",
+   "quoi": "statut v2 « Non identifiable »",
+   "attendu": "**Non identifiable** | ",
+   "valeur_recalculee": 2,
+   "source": "availability_matrix_v2.csv (présence dans le tableau)",
+   "affiche": true
+  },
+  {
+   "page": "p10",
+   "quoi": "statut v2 « Incertain »",
+   "attendu": "**Incertain** | ",
+   "valeur_recalculee": 1,
+   "source": "availability_matrix_v2.csv (présence dans le tableau)",
+   "affiche": true
+  },
+  {
+   "page": "p10",
+   "quoi": "statut v2 « Contradictoire »",
+   "attendu": "**Contradictoire** | ",
+   "valeur_recalculee": 1,
+   "source": "availability_matrix_v2.csv (présence dans le tableau)",
+   "affiche": true
+  },
+  {
+   "page": "p10",
+   "quoi": "statut v2 « Documenté »",
+   "attendu": "**Documenté** | ",
+   "valeur_recalculee": 1,
+   "source": "availability_matrix_v2.csv (présence dans le tableau)",
+   "affiche": true
+  },
+  {
+   "page": "p11",
+   "quoi": "Q4 : conditions disponibles",
+   "attendu": "0 condition disponible sur 12",
+   "valeur_recalculee": 0,
+   "source": "availability_matrix.csv",
+   "affiche": true
+  },
+  {
+   "page": "p11",
+   "quoi": "Q1 : segment complet",
+   "attendu": "1 segment sur 24 (8 n'ont que des portions)",
+   "valeur_recalculee": 1,
+   "source": "segment_information_coverage.csv",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "instances E1 · résolutions PLNE",
+   "attendu": "840 · 1 680 PLNE",
+   "valeur_recalculee": [
+    840,
+    1680
+   ],
+   "source": "e1_raw.jsonl",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "exécutions d'heuristiques",
+   "attendu": "20 160 exécutions",
+   "valeur_recalculee": 20160,
+   "source": "e1_raw.jsonl",
+   "affiche": true
+  },
+  {
+   "page": "p07",
+   "quoi": "PLNE au statut Optimal",
+   "attendu": "pour 1680 résolutions sur 1680",
+   "valeur_recalculee": 1680,
+   "source": "e1_raw.jsonl",
+   "affiche": true
+  },
+  {
+   "page": "p07",
+   "quoi": "instances principales et de robustesse",
+   "attendu": "720 instances principales (+ 120 de robustesse)",
+   "valeur_recalculee": [
+    720,
+    120
+   ],
+   "source": "e1_raw.jsonl",
+   "affiche": true
+  },
+  {
+   "page": "p07",
+   "quoi": "glouton, OP-C non trivial",
+   "attendu": "ne l'atteint que dans 21,8 % des cas",
+   "valeur_recalculee": 0.2182741116751269,
+   "source": "e1_raw.jsonl",
+   "affiche": true
+  },
+  {
+   "page": "p11",
+   "quoi": "Q2 : glouton et recuit, OP-C non trivial",
+   "attendu": "glouton 21,8 %, recuit 41,7 %",
+   "valeur_recalculee": [
+    0.2182741116751269,
+    0.41692047377326563
+   ],
+   "source": "e1_raw.jsonl",
+   "affiche": true
+  },
+  {
+   "page": "p07",
+   "quoi": "part d'instances triviales",
+   "attendu": "17,9 % des instances OP-C, 35,3 % des instances OP-CD",
+   "valeur_recalculee": {
+    "OP-C": 0.17916666666666667,
+    "OP-CD": 0.3527777777777778
+   },
+   "source": "e1_raw.jsonl",
+   "affiche": true
+  },
+  {
+   "page": "p07",
+   "quoi": "comparaisons significatives (Holm)",
+   "attendu": "6 différences significatives sur 6",
+   "valeur_recalculee": 6,
+   "source": "E1A_comparaisons_appariees.csv (p_holm < 0,05)",
+   "affiche": true
+  },
+  {
+   "page": "p07",
+   "quoi": "OR du doublement de n",
+   "attendu": "multiplie la cote de réussite par 0,51",
+   "valeur_recalculee": 0.5097450768056407,
+   "source": "e1/analysis/summary.json (E1B)",
+   "affiche": true
+  },
+  {
+   "page": "p07",
+   "quoi": "p de Holm de ρ",
+   "attendu": "p de Holm 0,058",
+   "valeur_recalculee": 0.05754933262808012,
+   "source": "e1/analysis/summary.json",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "instances E2 · groupes",
+   "attendu": "1 440 · 825",
+   "valeur_recalculee": [
+    1440,
+    825
+   ],
+   "source": "instances_flat.csv, decisions_multiples.csv",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "H2b : α_R1 − α_R2 moyen",
+   "attendu": "α_R1 − α_R2 = -0,183",
+   "valeur_recalculee": -0.18297995914476825,
+   "source": "instances_flat.csv (bloc principal)",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "LR médian T-PE contre R1",
+   "attendu": "(LR médian 5,6)",
+   "valeur_recalculee": 5.632753623188405,
+   "source": "instances_flat.csv : médiane de β_OWS/α_R1",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "LR médian T-PE contre R2",
+   "attendu": "négligeable (2,3 < 3)",
+   "valeur_recalculee": 2.3099777401990584,
+   "source": "instances_flat.csv : médiane de β_OWS/α_R2",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "LR contre hasard uniforme / marche au hasard",
+   "attendu": "par 5,6 en médiane",
+   "valeur_recalculee": 5.632753623188405,
+   "source": "instances_flat.csv",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "H2c : le myope choisit un chemin efficace",
+   "attendu": "dans 75,3 % des cas",
+   "valeur_recalculee": 0.7531777777777783,
+   "source": "instances_flat.csv (β_MY)",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "H2c : LR optimisateur contre myope",
+   "attendu": "1,29",
+   "valeur_recalculee": 1.2944989241834173,
+   "source": "instances_flat.csv : médiane de β_OWS/β_MY",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "H2d : choix d'O-EPS rejetés par T-WS",
+   "attendu": "38,3 %",
+   "valeur_recalculee": 0.3833171717171713,
+   "source": "instances_flat.csv : moyenne de 1 − β_EPS(T-WS)",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "H2d",
+   "attendu": "38,3 % de ses choix ne sont pas supportés",
+   "valeur_recalculee": 0.3833171717171713,
+   "source": "instances_flat.csv",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "part des chemins efficaces non supportés",
+   "attendu": "75,0 % des chemins efficaces ne sont optimaux pour",
+   "valeur_recalculee": [
+    0.7497609035568442,
+    0.7497609035568442
+   ],
+   "source": "summary.json (dimensions) ; contrôle : Σ(n_eff − n_supported)/Σ n_eff dans instances_flat.csv",
+   "affiche": true
+  },
+  {
+   "page": "p11",
+   "quoi": "Q2 : non supportés",
+   "attendu": "75,0 % des chemins efficaces",
+   "valeur_recalculee": 0.7497609035568442,
+   "source": "summary.json",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "C-A",
+   "attendu": "≈ 1 101 chemins",
+   "valeur_recalculee": 1101.239172322585,
+   "source": "summary.json",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "C-D",
+   "attendu": "k = 4",
+   "valeur_recalculee": 4,
+   "source": "summary.json",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "aire médiane pour une décision",
+   "attendu": "en médiane 57,6 % du triangle",
+   "valeur_recalculee": 0.5758043470218128,
+   "source": "summary.json",
+   "affiche": true
+  },
+  {
+   "page": "p08",
+   "quoi": "H2a : OR par doublement de |P|",
+   "attendu": "multiplie la cote de α par 0,53",
+   "valeur_recalculee": 0.5329882806522894,
+   "source": "summary.json",
+   "affiche": true
+  },
+  {
+   "page": "p09",
+   "quoi": "β_OWS nécessaire à ±5 % et ±10 %",
+   "attendu": "89,1 % des cas à ±5 %, 79,5 % à ±10 %",
+   "valeur_recalculee": [
+    0.8910132667515069,
+    0.7951040613807117
+   ],
+   "source": "incertitude_verdicts.csv",
+   "affiche": true
+  },
+  {
+   "page": "p09",
+   "quoi": "hasard jugé possible à ±50 %",
+   "attendu": "à ±50 %, 96,5 % des chemins",
+   "valeur_recalculee": 0.9645809414838759,
+   "source": "incertitude_verdicts.csv",
+   "affiche": true
+  },
+  {
+   "page": "p09",
+   "quoi": "Corollaire 4 : chemin le moins cher",
+   "attendu": "le moins cher dans 52,5 % des cas",
+   "valeur_recalculee": 0.5250769941792354,
+   "source": "incertitude_verdicts.csv",
+   "affiche": true
+  },
+  {
+   "page": "p01",
+   "quoi": "nœuds / relations Neo4j",
+   "attendu": "9 990 / 35 110",
+   "valeur_recalculee": [
+    9990,
+    35110
+   ],
+   "source": "base Neo4j en service",
+   "affiche": true
+  },
+  {
+   "page": "p04",
+   "quoi": "nœuds et relations Neo4j",
+   "attendu": "9 990 nœuds, 35 110 relations",
+   "valeur_recalculee": [
+    9990,
+    35110
+   ],
+   "source": "base Neo4j en service",
+   "affiche": true
+  }
+ ],
+ "concordance_audit11": [
+  {
+   "quoi": "LR médian T-PE contre R1",
+   "valeur": "5,63",
+   "present_dans_audit11": true
+  },
+  {
+   "quoi": "H2c",
+   "valeur": "1,29",
+   "present_dans_audit11": true
+  },
+  {
+   "quoi": "H2d",
+   "valeur": "38,3 %",
+   "present_dans_audit11": true
+  },
+  {
+   "quoi": "C-A",
+   "valeur": "1 101",
+   "present_dans_audit11": true
+  },
+  {
+   "quoi": "glouton OP-C non trivial",
+   "valeur": "21,8 %",
+   "present_dans_audit11": true
+  }
+ ]
+}

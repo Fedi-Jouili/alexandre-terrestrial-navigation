@@ -1,0 +1,113 @@
+{
+ "resultats": {
+  "A_direct_contraintes_actives": [
+   "K-FERM-X"
+  ],
+  "A_direct_resultats": [
+   [
+    "critère | durée minimale | déficit minimal",
+    "durée (jour d'arrivée) | — | —",
+    "jours sans eau (déficit) | — | —",
+    "ressources, 1 000 hommes (t) | — | —",
+    "faisabilité | non | non",
+    "contraintes violées (rejeu) | — | —"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | non | non",
+    "arrivée | — | —",
+    "déficit | — | —",
+    "itinéraire | — | —",
+    "rejeu | — | —"
+   ],
+   "Aucun itinéraire faisable dans ce scénario. Causes par itinéraire : S → X → T : arc(s) fermé(s) au départ : x1 (mois 1) ; S → Y → T : arc(s) plus long(s) que l'autonomie en vivres (30 j) : y1"
+  ],
+  "B_saison_contraintes_actives": [
+   "K-FERM",
+   "K-NEIGE"
+  ],
+  "B_apres_changement_contraintes_actives": [],
+  "B_apres_changement_resultats": [
+   [
+    "critère | durée minimale | déficit minimal | front, point 1",
+    "durée (jour d'arrivée) | 6 | 6 | 6",
+    "jours sans eau (déficit) | 0 | 0 | 0",
+    "ressources, 1 000 hommes (t) | 32.07 | 32.07 | 32.07",
+    "faisabilité | oui | oui | oui",
+    "contraintes violées (rejeu) | 0 | 0 | 0"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | oui | oui",
+    "arrivée | jour 6 | jour 6",
+    "déficit | 0 j | 0 j",
+    "itinéraire | x1 → x2 | x1 → x2",
+    "rejeu | — | —"
+   ]
+  ],
+  "C_g20_etiquetage": [
+   [
+    "critère | durée minimale | déficit minimal | front, point 1",
+    "durée (jour d'arrivée) | 76 | 107 | 76",
+    "jours sans eau (déficit) | 19 | 7 | 19",
+    "ressources, 1 000 hommes (t) | 406.22 | 571.91 | 406.22",
+    "faisabilité | oui | oui | oui",
+    "contraintes violées (rejeu) | 0 | 0 | 0"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | oui | oui",
+    "arrivée | jour 76 | jour 17",
+    "déficit | 19 j | 7 j",
+    "itinéraire | e005 → e015 → e023 → e030 → e040 | e001 → e010 → e023 → e030 → e040",
+    "rejeu | — | —"
+   ]
+  ],
+  "C_g20_plne_secondes_jusqu_au_rendu": 167.7,
+  "C_g20_plne_resultats": [
+   [
+    "critère | durée minimale | déficit minimal",
+    "durée (jour d'arrivée) | — | —",
+    "jours sans eau (déficit) | — | —",
+    "ressources, 1 000 hommes (t) | — | —",
+    "faisabilité | non | non",
+    "contraintes violées (rejeu) | — | —"
+   ],
+   [
+    "indicateur | scénario 1 | scénario 2",
+    "faisable | non | non",
+    "arrivée | — | —",
+    "déficit | — | —",
+    "itinéraire | — | —",
+    "rejeu | — | —"
+   ],
+   "La PLNE n'a pas conclu dans la limite de 60 s : aucune solution n'est affichée."
+  ]
+ },
+ "journal": [
+  {
+   "action": "goto",
+   "slug": "cartographie",
+   "query": "reseau=NET-INCOMPATIBLE",
+   "secondes": 36.3
+  },
+  {
+   "action": "goto",
+   "slug": "cartographie",
+   "query": "",
+   "secondes": 15.8
+  },
+  {
+   "action": "select réseau (lu dans Neo4j) = NET-INCOMPATIBLE",
+   "secondes": 13.8,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "goto",
+   "slug": "cartographie",
+   "query": "reseau=NET-G20-1",
+   "secondes": 19.4
+  }
+ ]
+}

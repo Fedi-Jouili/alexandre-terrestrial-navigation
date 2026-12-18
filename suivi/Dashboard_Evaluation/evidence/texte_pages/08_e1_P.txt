@@ -1,0 +1,162 @@
+E1 — Les méthodes simples trouvent-elles l'optimum ?
+Méthode exacte (PLNE) contre glouton, recherche locale et recuit simulé, sur des instances synthétiques
+
+Expérience sur instances synthétiquesRésultat confirmatoire (protocole gelé)Q2
+
+Protocole. 720 instances principales (+ 120 de robustesse), deux problèmes (OP-C : max P sous budget de coût ; OP-CD : avec en plus un budget de difficulté), tailles n = 10, 15, 20, 30, 40, 60. Le recuit est lancé avec 10 graines par instance. PLNE : statut « Optimal » pour 1680 résolutions sur 1680.
+
+1. Taux d'optimum (part des instances où la méthode atteint l'optimum prouvé)
+
+Strate
+
+toutes les instances
+
+instances non triviales
+
+instances triviales
+
+glouton
+recherche locale
+recuit simulé
+0
+10
+20
+30
+40
+50
+OP-C
+OP-CD
+Taux d'optimum, instances non triviales (IC de Wilson à 95 %)
+taux d'optimum (%)
+
+Lecture
+
+Même avec une information parfaite, une règle simple rate souvent l'optimum : sur les instances non triviales d'OP-C, le glouton ne l'atteint que dans 21,8 % des cas. Une instance est « triviale » quand l'optimum est le plus court chemin : toutes les méthodes partent de lui et réussissent mécaniquement (17,9 % des instances OP-C, 35,3 % des instances OP-CD), d'où la stratification.
+
+Source : results/v2/e1/analysis/taux_par_methode.csv
+2. Le taux baisse avec la taille
+20
+40
+60
+10%
+20%
+30%
+40%
+50%
+60%
+70%
+méthode, problème
+glouton, OP-C
+glouton, OP-CD
+recherche locale, OP-C
+recherche locale, OP-CD
+recuit simulé, OP-C
+recuit simulé, OP-CD
+Taux d'optimum selon la taille (descriptif)
+nombre de sommets n
+taux d'optimum (non triviales)
+10
+20
+30
+40
+50
+60
+0%
+10%
+20%
+30%
+40%
+50%
+60%
+problème
+OP-C
+OP-CD
+Trivialité selon la taille
+n
+instances triviales
+Source : results/v2/e1/e1_raw.jsonl (agrégé), results/v2/e1/analysis/trivialite_par_n.csv
+3. Comparaisons appariées (famille E1-A, 6 tests, correction de Holm)
+−20
+−15
+−10
+−5
+0
+OP-CD : recherche locale − recuit simulé
+OP-CD : glouton − recuit simulé
+OP-CD : glouton − recherche locale
+OP-C : recherche locale − recuit simulé
+OP-C : glouton − recuit simulé
+OP-C : glouton − recherche locale
+Différence appariée A − B et IC bootstrap à 95 %
+différence de taux d'optimum (points de %)
+
+Lecture
+
+6 différences significatives sur 6 après correction de Holm : le recuit fait mieux que la recherche locale, qui fait au moins aussi bien que le glouton (elle part de sa solution et n'accepte que des améliorations).
+
+Source : results/v2/e1/analysis/E1A_comparaisons_appariees.csv
+4. Ce qui rend l'optimum difficile à atteindre (famille E1-B, GEE logistique, Holm)
+0,1
+1
+10
+100
+1 000
+OP-CD plutôt qu'OP-C
+budget β (de 0 à 1)
+corrélation ρ entre P et D
+densité (par unité, voir lecture)
+doubler la taille n
+Effet de chaque facteur sur la cote de réussite d'une heuristique
+rapport de cotes de réussite (échelle log)
+
+Lecture
+
+Doubler n multiplie la cote de réussite par 0,51. Un budget plus large rend la recherche plus difficile. L'effet de ρ n'est pas significatif (p de Holm 0,058, IC 0,98 à 3,04) : la conclusion v1 « la corrélation aide les heuristiques » est abandonnée. La densité est codée sur son échelle naturelle (0,15 ou 0,30) : l'OR « par unité » est une extrapolation.
+
+Contrôle placebo (exploratoire) : OP-C n'utilise pas D, donc ρ ne peut pas l'influencer par construction. OR estimés : OP-C 1,32 [0,81 ; 2,15] ; OP-CD 1,46 [0,89 ; 2,40]
+
+Source : results/v2/e1/analysis/summary.json (E1B), exploratoire_gee_par_probleme.csv
+5. Temps de calcul et écarts à l'optimum
+20
+40
+60
+0,1 ms
+1 ms
+10 ms
+0,1 s
+1 s
+méthode
+PLNE (exact)
+glouton
+recherche locale
+recuit (1 graine)
+Temps médian (OP-C, échelle log)
+n
+temps médian
+26,1%
+20,3%
+1,5%
+0,0%
+0,0%
+0,0%
+glouton
+recherche locale
+recuit simulé
+0%
+5%
+10%
+15%
+20%
+25%
+problème
+OP-C
+OP-CD
+Écart relatif médian à l'optimum
+méthode
+écart médian
+
+Lecture
+
+Le PLNE reste rapide sur toute la plage testée (maximum 56,7 s à n = 60) : à cette échelle, aucune heuristique n'a d'avantage pratique sur la méthode exacte. Le recuit s'approche de l'optimum (écart médian faible) sans l'atteindre toujours. Pour OP-CD, l'écart médian est nul pour 3 méthodes : au moins la moitié des instances sont résolues à l'optimum ; l'écart moyen va de 8,1 % à 17,0 %. Au repos, les temps sont environ 2,6 à 2,7 fois plus courts (rechronométrage de 48 instances) ; les comparaisons entre méthodes, mesurées dans les mêmes conditions, restent valables.
+
+Source : results/v2/e1/analysis/temps_medians.csv, ecarts_relatifs.csv, results/v2/validation/e1_recompute_repos.json

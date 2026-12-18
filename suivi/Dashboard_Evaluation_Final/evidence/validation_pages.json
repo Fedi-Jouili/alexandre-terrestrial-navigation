@@ -1,0 +1,98 @@
+{
+ "menu": [
+  "Présentation",
+  "Accueil et problématique",
+  "Fiche du système de déplacement",
+  "Navigation et environnement",
+  "Cartographie et trajectoires",
+  "Climat, étapes et ressources",
+  "Recherche opérationnelle",
+  "Modèles mathématiques (M1, M2, M3)",
+  "Aide à la décision et scénarios",
+  "Optimisation multicritère (laboratoire)",
+  "Sensibilité et incertitude",
+  "Graphe de connaissances",
+  "Neo4j et Cypher",
+  "Couplage et mise à jour dynamique",
+  "Validation et conclusions",
+  "Résultats expérimentaux (E1)",
+  "Données et qualité",
+  "Conclusions",
+  "Études complémentaires",
+  "Optimisation inverse (E2)",
+  "Testabilité historique",
+  "Contexte historique",
+  "Atlas de la campagne",
+  "Analyse documentaire des épisodes"
+ ],
+ "barre_laterale_instance": [
+  "Neo4j et Cypher",
+  "Neo4j 5.26.35 en service : 10 974 nœuds, 38 299 relations.",
+  "Instance : locale · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+ ],
+ "decision_incompatible": {
+  "md": [
+   [
+    "itinéraire | cause | modèle des dépôts",
+    "S → X → T | arc(s) fermé(s) au départ : x1 (mois 1) | non applicable : itinéraire bloqué par une fermeture (un ravitaillement n'y change rien)",
+    "S → Y → T | arc(s) plus long(s) que l'autonomie en vivres (30 j) : y1 | non applicable : un arc dure plus longtemps que la capacité de transport (aucun dépôt ne peut le couvrir)"
+   ]
+  ],
+  "alertes": [
+   "Infaisabilité démontrée. Aucun front : le scénario 1 n'a pas de solution admissible.",
+   "Modèle des dépôts non applicable. Aucun itinéraire ne relève du modèle des dépôts : il suppose un itinéraire fixé que seule l'autonomie en vivres rend infaisable. Résultat : non applicable (aucun coût n'est calculé)."
+  ]
+ },
+ "decision_ressources": [
+  [
+   "itinéraire | cause | modèle des dépôts",
+   "S → A → B → C → T | 21 jour(s) sans vivres sans ravitaillement intermédiaire | applicable : seule l'autonomie en vivres manque"
+  ],
+  [
+   "arc | coût marginal d'un jour de besoin en plus (jour·km)",
+   "r1 | 300",
+   "r2 | 750",
+   "r3 | 750",
+   "r4 | 750"
+  ],
+  [
+   "dépôts autorisés (M3, grand M) | coût minimal (jour·km)",
+   "0 | infaisable",
+   "1 | 15 750",
+   "2 | 11 250",
+   "3 | 11 250"
+  ]
+ ],
+ "decision_A_contre_B": [
+  [
+   "indicateur | scénario 1 | scénario 2",
+   "statut | Solution optimale | Solution optimale",
+   "faisable | oui | oui",
+   "arrivée | jour 10 | jour 4",
+   "jours sans eau | 2 j | 0 j",
+   "attente | 0 j | 0 j",
+   "itinéraire | p1 → p2 | c1 → c2",
+   "réalisable sous les vraies contraintes (rejeu) | — (contraintes transmises au solveur) | NON : 2 arc(s) fermé(s) emprunté(s)",
+   "arrivée réelle (rejeu) | — | jour 8",
+   "ressources, 1 000 hommes (t) | 53,5 | 21,4",
+   "ressources, 1 000 animaux (t) | 335,7 | 134,3",
+   "jours de marche sous la neige | 0 | 0"
+  ]
+ ],
+ "decision_g20_plne": {
+  "secondes": 86.9,
+  "tableau": [
+   [
+    "scénario | statut de la PLNE | solution PLNE | référence (étiquetage) | accord | durée (s)",
+    "1 | Limite de temps atteinte, aucune solution trouvée | aucune | jour 76, 19 j sans eau | non comparable (la PLNE n'a pas conclu) | 36.9",
+    "2 | Limite de temps atteinte, aucune solution trouvée | aucune | jour 17, 7 j sans eau | non comparable (la PLNE n'a pas conclu) | 41.1"
+   ]
+  ],
+  "alertes": [
+   "Limite de temps atteinte, aucune solution trouvée. Le solveur s'est arrêté avant de trouver une solution. Ce n'est PAS une preuve d'infaisabilité. La solution affichée plus haut vient de l'étiquetage, exact."
+  ]
+ },
+ "fiche_renvoi": [
+  "Lecture\n\nLes effectifs viennent de 16 passages vérifiés (Arrien, Diodore, Plutarque, Quinte-Curce, Justin). Les sources ne concordent pas : une fourchette est montrée, jamais une moyenne. Aucun effect"
+ ]
+}

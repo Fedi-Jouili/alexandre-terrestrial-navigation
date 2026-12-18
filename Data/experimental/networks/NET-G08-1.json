@@ -1,0 +1,383 @@
+{
+ "arcs": [
+  {
+   "alt": 400.0,
+   "de": "S",
+   "km": 83.1,
+   "leg_id": "e001",
+   "option": "S→N03",
+   "vers": "N03",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 2600.0,
+   "de": "S",
+   "km": 170.5,
+   "leg_id": "e002",
+   "option": "S→N00",
+   "vers": "N00",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 2600.0,
+   "de": "N00",
+   "km": 157.6,
+   "leg_id": "e003",
+   "option": "N00→N04",
+   "vers": "N04",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 2600.0,
+   "de": "N00",
+   "km": 76.3,
+   "leg_id": "e004",
+   "option": "N00→N01",
+   "vers": "N01",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 400.0,
+   "de": "N03",
+   "km": 108.4,
+   "leg_id": "e005",
+   "option": "N03→N01",
+   "vers": "N01",
+   "zones": [
+    "Z-C"
+   ]
+  },
+  {
+   "alt": 2600.0,
+   "de": "N03",
+   "km": 188.0,
+   "leg_id": "e006",
+   "option": "N03→N04",
+   "vers": "N04",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 400.0,
+   "de": "N01",
+   "km": 192.5,
+   "leg_id": "e007",
+   "option": "N01→N05",
+   "vers": "N05",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 2600.0,
+   "de": "N01",
+   "km": 127.8,
+   "leg_id": "e008",
+   "option": "N01→N02",
+   "vers": "N02",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 2600.0,
+   "de": "N04",
+   "km": 202.2,
+   "leg_id": "e009",
+   "option": "N04→N02",
+   "vers": "N02",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 2600.0,
+   "de": "N04",
+   "km": 167.0,
+   "leg_id": "e010",
+   "option": "N04→N05",
+   "vers": "N05",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 2600.0,
+   "de": "N02",
+   "km": 121.5,
+   "leg_id": "e011",
+   "option": "N02→T",
+   "vers": "T",
+   "zones": [
+    "Z-F"
+   ]
+  },
+  {
+   "alt": 400.0,
+   "de": "N05",
+   "km": 102.3,
+   "leg_id": "e012",
+   "option": "N05→T",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  }
+ ],
+ "contraintes": [
+  {
+   "arcs": {
+    "e002": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "e003": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "e004": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "e006": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "e008": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "e009": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "e010": [
+     12,
+     1,
+     2,
+     3
+    ],
+    "e011": [
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "c_id": "K-NEIGE",
+   "description": "neige sur les arcs d'altitude",
+   "type": "neige",
+   "valeur": null
+  },
+  {
+   "arcs": {
+    "e002": [
+     12,
+     1,
+     2
+    ],
+    "e006": [
+     12,
+     1,
+     2
+    ],
+    "e010": [
+     12,
+     1,
+     2
+    ],
+    "e011": [
+     12,
+     1,
+     2
+    ]
+   },
+   "c_id": "K-FERM",
+   "description": "arcs d'altitude fermés en hiver",
+   "type": "fermeture",
+   "valeur": null
+  },
+  {
+   "arcs": {
+    "e005": [
+     6,
+     7,
+     8
+    ]
+   },
+   "c_id": "K-CHAUD",
+   "description": "chaleur (alerte)",
+   "type": "chaleur",
+   "valeur": null
+  }
+ ],
+ "description": "Graphe en 3 couches, 12 arcs ; contraintes saisonnières tirées avec la graine.",
+ "destination": "T",
+ "generateur": "src/logistics/networks.py",
+ "horizon": 150,
+ "mois": 1,
+ "nature": "expérimental abstrait (aucun lieu réel)",
+ "net_id": "NET-G08-1",
+ "noeuds": [
+  {
+   "eau": "oui",
+   "node_id": "S",
+   "vivres": "oui",
+   "x": 0,
+   "y": 0.0,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "T",
+   "vivres": "oui",
+   "x": 4,
+   "y": 0.0,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "N00",
+   "vivres": "non",
+   "x": 1,
+   "y": -0.5,
+   "zone_id": "Z-F"
+  },
+  {
+   "eau": "inconnu",
+   "node_id": "N01",
+   "vivres": "non",
+   "x": 2,
+   "y": -0.5,
+   "zone_id": "Z-C"
+  },
+  {
+   "eau": "oui",
+   "node_id": "N02",
+   "vivres": "oui",
+   "x": 3,
+   "y": -0.5,
+   "zone_id": "Z-F"
+  },
+  {
+   "eau": "non",
+   "node_id": "N03",
+   "vivres": "oui",
+   "x": 1,
+   "y": 0.5,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "N04",
+   "vivres": "non",
+   "x": 2,
+   "y": 0.5,
+   "zone_id": "Z-F"
+  },
+  {
+   "eau": "non",
+   "node_id": "N05",
+   "vivres": "inconnu",
+   "x": 3,
+   "y": 0.5,
+   "zone_id": "Z-T"
+  }
+ ],
+ "nom": "Réseau généré de 8 nœuds (graine 8001)",
+ "origine": "S",
+ "role": "banc A/B/C (taille 8)",
+ "topologie": "couches",
+ "vehicule": {
+  "autonomie_eau_j": 3,
+  "autonomie_vivres_j": 18,
+  "autonomie_vivres_legere_j": 2,
+  "cheval_eau_bas_l": 26.0,
+  "cheval_eau_haut_l": 39.0,
+  "eau_25_l": 6.0,
+  "eau_max_l": 25.0,
+  "eau_min_l": 4.5,
+  "nom": "convoi générique (abstrait)",
+  "note": "ordres de grandeur de référence déclarés (protocole v3, section B), pour un véhicule abstrait",
+  "orge_kg": 7.57,
+  "ration_kg": 0.845,
+  "vitesse_km_j": 30.0
+ },
+ "zones": [
+  {
+   "nom": "zone tempérée (synthétique)",
+   "tmax": [
+    14.0,
+    15.1,
+    18.0,
+    22.0,
+    26.0,
+    28.9,
+    30.0,
+    28.9,
+    26.0,
+    22.0,
+    18.0,
+    15.1
+   ],
+   "zone_id": "Z-T"
+  },
+  {
+   "nom": "zone d'altitude (synthétique)",
+   "tmax": [
+    0.0,
+    1.6,
+    6.0,
+    12.0,
+    18.0,
+    22.4,
+    24.0,
+    22.4,
+    18.0,
+    12.0,
+    6.0,
+    1.6
+   ],
+   "zone_id": "Z-F"
+  },
+  {
+   "nom": "zone chaude (synthétique)",
+   "tmax": [
+    25.0,
+    26.1,
+    29.0,
+    33.0,
+    37.0,
+    39.9,
+    41.0,
+    39.9,
+    37.0,
+    33.0,
+    29.0,
+    26.1
+   ],
+   "zone_id": "Z-C"
+  }
+ ]
+}

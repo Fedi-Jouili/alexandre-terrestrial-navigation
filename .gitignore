@@ -1,0 +1,29 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+neo4j/data/
+notebooks/Data/
+# fichiers auxiliaires de LaTeX (rapport et poster) ; les journaux de validation (*.log) restent versionnés
+reports/**/*.aux
+reports/**/*.log
+reports/**/*.out
+reports/**/*.toc
+poster/**/*.aux
+poster/**/*.log
+poster/**/*.out
+neo4j/backups/
+dashboard/.streamlit/secrets.toml
+.streamlit/secrets.toml
+# --- publication GitHub (2026-12-18) ---
+# archive locale (anciens livrables, rangements) et éditeur
+archive/
+.vscode/
+# archive du dossier poster : régénérée par tools/build_poster_package_definitive.py (le dossier est versionné)
+Poster_Package_Definitive.zip
+# données brutes trop lourdes pour GitHub (> 25 Mo) : retéléchargeables, empreintes dans Data/metadata/download_log.csv
+Data/raw/natural_earth/HYP_50M_SR_W.zip
+Data/raw/logistics/needs/who_domestic_water_2020.pdf
+Data/raw/pleiades/pleiades-locations-latest.csv.gz
+Data/raw/pleiades_gis_data.zip

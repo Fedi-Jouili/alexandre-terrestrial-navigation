@@ -1,0 +1,81 @@
+{
+ "accueil": {
+  "secondes": 8.2,
+  "exceptions": [],
+  "alertes": [],
+  "barre": [
+   "Neo4j et Cypher",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté.",
+   "Instance : locale · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+  ]
+ },
+ "cartographie": {
+  "secondes": 25.7,
+  "exceptions": [],
+  "alertes": [
+   "Neo4j est indisponible : la carte historique utilise l'instantané des mêmes requêtes (2026-12-17T11:20:58). Démarrer la base : docker compose up -d neo4j.",
+   "Neo4j est indisponible : les réseaux expérimentaux sont lus dans leurs fichiers JSON (mode hors connexion, qui ne démontre pas le couplage).",
+   "Solution optimale. Étiquetage (programmation dynamique) : la solution de durée minimale est optimale ; le front (arrivée, jours sans eau) est exact."
+  ],
+  "barre": [
+   "Neo4j et Cypher",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté.",
+   "Instance : locale · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+  ]
+ },
+ "decision": {
+  "secondes": 10.2,
+  "exceptions": [],
+  "alertes": [
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable) : le couplage ne peut pas être démontré. Démarrer la base : docker compose up -d neo4j."
+  ],
+  "barre": [
+   "Neo4j et Cypher",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté.",
+   "Instance : locale · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+  ]
+ },
+ "neo4j": {
+  "secondes": 21.4,
+  "exceptions": [],
+  "alertes": [
+   "Base Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Démarrer : docker compose up -d neo4j. En attendant, la page affiche l'export vérifié du 2026-12-16T23:46:55 (résultats de la dern",
+   "L'explorateur interroge la base en direct : il est désactivé tant que Neo4j est indisponible."
+  ],
+  "barre": [
+   "Neo4j et Cypher",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté.",
+   "Instance : locale · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+  ]
+ },
+ "modele": {
+  "secondes": 25.8,
+  "exceptions": [],
+  "alertes": [],
+  "barre": [
+   "Neo4j et Cypher",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté.",
+   "Instance : locale · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+  ]
+ },
+ "couplage": {
+  "secondes": 10.7,
+  "exceptions": [],
+  "alertes": [],
+  "barre": [
+   "Neo4j et Cypher",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté.",
+   "Instance : locale · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+  ]
+ },
+ "conclusions": {
+  "secondes": 8.3,
+  "exceptions": [],
+  "alertes": [],
+  "barre": [
+   "Neo4j et Cypher",
+   "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:7699 : ServiceUnavailable). Les pages utilisent l'export vérifié, daté.",
+   "Instance : locale · version 2026-12-17 · révision finale (corrections de l’évaluation)"
+  ]
+ }
+}

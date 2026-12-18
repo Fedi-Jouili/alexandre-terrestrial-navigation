@@ -1,0 +1,302 @@
+Testabilité historique
+Les conditions d'un test d'optimalité, mesurées par E2, sont-elles réunies dans les sources sur la campagne ? Matrice révisée après recherche documentaire (v2).
+
+Données historiquesExpérience sur instances synthétiquesQ4
+
+1. Ce que la recherche a apporté
+214
+observations vérifiées retenues
+9
+auteurs antiques
+18/24
+segments avec au moins une portion chiffrée
+11/25
+épisodes avec un indicateur de difficulté
+10
+décisions documentées (preuves vérifiées)
+
+Lecture
+
+6 doublons entre jeux sont signalés et non recomptés. Aucune note globale n'est calculée : chaque indicateur garde son propre dénominateur, justifié plus bas.
+
+2. Matrice : statut de chaque condition, avant et après la révision
+Non identifiable
+Partiellement documenté
+Partiellement documenté
+Incertain
+Partiellement documenté
+Non identifiable
+Partiellement documenté
+Contradictoire
+Hypothèse non vérifiable
+Documenté
+Hypothèse non vérifiable
+Hypothèse non vérifiable
+G
+C-seg
+C-alt
+C-unit
+D
+P
+B
+X
+K
+U
+H1
+W
+v2
+code	condition	statut v1	statut v2	nature	couverture
+G	Ensemble des alternatives (itinéraires possibles connus du décideur)	non identifiable	Non identifiable	paramètre latent	7/24 (29 %)
+C‑seg	Coût de chaque segment emprunté	manquant	Partiellement documenté	donnée observable	complet 2/24 (8 %) ; au moins une portion 18/24 (75 %)
+C‑alt	Coût des segments non empruntés	manquant	Partiellement documenté	donnée observable	partiel 1/10 (10 %) ; complet 0/10
+C‑unit	Unité commune des coûts	incertain	Incertain	indicateur indirect	stade ↔ mille 4/5 (80 %) ; jours ↔ stades : aucun facteur unique
+D	Difficulté de chaque lieu ou épisode	manquant	Partiellement documenté	indicateur indirect	11/25 (44 %) ; deux traditions ou plus : 6/25 (24 %)
+P	Valeur de chaque lieu pour le décideur	non identifiable	Non identifiable	paramètre latent	7/25 (28 %)
+B	Bornes d'incertitude des valeurs	manquant	Partiellement documenté	donnée observable	19/156 (12 %)
+X	Divergences entre sources	contradictoire	Contradictoire	donnée observable	grandeurs avec contradiction 16/33 (48 %)
+K	Nombre de décisions indépendantes observées	non vérifiable	Hypothèse non vérifiable	hypothèse statistique	0/10 (0 %)
+U	Un seul décideur, un seul chemin	non vérifiable	Documenté	hypothèse mathématique	8 épisodes ou segments distincts
+H1	Additivité des critères	non vérifiable	Hypothèse non vérifiable	hypothèse mathématique	7/24 (29 %)
+W	Préférences stables et modèle de décision	non vérifiable	Hypothèse non vérifiable	hypothèse statistique	4/10 (40 %)
+
+Lecture
+
+Le vocabulaire distingue ce qui manque dans les sources (non documenté, partiellement documenté), ce qui est incertain ou contradictoire, ce qui ne peut pas être identifié même avec plus de textes (paramètres latents : préférences, options connues du décideur) et les hypothèses de modèle qu'aucune source ne peut tester. Un statut n'a été changé que sur preuve.
+
+Source : Data/processed/availability_matrix_v2.csv (src/graphs/availability_v2.py) ; v1 conservée : availability_matrix.csv
+3. Observations disponibles, par source et par condition
+
+Auteurs
+
+Arrien
+Diodore de Sicile
+Hérodote
+Justin
+Pline l'Ancien
+Plutarque
+Quinte-Curce
+Strabon
+Xénophon
+
+Conditions
+
+G
+C-seg
+C-alt
+C-unit
+D
+P
+B
+X
+H1
+G
+C-seg
+C-alt
+C-unit
+D
+P
+B
+X
+H1
+0
+10
+20
+30
+40
+50
+60
+auteur / preuve
+Diodore de Sicile, directe
+Hérodote, indirecte
+Pline l'Ancien, directe
+Plutarque, directe
+Quinte-Curce, directe
+Arrien, directe
+Justin, directe
+Strabon, directe
+Strabon, indirecte
+Xénophon, indirecte
+condition
+observations
+179
+observations sélectionnées
+7
+traditions représentées
+18
+indicateurs indirects
+2
+16
+2
+4
+0
+5
+10
+15
+non documenté
+indicateur indirect seulement
+portions documentées
+coût complet documenté
+C-seg : 24 segments narratifs
+segments
+E01
+E02
+E03
+E04
+E05
+E06
+E07
+E08
+E09
+E10
+E11
+E12
+E13
+E14
+E15
+E16
+E17
+E18
+E19
+E20
+E21
+E22
+E23
+E24
+E25
+0
+2
+4
+6
+8
+critere
+D (difficulté)
+P (économie)
+D et P : indicateurs par épisode (25)
+indicateurs
+4. Information nécessaire, information disponible
+code	nécessaire	disponible	dénominateur
+G	l'ensemble 𝒫 des chemins que le décideur pouvait choisir (C-A : au moins ≈ 1 101 chemins pour que α_R1 ≤ 0,05)	10 décisions où une alternative est nommée, sur 7/24 (29 %) segments ; réseau : Route royale (Hérodote, 6 étapes) et 6 étapes de Xénophon, antérieures	24 transitions entre épisodes consécutifs : chacune est un point où un choix a pu exister ; une décision n'est comptée que si une source nomme une option
+C‑seg	le coût C de chacun des 24 segments, dans une même unité	coût complet : 2 segments ; portions : 16 ; indirect seulement : 2 ; rien : 4	les 24 segments narratifs consécutifs du corpus (succession chez Arrien, pas des routes attestées)
+C‑alt	le coût de chaque chemin rival de 𝒫	coût partiel de l'option rejetée : 1 décision (D07 : 12 jours de désert) ; indirect : 1 (D06) ; une route documentée non suivie (Route royale)	les 10 décisions documentées : le coût d'une option ne peut être cherché que là où une option est identifiée (G) ; les options non nommées n'ont pas de dénominateur
+C‑unit	un facteur de conversion entre jours, stades, milles et parasanges, constant le long du chemin (Cor. 6 : seul un facteur commun est inoffensif)	stade ↔ mille : rapport 8 concordant sur 4 des 5 étapes ; parasange = 30 stades (Hdt. 5.53) ; vitesses observées de 40 à 600 stades par jour	les conversions nécessaires : étapes communes à Strabon (stades) et à Pline (milles), parasange, jours ↔ distance
+D	une difficulté D_i par lieu, sur une échelle commune et additive	au moins un indicateur chiffré pour 11 épisodes sur 25 ; pertes propres : 8 épisodes	les 25 épisodes du corpus, sommets du graphe
+P	la valeur P_i qu'avait chaque lieu pour le décideur, avant la décision	indicateurs économiques (butin, trésors, primes) pour 7 épisodes ; valeur de l'option rejetée pour 1 décision (D03, 5 sources)	les 25 épisodes du corpus, sommets du graphe
+B	un intervalle sûr pour chaque paramètre (I1), sinon le régime sans borne (Cor. 4–5)	bornes données par les sources : 10 inférieures, 5 supérieures, 4 intervalles ; enveloppes entre sources pour 30 grandeurs	les observations chiffrées rattachées à C, D ou P : ce sont elles qui auraient besoin de bornes
+X	savoir, pour chaque grandeur, si les sources concordent, se contredisent ou ne parlent pas de la même chose	86 paires comparées dans 33 grandeurs : 33 concordances, 30 contradictions, 23 différences de contexte	les paires d'observations d'une même grandeur, seule unité où concordance et contradiction ont un sens
+K	au moins k* = 4 décisions indépendantes, de mêmes préférences, dont les trois critères sont connus pour l'option retenue et ses rivales (C-D)	10 décisions documentées ; aucune avec les trois critères des options	les 10 décisions documentées
+U	savoir si l'armée suit un seul chemin, décidé par un seul décideur	8 cas : 6 divisions de l'armée, 2 décisions imposées ou contestées par l'armée	les cas documentés ; aucune proportion n'est calculée, faute de dénominateur naturel (une marche commune n'est pas toujours signalée)
+H1	que chaque critère d'un chemin soit la somme de ceux de ses éléments	15 séjours chiffrés (durées non motrices) sur 7 segments et 3 épisodes	les 24 segments : un séjour s'intercale dans un segment
+W	un même vecteur de poids (somme pondérée) pour toutes les décisions (H-STAB)	motifs rapportés pour 9 décisions, dont 4 hors valeur, difficulté et coût (D02, D08, D09, D10)	les 10 décisions documentées
+5. Absence de donnée ou impossibilité d'identification ?
+G
+C-seg
+C-alt
+C-unit
+D
+P
+B
+0
+1
+2
+3
+4
+statut de la composante
+Documenté
+Partiellement documenté
+Incertain
+Contradictoire
+Non documenté
+Non identifiable
+Hypothèse non vérifiable
+condition
+composantes
+code	composante	nature	statut	disponible	type de limite
+G	réseau des routes en 334–323	indicateur indirect	Partiellement documenté	Route royale (Hdt.), route de Cyrus (Xén.) ; AWMC : 5 tronçons avant 330 sur 732 ; Pleiades : 1 relation datée avant 330	lacune comblable en partie (géographie achéménide : tablettes de Persépolis)
+G	alternatives nommées à un point de décision	donnée observable	Partiellement documenté	10 décisions, 7/24 segments	inventaire non exhaustif
+G	ensemble des options connues du décideur (𝒫)	paramètre latent	Non identifiable	aucune source	limite historique fondamentale
+C-seg	coût complet d'un segment	donnée observable	Partiellement documenté	2/24 segments	limite des sources
+C-seg	portions chiffrées (jours, stades, étapes)	donnée observable	Partiellement documenté	18/24 segments	lacune en partie comblée
+C-seg	indicateurs indirects (autres voyages, distances géographiques)	indicateur indirect	Partiellement documenté	9 observations	ne remplacent pas un coût observé
+C-alt	coût d'une option rejetée	donnée observable	Partiellement documenté	partiel : 1/10 décisions ; complet : 0/10	limite historique fondamentale
+C-alt	coût d'une route documentée non suivie	indicateur indirect	Partiellement documenté	Route royale (Hdt. 5.52–53)	autre époque, autre voyageur
+C-unit	stade ↔ mille	indicateur indirect	Partiellement documenté	4/5 étapes concordantes (× 8)	—
+C-unit	parasange ↔ stade	donnée observable	Documenté	30 stades (Hdt. 5.53, au conditionnel)	une seule source
+C-unit	jours ↔ distance (vitesse)	indicateur indirect	Incertain	40 à 600 stades par jour (× 15.0)	limite fondamentale : la vitesse dépend du contexte
+C-unit	longueur absolue du stade	hypothèse mathématique	Hypothèse non vérifiable	facteur commun	sans effet (Cor. 6)
+D	indicateurs par épisode	indicateur indirect	Partiellement documenté	11/25 épisodes	lacune en partie comblée
+D	difficulté D_i sur une échelle commune	paramètre latent	Non identifiable	exige une règle d'agrégation	limite du modèle
+P	indicateurs économiques (trésors, butin, primes)	indicateur indirect	Partiellement documenté	7/25 épisodes	ex post, pas la valeur attendue
+P	valeur d'une option rejetée (offres de Darius)	donnée observable	Contradictoire	10 000 (Arrien, Plutarque) ou 30 000 talents (vulgate)	une seule décision
+P	valeur pour le décideur (préférence)	paramètre latent	Non identifiable	aucune source	limite historique fondamentale
+B	bornes données par les sources	donnée observable	Partiellement documenté	19/156 observations	—
+B	enveloppes entre sources	indicateur indirect	Partiellement documenté	30 grandeurs	bornes prudentes seulement (Cor. 1)
+B	bornes sûres pour tous les paramètres	donnée observable	Non documenté	—	non comblable par les sources ; le régime sans borne (Cor. 4–5) s'en passe
+
+Lecture
+
+Une même condition mêle souvent des composantes documentées en partie et une composante non identifiable. P en est l'exemple : les trésors sont chiffrés pour plusieurs épisodes, mais la valeur que le décideur attendait est un paramètre latent qu'aucune source n'observe.
+
+6. Les preuves d'une condition
+
+Condition
+
+Statut v2 : Partiellement documenté (v1 : manquant). 47 indicateurs rattachés à un épisode (pertes propres, pertes adverses, durées de siège, forces adverses, blessure du roi) et 11 pour des épisodes intermédiaires. Les pertes divergent souvent entre traditions (18 paires contradictoires sur 30 comparables).
+Conséquence pour le test : un D_i exige une agrégation choisie par le modélisateur : ce serait une hypothèse, pas une donnée. Les tests de compromis (T-PE, T-WS) restent impossibles ; le Cor. 4 s'en passe.
+Recherches effectuées : pertes, durées de siège, forces adverses et blessures dans les cinq récits
+Rôle mathématique : spécifique à une méthode (tests de compromis ; inutile au test dégénéré du Cor. 4)
+
+Observations
+
+Concordances et contradictions
+
+Manques (Neo4j)
+
+7. Conséquences pour chaque méthode
+methode	description	données manquantes	hypothèses non vérifiées	calculable ?
+T-PE sous I0	efficacité de Pareto, information exacte	G, C-seg, C-alt, C-unit, D, P	U (contredite localement), H1	non
+T-WS sous I0	chemin supporté (somme pondérée)	G, C-seg, C-alt, C-unit, D, P	U (contredite localement), H1, W	non
+Prop. 1 sous I1	erreurs bornées ±ε (boîtes)	G, C-seg, C-alt, C-unit, D, P, B	U (contredite localement), H1, W	non
+Cor. 4–5 sous I2-∞ / I3	P et D inconnus, sans borne : le test ne porte plus que sur C	G, C-seg, C-alt, C-unit	U (contredite localement), H1	non
+Décisions multiples (C-D)	intersection des régions de poids	G, C-seg, C-alt, C-unit, D, P, B	K, U (contredite localement), H1, W	non
+LR d'E2 (α, β)	force de la preuve contre un modèle nul	G, C-seg, C-alt, C-unit, D, P, B	K, U (contredite localement), H1, W	non
+condition	exigence	état
+C-A alternatives	≈ 1 101 chemins possibles connus	G non identifiable : α incalculable
+C-B précision	erreur ≤ 5 %	30 paires contradictoires, écart médian 43 % : au moins une source dépasse 5 %
+C-C données manquantes	au minimum le coût de toutes les alternatives (Cor. 4)	coût complet d'une option rejetée : 0/10 décisions
+C-D décisions	4 décisions indépendantes exploitables	10 décisions documentées, 0 exploitable
+
+Lecture
+
+Indépendance des décisions : exigée seulement par les décisions multiples et le cumul des preuves. Additivité (H1) et un seul décideur (U) : exigés par toutes les méthodes telles qu'elles sont formulées. Préférences stables (W) : seulement T-WS et la région de poids ; T-PE ne les suppose pas. Entre traditions dont l'indépendance est établie : 5 concordances, 11 contradictions.
+
+8. Avant / après, et ce qui est établi
+code	avant	après	établi	limite restante
+G	non identifiable	Non identifiable	10 points de choix attestés, avec preuve vérifiée ; le réseau antérieur à 334 est documenté pour la Route royale et la route de Cyrus ; les couches de routes disponibles sont essentiellement romaines (vérifié).	limite historique fondamentale (connaissance du décideur) + lacune comblable en partie (géographie historique achéménide : tablettes de Persépolis, non exploitées ici)
+C‑seg	manquant	Partiellement documenté	au moins une portion chiffrée pour 18 segments sur 24 (v1 : 9) ; un second coût complet (Pline) ; des indicateurs indirects (Hérodote, Xénophon) pour 3 segments, signalés comme tels.	lacune en partie comblée ; le reste est une limite des sources (les récits ne chiffrent pas chaque étape)
+C‑alt	manquant	Partiellement documenté	une alternative chiffrée en partie (D07) et une route documentée non suivie ; v1 : 0.	limite historique fondamentale : les sources chiffrent rarement ce qui n'a pas été fait
+C‑unit	incertain	Incertain	la conversion stade ↔ mille est vérifiée (4 étapes sur 5) ; la parasange est convertie par sa source ; l'écart des vitesses est mesuré.	limite fondamentale pour la conversion jours ↔ distance ; l'échelle commune est sans effet
+D	manquant	Partiellement documenté	indicateurs pour 11 épisodes (v1 : 7), avec leurs divergences mesurées.	lacune en partie comblée ; l'échelle commune est une limite de modèle, non documentaire
+P	non identifiable	Non identifiable	indicateurs économiques pour 7 épisodes (v1 : 2), dont plusieurs concordants (Persépolis, Ecbatane) ; une valeur d'option rejetée chiffrée.	limite fondamentale : la préférence est latente, pas seulement non documentée
+B	manquant	Partiellement documenté	les bornes explicites sont recensées ; l'écart minimal implicite des contradictions est calculé.	limite des sources (approximations) ; non comblable par la recherche documentaire
+X	contradictoire	Contradictoire	les divergences sont classées en concordances, vraies contradictions et différences de contexte (v1 : 4 divergences et 2 concordances citées).	limite historique fondamentale quand deux traditions se contredisent sans arbitre
+K	non vérifiable	Hypothèse non vérifiable	10 décisions avec preuve vérifiée (v1 : aucune inventoriée).	hypothèse statistique invérifiable ; le nombre de décisions n'est pas le facteur limitant
+U	non vérifiable	Documenté	la violation est documentée et localisée.	limite du modèle (hypothèse simplificatrice), pas des sources
+H1	non vérifiable	Hypothèse non vérifiable	les séjours sont séparés des coûts de déplacement (v1 les mêlait dans les citations).	hypothèse mathématique invérifiable avec ces sources
+W	non vérifiable	Hypothèse non vérifiable	les motifs rapportés sont inventoriés avec preuve.	hypothèse invérifiable ; limite du modèle
+
+Nous pouvons établir
+
+où les sources chiffrent le trajet : coût complet de 2 segments, portions pour 16 autres ;
+10 choix d'itinéraire attestés et 8 divisions de l'armée, preuves à l'appui ;
+les vraies contradictions entre sources, distinguées des différences de contexte ;
+qu'aucune méthode du projet n'est calculable avec ces sources, et pourquoi.
+
+Nous ne pouvons pas établir
+
+qu'Alexandre était optimal, ni qu'il ne l'était pas ;
+les options qu'il connaissait, ni la valeur qu'il attachait aux lieux (paramètres latents) ;
+une valeur, une difficulté ou un rang pour un lieu réel (ce que le projet s'interdit).
+
+Limites
+
+Lecture vérifiée mécaniquement (chaque extrait est retrouvé dans son texte), mais faite par un assistant d'IA : à relire par l'équipe. Quinte-Curce est lu en latin, sans les suppléments modernes (Freinsheim). Hérodote et Xénophon sont des indicateurs indirects (autres voyages, autres dates), jamais des itinéraires proposés. C'est un constat sur l'information disponible, pas un jugement sur Alexandre.

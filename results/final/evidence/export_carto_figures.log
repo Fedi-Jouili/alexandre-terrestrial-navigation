@@ -1,0 +1,32 @@
+{
+ "carte_historique_complete": [
+  "results/final/figures/cartographie/carte_historique_complete.png",
+  "results/final/figures/cartographie/carte_historique_complete.svg",
+  "results/final/figures/cartographie/carte_historique_complete.pdf"
+ ],
+ "carte_historique_climat": [
+  "results/final/figures/cartographie/carte_historique_climat.png",
+  "results/final/figures/cartographie/carte_historique_climat.svg",
+  "results/final/figures/cartographie/carte_historique_climat.pdf"
+ ],
+ "carte_historique_hydrographie": [
+  "results/final/figures/cartographie/carte_historique_hydrographie.png",
+  "results/final/figures/cartographie/carte_historique_hydrographie.svg",
+  "results/final/figures/cartographie/carte_historique_hydrographie.pdf"
+ ],
+ "trajectoires_reseau_abstrait": [
+  "results/final/figures/cartographie/trajectoires_reseau_abstrait.png",
+  "results/final/figures/cartographie/trajectoires_reseau_abstrait.svg",
+  "results/final/figures/cartographie/trajectoires_reseau_abstrait.pdf"
+ ],
+ "front_pareto_solutions": [
+  "results/final/figures/cartographie/front_pareto_solutions.png",
+  "results/final/figures/cartographie/front_pareto_solutions.svg",
+  "results/final/figures/cartographie/front_pareto_solutions.pdf"
+ ],
+ "avant_apres_neo4j": [
+  "results/final/figures/cartographie/avant_apres_neo4j.png",
+  "results/final/figures/cartographie/avant_apres_neo4j.svg",
+  "results/final/figures/cartographie/avant_apres_neo4j.pdf"
+ ]
+}

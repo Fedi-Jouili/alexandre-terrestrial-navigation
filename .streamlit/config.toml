@@ -1,0 +1,31 @@
+# Thème du dashboard (identité du projet : bleu nuit, or antique, parchemin, vert, brique).
+[theme]
+base = "light"
+primaryColor = "#973E35"
+backgroundColor = "#FBF8F1"
+secondaryBackgroundColor = "#F0E8D8"
+textColor = "#142C3D"
+font = "sans serif"
+headingFont = "serif"
+baseRadius = "small"
+borderColor = "#D9CDB4"
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#142C3D"
+textColor = "#F5F0E6"
+secondaryBackgroundColor = "#1E3A4F"
+borderColor = "#B39457"
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+# Adresse affichée au démarrage. La fixer évite que Streamlit interroge un service externe pour afficher
+# l'adresse IP publique de la machine (« External URL ») : aucun appel réseau sortant au lancement.
+serverAddress = "localhost"
+
+[client]
+toolbarMode = "minimal"

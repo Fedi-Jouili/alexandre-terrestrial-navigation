@@ -1,0 +1,28 @@
+,identifiant,nom,coordonnées,date / période,type / catégorie,précision de localisation,atelier / monnaie,population,texte / description
+pleiades/pleiades-locations-latest.csv.gz,✔,✔,✔,✔,✔,✔,,,✔
+pleiades/pleiades-names-latest.csv.gz,✔,✔,✔,✔,,✔,,,✔
+pleiades/pleiades-places-latest.csv.gz,✔,✔,✔,✔,✔,✔,,,✔
+awmc/Cultural-Data__roads__roads.geojson,✔,✔,✔,✔,✔,,,,
+awmc/Physical Data__inland_water__inland-water-OSM.geojson,✔,✔,✔,✔,✔,,,,
+awmc/Physical Data__open_water_osm_edits__OE_SW_Africa.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Adriatic_Tyrhhenian.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Aegean.geojson,✔,✔,,✔,✔,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Arabian.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Atlantic.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Black_Sea.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Caspian.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Central_Arctic.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_East_Arctic.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_East_Med.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Greenland_Iceland.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Iberia.geojson,,✔,,✔,✔,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Indian_Ocean.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Ivory_Coast.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Persian_Sea.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_Red_Sea.geojson,✔,,,,,,,,
+awmc/Physical Data__open_water_osm_edits__OW_SE_Africa.geojson,✔,,,,,,,,
+other_sources/search_results_documentary.csv,✔,✔,,✔,,,,,
+natural_earth/ne_10m_land,,,,,,,,,
+natural_earth/ne_10m_coastline,,,,,,,,,
+natural_earth/ne_10m_rivers_lake_centerlines,✔,✔,,,,,,,
+natural_earth/ne_10m_lakes,✔,✔,,✔,,,,,

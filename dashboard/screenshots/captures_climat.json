@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-18T12:59:25",
+  "url": "http://127.0.0.1:8501",
+  "mode": "Présentation",
+  "navigateur": "msedge.exe",
+  "pages": [
+    {
+      "app": true,
+      "script": "notRunning",
+      "connection": "CONNECTED",
+      "running": "",
+      "skeleton": 0,
+      "title": "Cartographie et comparaison des trajectoires",
+      "plots": 8,
+      "drawn": 8,
+      "exceptions": 0,
+      "errors": [],
+      "height": 3046,
+      "fichier": "dashboard/screenshots/18_cartographie_climat.png",
+      "largeur": 1600,
+      "hauteur_capture": 3046
+    }
+  ]
+}

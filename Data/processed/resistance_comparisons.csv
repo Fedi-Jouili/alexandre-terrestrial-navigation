@@ -1,0 +1,55 @@
+episode,critere,a,b,tradition_a,tradition_b,independantes,ecart_relatif,verdict
+E02,R2,R001,R002,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,compatible (bornes)
+E02,R2,R001,A001,"vulgate (Diodore, Quinte-Curce, Justin)","Arrien (Ptolémée, Aristobule)",True,,incompatible (bornes)
+E02,R2,R002,A001,"vulgate (Diodore, Quinte-Curce, Justin)","Arrien (Ptolémée, Aristobule)",True,0.933,contradiction
+E02,R3,R023,A004,"Arrien (Ptolémée, Aristobule)","Arrien (Ptolémée, Aristobule)",False,0.704,contradiction
+E02,R3,R023,A005,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.109,contradiction
+E02,R3,A004,A005,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.736,contradiction
+E02,R4,A002,A003,"vulgate (Diodore, Quinte-Curce, Justin)",Plutarque (sources multiples),True,,compatible (bornes)
+E07,R2,R003,R004,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,compatible (bornes)
+E07,R2,R003,R005,"Arrien (Ptolémée, Aristobule)",Plutarque (sources multiples),True,0.0,concordance
+E07,R2,R003,R006,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.167,contradiction
+E07,R2,R004,R005,"vulgate (Diodore, Quinte-Curce, Justin)",Plutarque (sources multiples),True,,compatible (bornes)
+E07,R2,R004,R006,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,compatible (bornes)
+E07,R2,R005,R006,Plutarque (sources multiples),"vulgate (Diodore, Quinte-Curce, Justin)",True,0.167,contradiction
+E07,R3,A019,A022,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,0.004,concordance
+E07,R3,A019,A024,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,0.378,contradiction
+E07,R3,A022,A024,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,0.381,contradiction
+E07,R4,A017,A018,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,incompatible (bornes)
+E07,R4,A017,A020,"Arrien (Ptolémée, Aristobule)",Plutarque (sources multiples),True,,incompatible (bornes)
+E07,R4,A017,A021,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.091,concordance
+E07,R4,A017,A023,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.29,contradiction
+E07,R4,A018,A020,"vulgate (Diodore, Quinte-Curce, Justin)",Plutarque (sources multiples),True,,compatible (bornes)
+E07,R4,A018,A021,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,compatible (bornes)
+E07,R4,A018,A023,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,incompatible (bornes)
+E07,R4,A020,A021,Plutarque (sources multiples),"vulgate (Diodore, Quinte-Curce, Justin)",True,,compatible (bornes)
+E07,R4,A020,A023,Plutarque (sources multiples),"vulgate (Diodore, Quinte-Curce, Justin)",True,,incompatible (bornes)
+E07,R4,A021,A023,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,0.355,contradiction
+E08,R1,O01,O02,Plutarque (sources multiples),"vulgate (Diodore, Quinte-Curce, Justin)",True,0.0,concordance
+E08,R1,O01,A029,Plutarque (sources multiples),"vulgate (Diodore, Quinte-Curce, Justin)",True,0.0,concordance
+E08,R1,O02,A029,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,0.0,concordance
+E08,R4,R020,R021,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,incompatible (bornes)
+E08,R4,R020,A027,"vulgate (Diodore, Quinte-Curce, Justin)","Arrien (Ptolémée, Aristobule)",True,,compatible (bornes)
+E08,R4,R021,A027,"vulgate (Diodore, Quinte-Curce, Justin)","Arrien (Ptolémée, Aristobule)",True,0.25,contradiction
+E12,R2,R007,R008,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,compatible (bornes)
+E12,R2,R007,R009,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.38,contradiction
+E12,R2,R007,A040,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.519,contradiction
+E12,R2,R008,R009,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,incompatible (bornes)
+E12,R2,R008,A040,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,incompatible (bornes)
+E12,R2,R009,A040,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,0.225,contradiction
+E12,R3,K0043,A037,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.8,contradiction
+E12,R3,K0043,A039,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,compatible (bornes)
+E12,R3,A037,A039,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,incompatible (bornes)
+E12,R4,K0044,A036,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,compatible (bornes)
+E12,R4,K0044,A038,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.867,contradiction
+E12,R4,A036,A038,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,incompatible (bornes)
+E15,R2,R010,R011,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.378,contradiction
+E15,R2,R010,R012,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,compatible (bornes)
+E15,R2,R011,R012,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,compatible (bornes)
+E19,R1,R022,K0100,"vulgate (Diodore, Quinte-Curce, Justin)","Arrien (Ptolémée, Aristobule)",True,,compatible (bornes)
+E20,R2,R014,R015,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,incompatible (bornes)
+E20,R2,R014,R016,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,0.0,concordance
+E20,R2,R015,R016,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,,incompatible (bornes)
+E20,R3,A070,A072,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,incompatible (bornes)
+E20,R4,K0105,A071,"Arrien (Ptolémée, Aristobule)","vulgate (Diodore, Quinte-Curce, Justin)",True,,compatible (bornes)
+E22,R2,R017,R018,"vulgate (Diodore, Quinte-Curce, Justin)","vulgate (Diodore, Quinte-Curce, Justin)",False,0.1,concordance

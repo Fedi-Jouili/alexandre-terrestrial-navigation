@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-17T14:49:59",
+ "url": "http://127.0.0.1:8502",
+ "largeur": 1600,
+ "pages": {
+  "Présentation": {
+   "accueil": {
+    "title": "Aide à la navigation terrestre par la recherche opérationnelle",
+    "widgets": {},
+    "plots": 0,
+    "maps": 0,
+    "dataframes": 0,
+    "tables_md": 0,
+    "kpis": 8,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2099,
+    "chars": 4988,
+    "secondes_chargement": 5.1,
+    "capture": "tour_01_accueil_P.png"
+   },
+   "contexte": {
+    "title": "Contexte historique",
+    "widgets": {
+     "stSelectbox": [
+      "Événement"
+     ],
+     "stMultiSelect": [
+      "",
+      ""
+     ],
+     "stSlider": [
+      ""
+     ],
+     "stExpander": [
+      "keyboard_arrow_right"
+     ]
+    },
+    "plots": 2,
+    "maps": 1,
+    "dataframes": 1,
+    "tables_md": 1,
+    "kpis": 0,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2429,
+    "chars": 2299,
+    "secondes_chargement": 3.7,
+    "capture": "tour_02_contexte_P.png"
+   },
+   "atlas": {
+    "title": "Atlas de la campagne",
+    "widgets": {
+     "stSlider": [
+      "Année (av. J.-C., chronologie conventionnelle)"
+     ]
+    },
+    "plots": 4,
+    "maps": 4,
+    "dataframes": 0,
+    "tables_md": 0,
+    "kpis": 0,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 3979,
+    "chars": 5351,
+    "secondes_chargement": 3.0,
+    "capture": "tour_03_atlas_P.png"
+   },
+   "donnees": {
+    "title": "Données et qualité",
+    "widgets": {},
+    "plots": 3,
+    "maps": 0,
+    "dataframes": 2,
+    "tables_md": 2,
+    "kpis": 0,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2962,
+    "chars": 2564,
+    "secondes_chargement": 3.1,
+    "capture": "tour_04_donnees_P.png"
+   },
+   "neo4j": {
+    "title": "Graphe de provenance (Neo4j)",
+    "widgets": {
+     "stSelectbox": [
+      "Type d'entité",
+      "Entité",
+      "Requête",
+      "Condition"
+     ],
+     "stMultiSelect": [
+      "Types de nœuds affichés"
+     ],
+     "stSlider": [
+      "Chemins max."
+     ],
+     "stRadio": [
+      "Profondeur"
+     ],
+     "stDownloadButton": [
+      "Exporter le résultat (CSV)"
+     ],
+     "stExpander": [
+      "keyboard_arrow_right"
+     ]
+    },
+    "plots": 2,
+    "maps": 0,
+    "dataframes": 4,
+    "tables_md": 4,
+    "kpis": 0,
+    "latex": 0,
+    "code": 2,
+    "images": 0,
+    "alerts": [
+     {
+      "type": "Success",
+      "text": "Base Neo4j 5.26.35 (community) en service : 10 974 nœuds, 38 299 relations. Les résultats ci-dessous sont calculés à la volée."
+     }
+    ],
+    "exceptions": [],
+    "height": 4123,
+    "chars": 4417,
+    "secondes_chargement": 4.1,
+    "capture": "tour_05_neo4j_P.png"
+   },
+   "modele": {
+    "title": "Modélisation mathématique",
+    "widgets": {},
+    "plots": 1,
+    "maps": 0,
+    "dataframes": 2,
+    "tables_md": 2,
+    "kpis": 0,
+    "latex": 5,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2305,
+    "chars": 4279,
+    "secondes_chargement": 3.6,
+    "capture": "tour_06_modele_P.png"
+   },
+   "laboratoire": {
+    "title": "Laboratoire d'optimisation",
+    "widgets": {
+     "stSelectbox": [
+      "Instance abstraite",
+      "Décision observée (chemin efficace)"
+     ],
+     "stSlider": [
+      "Poids de la valeur P",
+      "Poids de la difficulté D",
+      "Poids du coût C"
+     ],
+     "stRadio": [
+      "Règle de décision",
+      "D'où vient le chemin « observé » ?"
+     ],
+     "stCheckbox": [
+      "Appliquer aussi les budgets à la somme pondérée"
+     ]
+    },
+    "plots": 4,
+    "maps": 0,
+    "dataframes": 0,
+    "tables_md": 1,
+    "kpis": 0,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2822,
+    "chars": 2780,
+    "secondes_chargement": 3.1,
+    "capture": "tour_07_laboratoire_P.png"
+   },
+   "e1": {
+    "title": "E1 — Les méthodes simples trouvent-elles l'optimum ?",
+    "widgets": {
+     "stRadio": [
+      "Strate"
+     ]
+    },
+    "plots": 7,
+    "maps": 0,
+    "dataframes": 1,
+    "tables_md": 1,
+    "kpis": 0,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 3783,
+    "chars": 4496,
+    "secondes_chargement": 3.1,
+    "capture": "tour_08_e1_P.png"
+   },
+   "e2": {
+    "title": "E2 — Peut-on reconnaître un optimisateur à ses choix ?",
+    "widgets": {
+     "stSlider": [
+      "w_P",
+      "w_D",
+      "w_C"
+     ]
+    },
+    "plots": 7,
+    "maps": 0,
+    "dataframes": 0,
+    "tables_md": 2,
+    "kpis": 0,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 4299,
+    "chars": 6064,
+    "secondes_chargement": 3.0,
+    "capture": "tour_09_e2_P.png"
+   },
+   "incertitude": {
+    "title": "Incertitude et analyse de sensibilité",
+    "widgets": {
+     "stMultiSelect": [
+      "Paramètres incertains"
+     ],
+     "stSlider": [
+      "Incertitude relative ε (chaque valeur est connue à ±ε près)"
+     ]
+    },
+    "plots": 2,
+    "maps": 0,
+    "dataframes": 1,
+    "tables_md": 1,
+    "kpis": 0,
+    "latex": 1,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2516,
+    "chars": 3861,
+    "secondes_chargement": 3.1,
+    "capture": "tour_10_incertitude_P.png"
+   },
+   "armee": {
+    "title": "Fiche historique de l'armée",
+    "widgets": {
+     "stSelectbox": [
+      ""
+     ],
+     "stExpander": [
+      "keyboard_arrow_right"
+     ]
+    },
+    "plots": 2,
+    "maps": 0,
+    "dataframes": 0,
+    "tables_md": 4,
+    "kpis": 4,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2652,
+    "chars": 3893,
+    "secondes_chargement": 3.1,
+    "capture": "tour_11_armee_P.png"
+   },
+   "logistique": {
+    "title": "Logistique et climat",
+    "widgets": {
+     "stSlider": [
+      "Mois"
+     ],
+     "stRadio": [
+      "Cas d'étude"
+     ],
+     "stExpander": [
+      "keyboard_arrow_right"
+     ]
+    },
+    "plots": 2,
+    "maps": 1,
+    "dataframes": 0,
+    "tables_md": 5,
+    "kpis": 3,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2430,
+    "chars": 3300,
+    "secondes_chargement": 3.1,
+    "capture": "tour_12_logistique_P.png"
+   },
+   "cartographie": {
+    "title": "Cartographie et comparaison des trajectoires",
+    "widgets": {
+     "stSelectbox": [
+      "fond de carte",
+      "fiche d'un épisode (ou cliquer sur la carte)",
+      "réseau (lu dans Neo4j)"
+     ],
+     "stMultiSelect": [
+      "couches affichées",
+      "type d'épisode",
+      "itinéraires décrits",
+      "région (étiquette AWMC la plus proche)",
+      "contraintes actives (désactiver = recalcul en mémoire, rien n'est écrit)",
+      "trajectoires affichées",
+      "critères comparés (critères des modèles du projet)"
+     ],
+     "stSlider": [
+      "période (av. J.-C.)",
+      "mois (climat moderne)",
+      "chronologie : afficher les épisodes jusqu'à l'année",
+      "mois de départ",
+      "facteur de neige s",
+      "point du front de Pareto",
+      "scénario 2 : mois de départ"
+     ],
+     "stRadio": [
+      "méthode"
+     ],
+     "stCheckbox": [
+      "noms des épisodes sur la carte",
+      "transmettre les contraintes SUBJECT_TO au solveur",
+      "attente permise aux étapes",
+      "scénario 2 : transmettre les contraintes SUBJECT_TO"
+     ],
+     "stNumberInput": [
+      "budget ε (j sans eau ; −1 = aucun)"
+     ],
+     "stExpander": [
+      "keyboard_arrow_down",
+      "keyboard_arrow_down",
+      "keyboard_arrow_right"
+     ]
+    },
+    "plots": 7,
+    "maps": 1,
+    "dataframes": 3,
+    "tables_md": 2,
+    "kpis": 5,
+    "latex": 0,
+    "code": 20,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 3821,
+    "chars": 5764,
+    "secondes_chargement": 3.7,
+    "capture": "tour_13_cartographie_P.png"
+   },
+   "decision": {
+    "title": "Aide à la décision sur réseaux expérimentaux",
+    "widgets": {
+     "stSelectbox": [
+      "Réseau expérimental (lu dans Neo4j)"
+     ],
+     "stSlider": [
+      "mois de départ",
+      "facteur de neige s",
+      "mois de départ",
+      "facteur de neige s"
+     ],
+     "stRadio": [
+      "méthode",
+      "information transmise au solveur",
+      "méthode",
+      "information transmise au solveur"
+     ],
+     "stCheckbox": [
+      "attente permise aux étapes",
+      "attente permise aux étapes"
+     ],
+     "stButton": [
+      "Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j"
+     ],
+     "stNumberInput": [
+      "budget ε de jours sans eau (−1 = sans limite)",
+      "budget ε de jours sans eau (−1 = sans limite)"
+     ],
+     "stExpander": [
+      "keyboard_arrow_right",
+      "keyboard_arrow_down",
+      "keyboard_arrow_right"
+     ]
+    },
+    "plots": 2,
+    "maps": 0,
+    "dataframes": 6,
+    "tables_md": 4,
+    "kpis": 4,
+    "latex": 0,
+    "code": 10,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 3422,
+    "chars": 2976,
+    "secondes_chargement": 3.1,
+    "capture": "tour_14_decision_P.png"
+   },
+   "couplage": {
+    "title": "Valeur ajoutée du couplage et validation des modèles",
+    "widgets": {
+     "stExpander": [
+      "keyboard_arrow_right"
+     ]
+    },
+    "plots": 2,
+    "maps": 0,
+    "dataframes": 0,
+    "tables_md": 3,
+    "kpis": 8,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2449,
+    "chars": 3889,
+    "secondes_chargement": 3.1,
+    "capture": "tour_15_couplage_P.png"
+   },
+   "episodes": {
+    "title": "Analyse documentaire des épisodes",
+    "widgets": {
+     "stSelectbox": [
+      "Épisode"
+     ],
+     "stExpander": [
+      "keyboard_arrow_right"
+     ]
+    },
+    "plots": 2,
+    "maps": 0,
+    "dataframes": 0,
+    "tables_md": 3,
+    "kpis": 4,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 2651,
+    "chars": 3641,
+    "secondes_chargement": 3.1,
+    "capture": "tour_16_episodes_P.png"
+   },
+   "testabilite": {
+    "title": "Testabilité historique",
+    "widgets": {
+     "stSelectbox": [
+      "Condition"
+     ],
+     "stMultiSelect": [
+      "Auteurs",
+      "Conditions"
+     ],
+     "stTabs": [
+      ""
+     ]
+    },
+    "plots": 5,
+    "maps": 0,
+    "dataframes": 3,
+    "tables_md": 7,
+    "kpis": 8,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 8902,
+    "chars": 17132,
+    "secondes_chargement": 3.1,
+    "capture": "tour_17_testabilite_P.png"
+   },
+   "conclusions": {
+    "title": "Conclusions",
+    "widgets": {},
+    "plots": 0,
+    "maps": 0,
+    "dataframes": 1,
+    "tables_md": 1,
+    "kpis": 0,
+    "latex": 0,
+    "code": 0,
+    "images": 0,
+    "alerts": [],
+    "exceptions": [],
+    "height": 3084,
+    "chars": 8071,
+    "secondes_chargement": 3.1,
+    "capture": "tour_18_conclusions_P.png"
+   }
+  }
+ }
+}

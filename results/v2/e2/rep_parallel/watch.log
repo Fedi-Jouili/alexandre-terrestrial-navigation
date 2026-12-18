@@ -1,0 +1,5 @@
+2026-12-11T21:37:30 début ; surveillés : {'geo_n14_d0.35_r0.0': (28336, 12), 'geo_n14_d0.35_r0.5': (6276, 3), 'geo_n14_d0.35_r0.9': (26684, 1)}
+2026-12-11T22:08:14 geo_n14_d0.35_r0.9 : instance écrite (2 lignes) ; processus 26684 arrêté
+2026-12-11T23:15:19 geo_n14_d0.35_r0.5 : instance écrite (4 lignes) ; processus 6276 arrêté
+2026-12-11T23:25:59 geo_n14_d0.35_r0.0 : instance écrite (13 lignes) ; processus 28336 arrêté
+2026-12-11T23:26:19 fin

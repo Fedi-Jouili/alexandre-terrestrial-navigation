@@ -1,0 +1,47 @@
+place_id,indicator,value,value_detail,category,source_id,note
+pleiades:29573,port_antique_a_moins_de_10km,False,Al Hadd (616.9 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:29573,type_pleiades,"region, label",,fait documenté (classification Pleiades),pleiades,
+pleiades:511260,port_antique_a_moins_de_10km,False,Harpagion (34.9 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:511260,type_pleiades,river,,fait documenté (classification Pleiades),pleiades,
+pleiades:550595,port_antique_a_moins_de_10km,True,Aianteion (5.5 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:550595,type_pleiades,settlement,,fait documenté (classification Pleiades),pleiades,
+pleiades:550867,port_antique_a_moins_de_10km,False,"Palaia Smyrna, Naulochon (77.6 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:550867,type_pleiades,settlement,,fait documenté (classification Pleiades),pleiades,
+pleiades:59687,port_antique_a_moins_de_10km,False,R Anamis (1785.0 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:59687,type_pleiades,"fortified-settlement, mountain",,fait documenté (classification Pleiades),pleiades,
+pleiades:59837,port_antique_a_moins_de_10km,False,Neoptana (1754.1 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:59837,type_pleiades,river,,fait documenté (classification Pleiades),pleiades,
+pleiades:59839,port_antique_a_moins_de_10km,False,Al Hadd (1864.4 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:59839,type_pleiades,river,,fait documenté (classification Pleiades),pleiades,
+pleiades:59911,port_antique_a_moins_de_10km,False,Al Hadd (1557.4 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:59911,type_pleiades,"label, people",,fait documenté (classification Pleiades),pleiades,
+pleiades:599636,port_antique_a_moins_de_10km,True,"Halicarnasse, port of Pedasa, Zephyrion (0.9 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:599636,type_pleiades,"settlement, port, monument",,fait documenté (classification Pleiades),pleiades,
+pleiades:599799,port_antique_a_moins_de_10km,True,Milet (0.0 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:599799,type_pleiades,"settlement, port, archaeological-site",,fait documenté (classification Pleiades),pleiades,
+pleiades:609393,port_antique_a_moins_de_10km,False,Elaios on R Elaeus (173.1 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:609393,type_pleiades,settlement,,fait documenté (classification Pleiades),pleiades,
+pleiades:658490,port_antique_a_moins_de_10km,True,"Issus, Isso, Nikopolis (1.5 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:658490,type_pleiades,"settlement, archaeological-site",,fait documenté (classification Pleiades),pleiades,
+pleiades:678437,port_antique_a_moins_de_10km,True,"Tyr ""Port Sud - Bassin Est"" is not a port but a landfill (0.7 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:678437,type_pleiades,"settlement, settlement-modern, findspot",,fait documenté (classification Pleiades),pleiades,
+pleiades:687902,port_antique_a_moins_de_10km,True,"Anthedon, Agrippias (3.6 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:687902,type_pleiades,"settlement, port",,fait documenté (classification Pleiades),pleiades,
+pleiades:716520,port_antique_a_moins_de_10km,False,"Catabathmus Maior, Plunos, Plynos, Plynus, Tetrapyrgia (263.6 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:716520,type_pleiades,"oasis, settlement, temple-2",,fait documenté (classification Pleiades),pleiades,
+pleiades:736963,port_antique_a_moins_de_10km,False,"Ayn Sukhna, at Portrait Hotel (109.3 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:736963,type_pleiades,"urban, settlement, archaeological-site",,fait documenté (classification Pleiades),pleiades,
+pleiades:874478,port_antique_a_moins_de_10km,False,R Adienus (557.0 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:874478,type_pleiades,settlement,,fait documenté (classification Pleiades),pleiades,
+pleiades:893951,port_antique_a_moins_de_10km,False,"Charax Spasinou, Alexandria, Antiochia (348.9 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:893951,type_pleiades,"urban, settlement, archaeological-site",,fait documenté (classification Pleiades),pleiades,
+pleiades:894056,port_antique_a_moins_de_10km,False,"Charax Spasinou, Alexandria, Antiochia (370.9 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:894056,type_pleiades,"settlement, archaeological-site, findspot",,fait documenté (classification Pleiades),pleiades,
+pleiades:903021,port_antique_a_moins_de_10km,False,"Charax Spasinou, Alexandria, Antiochia (442.1 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:903021,type_pleiades,"settlement, archaeological-site",,fait documenté (classification Pleiades),pleiades,
+pleiades:912936,port_antique_a_moins_de_10km,False,"Charax Spasinou, Alexandria, Antiochia (156.2 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:912936,type_pleiades,"findspot, settlement, archaeological-site, palace-complex",,fait documenté (classification Pleiades),pleiades,
+pleiades:922695,port_antique_a_moins_de_10km,False,R Padagrus (221.8 km),indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:922695,type_pleiades,"settlement, archaeological-site",,fait documenté (classification Pleiades),pleiades,
+pleiades:922697,port_antique_a_moins_de_10km,False,"R Rhogonis, Rogonis (146.9 km)",indicateur indirect,ports_dataverse,"Base couvrant toute l'Antiquité, surtout époque romaine : biais temporel"
+pleiades:922697,type_pleiades,pass,,fait documenté (classification Pleiades),pleiades,

@@ -1,0 +1,116 @@
+{
+ "part_optima_origine_plus_court": 0.45,
+ "global_v2": [
+  {
+   "eps": 0.05,
+   "meme_solution": 0.905,
+   "jaccard": 0.9719,
+   "survie_pareto": 0.8938
+  },
+  {
+   "eps": 0.1,
+   "meme_solution": 0.8362,
+   "jaccard": 0.9541,
+   "survie_pareto": 0.8081
+  },
+  {
+   "eps": 0.2,
+   "meme_solution": 0.7338,
+   "jaccard": 0.9254,
+   "survie_pareto": 0.6632
+  },
+  {
+   "eps": 0.3,
+   "meme_solution": 0.623,
+   "jaccard": 0.8849,
+   "survie_pareto": 0.5738
+  },
+  {
+   "eps": 0.5,
+   "meme_solution": 0.5018,
+   "jaccard": 0.8327,
+   "survie_pareto": 0.4264
+  }
+ ],
+ "stratifie_v2": {
+  "('meme_solution', False)": {
+   "0.05": 0.8591,
+   "0.1": 0.7594,
+   "0.2": 0.6006,
+   "0.3": 0.4461,
+   "0.5": 0.3
+  },
+  "('meme_solution', True)": {
+   "0.05": 0.9611,
+   "0.1": 0.93,
+   "0.2": 0.8967,
+   "0.3": 0.8393,
+   "0.5": 0.7485
+  },
+  "('jaccard', False)": {
+   "0.05": 0.9644,
+   "0.1": 0.9452,
+   "0.2": 0.9063,
+   "0.3": 0.8568,
+   "0.5": 0.8005
+  },
+  "('jaccard', True)": {
+   "0.05": 0.981,
+   "0.1": 0.965,
+   "0.2": 0.9487,
+   "0.3": 0.9193,
+   "0.5": 0.872
+  },
+  "('N', False)": {
+   "0.05": 3300,
+   "0.1": 3300,
+   "0.2": 3300,
+   "0.3": 3300,
+   "0.5": 3300
+  },
+  "('N', True)": {
+   "0.05": 2700,
+   "0.1": 2700,
+   "0.2": 2700,
+   "0.3": 2700,
+   "0.5": 2700
+  }
+ },
+ "v1": [
+  {
+   "eps": 0.05,
+   "jaccard_moyen": 0.97,
+   "même_solution_pct": 93.67,
+   "survie_pareto_moy_pct": 90.31,
+   "survie_q10_pct": 80.53
+  },
+  {
+   "eps": 0.1,
+   "jaccard_moyen": 0.93,
+   "même_solution_pct": 86.33,
+   "survie_pareto_moy_pct": 81.89,
+   "survie_q10_pct": 68.81
+  },
+  {
+   "eps": 0.2,
+   "jaccard_moyen": 0.89,
+   "même_solution_pct": 75.33,
+   "survie_pareto_moy_pct": 66.96,
+   "survie_q10_pct": 49.55
+  },
+  {
+   "eps": 0.3,
+   "jaccard_moyen": 0.84,
+   "même_solution_pct": 64.67,
+   "survie_pareto_moy_pct": 57.17,
+   "survie_q10_pct": 41.56
+  },
+  {
+   "eps": 0.5,
+   "jaccard_moyen": 0.76,
+   "même_solution_pct": 48.0,
+   "survie_pareto_moy_pct": 43.08,
+   "survie_q10_pct": 27.39
+  }
+ ]
+}

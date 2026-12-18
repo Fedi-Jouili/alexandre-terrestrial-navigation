@@ -1,0 +1,33 @@
+........................................................................ [ 28%]
+........................................................................ [ 56%]
+........................................................................ [ 84%]
+.......................................                                  [100%]
+============================== warnings summary ===============================
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============================ slowest 15 durations =============================
+24.87s call     tests/test_integration_v2.py::test_e2_groups_contain_true_weights
+21.50s call     dashboard/tests/test_dashboard.py::test_neo4j_en_service_annonce_et_utilise
+21.26s call     dashboard/tests/test_dashboard.py::test_mode_exploration_affiche_plus_de_controles
+18.19s call     dashboard/tests/test_dashboard.py::test_modification_dans_neo4j_visible_dans_le_tableau_de_bord
+16.19s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p04_graphe_neo4j-Exploration]
+14.94s call     dashboard/tests/test_dashboard.py::test_atlas_segments_v2_sans_trace
+14.93s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p04_graphe_neo4j-Pr\xe9sentation]
+14.71s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p10_testabilite_historique-Exploration]
+13.99s call     dashboard/tests/test_dashboard.py::test_neo4j_indisponible_est_explicite
+13.53s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p10_testabilite_historique-Pr\xe9sentation]
+13.44s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p12_atlas-Exploration]
+12.48s call     dashboard/tests/test_dashboard.py::test_page_testabilite_v2
+11.36s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p12_atlas-Pr\xe9sentation]
+11.05s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p18_cartographie-Exploration]
+10.45s call     dashboard/tests/test_dashboard.py::test_page_sans_exception[p18_cartographie-Pr\xe9sentation]
+255 passed, 3 warnings in 547.87s (0:09:07)
+exit 0

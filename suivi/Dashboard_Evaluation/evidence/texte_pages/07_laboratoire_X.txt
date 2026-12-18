@@ -1,0 +1,139 @@
+Laboratoire d'optimisation
+Modifier les préférences et les budgets, et voir ce que deviennent le chemin choisi, le front de Pareto et la région des pondérations compatibles
+
+Démonstration mathématique (graphe fictif)Q2
+
+Graphes abstraits et fictifs, sans lien avec des lieux réels. Tous les chemins sont énumérés (au plus 600) : les calculs sont exacts, rapides et reproductibles.
+
+Instance abstraite
+
+Préférences du décideur (normalisées pour que leur somme vaille 1)
+
+Poids de la valeur P
+
+34
+
+0
+
+100
+
+Poids de la difficulté D
+
+33
+
+0
+
+100
+
+Poids du coût C
+
+33
+
+0
+
+100
+
+Pondération normalisée : w = (0,34 ; 0,33 ; 0,33)
+
+Règle de décision
+
+Somme pondérée (O-WS)
+
+Budgets : max P sous D et C bornés (O-EPS)
+
+Appliquer aussi les budgets à la somme pondérée
+
+Chemin choisi : 0-1-2-3-4 — P = 13, D = 8, C = 7
+
+0 (s)
+1
+2
+3
+4 (t)
+Graphe (survoler un sommet : P et D ; arcs : coût C)
+2
+4
+1
+5
+2
+6
+2
+9
+Front de Pareto
+7
+7,5
+8
+8,5
+9
+9,5
+10
+10,5
+11
+4
+6
+8
+10
+12
+14
+dominé
+efficace supporté
+efficace non supporté
+chemin choisi
+Chaque point est un chemin ; la difficulté D apparaît au survol
+coût C (à minimiser)
+valeur P (à maximiser)
+
+Lecture
+
+6 chemins, dont 4 efficaces (1 non supporté). Un chemin dominé ne devrait jamais être choisi par un optimisateur. Un chemin efficace non supporté (losange) n'est choisi par aucune somme pondérée ; seul un décideur à budgets peut le retenir : essayez la règle « Budgets ».
+
+Région des pondérations compatibles
+
+Décision observée (chemin efficace)
+
+Les pondérations qui rendent 0-1-2-3-4 optimal couvrent 73,2 % du triangle. Plus la région est grande, moins l'observation renseigne sur les préférences.
+
+La croix rouge est votre pondération : elle tombe dans la région du chemin choisi.
+
+0-2-4
+0-1-2-4
+0-1-2-3-4
+pondération choisie
+Valeur P
+Difficulté D
+Coût C
+Chemin observé contre chemin optimal
+
+Instance abstraite : P, D, C et toutes les alternatives y sont connus. C'est précisément ce qui manque pour la campagne d'Alexandre (page Testabilité historique) ; aucune carte réelle ne porte donc ce tracé.
+
+D'où vient le chemin « observé » ?
+
+Décideur myope (meilleur gain immédiat, mêmes poids)
+
+Tirage au hasard parmi les chemins
+
+Choisi à la main
+
+chemin	P	D	C
+observé : 0-1-2-3-4	13	8	7
+optimal (somme pondérée) : 0-1-2-3-4	13	8	7
+
+Verdict : identique au chemin optimal.
+
+0 (s)
+1
+2
+3
+4 (t)
+chemin optimal
+chemin observé
+sommet
+Chemin observé (tirets) et chemin optimal
+
+Lecture
+
+Même dans ce monde parfaitement connu, un chemin observé efficace ne prouve pas l'optimisation : le décideur myope tombe souvent sur un chemin efficace (E2, H2c). Seul un chemin dominé est un indice net contre l'optimisation. Pour Alexandre, ni les alternatives ni P et D ne sont connus : le « chemin optimal » ne peut pas être calculé sans inventer ces paramètres.
+
+Tous les chemins
+
+Normalisation r = étendue de chaque critère sur l'ensemble efficace : r = (9 ; 7 ; 3).

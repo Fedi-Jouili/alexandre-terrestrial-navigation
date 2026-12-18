@@ -1,0 +1,77 @@
+== reports/rapport.pdf : 11 page(s), 210 × 297 mm, 24488 caractères
+   'Neo4j': 11
+   '10 273': 0
+   '10273': 0
+   '9 627': 0
+   '35 571': 0
+   '183': 0
+   'Streamlit': 0
+   'dashboard': 0
+   'tableau de bord': 0
+   'Docker': 0
+   'dualit': 0
+   'simplexe': 0
+   'grand M': 0
+   'programmation dynamique': 0
+   'étiquetage': 0
+   'RCSPP': 0
+   'contraintes de ressources': 0
+   'climat': 0
+   'NASA': 0
+   'WeatherZone': 0
+   'Route': 0
+   'Leg': 0
+   'DEPARTS_FROM': 0
+   'SUBJECT_TO': 0
+   'OR-Tools': 0
+   'SCIP': 1
+   'testab': 0
+   'non testable': 0
+   'E2': 6
+   'Fedi': 0
+   'ESSAI': 0
+   'Jouili': 0
+   'navigation': 0
+   'SMAA': 0
+   'Gédrosie': 1
+   'Hindou': 0
+   'abstrait': 0
+== poster/poster.pdf : 1 page(s), 841 × 594 mm, 6379 caractères
+   'Neo4j': 2
+   '10 273': 0
+   '10273': 0
+   '9 627': 0
+   '35 571': 0
+   '183': 0
+   'Streamlit': 0
+   'dashboard': 0
+   'tableau de bord': 0
+   'Docker': 0
+   'dualit': 0
+   'simplexe': 0
+   'grand M': 0
+   'programmation dynamique': 0
+   'étiquetage': 0
+   'RCSPP': 0
+   'contraintes de ressources': 0
+   'climat': 0
+   'NASA': 0
+   'WeatherZone': 0
+   'Route': 0
+   'Leg': 0
+   'DEPARTS_FROM': 0
+   'SUBJECT_TO': 0
+   'OR-Tools': 0
+   'SCIP': 0
+   'testab': 0
+   'non testable': 0
+   'E2': 0
+   'Fedi': 0
+   'ESSAI': 0
+   'Jouili': 0
+   'navigation': 0
+   'SMAA': 0
+   'Gédrosie': 0
+   'Hindou': 0
+   'abstrait': 2
+toc rapport : ['Introduction générale', 'Contexte historique', 'Problématique et objectifs', 'Revue de littérature', 'Collecte et qualité des données', 'Analyse exploratoire', 'Préparation et intégration des données', 'Théorie des graphes et Neo4j', 'Modélisation mathématique', "Algorithmes d'optimisation", 'Optimisation multicritère', 'Protocole expérimental', 'Résultats et benchmarking', 'Analyse historique et discussion', 'Limites scientifiques', 'Conclusion et perspectives', 'Bibliographie', 'Chiffres clés', 'Reproduction']

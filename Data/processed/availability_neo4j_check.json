@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-12T13:57:17",
+ "matrice": [
+  {
+   "code": "G",
+   "statut": "non identifiable"
+  },
+  {
+   "code": "C-seg",
+   "statut": "manquant"
+  },
+  {
+   "code": "C-alt",
+   "statut": "manquant"
+  },
+  {
+   "code": "C-unit",
+   "statut": "incertain"
+  },
+  {
+   "code": "D",
+   "statut": "manquant"
+  },
+  {
+   "code": "P",
+   "statut": "non identifiable"
+  },
+  {
+   "code": "B",
+   "statut": "manquant"
+  },
+  {
+   "code": "X",
+   "statut": "contradictoire"
+  },
+  {
+   "code": "K",
+   "statut": "non vérifiable"
+  },
+  {
+   "code": "U",
+   "statut": "non vérifiable"
+  },
+  {
+   "code": "H1",
+   "statut": "non vérifiable"
+  },
+  {
+   "code": "W",
+   "statut": "non vérifiable"
+  }
+ ],
+ "import": {
+  "passages": 71,
+  "verified": 137,
+  "duplicates": 34,
+  "segments": 24,
+  "obs_segment": 23,
+  "obs_event": 31,
+  "conditions": 12,
+  "obs_condition": 47,
+  "cross_source": 13
+ },
+ "requetes": {
+  "statut_des_conditions": [
+   {
+    "code": "B",
+    "statut": "manquant",
+    "observations": 0
+   },
+   {
+    "code": "C-alt",
+    "statut": "manquant",
+    "observations": 0
+   },
+   {
+    "code": "C-seg",
+    "statut": "manquant",
+    "observations": 14
+   },
+   {
+    "code": "C-unit",
+    "statut": "incertain",
+    "observations": 8
+   },
+   {
+    "code": "D",
+    "statut": "manquant",
+    "observations": 6
+   },
+   {
+    "code": "G",
+    "statut": "non identifiable",
+    "observations": 0
+   },
+   {
+    "code": "H1",
+    "statut": "non vérifiable",
+    "observations": 8
+   },
+   {
+    "code": "K",
+    "statut": "non vérifiable",
+    "observations": 0
+   },
+   {
+    "code": "P",
+    "statut": "non identifiable",
+    "observations": 2
+   },
+   {
+    "code": "U",
+    "statut": "non vérifiable",
+    "observations": 5
+   },
+   {
+    "code": "W",
+    "statut": "non vérifiable",
+    "observations": 0
+   },
+   {
+    "code": "X",
+    "statut": "contradictoire",
+    "observations": 4
+   }
+  ],
+  "provenance_cout_segment_complet": [
+   {
+    "segment": "E13->E14",
+    "valeur": "20",
+    "unite": "jours",
+    "citation": "Arr. Anab. 3.16",
+    "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)"
+   }
+  ],
+  "divergences": [
+   {
+    "a": "K0037",
+    "b": "K0119",
+    "sujet": "distance Gaugamèles–Arbèles",
+    "valeurs": "600 / 600 ou 500 stades"
+   }
+  ],
+  "segments_sans_cout": [
+   {
+    "n": 15
+   }
+  ],
+  "observations_non_rattachees": [
+   {
+    "n": 0
+   }
+  ]
+ },
+ "statut_neo4j": "importé"
+}

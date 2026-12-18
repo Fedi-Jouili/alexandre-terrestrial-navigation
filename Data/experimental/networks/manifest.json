@@ -1,0 +1,173 @@
+[
+ {
+  "net_id": "NET-SIMPLE",
+  "fichier": "Data/experimental/networks/NET-SIMPLE.json",
+  "sha256": "008e39d98d48815bfd3be4c958b0195d6de997abac1941519c7c385403b55fbe",
+  "noeuds": 4,
+  "arcs": 5,
+  "contraintes": 0,
+  "role": "exemple manuel M1"
+ },
+ {
+  "net_id": "NET-SAISON",
+  "fichier": "Data/experimental/networks/NET-SAISON.json",
+  "sha256": "ac943029bf9a27467da985ae2f0419ca6fa9bc4dfd7311bd6dd8b9f6ee2b7ce4",
+  "noeuds": 4,
+  "arcs": 4,
+  "contraintes": 2,
+  "role": "fenêtre saisonnière (M2)"
+ },
+ {
+  "net_id": "NET-RESSOURCES",
+  "fichier": "Data/experimental/networks/NET-RESSOURCES.json",
+  "sha256": "c9ed9f0b4f3a86495367baeeb71991c521de9e66cc126bd7b8726b26015b7a4d",
+  "noeuds": 5,
+  "arcs": 4,
+  "contraintes": 0,
+  "role": "exemples manuels M3 (dépôts, dual, grand M)"
+ },
+ {
+  "net_id": "NET-INCOMPATIBLE",
+  "fichier": "Data/experimental/networks/NET-INCOMPATIBLE.json",
+  "sha256": "7bee1f4294cfe2492366b53547b05a445b14e69a2122b3439bac58daf7c92fb9",
+  "noeuds": 4,
+  "arcs": 4,
+  "contraintes": 1,
+  "role": "infaisabilité expliquée"
+ },
+ {
+  "net_id": "NET-PARETO",
+  "fichier": "Data/experimental/networks/NET-PARETO.json",
+  "sha256": "21e6e9c5a3d887fe12f20ed9e72f95624d928416e249190f9aa98c402ce6776e",
+  "noeuds": 6,
+  "arcs": 8,
+  "contraintes": 0,
+  "role": "front de Pareto non trivial"
+ },
+ {
+  "net_id": "NET-MULTICRITERE",
+  "fichier": "Data/experimental/networks/NET-MULTICRITERE.json",
+  "sha256": "d6e0e84f3d2ff4ddfafaa6c042f0b771ece7d97dc972e1886f3ae541573360be",
+  "noeuds": 4,
+  "arcs": 5,
+  "contraintes": 2,
+  "role": "multicritère et Proposition 1"
+ },
+ {
+  "net_id": "NET-DYN",
+  "fichier": "Data/experimental/networks/NET-DYN.json",
+  "sha256": "13744860931b58d7d651c7488223ef19e841fa27e9332b5010d1130c9b391665",
+  "noeuds": 4,
+  "arcs": 4,
+  "contraintes": 0,
+  "role": "expérience de mise à jour dynamique (isolée)"
+ },
+ {
+  "net_id": "NET-G08-1",
+  "fichier": "Data/experimental/networks/NET-G08-1.json",
+  "sha256": "33211f39f121d30a88287a72cd345dd3fc2db2a07ee5de7223ee28a2a037149c",
+  "noeuds": 8,
+  "arcs": 12,
+  "contraintes": 3,
+  "role": "banc A/B/C (taille 8)"
+ },
+ {
+  "net_id": "NET-G08-2",
+  "fichier": "Data/experimental/networks/NET-G08-2.json",
+  "sha256": "0e89d5f29388cbac243e961d563feaa78459a96c941de0ef1be11b5ca7f9eaea",
+  "noeuds": 8,
+  "arcs": 11,
+  "contraintes": 3,
+  "role": "banc A/B/C (taille 8)"
+ },
+ {
+  "net_id": "NET-G08-3",
+  "fichier": "Data/experimental/networks/NET-G08-3.json",
+  "sha256": "c954111f4ff0b155f67da0501ac4b4109eac6fe9af9bfe556f6585afbb33b598",
+  "noeuds": 8,
+  "arcs": 10,
+  "contraintes": 1,
+  "role": "banc A/B/C (taille 8)"
+ },
+ {
+  "net_id": "NET-G12-1",
+  "fichier": "Data/experimental/networks/NET-G12-1.json",
+  "sha256": "d4ae08de571b5d8464444fa2ec5d6571a7925e0a68908280ad5b1482eb984f56",
+  "noeuds": 12,
+  "arcs": 21,
+  "contraintes": 2,
+  "role": "banc A/B/C (taille 12)"
+ },
+ {
+  "net_id": "NET-G12-2",
+  "fichier": "Data/experimental/networks/NET-G12-2.json",
+  "sha256": "04904602a09373693a743fd15544e934452218ebc3114c6a3e8bbc204b08a7b9",
+  "noeuds": 12,
+  "arcs": 23,
+  "contraintes": 2,
+  "role": "banc A/B/C (taille 12)"
+ },
+ {
+  "net_id": "NET-G12-3",
+  "fichier": "Data/experimental/networks/NET-G12-3.json",
+  "sha256": "6289128e083ce106b06d571aa229628054d5b9fa866518aa5e9103cad3e0d4a9",
+  "noeuds": 12,
+  "arcs": 24,
+  "contraintes": 3,
+  "role": "banc A/B/C (taille 12)"
+ },
+ {
+  "net_id": "NET-G16-1",
+  "fichier": "Data/experimental/networks/NET-G16-1.json",
+  "sha256": "e089d5d53fe249c8bd5ab2c905fb0a6288ff1baf7d63ddad427b64212f144805",
+  "noeuds": 16,
+  "arcs": 30,
+  "contraintes": 3,
+  "role": "banc A/B/C (taille 16)"
+ },
+ {
+  "net_id": "NET-G16-2",
+  "fichier": "Data/experimental/networks/NET-G16-2.json",
+  "sha256": "159c5170360c0c0b1e0a414cb66dde8c438ee75b24b95081b71a7a437eb50be2",
+  "noeuds": 16,
+  "arcs": 32,
+  "contraintes": 3,
+  "role": "banc A/B/C (taille 16)"
+ },
+ {
+  "net_id": "NET-G16-3",
+  "fichier": "Data/experimental/networks/NET-G16-3.json",
+  "sha256": "8462b1f46fe33ec5d41da1bb492aa948f135d961bdc1c2c10acd1604f55328b1",
+  "noeuds": 16,
+  "arcs": 33,
+  "contraintes": 3,
+  "role": "banc A/B/C (taille 16)"
+ },
+ {
+  "net_id": "NET-G20-1",
+  "fichier": "Data/experimental/networks/NET-G20-1.json",
+  "sha256": "83fd533dfd22908249db79ae7d585bc573155b964726f690bd82bd348a4cde93",
+  "noeuds": 20,
+  "arcs": 41,
+  "contraintes": 3,
+  "role": "banc A/B/C (taille 20)"
+ },
+ {
+  "net_id": "NET-G20-2",
+  "fichier": "Data/experimental/networks/NET-G20-2.json",
+  "sha256": "7848e3e14848e6fc600b843db501aaf2309fa3bb80ed2db932302f414f0b5e27",
+  "noeuds": 20,
+  "arcs": 37,
+  "contraintes": 3,
+  "role": "banc A/B/C (taille 20)"
+ },
+ {
+  "net_id": "NET-G20-3",
+  "fichier": "Data/experimental/networks/NET-G20-3.json",
+  "sha256": "210428803d12c0e1793c277ae779b082ff19df04aac940363b4f0a1026632db3",
+  "noeuds": 20,
+  "arcs": 37,
+  "contraintes": 1,
+  "role": "banc A/B/C (taille 20)"
+ }
+]

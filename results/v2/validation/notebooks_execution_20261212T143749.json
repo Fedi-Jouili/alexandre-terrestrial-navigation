@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-12T14:44:24",
+ "python": "3.14.2",
+ "notebooks": [
+  {
+   "notebook": "01_Data_Collection_and_Exploration.ipynb",
+   "statut": "non réexécuté",
+   "raison": "téléchargements externes et réécriture de l'inventaire : non réexécuté, sorties contrôlées",
+   "cellules_en_erreur_enregistrees": 0
+  },
+  {
+   "notebook": "02_Data_Preprocessing_and_Integration.ipynb",
+   "statut": "ok",
+   "secondes": 7.8,
+   "cellules_code": 9,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "03_Historical_Indicators.ipynb",
+   "statut": "ok",
+   "secondes": 11.8,
+   "cellules_code": 7,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "04_Graph_Modeling_and_Neo4j.ipynb",
+   "statut": "ok",
+   "secondes": 28.0,
+   "cellules_code": 9,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "05_Mathematical_Modeling.ipynb",
+   "statut": "ok",
+   "secondes": 7.1,
+   "cellules_code": 5,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "06_Optimization_Algorithms.ipynb",
+   "statut": "ok",
+   "secondes": 9.1,
+   "cellules_code": 4,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "07_Multiobjective_Optimization.ipynb",
+   "statut": "ok",
+   "secondes": 19.9,
+   "cellules_code": 9,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "08_Experiments_and_Benchmarking.ipynb",
+   "statut": "ok",
+   "secondes": 8.3,
+   "cellules_code": 7,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "09_Historical_Analysis_and_Sensitivity.ipynb",
+   "statut": "ok",
+   "secondes": 278.9,
+   "cellules_code": 4,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "10_Final_Results_and_Visualizations.ipynb",
+   "statut": "ok",
+   "secondes": 7.9,
+   "cellules_code": 5,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "11_E1_Algorithm_Comparison_v2.ipynb",
+   "statut": "ok",
+   "secondes": 3.4,
+   "cellules_code": 11,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "12_E2_Testability_Experiment.ipynb",
+   "statut": "ok",
+   "secondes": 3.4,
+   "cellules_code": 10,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "13_Historical_Information_Availability.ipynb",
+   "statut": "ok",
+   "secondes": 3.2,
+   "cellules_code": 6,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "14_RO_Methods_Toy_Example.ipynb",
+   "statut": "ok",
+   "secondes": 5.3,
+   "cellules_code": 10,
+   "cellules_en_erreur": 0,
+   "message": ""
+  }
+ ],
+ "fichiers_modifies": [
+  "Data/figures/06_algorithms/shortest_path_times.pdf",
+  "Data/figures/06_algorithms/shortest_path_times.png",
+  "Data/figures/figure_catalog.csv"
+ ],
+ "pdf_date_de_creation_seulement": [
+  "Data/figures/03_indicators/chronology.pdf",
+  "Data/figures/03_indicators/coverage_bias.pdf",
+  "Data/figures/03_indicators/indicator_status.pdf",
+  "Data/figures/03_indicators/map_documented_episodes.pdf",
+  "Data/figures/04_graph/event_subgraph.pdf",
+  "Data/figures/04_graph/place_degree_distribution.pdf",
+  "Data/figures/05_modeling/toy_graph.pdf",
+  "Data/figures/06_algorithms/heuristic_gap_n10.pdf",
+  "Data/figures/07_multiobjective/pareto_3d.pdf",
+  "Data/figures/07_multiobjective/pareto_projections.pdf",
+  "Data/figures/07_multiobjective/tradeoff_matrix.pdf",
+  "Data/figures/07_multiobjective/weight_sensitivity.pdf",
+  "Data/figures/08_benchmark/front_quality.pdf",
+  "Data/figures/08_benchmark/heuristic_optimality_rate.pdf",
+  "Data/figures/08_benchmark/runtime_scaling.pdf",
+  "Data/figures/09_sensitivity/robustness_vs_uncertainty.pdf",
+  "Data/figures/10_final/abstract_weighted_graph.pdf",
+  "Data/figures/10_final/methodology_diagram.pdf"
+ ],
+ "fichiers_crees": [],
+ "fichiers_supprimes": [],
+ "anciennes_versions_archivees": "results/archive_runs/20261212T143749/",
+ "data_raw_modifie": false,
+ "fichiers_surveilles": 759
+}

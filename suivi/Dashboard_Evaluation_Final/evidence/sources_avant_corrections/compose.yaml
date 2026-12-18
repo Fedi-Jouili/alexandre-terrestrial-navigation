@@ -1,0 +1,76 @@
+# Projet de recherche opérationnelle « Alexandre le Grand — Le conquérant optimal ? »
+# Base de graphe Neo4j (provenance des données historiques) et dashboard Streamlit.
+#
+#   docker compose up -d                 # démarre Neo4j puis le dashboard (http://localhost:8501)
+#   python tools/neo4j_import.py         # importe (ou met à jour) le graphe, sans doublon
+#   docker compose ps / logs -f / stop   # état, journaux, arrêt propre (les volumes sont conservés)
+#
+# Le mot de passe est lu dans .env (non versionné, voir .env.example) ; il n'est jamais écrit ici.
+# Les ports ne sont ouverts que sur 127.0.0.1 : la base n'est pas accessible depuis le réseau.
+name: ro-alexandre
+
+services:
+  neo4j:
+    image: neo4j:5.26.35-community            # version fixée (branche 5.26 à support long)
+    container_name: ro-alexandre-neo4j
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:7474:7474"                 # interface web Neo4j Browser
+      - "127.0.0.1:7687:7687"                 # protocole Bolt (Python, dashboard)
+    environment:
+      NEO4J_AUTH: "neo4j/${NEO4J_PASSWORD:?Définir NEO4J_PASSWORD dans .env (voir .env.example)}"
+      NEO4J_server_memory_heap_initial__size: "512m"
+      NEO4J_server_memory_heap_max__size: "1G"
+      NEO4J_server_memory_pagecache_size: "512m"
+      NEO4J_dbms_usage__report_enabled: "false"
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    healthcheck:
+      test: ["CMD-SHELL", "wget --quiet --spider --tries=1 http://localhost:7474 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 40s
+    deploy:
+      resources:
+        limits:
+          memory: 2g
+          cpus: "2"
+
+  dashboard:
+    build:
+      context: ./dashboard
+      dockerfile: Dockerfile
+    image: ro-alexandre-dashboard:1.1           # 1.1 : ortools (démonstrations v3)
+    container_name: ro-alexandre-dashboard
+    restart: unless-stopped
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      NEO4J_URI: "bolt://neo4j:7687"          # nom du service sur le réseau Docker
+      NEO4J_USER: "${NEO4J_USER:-neo4j}"
+      NEO4J_PASSWORD: "${NEO4J_PASSWORD:?Définir NEO4J_PASSWORD dans .env (voir .env.example)}"
+      STREAMLIT_SERVER_FILE_WATCHER_TYPE: "none"   # déploiement : pas de surveillance des fichiers montés
+    volumes:
+      - ./:/app:ro                            # code, données et résultats du projet, en lecture seule
+    working_dir: /app
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health', timeout=4)"]
+      interval: 15s
+      timeout: 6s
+      retries: 8
+      start_period: 30s
+    deploy:
+      resources:
+        limits:
+          memory: 1g
+
+volumes:
+  neo4j_data:
+    name: ro_alexandre_neo4j_data
+  neo4j_logs:
+    name: ro_alexandre_neo4j_logs

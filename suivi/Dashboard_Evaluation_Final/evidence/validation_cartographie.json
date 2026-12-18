@@ -1,0 +1,53 @@
+{
+ "largeur_carte_1600": 1140,
+ "clic_E12": {
+  "vise": "Bataille de Gaugamèles",
+  "fiche": "Bataille de Gaugamèles — 331 av. J.-C.\n\nDate : 331 av. J.-C. (année conventionnelle) · Type : bataille\n\nLieu : Gaugamela · 36.5733° N, 43.4943° E · niveau de certitude de la localisation : precise\n\nDescription : Arrien précise que la bataille eut lieu à Gaugamèles et non à Arbèles\n\nSources : Anabase"
+ },
+ "clic_E07": {
+  "vise": "Bataille d'Issos",
+  "fiche": "Bataille d'Issos — 333 av. J.-C.\n\nDate : 333 av. J.-C. (année conventionnelle) · Type : bataille\n\nLieu : Issus/Nikopolis · 36.8537° N, 36.1570° E · niveau de certitude de la localisation : precise\n\nDescription : aucune description dans la base\n\nSources : Anabase d'Alexandre (trad. Chinnock, 1884)\n\nC"
+ },
+ "clic_E16": {
+  "vise": "Persépolis",
+  "fiche": "Persépolis — 330 av. J.-C.\n\nDate : 330 av. J.-C. (année conventionnelle) · Type : séjour\n\nLieu : Persepolis/Parsa/Persai/Sat Setun · 29.9352° N, 52.8904° E · niveau de certitude de la localisation : precise\n\nDescription : aucune description dans la base\n\nSources : Anabase d'Alexandre (trad. Chinnock"
+ },
+ "clic_E23": {
+  "vise": "Traversée de la Gédrosie",
+  "fiche": "Traversée de la Gédrosie — 325 av. J.-C.\n\nDate : 325 av. J.-C. (année conventionnelle) · Type : déplacement\n\nLieu : Gedrosia · 26.6083° N, 63.8958° E · niveau de certitude de la localisation : precise · point représentatif d'une entité étendue (region, label)\n\nDescription : aucune description dans l"
+ },
+ "clic_etape_itineraire": {
+  "vise": "lieu:pleiades:59987",
+  "fiche": "Traversée de la Gédrosie — 325 av. J.-C.\n\nDate : 325 av. J.-C. (année conventionnelle) · Type : déplacement\n\nLieu : Gedrosia · 26.6083° N, 63.8958° E · niveau de certitude de la localisation : precise · point représentatif d'une entité étendue (region, label)\n\nDescription : aucune description dans la base\n\nSources : Anabase d'Alexandre (trad. Chinnock, 1884)\n\nItinéraires décrits passant par ce lie"
+ },
+ "contraintes_saison": [
+  "K-FERM",
+  "K-NEIGE"
+ ],
+ "contraintes_incompatible_menu": [
+  "K-FERM-X"
+ ],
+ "incompatible_menu_alertes": [
+  "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → X → T : arc(s) fermé(s) au départ : x1 (mois 1) ; S → Y → T : arc(s) plus long(s) que l'autonomie en vivres (30 j) : y1"
+ ],
+ "desactivation_alertes": [
+  "Scénario modifié : contrainte(s) désactivée(s) K-FERM. Recalcul en mémoire, Neo4j n'est pas modifié ; ces résultats ne décrivent plus le réseau de référence.",
+  "Solution optimale. Étiquetage (programmation dynamique) : la solution de durée minimale est optimale ; le front (arrivée, jours sans eau) est exact."
+ ],
+ "plne_saison": {
+  "secondes": 5.5,
+  "alertes": [
+   "Solution optimale. Étiquetage (programmation dynamique) : la solution de durée minimale est optimale ; le front (arrivée, jours sans eau) est exact.",
+   "PLNE : Solution optimale. La méthode a trouvé une solution et démontré qu'aucune n'est meilleure. PLNE : jour 10, 2 j sans eau en 0.6 s (limite 30 s). Référence (étiquetage) : jour 10, 2 j sans eau — accord ✔."
+  ]
+ },
+ "plne_g20_1": {
+  "secondes": 41.7,
+  "alertes": [
+   "Solution optimale. Étiquetage (programmation dynamique) : la solution de durée minimale est optimale ; le front (arrivée, jours sans eau) est exact.",
+   "PLNE : Limite de temps atteinte, aucune solution trouvée. Le solveur s'est arrêté avant de trouver une solution. Ce n'est PAS une preuve d'infaisabilité. PLNE : aucune solution en 30.6 s (limite 30 s). Référence (étiquetage) : jour 76, 19 j sans eau — comparaison impossible (la PLNE n'a pas conclu)."
+  ]
+ },
+ "largeur_carte_1280": 820,
+ "largeur_carte_1920": 1190
+}

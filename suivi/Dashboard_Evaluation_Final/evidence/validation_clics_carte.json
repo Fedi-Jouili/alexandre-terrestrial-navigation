@@ -1,0 +1,50 @@
+{
+ "fiche_initiale": "Passage de l'Hellespont et visite d'Ilion — 334 av. J.-C.",
+ "clics": [
+  {
+   "clic": "E12",
+   "vise": "Bataille de Gaugamèles",
+   "fiche_ouverte": "Passage de l'Hellespont et visite d'Ilion — 334 av. J.-C."
+  },
+  {
+   "clic": "E07",
+   "vise": "Bataille d'Issos",
+   "fiche_ouverte": "Bataille d'Issos — 333 av. J.-C."
+  },
+  {
+   "clic": "E23",
+   "vise": "Traversée de la Gédrosie",
+   "fiche_ouverte": "Traversée de la Gédrosie — 325 av. J.-C."
+  },
+  {
+   "clic": "E16",
+   "vise": "Persépolis",
+   "fiche_ouverte": "Persépolis — 330 av. J.-C."
+  },
+  {
+   "clic": "E20",
+   "vise": "Bataille de l'Hydaspe",
+   "fiche_ouverte": "Bataille de l'Hydaspe — 326 av. J.-C."
+  },
+  {
+   "clic": "E15",
+   "vise": "Portes persiques",
+   "fiche_ouverte": "Portes persiques — 330 av. J.-C."
+  },
+  {
+   "clic": "lieu:pleiades:59987",
+   "vise": "étape d'itinéraire",
+   "fiche_ouverte": "Patala/Minnagar — étape d'un itinéraire décrit"
+  },
+  {
+   "clic": "lieu:pleiades:29718",
+   "vise": "étape d'itinéraire",
+   "fiche_ouverte": "Phra(da)/Prophthasia/Frakh-kar-Peroz — étape d'un itinéraire décrit"
+  },
+  {
+   "clic": "lieu:pleiades:961886",
+   "vise": "étape d'itinéraire",
+   "fiche_ouverte": "Bactra/Zariaspa — étape d'un itinéraire décrit"
+  }
+ ]
+}

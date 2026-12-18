@@ -1,0 +1,23 @@
+{
+ "cout": 11250.0,
+ "livraisons": [
+  10.0,
+  11.0,
+  0.0
+ ],
+ "duaux": {
+  "besoin r1": 0.0,
+  "besoin r2": 0.0,
+  "besoin r3": 0.0,
+  "besoin r4": 750.0,
+  "capacité au nœud 1": 450.0,
+  "capacité au nœud 2": 0.0,
+  "capacité au nœud 3": 0.0
+ },
+ "grand_M_enumeration": {
+  "0": "infaisable",
+  "1": 15750.0,
+  "2": 11250.0,
+  "3": 11250.0
+ }
+}

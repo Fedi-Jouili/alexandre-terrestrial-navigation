@@ -1,0 +1,161 @@
+{
+ "protocole_sha256": "5f969af6b8c0f660ae77f236c82a50774ddfc90360cebbe199d9e739f03249e0",
+ "cas": 76,
+ "reseaux": 19,
+ "donnees_B_egales_C": 76,
+ "solutions_B_egales_C": 76,
+ "B_faisables": 68,
+ "plne_optimal": 50,
+ "plne_infaisable_prouve": 8,
+ "plne_limite_atteinte": 18,
+ "plne_conclus": 58,
+ "etiquetage_egal_plne": 58,
+ "etiquetage_different_plne": 0,
+ "etiquetage_egal_plne_definition": "accord sur les cas que la PLNE a conclus dans la limite de 120 s : même (arrivée, déficit), ou infaisabilité prouvée par les deux méthodes",
+ "A_faisables_annonces": 72,
+ "A_irrealisables": 11,
+ "A_irrealisables_causes": {
+  "fermeture_violee": 9,
+  "jours_sans_vivres": 4,
+  "horizon_depasse": 0,
+  "sans_fermeture_violee": 2
+ },
+ "A_meme_plan_que_B": 59,
+ "A_violations_total": 14,
+ "A_retard_max": 14,
+ "A_irrealisables_par_mois": [
+  {
+   "mois": 1,
+   "cas": 18,
+   "irrealisables": 8,
+   "dont_fermeture_permanente": 1,
+   "retard_moyen": 4.333
+  },
+  {
+   "mois": 4,
+   "cas": 18,
+   "irrealisables": 1,
+   "dont_fermeture_permanente": 1,
+   "retard_moyen": 0.0
+  },
+  {
+   "mois": 7,
+   "cas": 18,
+   "irrealisables": 1,
+   "dont_fermeture_permanente": 1,
+   "retard_moyen": 0.0
+  },
+  {
+   "mois": 10,
+   "cas": 18,
+   "irrealisables": 1,
+   "dont_fermeture_permanente": 1,
+   "retard_moyen": 0.0
+  }
+ ],
+ "A_irrealisables_par_reseau": [
+  {
+   "reseau": "NET-DYN",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-G08-1",
+   "cas": 4,
+   "irrealisables": 1
+  },
+  {
+   "reseau": "NET-G08-2",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-G08-3",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-G12-1",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-G12-2",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-G12-3",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-G16-1",
+   "cas": 4,
+   "irrealisables": 1
+  },
+  {
+   "reseau": "NET-G16-2",
+   "cas": 4,
+   "irrealisables": 1
+  },
+  {
+   "reseau": "NET-G16-3",
+   "cas": 4,
+   "irrealisables": 1
+  },
+  {
+   "reseau": "NET-G20-1",
+   "cas": 4,
+   "irrealisables": 1
+  },
+  {
+   "reseau": "NET-G20-2",
+   "cas": 4,
+   "irrealisables": 1
+  },
+  {
+   "reseau": "NET-G20-3",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-INCOMPATIBLE",
+   "cas": 4,
+   "irrealisables": 4
+  },
+  {
+   "reseau": "NET-MULTICRITERE",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-PARETO",
+   "cas": 4,
+   "irrealisables": 0
+  },
+  {
+   "reseau": "NET-SAISON",
+   "cas": 4,
+   "irrealisables": 1
+  },
+  {
+   "reseau": "NET-SIMPLE",
+   "cas": 4,
+   "irrealisables": 0
+  }
+ ],
+ "A_irrealisables_hors_fermeture_permanente_par_mois": {
+  "1": 7,
+  "4": 0,
+  "7": 0,
+  "10": 0
+ },
+ "B_infaisables_A_faisables": 4,
+ "extraction_s_fichiers_mediane": 0.0008,
+ "extraction_s_cypher_mediane": 0.2307,
+ "resolution_s_B_mediane": 0.0019,
+ "plne_s_max": 133.02,
+ "temps_indicatifs": "Temps mesurés pendant l'exécution simultanée des deux parties (A/B/C et banc d'essai) sur la même machine (16 cœurs logiques, mémoire chargée à plus de 90 %), alors qu'un service tiers consommait une part importante du processeur : ils sont indicatifs et ne se comparent qu'entre eux.",
+ "figure": "results/final/figures/abc_comparaison.png"
+}

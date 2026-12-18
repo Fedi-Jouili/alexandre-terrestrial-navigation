@@ -1,0 +1,5946 @@
+{
+ "date": "2026-12-16T23:46:55",
+ "neo4j": {
+  "uri": "bolt://localhost:7687",
+  "version": "5.26.35",
+  "edition": "community",
+  "nodes": 10974,
+  "relationships": 38299
+ },
+ "requetes": {
+  "Q01": {
+   "titre": "Inventaire des nœuds",
+   "question": "Que contient la base, par type d'entité ?",
+   "params": {},
+   "lignes": 29,
+   "secondes": 0.029,
+   "resultat": [
+    {
+     "type": "Place",
+     "n": 9041
+    },
+    {
+     "type": "VerifiedObservation",
+     "n": 360
+    },
+    {
+     "type": "NetLeg",
+     "n": 345
+    },
+    {
+     "type": "Passage",
+     "n": 210
+    },
+    {
+     "type": "NetNode",
+     "n": 199
+    },
+    {
+     "type": "HistoricalPeriod",
+     "n": 182
+    },
+    {
+     "type": "Observation",
+     "n": 100
+    },
+    {
+     "type": "NetConstraint",
+     "n": 73
+    },
+    {
+     "type": "InformationGap",
+     "n": 71
+    },
+    {
+     "type": "ResistanceCriterion",
+     "n": 60
+    },
+    {
+     "type": "NetZone",
+     "n": 46
+    },
+    {
+     "type": "WeatherZone",
+     "n": 43
+    },
+    {
+     "type": "HistoricalEvent",
+     "n": 25
+    },
+    {
+     "type": "Source",
+     "n": 24
+    },
+    {
+     "type": "NarrativeSegment",
+     "n": 24
+    },
+    {
+     "type": "Author",
+     "n": 23
+    },
+    {
+     "type": "Parameter",
+     "n": 22
+    },
+    {
+     "type": "ConditionComponent",
+     "n": 20
+    },
+    {
+     "type": "Network",
+     "n": 19
+    },
+    {
+     "type": "NetVehicle",
+     "n": 19
+    },
+    {
+     "type": "Leg",
+     "n": 14
+    },
+    {
+     "type": "TestabilityCondition",
+     "n": 12
+    },
+    {
+     "type": "DocumentedDecision",
+     "n": 10
+    },
+    {
+     "type": "ArmyDivision",
+     "n": 8
+    },
+    {
+     "type": "Tradition",
+     "n": 7
+    },
+    {
+     "type": "Constraint",
+     "n": 7
+    },
+    {
+     "type": "Route",
+     "n": 5
+    },
+    {
+     "type": "Resource",
+     "n": 4
+    },
+    {
+     "type": "Army",
+     "n": 1
+    }
+   ]
+  },
+  "Q02": {
+   "titre": "Inventaire des relations",
+   "question": "Quels liens relient les entités, et combien ?",
+   "params": {},
+   "lignes": 38,
+   "secondes": 0.05,
+   "resultat": [
+    {
+     "relation": "BELONGS_TO_PERIOD",
+     "n": 30161
+    },
+    {
+     "relation": "GEOGRAPHIC_CONNECTION",
+     "n": 3160
+    },
+    {
+     "relation": "SUBJECT_TO",
+     "n": 982
+    },
+    {
+     "relation": "IN_NETWORK",
+     "n": 682
+    },
+    {
+     "relation": "CROSSES",
+     "n": 379
+    },
+    {
+     "relation": "EXTRACTED_FROM",
+     "n": 360
+    },
+    {
+     "relation": "DEPARTS_FROM",
+     "n": 359
+    },
+    {
+     "relation": "ARRIVES_AT",
+     "n": 359
+    },
+    {
+     "relation": "INFORMS",
+     "n": 255
+    },
+    {
+     "relation": "IN_TRADITION",
+     "n": 214
+    },
+    {
+     "relation": "IN_SOURCE",
+     "n": 210
+    },
+    {
+     "relation": "DOCUMENTS",
+     "n": 189
+    },
+    {
+     "relation": "HAS_OBSERVATION",
+     "n": 100
+    },
+    {
+     "relation": "MENTIONED_IN",
+     "n": 100
+    },
+    {
+     "relation": "APPLIES_TO",
+     "n": 80
+    },
+    {
+     "relation": "MISSING_FOR",
+     "n": 71
+    },
+    {
+     "relation": "CONCERNS",
+     "n": 62
+    },
+    {
+     "relation": "MEASURES",
+     "n": 61
+    },
+    {
+     "relation": "ASSESSES",
+     "n": 60
+    },
+    {
+     "relation": "DUPLICATE_OF",
+     "n": 40
+    },
+    {
+     "relation": "EVIDENCED_BY",
+     "n": 36
+    },
+    {
+     "relation": "LOCATED_AT",
+     "n": 36
+    },
+    {
+     "relation": "HAS_RESOURCE",
+     "n": 34
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "n": 31
+    },
+    {
+     "relation": "AGREES_WITH",
+     "n": 31
+    },
+    {
+     "relation": "DOCUMENTED_BY",
+     "n": 25
+    },
+    {
+     "relation": "WRITTEN_BY",
+     "n": 24
+    },
+    {
+     "relation": "OCCURRED_AT",
+     "n": 24
+    },
+    {
+     "relation": "FROM_EVENT",
+     "n": 24
+    },
+    {
+     "relation": "TO_EVENT",
+     "n": 24
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "n": 24
+    },
+    {
+     "relation": "FOLLOWED_BY",
+     "n": 23
+    },
+    {
+     "relation": "FROM_SOURCE",
+     "n": 22
+    },
+    {
+     "relation": "COMPONENT_OF",
+     "n": 20
+    },
+    {
+     "relation": "HAS_LEG",
+     "n": 14
+    },
+    {
+     "relation": "AT_SEGMENT",
+     "n": 13
+    },
+    {
+     "relation": "AT_EVENT",
+     "n": 5
+    },
+    {
+     "relation": "FOR_ARMY",
+     "n": 5
+    }
+   ]
+  },
+  "Q03": {
+   "titre": "Provenance des relations documentaires",
+   "question": "Chaque relation qui affirme un fait cite-t-elle sa source ?",
+   "params": {
+    "documentary": [
+     "WRITTEN_BY",
+     "DOCUMENTED_BY",
+     "BELONGS_TO_PERIOD",
+     "OCCURRED_AT",
+     "HAS_OBSERVATION",
+     "MENTIONED_IN",
+     "FOLLOWED_BY",
+     "GEOGRAPHIC_CONNECTION",
+     "IN_SOURCE",
+     "EXTRACTED_FROM",
+     "DOCUMENTS",
+     "EVIDENCED_BY",
+     "HAS_RESOURCE",
+     "FROM_SOURCE"
+    ]
+   },
+   "lignes": 14,
+   "secondes": 0.069,
+   "resultat": [
+    {
+     "relation": "BELONGS_TO_PERIOD",
+     "total": 30161,
+     "sans_source": 0
+    },
+    {
+     "relation": "DOCUMENTED_BY",
+     "total": 25,
+     "sans_source": 0
+    },
+    {
+     "relation": "DOCUMENTS",
+     "total": 189,
+     "sans_source": 0
+    },
+    {
+     "relation": "EVIDENCED_BY",
+     "total": 36,
+     "sans_source": 0
+    },
+    {
+     "relation": "EXTRACTED_FROM",
+     "total": 360,
+     "sans_source": 0
+    },
+    {
+     "relation": "FOLLOWED_BY",
+     "total": 23,
+     "sans_source": 0
+    },
+    {
+     "relation": "FROM_SOURCE",
+     "total": 22,
+     "sans_source": 0
+    },
+    {
+     "relation": "GEOGRAPHIC_CONNECTION",
+     "total": 3160,
+     "sans_source": 0
+    },
+    {
+     "relation": "HAS_OBSERVATION",
+     "total": 100,
+     "sans_source": 0
+    },
+    {
+     "relation": "HAS_RESOURCE",
+     "total": 34,
+     "sans_source": 0
+    },
+    {
+     "relation": "IN_SOURCE",
+     "total": 210,
+     "sans_source": 0
+    },
+    {
+     "relation": "MENTIONED_IN",
+     "total": 100,
+     "sans_source": 0
+    },
+    {
+     "relation": "OCCURRED_AT",
+     "total": 24,
+     "sans_source": 0
+    },
+    {
+     "relation": "WRITTEN_BY",
+     "total": 24,
+     "sans_source": 0
+    }
+   ]
+  },
+  "Q04": {
+   "titre": "Chronologie documentée",
+   "question": "Quels événements de la campagne, quand, où, et selon quel passage d'Arrien ?",
+   "params": {},
+   "lignes": 25,
+   "secondes": 0.149,
+   "resultat": [
+    {
+     "evenement": "E01",
+     "annee_av_JC": 334,
+     "libelle": "Passage de l'Hellespont et visite d'Ilion",
+     "lieu_pleiades": "Ilium/Troia",
+     "lat": 39.9574380796,
+     "lon": 26.2385156164,
+     "citation": "Arr. Anab. 1.11–12",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E02",
+     "annee_av_JC": 334,
+     "libelle": "Bataille du Granique",
+     "lieu_pleiades": "Granicus (river)",
+     "lat": 40.1070547168,
+     "lon": 27.1270290442,
+     "citation": "Arr. Anab. 1.13–16",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E03",
+     "annee_av_JC": 334,
+     "libelle": "Reddition de Sardes",
+     "lieu_pleiades": " Sardis/Hyde?",
+     "lat": 38.488314,
+     "lon": 28.040286,
+     "citation": "Arr. Anab. 1.17",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E04",
+     "annee_av_JC": 334,
+     "libelle": "Siège de Milet",
+     "lieu_pleiades": "Miletus",
+     "lat": 37.53046444,
+     "lon": 27.2788084839,
+     "citation": "Arr. Anab. 1.18–19",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E05",
+     "annee_av_JC": 334,
+     "libelle": "Siège d'Halicarnasse",
+     "lieu_pleiades": "Halicarnassus/Halikarnassos",
+     "lat": 37.0404005,
+     "lon": 27.4221505,
+     "citation": "Arr. Anab. 1.20–23",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E06",
+     "annee_av_JC": 333,
+     "libelle": "Séjour à Gordion (nœud gordien)",
+     "lieu_pleiades": "Gordion/Vindia?",
+     "lat": 39.6503052703,
+     "lon": 31.9784831233,
+     "citation": "Arr. Anab. 2.3",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E07",
+     "annee_av_JC": 333,
+     "libelle": "Bataille d'Issos",
+     "lieu_pleiades": "Issus/Nikopolis",
+     "lat": 36.8536681114,
+     "lon": 36.1570387516,
+     "citation": "Arr. Anab. 2.7–11",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E08",
+     "annee_av_JC": 332,
+     "libelle": "Siège de Tyr",
+     "lieu_pleiades": "Tyrus/Col. Septimia Severa",
+     "lat": 33.2693355,
+     "lon": 35.201829,
+     "citation": "Arr. Anab. 2.16–24",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E09",
+     "annee_av_JC": 332,
+     "libelle": "Siège de Gaza",
+     "lieu_pleiades": "Gaza",
+     "lat": 31.5202095,
+     "lon": 34.451719,
+     "citation": "Arr. Anab. 2.25–27",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E10",
+     "annee_av_JC": 332,
+     "libelle": "Arrivée à Memphis",
+     "lieu_pleiades": "Memphis",
+     "lat": 29.849491,
+     "lon": 31.255061,
+     "citation": "Arr. Anab. 3.1",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E11",
+     "annee_av_JC": 331,
+     "libelle": "Visite de l'oracle d'Ammon (Siwa)",
+     "lieu_pleiades": "Ammon",
+     "lat": 29.2051737961,
+     "lon": 25.5435073559,
+     "citation": "Arr. Anab. 3.3–4",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E12",
+     "annee_av_JC": 331,
+     "libelle": "Bataille de Gaugamèles",
+     "lieu_pleiades": "Gaugamela",
+     "lat": 36.573315,
+     "lon": 43.494324,
+     "citation": "Arr. Anab. 3.8–15",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E13",
+     "annee_av_JC": 331,
+     "libelle": "Entrée à Babylone",
+     "lieu_pleiades": "Babylon",
+     "lat": 32.53729695,
+     "lon": 44.42497815,
+     "citation": "Arr. Anab. 3.16",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E14",
+     "annee_av_JC": 331,
+     "libelle": "Prise de Suse",
+     "lieu_pleiades": "Susa/Seleucia ad Eulaeum",
+     "lat": 32.1899344716,
+     "lon": 48.2535370543,
+     "citation": "Arr. Anab. 3.16",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E15",
+     "annee_av_JC": 330,
+     "libelle": "Portes persiques",
+     "lieu_pleiades": "Persides?/Susidae? Pylae",
+     "lat": 30.093233,
+     "lon": 51.909909,
+     "citation": "Arr. Anab. 3.18",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E16",
+     "annee_av_JC": 330,
+     "libelle": "Persépolis",
+     "lieu_pleiades": "Persepolis/Parsa/Persai/Sat Setun",
+     "lat": 29.9351972978,
+     "lon": 52.8904279399,
+     "citation": "Arr. Anab. 3.18",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E17",
+     "annee_av_JC": 330,
+     "libelle": "Ecbatane",
+     "lieu_pleiades": "Ecbatana/Hagmatana/Achmeta/Epiphaneia/Ahmadan",
+     "lat": 34.80555515,
+     "lon": 48.51640575,
+     "citation": "Arr. Anab. 3.19",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E18",
+     "annee_av_JC": 327,
+     "libelle": "Rocher sogdien",
+     "lieu_pleiades": null,
+     "lat": null,
+     "lon": null,
+     "citation": "Arr. Anab. 4.18–19",
+     "appariement": null,
+     "incertitude": null
+    },
+    {
+     "evenement": "E19",
+     "annee_av_JC": 326,
+     "libelle": "Rocher d'Aornos",
+     "lieu_pleiades": "Aornos",
+     "lat": 34.72192,
+     "lon": 73.28464,
+     "citation": "Arr. Anab. 4.28–30",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E20",
+     "annee_av_JC": 326,
+     "libelle": "Bataille de l'Hydaspe",
+     "lieu_pleiades": "Hydaspes/Bidaspes (river)",
+     "lat": 33.2565955284,
+     "lon": 73.6334874609,
+     "citation": "Arr. Anab. 5.9–19",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E21",
+     "annee_av_JC": 326,
+     "libelle": "Refus de l'armée sur l'Hyphase",
+     "lieu_pleiades": "Vipās/Hyp(h)asis/Bibasis/Hypanis (river)",
+     "lat": 31.7301386754,
+     "lon": 75.5471608271,
+     "citation": "Arr. Anab. 5.25–29",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E22",
+     "annee_av_JC": 325,
+     "libelle": "Campagne contre les Malles",
+     "lieu_pleiades": "Malloi",
+     "lat": 30.5605886538,
+     "lon": 72.6073653159,
+     "citation": "Arr. Anab. 6.9–11",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E23",
+     "annee_av_JC": 325,
+     "libelle": "Traversée de la Gédrosie",
+     "lieu_pleiades": "Gedrosia",
+     "lat": 26.6083300854,
+     "lon": 63.895823413,
+     "citation": "Arr. Anab. 6.22–26",
+     "appariement": "nom unique",
+     "incertitude": "faible"
+    },
+    {
+     "evenement": "E24",
+     "annee_av_JC": 324,
+     "libelle": "Mutinerie d'Opis",
+     "lieu_pleiades": "Opis",
+     "lat": 33.1844,
+     "lon": 44.7015,
+     "citation": "Arr. Anab. 7.8–11",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E25",
+     "annee_av_JC": 323,
+     "libelle": "Retour à Babylone et mort",
+     "lieu_pleiades": "Babylon",
+     "lat": 32.53729695,
+     "lon": 44.42497815,
+     "citation": "Arr. Anab. 7.16–28",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    }
+   ]
+  },
+  "Q05": {
+   "titre": "Incertitude de localisation",
+   "question": "Quels événements sont non localisés ou localisés par un nom porté par plusieurs lieux ?",
+   "params": {},
+   "lignes": 10,
+   "secondes": 0.119,
+   "resultat": [
+    {
+     "evenement": "E01",
+     "libelle": "Passage de l'Hellespont et visite d'Ilion",
+     "lieu": "Ilium/Troia",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E04",
+     "libelle": "Siège de Milet",
+     "lieu": "Miletus",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E08",
+     "libelle": "Siège de Tyr",
+     "lieu": "Tyrus/Col. Septimia Severa",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E09",
+     "libelle": "Siège de Gaza",
+     "lieu": "Gaza",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E12",
+     "libelle": "Bataille de Gaugamèles",
+     "lieu": "Gaugamela",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E13",
+     "libelle": "Entrée à Babylone",
+     "lieu": "Babylon",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E18",
+     "libelle": "Rocher sogdien",
+     "lieu": "— non localisé —",
+     "appariement": "aucun lieu",
+     "incertitude": null
+    },
+    {
+     "evenement": "E19",
+     "libelle": "Rocher d'Aornos",
+     "lieu": "Aornos",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E24",
+     "libelle": "Mutinerie d'Opis",
+     "lieu": "Opis",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    },
+    {
+     "evenement": "E25",
+     "libelle": "Retour à Babylone et mort",
+     "lieu": "Babylon",
+     "appariement": "résolution manuelle documentée",
+     "incertitude": "moyenne (homonymes)"
+    }
+   ]
+  },
+  "Q06": {
+   "titre": "Observations chiffrées par auteur antique",
+   "question": "Quelles valeurs chiffrées (durées, pertes) chaque auteur antique fournit-il ?",
+   "params": {},
+   "lignes": 8,
+   "secondes": 0.146,
+   "resultat": [
+    {
+     "evenement": "Bataille d'Issos",
+     "observation": "date de la bataille",
+     "valeur": "Maimactérion (archontat de Nicocratès)",
+     "unite": "mois attique",
+     "auteur": "Arrien",
+     "citation": "Arr. Anab. 2.11",
+     "passage_verifie": true
+    },
+    {
+     "evenement": "Bataille de Gaugamèles",
+     "observation": "date de la bataille",
+     "valeur": "Pyanepsion (archontat d'Aristophane)",
+     "unite": "mois attique",
+     "auteur": "Arrien",
+     "citation": "Arr. Anab. 3.15",
+     "passage_verifie": true
+    },
+    {
+     "evenement": "Retour à Babylone et mort",
+     "observation": "durée du règne",
+     "valeur": "12 ans et 8 mois",
+     "unite": "durée",
+     "auteur": "Arrien",
+     "citation": "Arr. Anab. 7.28",
+     "passage_verifie": true
+    },
+    {
+     "evenement": "Retour à Babylone et mort",
+     "observation": "âge au décès",
+     "valeur": "32 ans et 8 mois",
+     "unite": "durée",
+     "auteur": "Arrien",
+     "citation": "Arr. Anab. 7.28",
+     "passage_verifie": true
+    },
+    {
+     "evenement": "Siège de Gaza",
+     "observation": "durée du siège",
+     "valeur": "2",
+     "unite": "mois",
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.48",
+     "passage_verifie": true
+    },
+    {
+     "evenement": "Siège de Tyr",
+     "observation": "date de la prise",
+     "valeur": "Hécatombaion (archontat d'Anicétos)",
+     "unite": "mois attique",
+     "auteur": "Arrien",
+     "citation": "Arr. Anab. 2.24",
+     "passage_verifie": true
+    },
+    {
+     "evenement": "Siège de Tyr",
+     "observation": "durée du siège",
+     "valeur": "7",
+     "unite": "mois",
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.46",
+     "passage_verifie": true
+    },
+    {
+     "evenement": "Siège de Tyr",
+     "observation": "durée du siège",
+     "valeur": "7",
+     "unite": "mois",
+     "auteur": "Plutarque",
+     "citation": "Plut. Alex. 24",
+     "passage_verifie": true
+    }
+   ]
+  },
+  "Q07": {
+   "titre": "Couverture des sources",
+   "question": "Combien de mentions vérifiées chaque œuvre fournit-elle, et de quelle portée ?",
+   "params": {},
+   "lignes": 119,
+   "secondes": 0.114,
+   "resultat": [
+    {
+     "auteur": "Arrien",
+     "portee": "doublon",
+     "mentions": 34
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "hors_sujet",
+     "mentions": 33
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "trajet_partiel",
+     "mentions": 20
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "dimension_locale",
+     "mentions": 20
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "pertes_ennemies",
+     "mentions": 10
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "pertes_intermediaires",
+     "mentions": 8
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "pertes_propres",
+     "mentions": 8
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "sejour",
+     "mentions": 8
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "expedition_annexe",
+     "mentions": 6
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "hors_corpus",
+     "mentions": 6
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "résistance : R2",
+     "mentions": 4
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "butin",
+     "mentions": 3
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "effectif de l'armée",
+     "mentions": 3
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "résistance : R3",
+     "mentions": 2
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "conteste",
+     "mentions": 2
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "duree_evenement",
+     "mentions": 2
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "divergence",
+     "mentions": 2
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : saison de navigation",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "pénurie (Hindou Kouch)",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : neige profonde",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "manque d'eau (Gédrosie)",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : fleuves en crue",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "forces_adverses",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : crue subite d'un torrent",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "crue subite (Gédrosie)",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "bêtes de somme abattues (Gédrosie)",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "camp à distance de l'eau (Gédrosie)",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "segment_complet",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "résistance : R4",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "valeur_alternative",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : chaleur excessive",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "pertes dues à la chaleur et à la soif (Gédrosie)",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : chaleur et soif",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "étapes allongées par le manque d'eau (Gédrosie)",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "vivres emportés",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : campagne d'hiver",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : neige abondante",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "prime",
+     "mentions": 1
+    },
+    {
+     "auteur": "Arrien",
+     "portee": "météo : rigueur de l'hiver, neige",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "trajet_partiel",
+     "mentions": 10
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "résistance : R2",
+     "mentions": 6
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "effectif de l'armée",
+     "mentions": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "butin",
+     "mentions": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "pertes_ennemies",
+     "mentions": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "pertes_propres",
+     "mentions": 3
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "sejour",
+     "mentions": 3
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "dimension_locale",
+     "mentions": 3
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "séjour de ravitaillement",
+     "mentions": 2
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "alternative_documentee",
+     "mentions": 2
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "duree_evenement",
+     "mentions": 2
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "résistance : R1",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "météo : neige et froid extrême",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "météo : pluies de mousson",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "famine (Gédrosie)",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "valeur_alternative",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "cout_alternative",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "météo : neige profonde",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "pertes_intermediaires",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "autonomie en eau",
+     "mentions": 1
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "portee": "résistance : R4",
+     "mentions": 1
+    }
+   ]
+  },
+  "Q08": {
+   "titre": "Comparaison entre auteurs",
+   "question": "Que disent les autres auteurs (Diodore, Plutarque, puis Quinte-Curce, Justin, Strabon, Pline) par rapport à Arrien ?",
+   "params": {},
+   "lignes": 167,
+   "secondes": 0.152,
+   "resultat": [
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.102",
+     "portee": "pertes_intermediaires",
+     "valeur": "80000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.105",
+     "portee": "famine (Gédrosie)",
+     "valeur": "nan",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.106",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.109",
+     "portee": "effectif de l'armée",
+     "valeur": "nan–nan fantassins ; nan–nan cavaliers",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.110",
+     "portee": "sejour",
+     "valeur": "30",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.110",
+     "portee": "trajet_partiel",
+     "valeur": "4",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.110",
+     "portee": "sejour",
+     "valeur": "7",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.110",
+     "portee": "trajet_partiel",
+     "valeur": "4 jours (Carae → Sambana)",
+     "relation_avec_arrien": "nouveau (Diodore seul)"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.110",
+     "portee": "sejour",
+     "valeur": "7 jours à Sambana, puis 3 jours jusqu'aux Célones",
+     "relation_avec_arrien": "nouveau (Diodore seul)"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.112",
+     "portee": "alternative_documentee",
+     "valeur": "200",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.17",
+     "portee": "effectif de l'armée",
+     "valeur": "32000.0–32000.0 fantassins ; 4500.0–4500.0 cavaliers",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.19",
+     "portee": "résistance : R2",
+     "valeur": "110000.0–nan",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.21",
+     "portee": "pertes_ennemies",
+     "valeur": "10000+2000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.31",
+     "portee": "résistance : R2",
+     "valeur": "500000.0–nan",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.36",
+     "portee": "pertes_ennemies",
+     "valeur": "100000+10000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.36",
+     "portee": "pertes_propres",
+     "valeur": "300+150",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.40",
+     "portee": "dimension_locale",
+     "valeur": "4 stades (furlongs)",
+     "relation_avec_arrien": "—"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.46",
+     "portee": "résistance : R4",
+     "valeur": "7000.0–nan",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.46",
+     "portee": "duree_evenement",
+     "valeur": "7 mois",
+     "relation_avec_arrien": "concordance (O01 Plutarque ; Arrien muet)"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.48",
+     "portee": "duree_evenement",
+     "valeur": "2 mois",
+     "relation_avec_arrien": "source unique (Arrien muet)"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.49",
+     "portee": "autonomie en eau",
+     "valeur": "4.0",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.49",
+     "portee": "trajet_partiel",
+     "valeur": "4",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.49",
+     "portee": "trajet_partiel",
+     "valeur": "100 stades puis 1 jour",
+     "relation_avec_arrien": "complémentaire, non comparable (autre portion de route qu'Arrien 3.3)"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.50",
+     "portee": "dimension_locale",
+     "valeur": "50 stades (longueur et largeur)",
+     "relation_avec_arrien": "mesure différente d'Arrien 3.4 (largeur 40 stades) : non comparable"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.53",
+     "portee": "résistance : R2",
+     "valeur": "1000000.0–nan",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.54",
+     "portee": "valeur_alternative",
+     "valeur": "30000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.61",
+     "portee": "pertes_propres",
+     "valeur": "500",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.61",
+     "portee": "pertes_ennemies",
+     "valeur": "90000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.64",
+     "portee": "séjour de ravitaillement",
+     "valeur": "30.0",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.64",
+     "portee": "butin",
+     "valeur": "3000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.65",
+     "portee": "effectif de l'armée",
+     "valeur": "13500.0–13500.0 fantassins ; 2000.0–2100.0 cavaliers",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.65",
+     "portee": "trajet_partiel",
+     "valeur": "6",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.66",
+     "portee": "butin",
+     "valeur": "40000+9000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.67",
+     "portee": "trajet_partiel",
+     "valeur": "4 jours (Suse → Tigre)",
+     "relation_avec_arrien": "nouveau (Arrien ne le chiffre pas)"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.68",
+     "portee": "météo : neige profonde",
+     "valeur": "hiver 331–330 (contournement des Portes persiques)",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.68",
+     "portee": "résistance : R2",
+     "valeur": "25300.0–25300.0",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.68",
+     "portee": "alternative_documentee",
+     "valeur": "300",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.68",
+     "portee": "trajet_partiel",
+     "valeur": "5",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.71",
+     "portee": "butin",
+     "valeur": "120000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.75",
+     "portee": "trajet_partiel",
+     "valeur": "150",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.80",
+     "portee": "butin",
+     "valeur": "180000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.82",
+     "portee": "météo : neige et froid extrême",
+     "valeur": "329 (Paropamisades)",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.83",
+     "portee": "trajet_partiel",
+     "valeur": "16 jours",
+     "relation_avec_arrien": "NON comparable à Arrien 4.22 : autre traversée (vers la Bactriane, 329) ; pas une divergence"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.83",
+     "portee": "dimension_locale",
+     "valeur": "10 / 4 stades",
+     "relation_avec_arrien": "—"
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.85",
+     "portee": "résistance : R1",
+     "valeur": "7.0–7.0",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.87",
+     "portee": "résistance : R2",
+     "valeur": "53000.0–nan",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.89",
+     "portee": "séjour de ravitaillement",
+     "valeur": "30.0",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.89",
+     "portee": "pertes_propres",
+     "valeur": "280+700",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.89",
+     "portee": "pertes_ennemies",
+     "valeur": "12000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.93",
+     "portee": "cout_alternative",
+     "valeur": "12",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.94",
+     "portee": "météo : pluies de mousson",
+     "valeur": "326 (Hyphase)",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.95",
+     "portee": "effectif de l'armée",
+     "valeur": "30000.0–nan fantassins ; nan–6000.0 cavaliers",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "citation": "Diod. XVII.98",
+     "portee": "résistance : R2",
+     "valeur": "90000.0–90000.0",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Hérodote",
+     "citation": "Hdt. 5.52",
+     "portee": "route_documentee",
+     "valeur": "20/94,5 ; 28/104 ; 3/15,5 ; 15/56,5 ; 34/137 ; 11/42,5",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Hérodote",
+     "citation": "Hdt. 5.53",
+     "portee": "route_documentee",
+     "valeur": "450 parasanges = 13500",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Hérodote",
+     "citation": "Hdt. 5.53",
+     "portee": "vitesse",
+     "valeur": "150",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Hérodote",
+     "citation": "Hdt. 5.54",
+     "portee": "distance_geographique",
+     "valeur": "540",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Justin",
+     "citation": "Just. 11.12",
+     "portee": "valeur_alternative",
+     "valeur": "30000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Justin",
+     "citation": "Just. 11.12",
+     "portee": "forces_adverses",
+     "valeur": "400000+100000",
+     "relation_avec_arrien": null
+    },
+    {
+     "auteur": "Justin",
+     "citation": "Just. 11.14",
+     "portee": "butin",
+     "valeur": "40000",
+     "relation_avec_arrien": null
+    }
+   ]
+  },
+  "Q09": {
+   "titre": "Contradictions et concordances",
+   "question": "Où les sources se contredisent-elles, s'accordent-elles, ou ne sont-elles pas comparables ?",
+   "params": {},
+   "lignes": 86,
+   "secondes": 0.115,
+   "resultat": [
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "X008",
+     "vers": "K0093",
+     "sujet": "deux traversées différentes du Caucase (329 et 327)",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "K0037",
+     "vers": "K0119",
+     "sujet": "distance Gaugamèles–Arbèles",
+     "valeurs": "600 / 600 ou 500 stades"
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "O01",
+     "vers": "O02",
+     "sujet": "Tyr : durée du siège",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "K0002",
+     "vers": "A004",
+     "sujet": "Granique : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "K0002",
+     "vers": "A005",
+     "sujet": "Granique : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A004",
+     "vers": "A005",
+     "sujet": "Granique : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "K0001",
+     "vers": "A002",
+     "sujet": "Granique : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "K0001",
+     "vers": "A003",
+     "sujet": "Granique : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A002",
+     "vers": "A003",
+     "sujet": "Granique : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A017",
+     "vers": "A018",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A017",
+     "vers": "A020",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A017",
+     "vers": "A021",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A017",
+     "vers": "A023",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A018",
+     "vers": "A020",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A018",
+     "vers": "A021",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A018",
+     "vers": "A023",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A020",
+     "vers": "A021",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A020",
+     "vers": "A023",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A021",
+     "vers": "A023",
+     "sujet": "Issos : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A016",
+     "vers": "A019",
+     "sujet": "Issos : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A016",
+     "vers": "A022",
+     "sujet": "Issos : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A016",
+     "vers": "A024",
+     "sujet": "Issos : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A019",
+     "vers": "A022",
+     "sujet": "Issos : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A019",
+     "vers": "A024",
+     "sujet": "Issos : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A022",
+     "vers": "A024",
+     "sujet": "Issos : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "K0026",
+     "vers": "A025",
+     "sujet": "Issos : trésor saisi",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "O01",
+     "vers": "A029",
+     "sujet": "Tyr : durée du siège",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "O02",
+     "vers": "A029",
+     "sujet": "Tyr : durée du siège",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A032",
+     "vers": "A033",
+     "sujet": "Gaza → Égypte : durée de marche",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "K0043",
+     "vers": "A037",
+     "sujet": "Gaugamèles : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "K0043",
+     "vers": "A039",
+     "sujet": "Gaugamèles : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A037",
+     "vers": "A039",
+     "sujet": "Gaugamèles : pertes macédoniennes",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "K0044",
+     "vers": "A036",
+     "sujet": "Gaugamèles : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "K0044",
+     "vers": "A038",
+     "sujet": "Gaugamèles : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A036",
+     "vers": "A038",
+     "sujet": "Gaugamèles : pertes perses",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A041",
+     "vers": "A042",
+     "sujet": "Arbèles : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "K0046",
+     "vers": "A045",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "K0046",
+     "vers": "A046",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "K0046",
+     "vers": "A047",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "K0046",
+     "vers": "A048",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "K0046",
+     "vers": "A095",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A045",
+     "vers": "A046",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A045",
+     "vers": "A047",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A045",
+     "vers": "A048",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A045",
+     "vers": "A095",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A046",
+     "vers": "A047",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A046",
+     "vers": "A048",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A046",
+     "vers": "A095",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A047",
+     "vers": "A048",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A047",
+     "vers": "A095",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "A048",
+     "vers": "A095",
+     "sujet": "Suse : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A051",
+     "vers": "A052",
+     "sujet": "Persépolis : trésor",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A096",
+     "vers": "A057",
+     "sujet": "Ecbatane : trésors réunis",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A096",
+     "vers": "A113",
+     "sujet": "Ecbatane : trésors réunis",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A057",
+     "vers": "A113",
+     "sujet": "Ecbatane : trésors réunis",
+     "valeurs": null
+    },
+    {
+     "relation": "AGREES_WITH",
+     "de": "A114",
+     "vers": "A115",
+     "sujet": "Hyrcanie : étape",
+     "valeurs": null
+    },
+    {
+     "relation": "NOT_COMPARABLE_WITH",
+     "de": "K0066",
+     "vers": "A112",
+     "sujet": "Poursuite de Darius : durée",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A056",
+     "vers": "A097",
+     "sujet": "Trésor emporté par Darius",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A063",
+     "vers": "A064",
+     "sujet": "Rocher sogdien : prime du premier grimpeur",
+     "valeurs": null
+    },
+    {
+     "relation": "DIVERGES_FROM",
+     "de": "A070",
+     "vers": "A072",
+     "sujet": "Hydaspe : pertes macédoniennes",
+     "valeurs": null
+    }
+   ]
+  },
+  "Q10": {
+   "titre": "Informations manquantes : segments sans coût",
+   "question": "Pour quels segments du récit aucun coût de déplacement n'est-il documenté ?",
+   "params": {},
+   "lignes": 24,
+   "secondes": 0.078,
+   "resultat": [
+    {
+     "segment": "E01->E02",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": []
+    },
+    {
+     "segment": "E02->E03",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": []
+    },
+    {
+     "segment": "E03->E04",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "distance_geographique",
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E04->E05",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": []
+    },
+    {
+     "segment": "E05->E06",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "pertes_intermediaires",
+      "trajet_partiel",
+      "sejour"
+     ]
+    },
+    {
+     "segment": "E06->E07",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "butin",
+      "sejour",
+      "route_documentee",
+      "trajet_partiel",
+      "expedition_annexe"
+     ]
+    },
+    {
+     "segment": "E07->E08",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "route_documentee"
+     ]
+    },
+    {
+     "segment": "E08->E09",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": []
+    },
+    {
+     "segment": "E09->E10",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E10->E11",
+     "cout_complet": "non documenté",
+     "portions": 2,
+     "portees": [
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E11->E12",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "valeur_alternative",
+      "trajet_partiel",
+      "sejour"
+     ]
+    },
+    {
+     "segment": "E12->E13",
+     "cout_complet": "non documenté",
+     "portions": 1,
+     "portees": [
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E13->E14",
+     "cout_complet": "20 jours (Arr. Anab. 3.16)",
+     "portions": 0,
+     "portees": [
+      "trajet_partiel",
+      "segment_complet"
+     ]
+    },
+    {
+     "segment": "E14->E15",
+     "cout_complet": "non documenté",
+     "portions": 1,
+     "portees": [
+      "distance_geographique",
+      "trajet_partiel",
+      "pertes_ennemies"
+     ]
+    },
+    {
+     "segment": "E15->E16",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "distance_geographique"
+     ]
+    },
+    {
+     "segment": "E16->E17",
+     "cout_complet": "non documenté",
+     "portions": 1,
+     "portees": [
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E17->E18",
+     "cout_complet": "non documenté",
+     "portions": 6,
+     "portees": [
+      "pertes_intermediaires",
+      "distance_geographique",
+      "trajet_partiel",
+      "vitesse",
+      "sejour",
+      "expedition_annexe"
+     ]
+    },
+    {
+     "segment": "E18->E19",
+     "cout_complet": "non documenté",
+     "portions": 1,
+     "portees": [
+      "distance_geographique",
+      "trajet_partiel",
+      "expedition_annexe",
+      "pertes_intermediaires",
+      "sejour"
+     ]
+    },
+    {
+     "segment": "E19->E20",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E20->E21",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "segment_complet",
+      "pertes_intermediaires",
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E21->E22",
+     "cout_complet": "non documenté",
+     "portions": 2,
+     "portees": [
+      "trajet_partiel",
+      "vitesse",
+      "expedition_annexe",
+      "sejour"
+     ]
+    },
+    {
+     "segment": "E22->E23",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "pertes_intermediaires",
+      "vitesse",
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E23->E24",
+     "cout_complet": "non documenté",
+     "portions": 2,
+     "portees": [
+      "trajet_partiel"
+     ]
+    },
+    {
+     "segment": "E24->E25",
+     "cout_complet": "non documenté",
+     "portions": 0,
+     "portees": [
+      "trajet_partiel",
+      "sejour"
+     ]
+    }
+   ]
+  },
+  "Q11": {
+   "titre": "Matrice de disponibilité",
+   "question": "Les conditions d'un test d'optimalité sont-elles documentées ?",
+   "params": {},
+   "lignes": 12,
+   "secondes": 0.066,
+   "resultat": [
+    {
+     "code": "B",
+     "condition": "Bornes d'incertitude des valeurs",
+     "statut": "manquant",
+     "observations": 0
+    },
+    {
+     "code": "C-alt",
+     "condition": "Coût des segments non empruntés",
+     "statut": "manquant",
+     "observations": 7
+    },
+    {
+     "code": "C-seg",
+     "condition": "Coût de chaque segment emprunté",
+     "statut": "manquant",
+     "observations": 62
+    },
+    {
+     "code": "C-unit",
+     "condition": "Unité commune des coûts",
+     "statut": "incertain",
+     "observations": 20
+    },
+    {
+     "code": "D",
+     "condition": "Difficulté de chaque lieu ou événement",
+     "statut": "manquant",
+     "observations": 59
+    },
+    {
+     "code": "G",
+     "condition": "Ensemble des alternatives (itinéraires possibles connus du décideur)",
+     "statut": "non identifiable",
+     "observations": 11
+    },
+    {
+     "code": "H1",
+     "condition": "Additivité des critères",
+     "statut": "non vérifiable",
+     "observations": 15
+    },
+    {
+     "code": "K",
+     "condition": "Nombre de décisions indépendantes observées",
+     "statut": "non vérifiable",
+     "observations": 0
+    },
+    {
+     "code": "P",
+     "condition": "Valeur de chaque lieu pour le décideur",
+     "statut": "non identifiable",
+     "observations": 27
+    },
+    {
+     "code": "U",
+     "condition": "Un seul décideur, un seul chemin",
+     "statut": "non vérifiable",
+     "observations": 7
+    },
+    {
+     "code": "W",
+     "condition": "Préférences stables et modèle de décision",
+     "statut": "non vérifiable",
+     "observations": 0
+    },
+    {
+     "code": "X",
+     "condition": "Divergences entre sources",
+     "statut": "contradictoire",
+     "observations": 4
+    }
+   ]
+  },
+  "Q12": {
+   "titre": "Chaînes de provenance d'une condition",
+   "question": "Sur quels passages, de quelles œuvres et de quels auteurs repose une condition donnée ?",
+   "params": {
+    "code": "C-seg"
+   },
+   "lignes": 62,
+   "secondes": 0.184,
+   "resultat": [
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 1.17",
+     "mention": "A006",
+     "portee": "trajet_partiel",
+     "valeur": "4",
+     "unite": "jours (Sardes → Éphèse)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 1.29",
+     "mention": "A011",
+     "portee": "trajet_partiel",
+     "valeur": "5",
+     "unite": "jours (→ Célènes)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 2.5",
+     "mention": "A012",
+     "portee": "trajet_partiel",
+     "valeur": "1",
+     "unite": "jour (Tarse → Anchialos)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.1",
+     "mention": "A032",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "unite": "jours (Gaza → Péluse)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.15",
+     "mention": "K0042",
+     "portee": "trajet_partiel",
+     "valeur": "600",
+     "unite": "stades",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.16",
+     "mention": "K0045",
+     "portee": "segment_complet",
+     "valeur": "20",
+     "unite": "jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.18",
+     "mention": "K0055",
+     "portee": "trajet_partiel",
+     "valeur": "100",
+     "unite": "stades",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.19",
+     "mention": "K0058",
+     "portee": "trajet_partiel",
+     "valeur": "3",
+     "unite": "jours restants",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.20",
+     "mention": "K0066",
+     "portee": "trajet_partiel",
+     "valeur": "11",
+     "unite": "jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.21",
+     "mention": "K0068",
+     "portee": "trajet_partiel",
+     "valeur": "400",
+     "unite": "stades (de nuit)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.25",
+     "mention": "K0071",
+     "portee": "trajet_partiel",
+     "valeur": "600 stades en 2 jours",
+     "unite": "stades ; jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.29",
+     "mention": "K0075",
+     "portee": "trajet_partiel",
+     "valeur": "5",
+     "unite": "jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 3.3",
+     "mention": "K0034",
+     "portee": "trajet_partiel",
+     "valeur": "1600",
+     "unite": "stades",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 4.22",
+     "mention": "K0093",
+     "portee": "trajet_partiel",
+     "valeur": "10",
+     "unite": "jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 4.24",
+     "mention": "A066",
+     "portee": "trajet_partiel",
+     "valeur": "2",
+     "unite": "jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 4.6",
+     "mention": "K0083",
+     "portee": "trajet_partiel",
+     "valeur": "1500 stades en 3 jours",
+     "unite": "stades ; jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 5.22",
+     "mention": "A073",
+     "portee": "trajet_partiel",
+     "valeur": "2",
+     "unite": "jours (Hydraote → Pimprama)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 6.26",
+     "mention": "K0129",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "unite": "jours le long de la côte",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 6.4",
+     "mention": "A080",
+     "portee": "trajet_partiel",
+     "valeur": "5",
+     "unite": "jours (→ confluent Hydaspe–Acésinès)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 6.6",
+     "mention": "K0115",
+     "portee": "trajet_partiel",
+     "valeur": "100",
+     "unite": "stades (1er jour)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Arrien",
+     "oeuvre": "Anabase d'Alexandre (trad. Chinnock, 1884)",
+     "passage": "Arr. Anab. 6.6",
+     "mention": "K0116",
+     "portee": "trajet_partiel",
+     "valeur": "400",
+     "unite": "stades (jour et nuit)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "oeuvre": "Histoires d'Alexandre, texte latin (éd. Vogel, LacusCurtius)",
+     "passage": "Curt. 4.7",
+     "mention": "A033",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "unite": "jours (Gaza → Égypte)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "oeuvre": "Histoires d'Alexandre, texte latin (éd. Vogel, LacusCurtius)",
+     "passage": "Curt. 4.9",
+     "mention": "A121",
+     "portee": "trajet_partiel",
+     "valeur": "80",
+     "unite": "stades",
+     "longueur": 4
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "oeuvre": "Histoires d'Alexandre, texte latin (éd. Vogel, LacusCurtius)",
+     "passage": "Curt. 6.4",
+     "mention": "A115",
+     "portee": "trajet_partiel",
+     "valeur": "150",
+     "unite": "stades",
+     "longueur": 4
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "oeuvre": "Histoires d'Alexandre, texte latin (éd. Vogel, LacusCurtius)",
+     "passage": "Curt. 7.10",
+     "mention": "A120",
+     "portee": "trajet_partiel",
+     "valeur": "4",
+     "unite": "jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "oeuvre": "Histoires d'Alexandre, texte latin (éd. Vogel, LacusCurtius)",
+     "passage": "Curt. 7.5",
+     "mention": "A117",
+     "portee": "trajet_partiel",
+     "valeur": "400",
+     "unite": "stades sans eau",
+     "longueur": 4
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "oeuvre": "Histoires d'Alexandre, texte latin (éd. Vogel, LacusCurtius)",
+     "passage": "Curt. 7.6",
+     "mention": "A118",
+     "portee": "trajet_partiel",
+     "valeur": "4",
+     "unite": "jours",
+     "longueur": 4
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "oeuvre": "Histoires d'Alexandre, texte latin (éd. Vogel, LacusCurtius)",
+     "passage": "Curt. 9.10",
+     "mention": "A089",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "unite": "jours (cortège de Carmanie)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "oeuvre": "Histoires d'Alexandre, texte latin (éd. Vogel, LacusCurtius)",
+     "passage": "Curt. 9.4",
+     "mention": "A082",
+     "portee": "trajet_partiel",
+     "valeur": "250",
+     "unite": "stades",
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.106",
+     "mention": "A087",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "unite": "jours (procession en Carmanie)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.110",
+     "mention": "A090",
+     "portee": "trajet_partiel",
+     "valeur": "4",
+     "unite": "jours (Sittacène → Sambana)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.49",
+     "mention": "A035",
+     "portee": "trajet_partiel",
+     "valeur": "4",
+     "unite": "jours de désert (vers Ammon)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.49",
+     "mention": "X003",
+     "portee": "trajet_partiel",
+     "valeur": "100 stades puis 1 jour",
+     "unite": null,
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.65",
+     "mention": "A044",
+     "portee": "trajet_partiel",
+     "valeur": "6",
+     "unite": "jours (→ Sittacène)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.67",
+     "mention": "X006",
+     "portee": "trajet_partiel",
+     "valeur": "4 jours (Suse → Tigre)",
+     "unite": null,
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.68",
+     "mention": "A049",
+     "portee": "trajet_partiel",
+     "valeur": "5",
+     "unite": "jours (→ roches susiennes)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.75",
+     "mention": "A114",
+     "portee": "trajet_partiel",
+     "valeur": "150",
+     "unite": "stades",
+     "longueur": 4
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "oeuvre": "Bibliothèque historique XVII (trad. Welles, 1963)",
+     "passage": "Diod. XVII.83",
+     "mention": "X008",
+     "portee": "trajet_partiel",
+     "valeur": "16 jours",
+     "unite": null,
+     "longueur": 4
+    },
+    {
+     "auteur": "Hérodote",
+     "oeuvre": "Histoires V et VII (trad. Godley, 1920)",
+     "passage": "Hdt. 5.54",
+     "mention": "A125",
+     "portee": "distance_geographique",
+     "valeur": "540",
+     "unite": "stades (Éphèse → Sardes)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Justin",
+     "oeuvre": "Abrégé de Trogue Pompée, livres XI–XII (trad. Watson, 1853)",
+     "passage": "Just. 11.8",
+     "mention": "A014",
+     "portee": "trajet_partiel",
+     "valeur": "500",
+     "unite": "stades (une marche forcée, Taurus)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Pline l'Ancien",
+     "oeuvre": "Histoire naturelle VI (trad. Bostock et Riley, 1855)",
+     "passage": "Plin. NH 6.43",
+     "mention": "A111",
+     "portee": "distance_geographique",
+     "valeur": "20",
+     "unite": "milles (Ecbatane → Portes Caspiennes)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Pline l'Ancien",
+     "oeuvre": "Histoire naturelle VI (trad. Bostock et Riley, 1855)",
+     "passage": "Plin. NH 6.44",
+     "mention": "A105",
+     "portee": "distance_geographique",
+     "valeur": "133",
+     "unite": "milles (Portes Caspiennes → Hécatompylos)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Pline l'Ancien",
+     "oeuvre": "Histoire naturelle VI (trad. Bostock et Riley, 1855)",
+     "passage": "Plin. NH 6.45",
+     "mention": "A106",
+     "portee": "distance_geographique",
+     "valeur": "15680;3700;5000",
+     "unite": "stades : Portes Caspiennes → frontière de l'Inde ; → Bactres ; Bactres → Iaxarte",
+     "longueur": 4
+    },
+    {
+     "auteur": "Pline l'Ancien",
+     "oeuvre": "Histoire naturelle VI (trad. Bostock et Riley, 1855)",
+     "passage": "Plin. NH 6.60",
+     "mention": "A110",
+     "portee": "vitesse",
+     "valeur": "600",
+     "unite": "stades par jour au moins ; plus de cinq mois jusqu'à l'embouchure de l'Indus",
+     "longueur": 4
+    },
+    {
+     "auteur": "Pline l'Ancien",
+     "oeuvre": "Histoire naturelle VI (trad. Bostock et Riley, 1855)",
+     "passage": "Plin. NH 6.61",
+     "mention": "A107",
+     "portee": "distance_geographique",
+     "valeur": "575;199;565;175;50;237",
+     "unite": "milles : Hécatompylos → Alexandrie d'Arie → Prophthasia → Arachosie → Ortospanum → Alexandrie du Caucase → Peucolaïtis",
+     "longueur": 4
+    },
+    {
+     "auteur": "Pline l'Ancien",
+     "oeuvre": "Histoire naturelle VI (trad. Bostock et Riley, 1855)",
+     "passage": "Plin. NH 6.62",
+     "mention": "A109",
+     "portee": "segment_complet",
+     "valeur": "290",
+     "unite": "milles et 390 pas (Hydaspe → Hyphase)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Pline l'Ancien",
+     "oeuvre": "Histoire naturelle VI (trad. Bostock et Riley, 1855)",
+     "passage": "Plin. NH 6.62",
+     "mention": "A108",
+     "portee": "trajet_partiel",
+     "valeur": "60;120",
+     "unite": "milles (Peucolaïtis → Taxila ; Taxila → Hydaspe)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Plutarque",
+     "oeuvre": "Vie d'Alexandre (trad. Perrin, 1919)",
+     "passage": "Plut. Alex. 42",
+     "mention": "A112",
+     "portee": "trajet_partiel",
+     "valeur": "3300",
+     "unite": "stades en 11 jours (poursuite de Darius)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Plutarque",
+     "oeuvre": "Vie d'Alexandre (trad. Perrin, 1919)",
+     "passage": "Plut. Alex. 66",
+     "mention": "A083",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "unite": "mois (descente des fleuves jusqu'à la mer)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Plutarque",
+     "oeuvre": "Vie d'Alexandre (trad. Perrin, 1919)",
+     "passage": "Plut. Alex. 67",
+     "mention": "A088",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "unite": "jours (traversée de la Carmanie)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Strabon",
+     "oeuvre": "Géographie XI et XV (trad. Jones, LacusCurtius)",
+     "passage": "Strab. 11.8.9",
+     "mention": "A104",
+     "portee": "distance_geographique",
+     "valeur": "1960;4530;1600 (1500);4120;2000;1000",
+     "unite": "stades : Portes Caspiennes → Hécatompylos → Alexandrie d'Arie → Prophthasia → Arachotoi → Ortospana → Inde",
+     "longueur": 4
+    },
+    {
+     "auteur": "Strabon",
+     "oeuvre": "Géographie XI et XV (trad. Jones, LacusCurtius)",
+     "passage": "Strab. 15.1.17",
+     "mention": "A103",
+     "portee": "trajet_partiel",
+     "valeur": "10",
+     "unite": "mois (de l'Hydaspe à la Patalène)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Strabon",
+     "oeuvre": "Géographie XI et XV (trad. Jones, LacusCurtius)",
+     "passage": "Strab. 15.2.10",
+     "mention": "A102",
+     "portee": "vitesse",
+     "valeur": "11 au lieu de 30–40",
+     "unite": "jours (messagers à dromadaire)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Strabon",
+     "oeuvre": "Géographie XI et XV (trad. Jones, LacusCurtius)",
+     "passage": "Strab. 15.2.4",
+     "mention": "A099",
+     "portee": "trajet_partiel",
+     "valeur": "500",
+     "unite": "stades au plus de la mer (route de Gédrosie)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Strabon",
+     "oeuvre": "Géographie XI et XV (trad. Jones, LacusCurtius)",
+     "passage": "Strab. 15.2.6",
+     "mention": "A101",
+     "portee": "trajet_partiel",
+     "valeur": "7",
+     "unite": "jours le long du rivage",
+     "longueur": 4
+    },
+    {
+     "auteur": "Strabon",
+     "oeuvre": "Géographie XI et XV (trad. Jones, LacusCurtius)",
+     "passage": "Strab. 15.3.1",
+     "mention": "A098",
+     "portee": "distance_geographique",
+     "valeur": "4200",
+     "unite": "stades (Suse → Persépolis, largeur de la Perside)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Xénophon",
+     "oeuvre": "Anabase I (trad. Brownson, 1922)",
+     "passage": "Xen. Anab. 1.2.23",
+     "mention": "A126",
+     "portee": "route_documentee",
+     "valeur": "4 / 25",
+     "unite": "étapes / parasanges (armée de Cyrus, 401)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Xénophon",
+     "oeuvre": "Anabase I (trad. Brownson, 1922)",
+     "passage": "Xen. Anab. 1.4.1",
+     "mention": "A128",
+     "portee": "route_documentee",
+     "valeur": "1 / 5",
+     "unite": "étapes / parasanges (armée de Cyrus, 401)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Xénophon",
+     "oeuvre": "Anabase I (trad. Brownson, 1922)",
+     "passage": "Xen. Anab. 1.4.1",
+     "mention": "A127",
+     "portee": "route_documentee",
+     "valeur": "2 / 10",
+     "unite": "étapes / parasanges (armée de Cyrus, 401)",
+     "longueur": 4
+    },
+    {
+     "auteur": "Xénophon",
+     "oeuvre": "Anabase I (trad. Brownson, 1922)",
+     "passage": "Xen. Anab. 1.4.1",
+     "mention": "A129",
+     "portee": "route_documentee",
+     "valeur": "2 / 15",
+     "unite": "étapes / parasanges (armée de Cyrus, 401)",
+     "longueur": 4
+    }
+   ]
+  },
+  "Q13": {
+   "titre": "Plus court chemin de provenance",
+   "question": "Quel est le lien documentaire le plus direct entre un auteur et une condition de testabilité ?",
+   "params": {
+    "auteur": "Arrien",
+    "code": "D"
+   },
+   "lignes": 1,
+   "secondes": 0.124,
+   "resultat": [
+    {
+     "chemin": [
+      "Arrien",
+      "Anabase d'Alexandre (trad. Chinnock, 1884)",
+      "Bataille d'Issos",
+      "A023",
+      "D"
+     ],
+     "relations": [
+      "WRITTEN_BY",
+      "DOCUMENTED_BY",
+      "DOCUMENTS",
+      "INFORMS"
+     ],
+     "longueur": 4
+    }
+   ]
+  },
+  "Q14": {
+   "titre": "Nœuds orphelins",
+   "question": "Des entités sont-elles isolées, sans aucune relation ?",
+   "params": {},
+   "lignes": 1,
+   "secondes": 0.008,
+   "resultat": [
+    {
+     "type": "Place",
+     "orphelins": 673
+    }
+   ]
+  },
+  "Q15": {
+   "titre": "Unicité des identifiants",
+   "question": "Un même identifiant apparaît-il deux fois ?",
+   "params": {
+    "checks": [
+     {
+      "label": "Place",
+      "key": "place_id"
+     },
+     {
+      "label": "HistoricalEvent",
+      "key": "event_id"
+     },
+     {
+      "label": "Source",
+      "key": "source_id"
+     },
+     {
+      "label": "Author",
+      "key": "name"
+     },
+     {
+      "label": "Observation",
+      "key": "obs_id"
+     },
+     {
+      "label": "VerifiedObservation",
+      "key": "cand_id"
+     },
+     {
+      "label": "Passage",
+      "key": "citation"
+     },
+     {
+      "label": "NarrativeSegment",
+      "key": "segment"
+     },
+     {
+      "label": "TestabilityCondition",
+      "key": "code"
+     },
+     {
+      "label": "HistoricalPeriod",
+      "key": "name"
+     },
+     {
+      "label": "Army",
+      "key": "army_id"
+     },
+     {
+      "label": "Resource",
+      "key": "res_id"
+     },
+     {
+      "label": "Leg",
+      "key": "leg_id"
+     },
+     {
+      "label": "Route",
+      "key": "route_id"
+     },
+     {
+      "label": "WeatherZone",
+      "key": "zone_id"
+     },
+     {
+      "label": "Constraint",
+      "key": "constraint_id"
+     },
+     {
+      "label": "Parameter",
+      "key": "param_id"
+     },
+     {
+      "label": "ResistanceCriterion",
+      "key": "crit_id"
+     },
+     {
+      "label": "Network",
+      "key": "net_id"
+     },
+     {
+      "label": "NetNode",
+      "key": "uid"
+     },
+     {
+      "label": "NetLeg",
+      "key": "uid"
+     },
+     {
+      "label": "NetZone",
+      "key": "uid"
+     },
+     {
+      "label": "NetConstraint",
+      "key": "uid"
+     },
+     {
+      "label": "NetVehicle",
+      "key": "uid"
+     },
+     {
+      "label": "NetRoute",
+      "key": "uid"
+     }
+    ]
+   },
+   "lignes": 25,
+   "secondes": 0.1,
+   "resultat": [
+    {
+     "type": "Place",
+     "total": 9041,
+     "distincts": 9041,
+     "doublons": 0
+    },
+    {
+     "type": "HistoricalEvent",
+     "total": 25,
+     "distincts": 25,
+     "doublons": 0
+    },
+    {
+     "type": "Source",
+     "total": 24,
+     "distincts": 24,
+     "doublons": 0
+    },
+    {
+     "type": "Author",
+     "total": 23,
+     "distincts": 23,
+     "doublons": 0
+    },
+    {
+     "type": "Observation",
+     "total": 100,
+     "distincts": 100,
+     "doublons": 0
+    },
+    {
+     "type": "VerifiedObservation",
+     "total": 360,
+     "distincts": 360,
+     "doublons": 0
+    },
+    {
+     "type": "Passage",
+     "total": 210,
+     "distincts": 210,
+     "doublons": 0
+    },
+    {
+     "type": "NarrativeSegment",
+     "total": 24,
+     "distincts": 24,
+     "doublons": 0
+    },
+    {
+     "type": "TestabilityCondition",
+     "total": 12,
+     "distincts": 12,
+     "doublons": 0
+    },
+    {
+     "type": "HistoricalPeriod",
+     "total": 182,
+     "distincts": 182,
+     "doublons": 0
+    },
+    {
+     "type": "Army",
+     "total": 1,
+     "distincts": 1,
+     "doublons": 0
+    },
+    {
+     "type": "Resource",
+     "total": 4,
+     "distincts": 4,
+     "doublons": 0
+    },
+    {
+     "type": "Leg",
+     "total": 14,
+     "distincts": 14,
+     "doublons": 0
+    },
+    {
+     "type": "Route",
+     "total": 5,
+     "distincts": 5,
+     "doublons": 0
+    },
+    {
+     "type": "WeatherZone",
+     "total": 43,
+     "distincts": 43,
+     "doublons": 0
+    },
+    {
+     "type": "Constraint",
+     "total": 7,
+     "distincts": 7,
+     "doublons": 0
+    },
+    {
+     "type": "Parameter",
+     "total": 22,
+     "distincts": 22,
+     "doublons": 0
+    },
+    {
+     "type": "ResistanceCriterion",
+     "total": 60,
+     "distincts": 60,
+     "doublons": 0
+    },
+    {
+     "type": "Network",
+     "total": 19,
+     "distincts": 19,
+     "doublons": 0
+    },
+    {
+     "type": "NetNode",
+     "total": 199,
+     "distincts": 199,
+     "doublons": 0
+    },
+    {
+     "type": "NetLeg",
+     "total": 345,
+     "distincts": 345,
+     "doublons": 0
+    },
+    {
+     "type": "NetZone",
+     "total": 46,
+     "distincts": 46,
+     "doublons": 0
+    },
+    {
+     "type": "NetConstraint",
+     "total": 73,
+     "distincts": 73,
+     "doublons": 0
+    },
+    {
+     "type": "NetVehicle",
+     "total": 19,
+     "distincts": 19,
+     "doublons": 0
+    },
+    {
+     "type": "NetRoute",
+     "total": 0,
+     "distincts": 0,
+     "doublons": 0
+    }
+   ]
+  },
+  "Q16": {
+   "titre": "Voisinage documentaire d'un lieu d'événement",
+   "question": "Quels lieux le gazetteer Pleiades relie-t-il au lieu d'un événement ?",
+   "params": {
+    "event_id": "E04"
+   },
+   "lignes": 18,
+   "secondes": 0.081,
+   "resultat": [
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Abydos",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Delphinion (Miletos)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Temple of Athena (Miletus)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Cyzicus",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Myrkinos",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Assesos",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Ionopolitikos/Latmikos Sinus",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Heraclea ad Latmum/Pleistarcheia",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Borysthenes (island)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Theater of Miletus",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Pidasa",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Maeander (river)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Asia (Roman province)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Mylasa",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Sinope",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Tralles/Dia/Seleuceia ad Maeandrum/Kaisareia",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Caria (region)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Ionian League",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    }
+   ]
+  },
+  "Q17": {
+   "titre": "Matrice v2 : statut, nature et couverture",
+   "question": "Pour chaque condition : statut avant et après la révision, nature de l'information, couverture et nombre d'éléments qui l'informent ?",
+   "params": {},
+   "lignes": 12,
+   "secondes": 0.066,
+   "resultat": [
+    {
+     "code": "B",
+     "statut_v1": "manquant",
+     "statut_v2": "Partiellement documenté",
+     "nature": "donnée observable",
+     "couverture": "19/156 (12 %)",
+     "denominateur": "observations chiffrées (C, D, P)",
+     "elements_informants": 0
+    },
+    {
+     "code": "C-alt",
+     "statut_v1": "manquant",
+     "statut_v2": "Partiellement documenté",
+     "nature": "donnée observable",
+     "couverture": "partiel 1/10 (10 %) ; complet 0/10",
+     "denominateur": "décisions documentées (10)",
+     "elements_informants": 9
+    },
+    {
+     "code": "C-seg",
+     "statut_v1": "manquant",
+     "statut_v2": "Partiellement documenté",
+     "nature": "donnée observable",
+     "couverture": "complet 2/24 (8 %) ; au moins une portion 18/24 (75 %)",
+     "denominateur": "segments narratifs (24)",
+     "elements_informants": 62
+    },
+    {
+     "code": "C-unit",
+     "statut_v1": "incertain",
+     "statut_v2": "Incertain",
+     "nature": "indicateur indirect",
+     "couverture": "stade ↔ mille 4/5 (80 %) ; jours ↔ stades : aucun facteur unique",
+     "denominateur": "conversions documentées",
+     "elements_informants": 14
+    },
+    {
+     "code": "D",
+     "statut_v1": "manquant",
+     "statut_v2": "Partiellement documenté",
+     "nature": "indicateur indirect",
+     "couverture": "11/25 (44 %) ; deux traditions ou plus : 6/25 (24 %)",
+     "denominateur": "épisodes du corpus (25)",
+     "elements_informants": 62
+    },
+    {
+     "code": "G",
+     "statut_v1": "non identifiable",
+     "statut_v2": "Non identifiable",
+     "nature": "paramètre latent",
+     "couverture": "7/24 (29 %)",
+     "denominateur": "segments narratifs (24 transitions entre les 25 épisodes)",
+     "elements_informants": 21
+    },
+    {
+     "code": "H1",
+     "statut_v1": "non vérifiable",
+     "statut_v2": "Hypothèse non vérifiable",
+     "nature": "hypothèse mathématique",
+     "couverture": "7/24 (29 %)",
+     "denominateur": "segments narratifs (24)",
+     "elements_informants": 15
+    },
+    {
+     "code": "K",
+     "statut_v1": "non vérifiable",
+     "statut_v2": "Hypothèse non vérifiable",
+     "nature": "hypothèse statistique",
+     "couverture": "0/10 (0 %)",
+     "denominateur": "décisions documentées (10)",
+     "elements_informants": 10
+    },
+    {
+     "code": "P",
+     "statut_v1": "non identifiable",
+     "statut_v2": "Non identifiable",
+     "nature": "paramètre latent",
+     "couverture": "7/25 (28 %)",
+     "denominateur": "épisodes du corpus (25)",
+     "elements_informants": 28
+    },
+    {
+     "code": "U",
+     "statut_v1": "non vérifiable",
+     "statut_v2": "Documenté",
+     "nature": "hypothèse mathématique",
+     "couverture": "8 épisodes ou segments distincts",
+     "denominateur": "cas documentés",
+     "elements_informants": 15
+    },
+    {
+     "code": "W",
+     "statut_v1": "non vérifiable",
+     "statut_v2": "Hypothèse non vérifiable",
+     "nature": "hypothèse statistique",
+     "couverture": "4/10 (40 %)",
+     "denominateur": "décisions documentées (10)",
+     "elements_informants": 9
+    },
+    {
+     "code": "X",
+     "statut_v1": "contradictoire",
+     "statut_v2": "Contradictoire",
+     "nature": "donnée observable",
+     "couverture": "grandeurs avec contradiction 16/33 (48 %)",
+     "denominateur": "paires d'observations d'une même grandeur",
+     "elements_informants": 4
+    }
+   ]
+  },
+  "Q18": {
+   "titre": "Observations, sources et traditions d'une condition",
+   "question": "Quels auteurs, quelles traditions et combien d'observations informent une condition donnée ?",
+   "params": {
+    "code": "C-seg"
+   },
+   "lignes": 11,
+   "secondes": 0.425,
+   "resultat": [
+    {
+     "auteur": "Arrien",
+     "tradition": "Arrien (Ptolémée, Aristobule)",
+     "independance_etablie": true,
+     "observations": 21,
+     "exemples": [
+      "A073",
+      "A011",
+      "A080",
+      "A066",
+      "A012",
+      "K0093",
+      "K0034",
+      "K0075",
+      "K0083",
+      "K0066",
+      "K0055",
+      "K0068"
+     ]
+    },
+    {
+     "auteur": "Diodore de Sicile",
+     "tradition": "vulgate (Diodore, Quinte-Curce, Justin)",
+     "independance_etablie": true,
+     "observations": 9,
+     "exemples": [
+      "A035",
+      "A049",
+      "A114",
+      "A090",
+      "A044",
+      "X003",
+      "X008",
+      "A087",
+      "X006"
+     ]
+    },
+    {
+     "auteur": "Quinte-Curce",
+     "tradition": "vulgate (Diodore, Quinte-Curce, Justin)",
+     "independance_etablie": true,
+     "observations": 8,
+     "exemples": [
+      "A121",
+      "A118",
+      "A089",
+      "A120",
+      "A115",
+      "A082",
+      "A033",
+      "A117"
+     ]
+    },
+    {
+     "auteur": "Pline l'Ancien",
+     "tradition": "bématistes (via Ératosthène–Strabon, Pline)",
+     "independance_etablie": false,
+     "observations": 7,
+     "exemples": [
+      "A109",
+      "A108",
+      "A106",
+      "A111",
+      "A105",
+      "A110",
+      "A107"
+     ]
+    },
+    {
+     "auteur": "Xénophon",
+     "tradition": "Xénophon (armée de Cyrus le Jeune, 401 av. J.-C.)",
+     "independance_etablie": true,
+     "observations": 6,
+     "exemples": [
+      "A126",
+      "A128",
+      "A130",
+      "A131",
+      "A127",
+      "A129"
+     ]
+    },
+    {
+     "auteur": "Strabon",
+     "tradition": "Strabon (sources non précisées)",
+     "independance_etablie": false,
+     "observations": 4,
+     "exemples": [
+      "A102",
+      "A099",
+      "A098",
+      "A101"
+     ]
+    },
+    {
+     "auteur": "Plutarque",
+     "tradition": "Plutarque (sources multiples)",
+     "independance_etablie": false,
+     "observations": 3,
+     "exemples": [
+      "A083",
+      "A112",
+      "A088"
+     ]
+    },
+    {
+     "auteur": "Justin",
+     "tradition": "vulgate (Diodore, Quinte-Curce, Justin)",
+     "independance_etablie": true,
+     "observations": 1,
+     "exemples": [
+      "A014"
+     ]
+    },
+    {
+     "auteur": "Strabon",
+     "tradition": "Arrien (Ptolémée, Aristobule)",
+     "independance_etablie": true,
+     "observations": 1,
+     "exemples": [
+      "A103"
+     ]
+    },
+    {
+     "auteur": "Strabon",
+     "tradition": "bématistes (via Ératosthène–Strabon, Pline)",
+     "independance_etablie": false,
+     "observations": 1,
+     "exemples": [
+      "A104"
+     ]
+    },
+    {
+     "auteur": "Hérodote",
+     "tradition": "Hérodote (Ve s. av. J.-C., avant la campagne)",
+     "independance_etablie": true,
+     "observations": 1,
+     "exemples": [
+      "A125"
+     ]
+    }
+   ]
+  },
+  "Q19": {
+   "titre": "Concordances, contradictions et différences de contexte",
+   "question": "Pour une condition, où les sources concordent-elles, se contredisent-elles, ou ne parlent-elles pas de la même chose ?",
+   "params": {
+    "code": "D"
+   },
+   "lignes": 35,
+   "secondes": 0.05,
+   "resultat": [
+    {
+     "groupe": "X01",
+     "grandeur": "Granique : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "K0002",
+     "b": "A004",
+     "ecart_relatif": 0.704,
+     "traditions_differentes": false,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X01",
+     "grandeur": "Granique : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "K0002",
+     "b": "A005",
+     "ecart_relatif": 0.109,
+     "traditions_differentes": true,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X01",
+     "grandeur": "Granique : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "A004",
+     "b": "A005",
+     "ecart_relatif": 0.736,
+     "traditions_differentes": true,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X02",
+     "grandeur": "Granique : pertes perses",
+     "relation": "DIVERGES_FROM",
+     "a": "A002",
+     "b": "A003",
+     "ecart_relatif": 0.467,
+     "traditions_differentes": true,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X02",
+     "grandeur": "Granique : pertes perses",
+     "relation": "NOT_COMPARABLE_WITH",
+     "a": "K0001",
+     "b": "A002",
+     "ecart_relatif": 0.917,
+     "traditions_differentes": true,
+     "perimetres": "cavaliers tués / tués (total)"
+    },
+    {
+     "groupe": "X02",
+     "grandeur": "Granique : pertes perses",
+     "relation": "NOT_COMPARABLE_WITH",
+     "a": "K0001",
+     "b": "A003",
+     "ecart_relatif": 0.956,
+     "traditions_differentes": true,
+     "perimetres": "cavaliers tués / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "AGREES_WITH",
+     "a": "A017",
+     "b": "A018",
+     "ecart_relatif": 0.091,
+     "traditions_differentes": true,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "AGREES_WITH",
+     "a": "A017",
+     "b": "A020",
+     "ecart_relatif": 0.091,
+     "traditions_differentes": true,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "AGREES_WITH",
+     "a": "A017",
+     "b": "A021",
+     "ecart_relatif": 0.091,
+     "traditions_differentes": true,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "AGREES_WITH",
+     "a": "A018",
+     "b": "A020",
+     "ecart_relatif": 0.0,
+     "traditions_differentes": true,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "AGREES_WITH",
+     "a": "A018",
+     "b": "A021",
+     "ecart_relatif": 0.0,
+     "traditions_differentes": false,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "AGREES_WITH",
+     "a": "A020",
+     "b": "A021",
+     "ecart_relatif": 0.0,
+     "traditions_differentes": true,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "DIVERGES_FROM",
+     "a": "A017",
+     "b": "A023",
+     "ecart_relatif": 0.29,
+     "traditions_differentes": true,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "DIVERGES_FROM",
+     "a": "A018",
+     "b": "A023",
+     "ecart_relatif": 0.355,
+     "traditions_differentes": false,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "DIVERGES_FROM",
+     "a": "A020",
+     "b": "A023",
+     "ecart_relatif": 0.355,
+     "traditions_differentes": true,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X03",
+     "grandeur": "Issos : pertes perses",
+     "relation": "DIVERGES_FROM",
+     "a": "A021",
+     "b": "A023",
+     "ecart_relatif": 0.355,
+     "traditions_differentes": false,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X04",
+     "grandeur": "Issos : pertes macédoniennes",
+     "relation": "AGREES_WITH",
+     "a": "A019",
+     "b": "A022",
+     "ecart_relatif": 0.004,
+     "traditions_differentes": false,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X04",
+     "grandeur": "Issos : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "A019",
+     "b": "A024",
+     "ecart_relatif": 0.378,
+     "traditions_differentes": false,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X04",
+     "grandeur": "Issos : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "A022",
+     "b": "A024",
+     "ecart_relatif": 0.381,
+     "traditions_differentes": false,
+     "perimetres": "tués (total) / tués (total)"
+    },
+    {
+     "groupe": "X04",
+     "grandeur": "Issos : pertes macédoniennes",
+     "relation": "NOT_COMPARABLE_WITH",
+     "a": "A016",
+     "b": "A019",
+     "ecart_relatif": 0.733,
+     "traditions_differentes": true,
+     "perimetres": "hommes de marque / tués (total)"
+    },
+    {
+     "groupe": "X04",
+     "grandeur": "Issos : pertes macédoniennes",
+     "relation": "NOT_COMPARABLE_WITH",
+     "a": "A016",
+     "b": "A022",
+     "ecart_relatif": 0.735,
+     "traditions_differentes": true,
+     "perimetres": "hommes de marque / tués (total)"
+    },
+    {
+     "groupe": "X04",
+     "grandeur": "Issos : pertes macédoniennes",
+     "relation": "NOT_COMPARABLE_WITH",
+     "a": "A016",
+     "b": "A024",
+     "ecart_relatif": 0.571,
+     "traditions_differentes": true,
+     "perimetres": "hommes de marque / tués (total)"
+    },
+    {
+     "groupe": "X06",
+     "grandeur": "Tyr : durée du siège",
+     "relation": "AGREES_WITH",
+     "a": "O01",
+     "b": "O02",
+     "ecart_relatif": 0.0,
+     "traditions_differentes": true,
+     "perimetres": "mois / mois"
+    },
+    {
+     "groupe": "X06",
+     "grandeur": "Tyr : durée du siège",
+     "relation": "AGREES_WITH",
+     "a": "O01",
+     "b": "A029",
+     "ecart_relatif": 0.0,
+     "traditions_differentes": true,
+     "perimetres": "mois / mois"
+    },
+    {
+     "groupe": "X06",
+     "grandeur": "Tyr : durée du siège",
+     "relation": "AGREES_WITH",
+     "a": "O02",
+     "b": "A029",
+     "ecart_relatif": 0.0,
+     "traditions_differentes": false,
+     "perimetres": "mois / mois"
+    },
+    {
+     "groupe": "X08",
+     "grandeur": "Gaugamèles : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "K0043",
+     "b": "A037",
+     "ecart_relatif": 0.8,
+     "traditions_differentes": true,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X08",
+     "grandeur": "Gaugamèles : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "K0043",
+     "b": "A039",
+     "ecart_relatif": 0.667,
+     "traditions_differentes": true,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X08",
+     "grandeur": "Gaugamèles : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "A037",
+     "b": "A039",
+     "ecart_relatif": 0.4,
+     "traditions_differentes": false,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X09",
+     "grandeur": "Gaugamèles : pertes perses",
+     "relation": "DIVERGES_FROM",
+     "a": "K0044",
+     "b": "A036",
+     "ecart_relatif": 0.7,
+     "traditions_differentes": true,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X09",
+     "grandeur": "Gaugamèles : pertes perses",
+     "relation": "DIVERGES_FROM",
+     "a": "K0044",
+     "b": "A038",
+     "ecart_relatif": 0.867,
+     "traditions_differentes": true,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X09",
+     "grandeur": "Gaugamèles : pertes perses",
+     "relation": "DIVERGES_FROM",
+     "a": "A036",
+     "b": "A038",
+     "ecart_relatif": 0.556,
+     "traditions_differentes": false,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X16",
+     "grandeur": "Hydaspe : pertes macédoniennes",
+     "relation": "DIVERGES_FROM",
+     "a": "A070",
+     "b": "A072",
+     "ecart_relatif": 0.684,
+     "traditions_differentes": true,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X17",
+     "grandeur": "Hydaspe : pertes indiennes",
+     "relation": "DIVERGES_FROM",
+     "a": "K0105",
+     "b": "A071",
+     "ecart_relatif": 0.478,
+     "traditions_differentes": true,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X21",
+     "grandeur": "Pays de Musicanos et Sambos : tués",
+     "relation": "AGREES_WITH",
+     "a": "A084",
+     "b": "A085",
+     "ecart_relatif": 0.0,
+     "traditions_differentes": false,
+     "perimetres": "tués / tués"
+    },
+    {
+     "groupe": "X22",
+     "grandeur": "Gédrosie : durée de la traversée",
+     "relation": "AGREES_WITH",
+     "a": "K0127",
+     "b": "X020",
+     "ecart_relatif": 0.0,
+     "traditions_differentes": true,
+     "perimetres": "jours / jours"
+    }
+   ]
+  },
+  "Q20": {
+   "titre": "Informations manquantes d'une condition",
+   "question": "Qu'est-ce qui manque pour une condition, et s'agit-il d'une absence de donnée, d'une impossibilité d'identification ou d'une hypothèse non vérifiable ?",
+   "params": {
+    "code": "C-seg"
+   },
+   "lignes": 22,
+   "secondes": 0.064,
+   "resultat": [
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (non documenté)",
+     "concerne": "E01->E02",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (non documenté)",
+     "concerne": "E02->E03",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E03->E04",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (non documenté)",
+     "concerne": "E04->E05",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E05->E06",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E06->E07",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (indicateur indirect seulement)",
+     "concerne": "E07->E08",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (non documenté)",
+     "concerne": "E08->E09",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E09->E10",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E10->E11",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E11->E12",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E12->E13",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E14->E15",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (indicateur indirect seulement)",
+     "concerne": "E15->E16",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E16->E17",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E17->E18",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E18->E19",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E19->E20",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E21->E22",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E22->E23",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E23->E24",
+     "type_de_limite": "limite des sources"
+    },
+    {
+     "nature": "absence de donnée",
+     "manque": "coût complet du segment non documenté (portions documentées)",
+     "concerne": "E24->E25",
+     "type_de_limite": "limite des sources"
+    }
+   ]
+  },
+  "Q21": {
+   "titre": "Décisions documentées et leurs preuves",
+   "question": "Quelles décisions d'itinéraire les sources attestent-elles, avec quel passage et quel motif ?",
+   "params": {},
+   "lignes": 26,
+   "secondes": 0.09,
+   "resultat": [
+    {
+     "decision": "D01",
+     "segment": "E07->E08",
+     "choix": "après Issos : poursuivre Darius vers Babylone, ou d'abord la côte (Phénicie, Égypte)",
+     "option_retenue": "la côte",
+     "motif": "sécurité (flotte perse, Tyr, Égypte : « nor is it a safe course »)",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 2.17",
+     "extrait": "nor is it a safe course",
+     "verifie": true
+    },
+    {
+     "decision": "D02",
+     "segment": "E08->E09",
+     "choix": "lever le siège de Tyr pour marcher sur l'Égypte, ou le poursuivre",
+     "option_retenue": "poursuivre le siège",
+     "motif": "gloire (« disgraceful to leave the Tyrians with all the glory »)",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.45",
+     "extrait": "His first impulse was to break off the siege and march on to Egypt",
+     "verifie": true
+    },
+    {
+     "decision": "D02",
+     "segment": "E08->E09",
+     "choix": "lever le siège de Tyr pour marcher sur l'Égypte, ou le poursuivre",
+     "option_retenue": "poursuivre le siège",
+     "motif": "gloire (« disgraceful to leave the Tyrians with all the glory »)",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.45",
+     "extrait": "it would be disgraceful to leave the Tyrians with all the glory of the operation",
+     "verifie": true
+    },
+    {
+     "decision": "D03",
+     "segment": "E08->E09",
+     "choix": "accepter les offres de Darius (rançon, terres à l'ouest de l'Euphrate) ou les refuser",
+     "option_retenue": "refuser",
+     "motif": "non rapporté dans les extraits retenus",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 2.25",
+     "extrait": "he would give him ten thousand talents",
+     "verifie": true
+    },
+    {
+     "decision": "D03",
+     "segment": "E08->E09",
+     "choix": "accepter les offres de Darius (rançon, terres à l'ouest de l'Euphrate) ou les refuser",
+     "option_retenue": "refuser",
+     "motif": "non rapporté dans les extraits retenus",
+     "auteur": "Quinte-Curce",
+     "passage": "Curt. 4.11",
+     "extrait": "XXX milia talentum auri",
+     "verifie": true
+    },
+    {
+     "decision": "D03",
+     "segment": "E08->E09",
+     "choix": "accepter les offres de Darius (rançon, terres à l'ouest de l'Euphrate) ou les refuser",
+     "option_retenue": "refuser",
+     "motif": "non rapporté dans les extraits retenus",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.54",
+     "extrait": "thirty thousand talents of silver",
+     "verifie": true
+    },
+    {
+     "decision": "D03",
+     "segment": "E08->E09",
+     "choix": "accepter les offres de Darius (rançon, terres à l'ouest de l'Euphrate) ou les refuser",
+     "option_retenue": "refuser",
+     "motif": "non rapporté dans les extraits retenus",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.54",
+     "extrait": "twenty thousand talents of silver",
+     "verifie": true
+    },
+    {
+     "decision": "D03",
+     "segment": "E08->E09",
+     "choix": "accepter les offres de Darius (rançon, terres à l'ouest de l'Euphrate) ou les refuser",
+     "option_retenue": "refuser",
+     "motif": "non rapporté dans les extraits retenus",
+     "auteur": "Justin",
+     "passage": "Just. 11.12",
+     "extrait": "thirty thousand talents for the other prisoners",
+     "verifie": true
+    },
+    {
+     "decision": "D03",
+     "segment": "E08->E09",
+     "choix": "accepter les offres de Darius (rançon, terres à l'ouest de l'Euphrate) ou les refuser",
+     "option_retenue": "refuser",
+     "motif": "non rapporté dans les extraits retenus",
+     "auteur": "Plutarque",
+     "passage": "Plut. Alex. 29",
+     "extrait": "begging him to accept ten thousand talents as ransom",
+     "verifie": true
+    },
+    {
+     "decision": "D04",
+     "segment": "E15->E16",
+     "choix": "forcer les Portes persiques, ou chercher un autre chemin",
+     "option_retenue": "chemin de contournement par la montagne (guide)",
+     "motif": "militaire (franchir le passage)",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 3.18",
+     "extrait": "they could lead him round by another route",
+     "verifie": true
+    },
+    {
+     "decision": "D04",
+     "segment": "E15->E16",
+     "choix": "forcer les Portes persiques, ou chercher un autre chemin",
+     "option_retenue": "chemin de contournement par la montagne (guide)",
+     "motif": "militaire (franchir le passage)",
+     "auteur": "Quinte-Curce",
+     "passage": "Curt. 5.4",
+     "extrait": "per Mediam iter ostendebant tutum apertumque",
+     "verifie": true
+    },
+    {
+     "decision": "D04",
+     "segment": "E15->E16",
+     "choix": "forcer les Portes persiques, ou chercher un autre chemin",
+     "option_retenue": "chemin de contournement par la montagne (guide)",
+     "motif": "militaire (franchir le passage)",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.68",
+     "extrait": "it was possible to go around them at the cost of several days' travel",
+     "verifie": true
+    },
+    {
+     "decision": "D04",
+     "segment": "E15->E16",
+     "choix": "forcer les Portes persiques, ou chercher un autre chemin",
+     "option_retenue": "chemin de contournement par la montagne (guide)",
+     "motif": "militaire (franchir le passage)",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.68",
+     "extrait": "sought to learn whether there was any other route through the hills",
+     "verifie": true
+    },
+    {
+     "decision": "D05",
+     "segment": "E17->E18",
+     "choix": "poursuivre Darius par la route principale, ou par un raccourci sans eau",
+     "option_retenue": "raccourci (400 stades de nuit)",
+     "motif": "militaire (rattraper Darius)",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 3.21",
+     "extrait": "a country which was desert through lack of water",
+     "verifie": true
+    },
+    {
+     "decision": "D06",
+     "segment": "E17->E18",
+     "choix": "marcher vers Bactres, ou revenir sur Artacoana après la révolte de Satibarzane",
+     "option_retenue": "Artacoana",
+     "motif": "militaire (révolte de Satibarzane)",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 3.25",
+     "extrait": "having travelled 600 stades in two days came near Artacoana",
+     "verifie": true
+    },
+    {
+     "decision": "D07",
+     "segment": "E21->E22",
+     "choix": "franchir l'Hyphase vers le Gange, ou rebrousser chemin",
+     "option_retenue": "rebrousser chemin (refus de l'armée)",
+     "motif": "refus de l'armée (discours de Coenus)",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 5.28",
+     "extrait": "he had resolved to march back again",
+     "verifie": true
+    },
+    {
+     "decision": "D07",
+     "segment": "E21->E22",
+     "choix": "franchir l'Hyphase vers le Gange, ou rebrousser chemin",
+     "option_retenue": "rebrousser chemin (refus de l'armée)",
+     "motif": "refus de l'armée (discours de Coenus)",
+     "auteur": "Quinte-Curce",
+     "passage": "Curt. 9.2",
+     "extrait": "XII dierum ultra flumen per vastas solitudines iter",
+     "verifie": true
+    },
+    {
+     "decision": "D07",
+     "segment": "E21->E22",
+     "choix": "franchir l'Hyphase vers le Gange, ou rebrousser chemin",
+     "option_retenue": "rebrousser chemin (refus de l'armée)",
+     "motif": "refus de l'armée (discours de Coenus)",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.93",
+     "extrait": "there was a desert to traverse for twelve days",
+     "verifie": true
+    },
+    {
+     "decision": "D07",
+     "segment": "E21->E22",
+     "choix": "franchir l'Hyphase vers le Gange, ou rebrousser chemin",
+     "option_retenue": "rebrousser chemin (refus de l'armée)",
+     "motif": "refus de l'armée (discours de Coenus)",
+     "auteur": "Plutarque",
+     "passage": "Plut. Alex. 62",
+     "extrait": "eighty thousand horsemen",
+     "verifie": true
+    },
+    {
+     "decision": "D08",
+     "segment": "E22->E23",
+     "choix": "route de Gédrosie, ou route intérieure (Arachosie, Drangiane)",
+     "option_retenue": "Gédrosie pour Alexandre ; route intérieure pour Cratère",
+     "motif": "émulation (Sémiramis, Cyrus) et ravitaillement de la flotte",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 6.24",
+     "extrait": "for the purpose of conveying provisions near the fleet",
+     "verifie": true
+    },
+    {
+     "decision": "D08",
+     "segment": "E22->E23",
+     "choix": "route de Gédrosie, ou route intérieure (Arachosie, Drangiane)",
+     "option_retenue": "Gédrosie pour Alexandre ; route intérieure pour Cratère",
+     "motif": "émulation (Sémiramis, Cyrus) et ravitaillement de la flotte",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 6.24",
+     "extrait": "seized with a desire of excelling Cyrus and Semiramis",
+     "verifie": true
+    },
+    {
+     "decision": "D08",
+     "segment": "E22->E23",
+     "choix": "route de Gédrosie, ou route intérieure (Arachosie, Drangiane)",
+     "option_retenue": "Gédrosie pour Alexandre ; route intérieure pour Cratère",
+     "motif": "émulation (Sémiramis, Cyrus) et ravitaillement de la flotte",
+     "auteur": "Strabon",
+     "passage": "Strab. 15.2.5",
+     "extrait": "conceived an ambition, in view of the prevailing opinion that Semiramis escaped in flight from India",
+     "verifie": true
+    },
+    {
+     "decision": "D09",
+     "segment": "E24->E25",
+     "choix": "entrer dans Babylone malgré l'avertissement des Chaldéens, ou l'éviter",
+     "option_retenue": "route modifiée, camp à 200 stades, puis entrée",
+     "motif": "présage (avertissement des Chaldéens)",
+     "auteur": "Arrien",
+     "passage": "Arr. Anab. 7.16",
+     "extrait": "do not at any rate enter the city looking towards the west",
+     "verifie": true
+    },
+    {
+     "decision": "D09",
+     "segment": "E24->E25",
+     "choix": "entrer dans Babylone malgré l'avertissement des Chaldéens, ou l'éviter",
+     "option_retenue": "route modifiée, camp à 200 stades, puis entrée",
+     "motif": "présage (avertissement des Chaldéens)",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.112",
+     "extrait": "altered his own route so as to avoid the city",
+     "verifie": true
+    },
+    {
+     "decision": "D10",
+     "segment": "E24->E25",
+     "choix": "suivre la route principale vers Ecbatane, ou s'en écarter pour visiter la Bagistanè",
+     "option_retenue": "détour (« for the purpose of sight-seeing »)",
+     "motif": "curiosité (« sight-seeing »)",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.110",
+     "extrait": "for the purpose of sight-seeing he entered the region called Bagistan",
+     "verifie": true
+    },
+    {
+     "decision": "D10",
+     "segment": "E24->E25",
+     "choix": "suivre la route principale vers Ecbatane, ou s'en écarter pour visiter la Bagistanè",
+     "option_retenue": "détour (« for the purpose of sight-seeing »)",
+     "motif": "curiosité (« sight-seeing »)",
+     "auteur": "Diodore de Sicile",
+     "passage": "Diod. XVII.110",
+     "extrait": "diverging from the main road",
+     "verifie": true
+    }
+   ]
+  },
+  "Q22": {
+   "titre": "Justification d'un statut (avant / après)",
+   "question": "Pourquoi une condition a-t-elle tel statut, et qu'est-ce qui a changé depuis la v1 ?",
+   "params": {
+    "code": "D"
+   },
+   "lignes": 1,
+   "secondes": 0.083,
+   "resultat": [
+    {
+     "code": "D",
+     "statut_v1": "manquant",
+     "constat_v1": "au moins une observation chiffrée pour 7/25 événements (pertes propres, durées de siège ou de traversée), de natures hétérogènes",
+     "statut_v2": "Partiellement documenté",
+     "justification": "47 indicateurs rattachés à un épisode (pertes propres, pertes adverses, durées de siège, forces adverses, blessure du roi) et 11 pour des épisodes intermédiaires. Les pertes divergent souvent entre traditions (18 paires contradictoires sur 30 comparables).",
+     "consequence": "un D_i exige une agrégation choisie par le modélisateur : ce serait une hypothèse, pas une donnée. Les tests de compromis (T-PE, T-WS) restent impossibles ; le Cor. 4 s'en passe.",
+     "etabli": "indicateurs pour 11 épisodes (v1 : 7), avec leurs divergences mesurées.",
+     "limite": "lacune en partie comblée ; l'échelle commune est une limite de modèle, non documentaire",
+     "composantes": [
+      "indicateurs par épisode : Partiellement documenté",
+      "difficulté D_i sur une échelle commune : Non identifiable"
+     ]
+    }
+   ]
+  },
+  "Q23": {
+   "titre": "Absence de données ou impossibilité d'identification",
+   "question": "Pour chaque condition, combien de manques relèvent d'une absence de donnée, d'une impossibilité d'identification, d'une incertitude ou d'une hypothèse non vérifiable ?",
+   "params": {},
+   "lignes": 13,
+   "secondes": 0.029,
+   "resultat": [
+    {
+     "code": "B",
+     "nature": "absence de donnée",
+     "manques": 1
+    },
+    {
+     "code": "C-alt",
+     "nature": "absence de donnée",
+     "manques": 8
+    },
+    {
+     "code": "C-seg",
+     "nature": "absence de donnée",
+     "manques": 22
+    },
+    {
+     "code": "C-unit",
+     "nature": "hypothèse non vérifiable",
+     "manques": 1
+    },
+    {
+     "code": "C-unit",
+     "nature": "incertitude",
+     "manques": 1
+    },
+    {
+     "code": "D",
+     "nature": "absence de donnée",
+     "manques": 14
+    },
+    {
+     "code": "D",
+     "nature": "impossibilité d'identification",
+     "manques": 1
+    },
+    {
+     "code": "G",
+     "nature": "impossibilité d'identification",
+     "manques": 1
+    },
+    {
+     "code": "H1",
+     "nature": "hypothèse non vérifiable",
+     "manques": 1
+    },
+    {
+     "code": "K",
+     "nature": "hypothèse non vérifiable",
+     "manques": 1
+    },
+    {
+     "code": "P",
+     "nature": "absence de donnée",
+     "manques": 18
+    },
+    {
+     "code": "P",
+     "nature": "impossibilité d'identification",
+     "manques": 1
+    },
+    {
+     "code": "W",
+     "nature": "hypothèse non vérifiable",
+     "manques": 1
+    }
+   ]
+  },
+  "Q24": {
+   "titre": "Contraintes applicables à l'armée sur un itinéraire",
+   "question": "Quelles contraintes (neige, chaleur, eau, vivres…) s'appliquent à l'armée sur chaque arc d'une route ?",
+   "params": {
+    "route_id": "DOC-PG-PORTES"
+   },
+   "lignes": 6,
+   "secondes": 0.068,
+   "resultat": [
+    {
+     "ordre": 0,
+     "arc": "PG-1",
+     "option": "par les Portes (Alexandre)",
+     "contrainte": "chaleur",
+     "contraignant": true,
+     "mois_concernes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "description": "température maximale ≥ 35 °C sur une zone traversée"
+    },
+    {
+     "ordre": 0,
+     "arc": "PG-1",
+     "option": "par les Portes (Alexandre)",
+     "contrainte": "eau emportée",
+     "contraignant": true,
+     "mois_concernes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "description": "au plus 4 jours d'eau (« In four days their water had given out », Diodore 17.49)"
+    },
+    {
+     "ordre": 0,
+     "arc": "PG-1",
+     "option": "par les Portes (Alexandre)",
+     "contrainte": "vivres emportés",
+     "contraignant": true,
+     "mois_concernes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "description": "au plus 30 jours de vivres avec les bagages (Plutarque 15, d'après Douris)"
+    },
+    {
+     "ordre": 1,
+     "arc": "PG-2",
+     "option": "par les Portes (Alexandre)",
+     "contrainte": "chaleur",
+     "contraignant": true,
+     "mois_concernes": [
+      6,
+      7,
+      8
+     ],
+     "description": "température maximale ≥ 35 °C sur une zone traversée"
+    },
+    {
+     "ordre": 1,
+     "arc": "PG-2",
+     "option": "par les Portes (Alexandre)",
+     "contrainte": "eau emportée",
+     "contraignant": true,
+     "mois_concernes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "description": "au plus 4 jours d'eau (« In four days their water had given out », Diodore 17.49)"
+    },
+    {
+     "ordre": 1,
+     "arc": "PG-2",
+     "option": "par les Portes (Alexandre)",
+     "contrainte": "vivres emportés",
+     "contraignant": true,
+     "mois_concernes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "description": "au plus 30 jours de vivres avec les bagages (Plutarque 15, d'après Douris)"
+    }
+   ]
+  },
+  "Q25": {
+   "titre": "Arcs praticables selon le mois",
+   "question": "Pour un cas et un mois donnés, quels arcs traversent une zone de neige, de chaleur ou de fortes pluies ?",
+   "params": {
+    "cas": "HK",
+    "mois": 3
+   },
+   "lignes": 4,
+   "secondes": 0.087,
+   "resultat": [
+    {
+     "arc": "HK-a",
+     "option": "traversée",
+     "neige_mm_j": 1.19,
+     "tmax_c": 11.0,
+     "pluie_mm_j": 2.05,
+     "alerte_neige": true,
+     "alerte_chaleur": false
+    },
+    {
+     "arc": "HK-b",
+     "option": "traversée",
+     "neige_mm_j": 0.76,
+     "tmax_c": 19.7,
+     "pluie_mm_j": 1.54,
+     "alerte_neige": false,
+     "alerte_chaleur": false
+    },
+    {
+     "arc": "HK-c",
+     "option": "Bactriane",
+     "neige_mm_j": 0.3,
+     "tmax_c": 19.7,
+     "pluie_mm_j": 1.2,
+     "alerte_neige": false,
+     "alerte_chaleur": false
+    },
+    {
+     "arc": "HK-d",
+     "option": "Bactriane",
+     "neige_mm_j": 0.17,
+     "tmax_c": 20.5,
+     "pluie_mm_j": 0.92,
+     "alerte_neige": false,
+     "alerte_chaleur": false
+    }
+   ]
+  },
+  "Q26": {
+   "titre": "Zones climatiques sensibles",
+   "question": "Quelles zones dépassent un seuil de chaleur ou de neige pour un mois donné ?",
+   "params": {
+    "mois": 7
+   },
+   "lignes": 27,
+   "secondes": 0.05,
+   "resultat": [
+    {
+     "zone": "E14",
+     "nom": "Prise de Suse",
+     "altitude_m": 83.0,
+     "tmax_c": 48.25,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E24",
+     "nom": "Mutinerie d'Opis",
+     "altitude_m": 32.0,
+     "tmax_c": 46.29,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E13",
+     "nom": "Entrée à Babylone",
+     "altitude_m": 31.0,
+     "tmax_c": 46.0,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E25",
+     "nom": "Retour à Babylone et mort",
+     "altitude_m": 31.0,
+     "tmax_c": 46.0,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "P29718",
+     "nom": "Prophthasia (Drangiane)",
+     "altitude_m": 659.0,
+     "tmax_c": 43.55,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E12",
+     "nom": "Bataille de Gaugamèles",
+     "altitude_m": 338.0,
+     "tmax_c": 43.11,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "P29517",
+     "nom": "Carmanie (région)",
+     "altitude_m": 461.0,
+     "tmax_c": 42.78,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E22",
+     "nom": "Campagne contre les Malles",
+     "altitude_m": 158.0,
+     "tmax_c": 42.18,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "P630721027",
+     "nom": "Vieux Kandahar (Arachosie)",
+     "altitude_m": 1000.0,
+     "tmax_c": 41.04,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "P961886",
+     "nom": "Bactres (Zariaspa)",
+     "altitude_m": 344.0,
+     "tmax_c": 40.65,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E23",
+     "nom": "Traversée de la Gédrosie",
+     "altitude_m": 909.0,
+     "tmax_c": 40.23,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "HK6",
+     "nom": "corridor Kapisa → Drapsaka, point 6",
+     "altitude_m": 1131.0,
+     "tmax_c": 39.26,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "HK7",
+     "nom": "corridor Kapisa → Drapsaka, point 7",
+     "altitude_m": 479.0,
+     "tmax_c": 39.26,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "P971746",
+     "nom": "Drapsaka",
+     "altitude_m": 409.0,
+     "tmax_c": 39.26,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E10",
+     "nom": "Arrivée à Memphis",
+     "altitude_m": 26.0,
+     "tmax_c": 38.79,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "P59675",
+     "nom": "Rhambakia (Orites)",
+     "altitude_m": 111.0,
+     "tmax_c": 38.23,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "P29586",
+     "nom": "Harmozeia",
+     "altitude_m": 3.0,
+     "tmax_c": 38.09,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E11",
+     "nom": "Visite de l'oracle d'Ammon (Siwa)",
+     "altitude_m": -9.0,
+     "tmax_c": 37.65,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E21",
+     "nom": "Refus de l'armée sur l'Hyphase",
+     "altitude_m": 236.0,
+     "tmax_c": 37.5,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E04",
+     "nom": "Siège de Milet",
+     "altitude_m": 5.0,
+     "tmax_c": 37.34,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E15",
+     "nom": "Portes persiques",
+     "altitude_m": 2054.0,
+     "tmax_c": 37.28,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "P59987",
+     "nom": "Patala",
+     "altitude_m": 9.0,
+     "tmax_c": 37.17,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E16",
+     "nom": "Persépolis",
+     "altitude_m": 1625.0,
+     "tmax_c": 37.06,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "HK5",
+     "nom": "corridor Kapisa → Drapsaka, point 5",
+     "altitude_m": 983.0,
+     "tmax_c": 36.51,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E07",
+     "nom": "Bataille d'Issos",
+     "altitude_m": 16.0,
+     "tmax_c": 36.18,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E03",
+     "nom": "Reddition de Sardes",
+     "altitude_m": 112.0,
+     "tmax_c": 35.86,
+     "neige_mm_j": 0.0
+    },
+    {
+     "zone": "E17",
+     "nom": "Ecbatane",
+     "altitude_m": 1807.0,
+     "tmax_c": 35.21,
+     "neige_mm_j": 0.0
+    }
+   ]
+  },
+  "Q27": {
+   "titre": "Provenance d'un critère de résistance",
+   "question": "Sur quelles observations, passages, œuvres et auteurs repose un critère de résistance d'un épisode ?",
+   "params": {
+    "crit_id": "E08-R1"
+   },
+   "lignes": 3,
+   "secondes": 0.147,
+   "resultat": [
+    {
+     "episode": "E08",
+     "critere": "R1",
+     "observation": "A029",
+     "retenu": true,
+     "valeur": "7",
+     "unite": "mois (prise au septième mois)",
+     "extrait": "Tyros septimo mense, quam oppugnari coepta",
+     "passage": "Curt. 4.4",
+     "auteur": "Quinte-Curce"
+    },
+    {
+     "episode": "E08",
+     "critere": "R1",
+     "observation": "O01",
+     "retenu": true,
+     "valeur": "7",
+     "unite": "mois",
+     "extrait": null,
+     "passage": "Plut. Alex. 24",
+     "auteur": "Plutarque"
+    },
+    {
+     "episode": "E08",
+     "critere": "R1",
+     "observation": "O02",
+     "retenu": true,
+     "valeur": "7",
+     "unite": "mois",
+     "extrait": null,
+     "passage": "Diod. XVII.46",
+     "auteur": "Diodore de Sicile"
+    }
+   ]
+  },
+  "Q28": {
+   "titre": "Entrées du solveur logistique",
+   "question": "Pour un cas d'étude : arcs, nœuds de départ et d'arrivée (eau, vivres), distances et zones climatiques ?",
+   "params": {
+    "cas": "GD"
+   },
+   "lignes": 7,
+   "secondes": 0.142,
+   "resultat": [
+    {
+     "arc": "GD-c1",
+     "de": "PAT",
+     "vers": "ARA",
+     "eau_de": "oui",
+     "eau_vers": "oui",
+     "vivres_vers": "inconnu",
+     "distance_bas_km": 155.2,
+     "distance_haut_km": 193.9,
+     "altitude_max_m": 9.0,
+     "zones": [
+      "P59987",
+      "P59690"
+     ]
+    },
+    {
+     "arc": "GD-c2",
+     "de": "ARA",
+     "vers": "RHA",
+     "eau_de": "oui",
+     "eau_vers": "inconnu",
+     "vivres_vers": "inconnu",
+     "distance_bas_km": 160.6,
+     "distance_haut_km": 200.8,
+     "altitude_max_m": 111.0,
+     "zones": [
+      "P59690",
+      "P59675"
+     ]
+    },
+    {
+     "arc": "GD-c3",
+     "de": "RHA",
+     "vers": "GED",
+     "eau_de": "inconnu",
+     "eau_vers": "non",
+     "vivres_vers": "non",
+     "distance_bas_km": 313.1,
+     "distance_haut_km": 391.3,
+     "altitude_max_m": 909.0,
+     "zones": [
+      "P59675",
+      "E23"
+     ]
+    },
+    {
+     "arc": "GD-c4",
+     "de": "GED",
+     "vers": "CAR",
+     "eau_de": "non",
+     "eau_vers": "oui",
+     "vivres_vers": "oui",
+     "distance_bas_km": 824.5,
+     "distance_haut_km": 1030.6,
+     "altitude_max_m": 909.0,
+     "zones": [
+      "E23",
+      "P29517"
+     ]
+    },
+    {
+     "arc": "GD-i1",
+     "de": "PAT",
+     "vers": "KAN",
+     "eau_de": "oui",
+     "eau_vers": "inconnu",
+     "vivres_vers": "inconnu",
+     "distance_bas_km": 960.6,
+     "distance_haut_km": 1200.8,
+     "altitude_max_m": 1000.0,
+     "zones": [
+      "P59987",
+      "P630721027"
+     ]
+    },
+    {
+     "arc": "GD-i2",
+     "de": "KAN",
+     "vers": "PRO",
+     "eau_de": "inconnu",
+     "eau_vers": "inconnu",
+     "vivres_vers": "inconnu",
+     "distance_bas_km": 414.7,
+     "distance_haut_km": 518.3,
+     "altitude_max_m": 1000.0,
+     "zones": [
+      "P630721027",
+      "P29718"
+     ]
+    },
+    {
+     "arc": "GD-i3",
+     "de": "PRO",
+     "vers": "CAR",
+     "eau_de": "inconnu",
+     "eau_vers": "oui",
+     "vivres_vers": "oui",
+     "distance_bas_km": 877.1,
+     "distance_haut_km": 1096.4,
+     "altitude_max_m": 659.0,
+     "zones": [
+      "P29718",
+      "P29517"
+     ]
+    }
+   ]
+  },
+  "Q29": {
+   "titre": "Effectifs de l'armée dans le temps",
+   "question": "Quels effectifs, renforts et démobilisations les sources donnent-elles, et où ?",
+   "params": {},
+   "lignes": 34,
+   "secondes": 0.035,
+   "resultat": [
+    {
+     "annee": 324.0,
+     "observation": "AR16",
+     "nature": "effectif retenu",
+     "ressource": "cavaliers",
+     "bas": 2000.0,
+     "haut": 2000.0,
+     "passage": "Curt. 10.2"
+    },
+    {
+     "annee": 324.0,
+     "observation": "AR16",
+     "nature": "effectif retenu",
+     "ressource": "fantassins",
+     "bas": 13000.0,
+     "haut": 13000.0,
+     "passage": "Curt. 10.2"
+    },
+    {
+     "annee": 325.0,
+     "observation": "AR14",
+     "nature": "effectif engagé (maximum en Inde)",
+     "ressource": "cavaliers",
+     "bas": 15000.0,
+     "haut": 15000.0,
+     "passage": "Plut. Alex. 66"
+    },
+    {
+     "annee": 325.0,
+     "observation": "AR14",
+     "nature": "effectif engagé (maximum en Inde)",
+     "ressource": "fantassins",
+     "bas": 120000.0,
+     "haut": 120000.0,
+     "passage": "Plut. Alex. 66"
+    },
+    {
+     "annee": 326.0,
+     "observation": "AR12",
+     "nature": "renfort",
+     "ressource": "cavaliers",
+     "bas": null,
+     "haut": 6000.0,
+     "passage": "Diod. XVII.95"
+    },
+    {
+     "annee": 326.0,
+     "observation": "AR12",
+     "nature": "renfort",
+     "ressource": "fantassins",
+     "bas": 30000.0,
+     "haut": null,
+     "passage": "Diod. XVII.95"
+    },
+    {
+     "annee": 326.0,
+     "observation": "AR13",
+     "nature": "renfort",
+     "ressource": "cavaliers",
+     "bas": 5000.0,
+     "haut": 5000.0,
+     "passage": "Curt. 9.3"
+    },
+    {
+     "annee": 326.0,
+     "observation": "AR13",
+     "nature": "renfort",
+     "ressource": "fantassins",
+     "bas": 7000.0,
+     "haut": 7000.0,
+     "passage": "Curt. 9.3"
+    },
+    {
+     "annee": 329.0,
+     "observation": "AR11",
+     "nature": "renfort",
+     "ressource": "cavaliers",
+     "bas": 1000.0,
+     "haut": 1000.0,
+     "passage": "Curt. 7.10"
+    },
+    {
+     "annee": 329.0,
+     "observation": "AR11",
+     "nature": "renfort",
+     "ressource": "fantassins",
+     "bas": 3000.0,
+     "haut": 3000.0,
+     "passage": "Curt. 7.10"
+    },
+    {
+     "annee": 330.0,
+     "observation": "AR09",
+     "nature": "renfort",
+     "ressource": "cavaliers",
+     "bas": 300.0,
+     "haut": 300.0,
+     "passage": "Curt. 6.6"
+    },
+    {
+     "annee": 330.0,
+     "observation": "AR09",
+     "nature": "renfort",
+     "ressource": "fantassins",
+     "bas": 2600.0,
+     "haut": 2600.0,
+     "passage": "Curt. 6.6"
+    },
+    {
+     "annee": 330.0,
+     "observation": "AR10",
+     "nature": "sous-ensemble",
+     "ressource": "cavaliers",
+     "bas": 3000.0,
+     "haut": 3000.0,
+     "passage": "Plut. Alex. 47"
+    },
+    {
+     "annee": 330.0,
+     "observation": "AR10",
+     "nature": "sous-ensemble",
+     "ressource": "fantassins",
+     "bas": 20000.0,
+     "haut": 20000.0,
+     "passage": "Plut. Alex. 47"
+    },
+    {
+     "annee": 331.0,
+     "observation": "AR06",
+     "nature": "effectif engagé",
+     "ressource": "cavaliers",
+     "bas": 7000.0,
+     "haut": 7000.0,
+     "passage": "Arr. Anab. 3.12"
+    },
+    {
+     "annee": 331.0,
+     "observation": "AR06",
+     "nature": "effectif engagé",
+     "ressource": "fantassins",
+     "bas": 40000.0,
+     "haut": 40000.0,
+     "passage": "Arr. Anab. 3.12"
+    },
+    {
+     "annee": 331.0,
+     "observation": "AR07",
+     "nature": "renfort",
+     "ressource": "cavaliers",
+     "bas": 2000.0,
+     "haut": 2100.0,
+     "passage": "Diod. XVII.65"
+    },
+    {
+     "annee": 331.0,
+     "observation": "AR07",
+     "nature": "renfort",
+     "ressource": "fantassins",
+     "bas": 13500.0,
+     "haut": 13500.0,
+     "passage": "Diod. XVII.65"
+    },
+    {
+     "annee": 331.0,
+     "observation": "AR08",
+     "nature": "renfort",
+     "ressource": "cavaliers",
+     "bas": 2080.0,
+     "haut": 2080.0,
+     "passage": "Curt. 5.1"
+    },
+    {
+     "annee": 331.0,
+     "observation": "AR08",
+     "nature": "renfort",
+     "ressource": "fantassins",
+     "bas": 13500.0,
+     "haut": 13500.0,
+     "passage": "Curt. 5.1"
+    },
+    {
+     "annee": 333.0,
+     "observation": "AR05",
+     "nature": "renfort",
+     "ressource": "cavaliers",
+     "bas": 500.0,
+     "haut": 500.0,
+     "passage": "Arr. Anab. 1.29"
+    },
+    {
+     "annee": 333.0,
+     "observation": "AR05",
+     "nature": "renfort",
+     "ressource": "fantassins",
+     "bas": 3000.0,
+     "haut": 3000.0,
+     "passage": "Arr. Anab. 1.29"
+    },
+    {
+     "annee": 334.0,
+     "observation": "AR01",
+     "nature": "effectif au départ",
+     "ressource": "cavaliers",
+     "bas": 5000.0,
+     "haut": null,
+     "passage": "Arr. Anab. 1.11"
+    },
+    {
+     "annee": 334.0,
+     "observation": "AR01",
+     "nature": "effectif au départ",
+     "ressource": "fantassins",
+     "bas": 30000.0,
+     "haut": null,
+     "passage": "Arr. Anab. 1.11"
+    },
+    {
+     "annee": 334.0,
+     "observation": "AR02",
+     "nature": "effectif au départ",
+     "ressource": "cavaliers",
+     "bas": 4500.0,
+     "haut": 4500.0,
+     "passage": "Diod. XVII.17"
+    },
+    {
+     "annee": 334.0,
+     "observation": "AR02",
+     "nature": "effectif au départ",
+     "ressource": "fantassins",
+     "bas": 32000.0,
+     "haut": 32000.0,
+     "passage": "Diod. XVII.17"
+    },
+    {
+     "annee": 334.0,
+     "observation": "AR03",
+     "nature": "effectif au départ",
+     "ressource": "cavaliers",
+     "bas": 4000.0,
+     "haut": 5000.0,
+     "passage": "Plut. Alex. 15"
+    },
+    {
+     "annee": 334.0,
+     "observation": "AR03",
+     "nature": "effectif au départ",
+     "ressource": "fantassins",
+     "bas": 30000.0,
+     "haut": 43000.0,
+     "passage": "Plut. Alex. 15"
+    },
+    {
+     "annee": 334.0,
+     "observation": "AR04",
+     "nature": "effectif au départ",
+     "ressource": "cavaliers",
+     "bas": 4500.0,
+     "haut": 4500.0,
+     "passage": "Just. 11.6"
+    },
+    {
+     "annee": 334.0,
+     "observation": "AR04",
+     "nature": "effectif au départ",
+     "ressource": "fantassins",
+     "bas": 32000.0,
+     "haut": 32000.0,
+     "passage": "Just. 11.6"
+    },
+    {
+     "annee": null,
+     "observation": "SU01",
+     "nature": "vivres emportés",
+     "ressource": "vivres",
+     "bas": 30.0,
+     "haut": 30.0,
+     "passage": "Plut. Alex. 15"
+    },
+    {
+     "annee": null,
+     "observation": "SU02",
+     "nature": "vivres emportés",
+     "ressource": "vivres",
+     "bas": 2.0,
+     "haut": 2.0,
+     "passage": "Arr. Anab. 3.21"
+    },
+    {
+     "annee": null,
+     "observation": "SU03",
+     "nature": "vivres emportés",
+     "ressource": "vivres",
+     "bas": 2.0,
+     "haut": 2.0,
+     "passage": "Curt. 7.11"
+    },
+    {
+     "annee": null,
+     "observation": "SU04",
+     "nature": "autonomie en eau",
+     "ressource": "eau",
+     "bas": 4.0,
+     "haut": 4.0,
+     "passage": "Diod. XVII.49"
+    }
+   ]
+  },
+  "Q30": {
+   "titre": "Classement de résistance des épisodes",
+   "question": "Quel est le rang de résistance observée de chaque épisode de confrontation, et son incertitude ?",
+   "params": {},
+   "lignes": 12,
+   "secondes": 0.049,
+   "resultat": [
+    {
+     "episode": "E08",
+     "libelle": "Siège de Tyr",
+     "annee": 332,
+     "classable": true,
+     "rang_moyen": 1.75,
+     "rang_p05": 1.0,
+     "rang_p95": 5.0,
+     "D_bas": 0.562,
+     "D_haut": 0.92
+    },
+    {
+     "episode": "E07",
+     "libelle": "Bataille d'Issos",
+     "annee": 333,
+     "classable": true,
+     "rang_moyen": 3.05,
+     "rang_p05": 1.0,
+     "rang_p95": 6.0,
+     "D_bas": 0.327,
+     "D_haut": 0.885
+    },
+    {
+     "episode": "E09",
+     "libelle": "Siège de Gaza",
+     "annee": 332,
+     "classable": true,
+     "rang_moyen": 4.53,
+     "rang_p05": 2.0,
+     "rang_p95": 8.0,
+     "D_bas": 0.359,
+     "D_haut": 0.735
+    },
+    {
+     "episode": "E05",
+     "libelle": "Siège d'Halicarnasse",
+     "annee": 334,
+     "classable": true,
+     "rang_moyen": 5.06,
+     "rang_p05": 2.0,
+     "rang_p95": 9.0,
+     "D_bas": 0.285,
+     "D_haut": 0.756
+    },
+    {
+     "episode": "E22",
+     "libelle": "Campagne contre les Malles",
+     "annee": 325,
+     "classable": true,
+     "rang_moyen": 5.12,
+     "rang_p05": 2.0,
+     "rang_p95": 8.0,
+     "D_bas": 0.32,
+     "D_haut": 0.724
+    },
+    {
+     "episode": "E20",
+     "libelle": "Bataille de l'Hydaspe",
+     "annee": 326,
+     "classable": true,
+     "rang_moyen": 5.67,
+     "rang_p05": 3.0,
+     "rang_p95": 9.0,
+     "D_bas": 0.235,
+     "D_haut": 0.758
+    },
+    {
+     "episode": "E12",
+     "libelle": "Bataille de Gaugamèles",
+     "annee": 331,
+     "classable": true,
+     "rang_moyen": 5.77,
+     "rang_p05": 2.0,
+     "rang_p95": 9.0,
+     "D_bas": 0.173,
+     "D_haut": 0.804
+    },
+    {
+     "episode": "E18",
+     "libelle": "Rocher sogdien",
+     "annee": 327,
+     "classable": true,
+     "rang_moyen": 6.56,
+     "rang_p05": 2.0,
+     "rang_p95": 9.0,
+     "D_bas": 0.117,
+     "D_haut": 0.722
+    },
+    {
+     "episode": "E02",
+     "libelle": "Bataille du Granique",
+     "annee": 334,
+     "classable": true,
+     "rang_moyen": 7.5,
+     "rang_p05": 4.0,
+     "rang_p95": 9.0,
+     "D_bas": 0.167,
+     "D_haut": 0.617
+    },
+    {
+     "episode": "E04",
+     "libelle": "Siège de Milet",
+     "annee": 334,
+     "classable": false,
+     "rang_moyen": null,
+     "rang_p05": null,
+     "rang_p95": null,
+     "D_bas": 0.0,
+     "D_haut": 1.0
+    },
+    {
+     "episode": "E15",
+     "libelle": "Portes persiques",
+     "annee": 330,
+     "classable": false,
+     "rang_moyen": null,
+     "rang_p05": null,
+     "rang_p95": null,
+     "D_bas": 0.0,
+     "D_haut": 1.0
+    },
+    {
+     "episode": "E19",
+     "libelle": "Rocher d'Aornos",
+     "annee": 326,
+     "classable": false,
+     "rang_moyen": null,
+     "rang_p05": null,
+     "rang_p95": null,
+     "D_bas": 0.0,
+     "D_haut": 1.0
+    }
+   ]
+  },
+  "Q31": {
+   "titre": "Réseaux expérimentaux disponibles",
+   "question": "Quels réseaux abstraits peut-on charger dans les solveurs ?",
+   "params": {},
+   "lignes": 19,
+   "secondes": 0.037,
+   "resultat": [
+    {
+     "reseau": "NET-DYN",
+     "topologie": "mise à jour dynamique",
+     "role": "expérience de mise à jour dynamique (isolée)",
+     "version": 27,
+     "arcs": 4
+    },
+    {
+     "reseau": "NET-G08-1",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 8)",
+     "version": 1,
+     "arcs": 12
+    },
+    {
+     "reseau": "NET-G08-2",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 8)",
+     "version": 1,
+     "arcs": 11
+    },
+    {
+     "reseau": "NET-G08-3",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 8)",
+     "version": 1,
+     "arcs": 10
+    },
+    {
+     "reseau": "NET-G12-1",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 12)",
+     "version": 1,
+     "arcs": 21
+    },
+    {
+     "reseau": "NET-G12-2",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 12)",
+     "version": 1,
+     "arcs": 23
+    },
+    {
+     "reseau": "NET-G12-3",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 12)",
+     "version": 1,
+     "arcs": 24
+    },
+    {
+     "reseau": "NET-G16-1",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 16)",
+     "version": 1,
+     "arcs": 30
+    },
+    {
+     "reseau": "NET-G16-2",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 16)",
+     "version": 1,
+     "arcs": 32
+    },
+    {
+     "reseau": "NET-G16-3",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 16)",
+     "version": 1,
+     "arcs": 33
+    },
+    {
+     "reseau": "NET-G20-1",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 20)",
+     "version": 1,
+     "arcs": 41
+    },
+    {
+     "reseau": "NET-G20-2",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 20)",
+     "version": 1,
+     "arcs": 37
+    },
+    {
+     "reseau": "NET-G20-3",
+     "topologie": "couches",
+     "role": "banc A/B/C (taille 20)",
+     "version": 1,
+     "arcs": 37
+    },
+    {
+     "reseau": "NET-INCOMPATIBLE",
+     "topologie": "contraintes incompatibles",
+     "role": "infaisabilité expliquée",
+     "version": 1,
+     "arcs": 4
+    },
+    {
+     "reseau": "NET-MULTICRITERE",
+     "topologie": "multicritère",
+     "role": "multicritère et Proposition 1",
+     "version": 1,
+     "arcs": 5
+    },
+    {
+     "reseau": "NET-PARETO",
+     "topologie": "compromis",
+     "role": "front de Pareto non trivial",
+     "version": 1,
+     "arcs": 8
+    },
+    {
+     "reseau": "NET-RESSOURCES",
+     "topologie": "ressources limitées",
+     "role": "exemples manuels M3 (dépôts, dual, grand M)",
+     "version": 1,
+     "arcs": 4
+    },
+    {
+     "reseau": "NET-SAISON",
+     "topologie": "contraintes saisonnières",
+     "role": "fenêtre saisonnière (M2)",
+     "version": 1,
+     "arcs": 4
+    },
+    {
+     "reseau": "NET-SIMPLE",
+     "topologie": "simple",
+     "role": "exemple manuel M1",
+     "version": 1,
+     "arcs": 5
+    }
+   ]
+  },
+  "Q32": {
+   "titre": "Arcs d'un réseau expérimental (entrées du solveur)",
+   "question": "Quels arcs, extrémités, distances et zones traversées le solveur reçoit-il ?",
+   "params": {
+    "id": "NET-SAISON"
+   },
+   "lignes": 4,
+   "secondes": 0.07,
+   "resultat": [
+    {
+     "arc": "c1",
+     "de": "S",
+     "vers": "P",
+     "km": 60.0,
+     "altitude": 2600.0,
+     "zones": [
+      "Z-F"
+     ]
+    },
+    {
+     "arc": "c2",
+     "de": "P",
+     "vers": "T",
+     "km": 60.0,
+     "altitude": 2600.0,
+     "zones": [
+      "Z-F"
+     ]
+    },
+    {
+     "arc": "p1",
+     "de": "S",
+     "vers": "L",
+     "km": 150.0,
+     "altitude": 0.0,
+     "zones": [
+      "Z-T"
+     ]
+    },
+    {
+     "arc": "p2",
+     "de": "L",
+     "vers": "T",
+     "km": 150.0,
+     "altitude": 0.0,
+     "zones": [
+      "Z-T"
+     ]
+    }
+   ]
+  },
+  "Q33": {
+   "titre": "Contraintes appliquées au véhicule sur chaque arc",
+   "question": "Quelles contraintes (neige, fermeture, autonomies) s'appliquent, sur quels arcs et quels mois ?",
+   "params": {
+    "id": "NET-SAISON"
+   },
+   "lignes": 12,
+   "secondes": 0.039,
+   "resultat": [
+    {
+     "arc": "c1",
+     "contrainte": "autonomie_eau",
+     "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "valeur": 4.0,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "c1",
+     "contrainte": "autonomie_vivres",
+     "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "valeur": 30.0,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "c1",
+     "contrainte": "fermeture",
+     "mois": [
+      12,
+      1,
+      2
+     ],
+     "valeur": null,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "c1",
+     "contrainte": "neige",
+     "mois": [
+      1,
+      2,
+      3
+     ],
+     "valeur": null,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "c2",
+     "contrainte": "autonomie_eau",
+     "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "valeur": 4.0,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "c2",
+     "contrainte": "autonomie_vivres",
+     "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "valeur": 30.0,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "c2",
+     "contrainte": "fermeture",
+     "mois": [
+      12,
+      1,
+      2
+     ],
+     "valeur": null,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "c2",
+     "contrainte": "neige",
+     "mois": [
+      1,
+      2,
+      3
+     ],
+     "valeur": null,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "p1",
+     "contrainte": "autonomie_eau",
+     "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "valeur": 4.0,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "p1",
+     "contrainte": "autonomie_vivres",
+     "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "valeur": 30.0,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "p2",
+     "contrainte": "autonomie_eau",
+     "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "valeur": 4.0,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    },
+    {
+     "arc": "p2",
+     "contrainte": "autonomie_vivres",
+     "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "valeur": 30.0,
+     "provenance": "définition : Data/experimental/networks/NET-SAISON.json"
+    }
+   ]
+  },
+  "Q34": {
+   "titre": "Fiche du véhicule d'un réseau",
+   "question": "Quelles caractéristiques du véhicule (vitesse, autonomies, besoins) le modèle utilise-t-il ?",
+   "params": {
+    "id": "NET-SAISON"
+   },
+   "lignes": 1,
+   "secondes": 0.056,
+   "resultat": [
+    {
+     "vehicule": {
+      "eau_min_l": 4.5,
+      "note": "ordres de grandeur de référence déclarés (protocole v3, section B), pour un véhicule abstrait",
+      "ration_kg": 0.845,
+      "net_id": "NET-SAISON",
+      "cheval_eau_bas_l": 26.0,
+      "autonomie_vivres_legere_j": 2,
+      "orge_kg": 7.57,
+      "nom": "convoi générique (abstrait)",
+      "autonomie_eau_j": 4,
+      "uid": "NET-SAISON:VEH",
+      "cheval_eau_haut_l": 39.0,
+      "autonomie_vivres_j": 30,
+      "eau_25_l": 6.0,
+      "vitesse_km_j": 30.0,
+      "eau_max_l": 25.0
+     }
+    }
+   ]
+  },
+  "Q35": {
+   "titre": "Routes calculées enregistrées",
+   "question": "Quels itinéraires calculés ont été enregistrés, et par quels arcs passent-ils ?",
+   "params": {},
+   "lignes": 0,
+   "secondes": 0.037,
+   "resultat": []
+  }
+ }
+}

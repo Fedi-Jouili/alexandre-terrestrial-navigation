@@ -1,0 +1,20 @@
+{
+ "fichiers_bruts_presents": {
+  "vent_humidite": 43,
+  "era5": 15
+ },
+ "points": 43,
+ "points_ecart_altitude_500m": 5,
+ "ecart_altitude_max_m": 1631.1,
+ "alertes_chaleur_avant": 116,
+ "alertes_chaleur_corrigees": 126,
+ "era5_points": 15,
+ "era5_ecart_tmax_moyen_c": -0.73,
+ "era5_ecart_tmax_abs_moyen_c": 1.65,
+ "etapes": 15,
+ "etapes_riviere_moins_10km": 2,
+ "etapes_sans_riviere_natural_earth_dans_4_degres": 2,
+ "etapes_eau_awmc_moins_10km": 3,
+ "arcs": 14,
+ "arcs_coupant_un_cours_d_eau": 3
+}

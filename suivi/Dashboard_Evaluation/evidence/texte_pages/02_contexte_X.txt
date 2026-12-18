@@ -1,0 +1,150 @@
+Contexte historique
+Les 25 événements du corpus d'Arrien, leur localisation et ce que disent les sources
+
+Données historiquesQ1
+
+keyboard_arrow_down
+
+Filtres
+
+Années (av. J.-C.)
+
+323
+
+334
+
+323
+
+334
+
+Type d'événement
+
+bataille
+décision
+déplacement
+mort
+reddition
+siège
+séjour
+
+Livre de l'Anabase d'Arrien
+
+1
+2
+3
+4
+5
+6
+7
+
+Région : le corpus ne contient pas de découpage régional établi ; plutôt que d'en inventer un, on filtre par livre d'Arrien, qui suit les grandes phases de la campagne.
+
+Carte des lieux documentés
+
+Afficher aussi les lieux antiques candidats de Pleiades (contexte, non datés finement)
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13, 25
+14
+15
+16
+17
+19
+20
+21
+22
+23
+24
+lieu ponctuel (ville, site)
+entité étendue (fleuve, peuple, région, col) : point représentatif
+334
+330
+326
+323
+annéeav. J.-C.
+Source : Data/processed/historical_events.csv (citations d'Arrien vérifiées) × Data/processed/places.csv (Pleiades)
+
+Limites
+
+Les numéros donnent l'ordre du récit d'Arrien ; aucun trait ne les relie, car une succession dans le récit n'est pas une route attestée. Les losanges marquent des entités étendues (fleuves, peuple, région, col : 6 épisodes) que Pleiades ne localise que par un point représentatif. Le fond de carte (côtes, fleuves, frontières) est moderne. 1 événement n’a pas de lieu Pleiades ; 9 lieux ont été choisis à la main parmi des homonymes, choix documentés (voir « Un événement en détail »).
+
+Chronologie
+Passage de l'Hellespont et visite d'Ilion
+Visite de l'oracle d'Ammon (Siwa)
+Traversée de la Gédrosie
+Bataille du Granique
+Bataille d'Issos
+Bataille de Gaugamèles
+Portes persiques
+Bataille de l'Hydaspe
+Reddition de Sardes
+Entrée à Babylone
+Prise de Suse
+Siège de Milet
+Siège d'Halicarnasse
+Siège de Tyr
+Siège de Gaza
+Rocher sogdien
+Rocher d'Aornos
+Campagne contre les Malles
+Séjour à Gordion (nœud gordien)
+Arrivée à Memphis
+Persépolis
+Ecbatane
+Refus de l'armée sur l'Hyphase
+Mutinerie d'Opis
+Retour à Babylone et mort
+334
+333
+332
+331
+330
+329
+328
+327
+326
+325
+324
+323
+322
+25
+20
+15
+10
+5
+0
+type d'événement : 
+déplacement
+bataille
+reddition
+siège
+séjour
+décision
+mort
+année av. J.-C.
+ordre dans le récit
+Source : années conventionnelles (champ date_certainty) ; Arrien, Anabase, trad. Chinnock 1884
+Un événement en détail
+
+Événement
+
+Passage de l'Hellespont et visite d'Ilion — 334 av. J.-C. (année conventionnelle)
+
+Type : déplacement
+Attesté : Arr. Anab. 1.11–12 (passage relu, toponyme trouvé : oui)
+Interprétation : lieu Pleiades « Ilium/Troia » (fiche), appariement : résolution manuelle documentée ; précision des coordonnées dans Pleiades : précise (« precise »)
+
+« Attesté » : ce que dit le texte. « Interprétation » : le rattachement du toponyme à un lieu Pleiades, choix documenté du projet.
+
+Tous les événements

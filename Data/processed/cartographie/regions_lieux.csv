@@ -1,0 +1,35 @@
+place_id,lieu,region,distance_etiquette_km,dans_empire_alexandre
+pleiades:550595,Ilium/Troia,Troas,37.5,True
+pleiades:511260,Granicus (river),Karesene?,16.9,True
+pleiades:550867, Sardis/Hyde?,Lydia/Maionia,9.0,True
+pleiades:599799,Miletus,Panaima,42.7,True
+pleiades:599636,Halicarnassus/Halikarnassos,Bybassos,68.2,True
+pleiades:609393,Gordion/Vindia?,Arginousa,135.4,True
+pleiades:658490,Issus/Nikopolis,Cilicia,68.3,False
+pleiades:678437,Tyrus/Col. Septimia Severa,Phoenice,155.7,False
+pleiades:687902,Gaza,Tanites Nomos,241.7,True
+pleiades:736963,Memphis,Boubastites Nomos,78.2,True
+pleiades:716520,Ammon,Zeszes/Oasis Parva,321.7,True
+pleiades:874478,Gaugamela,(As)Syria,190.1,True
+pleiades:893951,Babylon,Apolloniatis/Sittacene,109.1,True
+pleiades:912936,Susa/Seleucia ad Eulaeum,Elam,139.6,True
+pleiades:922697,Persides?/Susidae? Pylae,Persis/Pars,55.5,True
+pleiades:922695,Persepolis/Parsa/Persai/Sat Setun,Persis/Pars,42.3,True
+pleiades:903021,Ecbatana/Hagmatana/Achmeta/Epiphaneia/Ahmadan,Media/Mad(aya),48.5,True
+pleiades:59687,Aornos,Bactria,520.5,True
+pleiades:59837,Hydaspes/Bidaspes (river),Bactria,650.7,False
+pleiades:59839,Vipās/Hyp(h)asis/Bibasis/Hypanis (river),Bactria,904.9,False
+pleiades:59911,Malloi,Bactria,836.6,False
+pleiades:29573,Gedrosia,Geodrosia,0.5,True
+pleiades:894056,Opis,Apolloniatis/Sittacene,33.4,True
+pleiades:59987,Patala/Minnagar,Geodrosia,470.2,True
+pleiades:59690,Arabis (river),Geodrosia,345.7,True
+pleiades:59675,Alexandria/Rhambakia,Geodrosia,261.3,True
+pleiades:29517,Carmania,Persis/Pars,532.3,True
+pleiades:630721027,Old Kandahar citadel,Ar(e)ia,420.2,True
+pleiades:29718,Phra(da)/Prophthasia/Frakh-kar-Peroz,Ar(e)ia,188.9,True
+pleiades:59668,Alexandria/Kapisa,Bactria,254.8,True
+echantillon:HK4,Col (milieu du corridor modélisé),Bactria,157.5,True
+pleiades:971746,Drapsaka,Bactria,63.2,True
+pleiades:971696,Aornos,Bactria,85.5,True
+pleiades:961886,Bactra/Zariaspa,Bactria,143.1,True

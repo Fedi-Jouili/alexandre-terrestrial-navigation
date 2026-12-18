@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-16T11:34:32",
+ "abstrait": {
+  "secondes": 13.2,
+  "figures": [
+   "results/v3/figures/v3_abstrait_M1_reseau_front.png",
+   "results/v3/figures/v3_abstrait_M3_depots_dual.png",
+   "results/v3/figures/v3_abstrait_pareto.png",
+   "results/v3/figures/v3_abstrait_banc_rcspp.png",
+   "results/v3/figures/v3_abstrait_sensibilite.png"
+  ],
+  "M1_accord": true,
+  "M2_accord": true,
+  "M3_accord": true,
+  "M3_grand_M_accord": true,
+  "banc_rcspp": {
+   "instances": 300,
+   "accords": 300,
+   "faisables": 86,
+   "ms_etiquetage_median": 0.04,
+   "ms_plne_median": 4.4
+  },
+  "banc_depots": {
+   "instances": 60,
+   "accords_grand_M": 60,
+   "pl_faisables": 60,
+   "dualite_forte": 60
+  },
+  "multicritere": {
+   "profil_temperature_synthetique": [
+    13.0,
+    14.6,
+    19.0,
+    25.0,
+    31.0,
+    35.4,
+    37.0,
+    35.4,
+    31.0,
+    25.0,
+    19.0,
+    14.6
+   ],
+   "alternatives": 36,
+   "scenarios_grille": 216,
+   "verdicts": {
+    "P": 36
+   },
+   "coherence_prop1_echantillonnage": true,
+   "echantillons": 400,
+   "epsilon_contrainte": null,
+   "efficaces_prudent": 5,
+   "supportees_prudent": 5,
+   "efficaces_favorable": 10,
+   "supportees_favorable": 10
+  },
+  "sensibilite_pente_duaux": true
+ },
+ "historique": {
+  "figures": [
+   "results/v3/figures/v3_historique_climat_moderne.png",
+   "results/v3/figures/v3_historique_effectifs.png",
+   "results/v3/figures/v3_historique_resistance_smaa.png",
+   "results/v3/figures/v3_neo4j_schema.png"
+  ]
+ }
+}

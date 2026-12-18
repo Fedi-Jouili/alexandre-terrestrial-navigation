@@ -1,0 +1,58 @@
+{
+ "rcspp_cas": 100,
+ "rcspp_faisables": 92,
+ "accord_etiq_plne": 83,
+ "plne_resolus": 83,
+ "plne_limite_atteinte": 17,
+ "exhaustif_execute": 56,
+ "exhaustif_plafond": 44,
+ "accord_etiq_exhaustif": 56,
+ "par_taille": [
+  {
+   "n": 6,
+   "arcs": 6.2,
+   "faisables": 14,
+   "ms_etiquetage_med": 5.95,
+   "ms_plne_med": 47547.7,
+   "ms_plne_max": 122130.2
+  },
+  {
+   "n": 10,
+   "arcs": 18.0,
+   "faisables": 18,
+   "ms_etiquetage_med": 1.29,
+   "ms_plne_med": 110500.55,
+   "ms_plne_max": 126736.2
+  },
+  {
+   "n": 14,
+   "arcs": 26.2,
+   "faisables": 20,
+   "ms_etiquetage_med": 1.32,
+   "ms_plne_med": 67812.85,
+   "ms_plne_max": 123171.8
+  },
+  {
+   "n": 18,
+   "arcs": 34.0,
+   "faisables": 20,
+   "ms_etiquetage_med": 1.92,
+   "ms_plne_med": 69853.9,
+   "ms_plne_max": 120952.1
+  },
+  {
+   "n": 22,
+   "arcs": 46.3,
+   "faisables": 20,
+   "ms_etiquetage_med": 1.14,
+   "ms_plne_med": 23880.6,
+   "ms_plne_max": 105546.3
+  }
+ ],
+ "depots_cas": 50,
+ "depots_faisables": 32,
+ "depots_dualite_forte": 32,
+ "depots_grand_M_egal": 32,
+ "depots_infaisables_arc_trop_long": 18,
+ "figure": "results/final/figures/banc_temps.png"
+}

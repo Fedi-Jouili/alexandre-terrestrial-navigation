@@ -1,0 +1,6 @@
+route,nom,arcs
+DOC-GD-COTE,"route côtière (Alexandre, 325)","['GD-c2', 'GD-c1', 'GD-c3', 'GD-c4']"
+DOC-GD-INTERIEUR,"route intérieure (Cratère, 325)","['GD-i2', 'GD-i3', 'GD-i1']"
+DOC-HK,"traversée de l'Hindou Kouch puis Bactriane (Alexandre, 329)","['HK-c', 'HK-b', 'HK-d', 'HK-a']"
+DOC-PG-CHARIOTS,"route des chariots (Parménion, hiver 331–330)",['PG-3']
+DOC-PG-PORTES,"par les Portes persiques (Alexandre, hiver 331–330)","['PG-2', 'PG-1']"

@@ -1,0 +1,91 @@
+Analyse documentaire des épisodes
+Douze épisodes de confrontation datés (334–325 av. J.-C.) : résistance RAPPORTÉE par les sources, ordre partiel, rangs probables (SMAA) et provenance — descriptif
+
+Données historiquesRésultat confirmatoire (protocole gelé)Q-résistance
+
+Cadre
+
+Le classement porte sur des épisodes datés (par exemple « siège de Tyr, 332 av. J.-C. »), jamais sur des lieux actuels. Il décrit la résistance rapportée par les sources ; ce n'est ni une prédiction ni une recommandation.
+
+9
+épisodes classables (au moins 3 critères sur 5 documentés)
+3
+épisodes non classables : Milet, Portes persiques, Aornos
+1
+dominance certaine (quelles que soient les valeurs des intervalles)
+τ = 0,80
+accord des rangs Arrien / vulgate (n = 5, p = 0,083)
+1. Rangs probables (SMAA-2) : un intervalle par épisode, pas un rang unique
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Bataille du Granique (334)
+Rocher sogdien (327)
+Bataille de Gaugamèles (331)
+Bataille de l'Hydaspe (326)
+Campagne contre les Malles (325)
+Siège d'Halicarnasse (334)
+Siège de Gaza (332)
+Bataille d'Issos (333)
+Siège de Tyr (332)
+rang (1 = résistance la plus forte) ; trait : 5e–95e centile
+
+Lecture
+
+Sur 20 000 tirages (poids de Dirichlet valeurs uniformes dans les intervalles graine 20261213) seul le siège de Tyr est le plus souvent premier ; la plupart des épisodes occupent des rangs de 2 à 9 selon les tirages. Une seule dominance est certaine : Issos devant le Granique. Les données ne permettent pas un classement total.
+
+2. Ordre partiel (diagramme de Hasse) et difficulté D en intervalle
+
+enveloppe / principale : Bataille d'Issos domine Bataille du Granique
+
+enveloppe / V1_sans_R4 : Bataille d'Issos domine Bataille du Granique; Siège de Tyr domine Bataille du Granique
+
+arrien / principale : Bataille d'Issos domine Bataille du Granique; Bataille d'Issos domine Bataille de l'Hydaspe
+
+Source : Arête de Hasse : dominance nécessaire non déduite par transitivité. V1 : sans les pertes ennemies (R4).
+0
+0,2
+0,4
+0,6
+0,8
+Bataille du Granique
+Rocher sogdien
+Campagne contre les Malles
+Siège de Gaza
+Siège d'Halicarnasse
+Bataille de l'Hydaspe
+Bataille de Gaugamèles
+Bataille d'Issos
+Siège de Tyr
+Rocher d'Aornos
+Portes persiques
+Siège de Milet
+D ∈ [0, 1] (gris : non classable, intervalle [0, 1])
+3. Provenance : d'où vient chaque valeur ?
+
+Épisode
+
+critère	documenté	intervalle	sources
+R1 — durée (jours)	oui	[210 ; 210]	O01, O02, A029
+R2 — forces ennemies	non documenté	—	—
+R3 — tués macédoniens	oui	[400 ; 400]	A028
+R4 — tués ennemis	oui	[6 000 ; nan]	R020, R021, A027
+R5 — défense (1–5)	oui	[4 ; 4]	cote R5 (Arrien)
+
+Requête Q27 (Neo4j) pour le critère R1 : base Neo4j en service.
+
+Comparaisons entre sources pour cet épisode : concordance (3), incompatible (bornes) (1), compatible (bornes) (1), contradiction (1)
+
+Limites
+
+Une valeur absente est « non documentée », jamais zéro. Les sources ne sont comptées comme indépendantes qu'entre traditions établies (Arrien d'une part ; Diodore, Quinte-Curce, Justin d'autre part).
+
+keyboard_arrow_right
+
+Contrôles complémentaires : double codage de R5 et épisodes supplémentaires (hors protocole)

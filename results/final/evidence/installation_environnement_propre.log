@@ -1,0 +1,14 @@
+.....................................................................    [100%]
+============================== warnings summary ===============================
+tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[0]
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[0]
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/test_logistics.py::test_etiquetage_plne_force_brute_concordent[0]
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+69 passed, 3 warnings in 16.14s
+exit 0

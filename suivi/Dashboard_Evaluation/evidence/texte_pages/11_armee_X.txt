@@ -1,0 +1,105 @@
+Fiche historique de l'armée
+Le « véhicule » du sujet : effectifs, besoins et autonomie de l'armée d'Alexandre, d'après les sources lues — volet descriptif
+
+Données historiquesShip → Army
+
+30 000 – 43 000
+fantassins au départ (334), 4 sources
+4 000 – plus de 5 000
+cavaliers au départ (334), 4 sources
+30 j / 2 j
+vivres emportés : avec bagages / colonne légère
+4 jours
+eau emportée au plus (Diodore 17.49)
+
+Lecture
+
+Les effectifs viennent de 16 passages vérifiés (Arrien, Diodore, Plutarque, Quinte-Curce, Justin). Les sources ne concordent pas : une fourchette est montrée, jamais une moyenne. Aucun effectif n'est imputé à aucun calcul. Les modèles d'optimisation sont démontrés sur des réseaux abstraits (page « Démonstrations »).
+
+1. Effectifs et renforts documentés
+334
+333
+332
+331
+330
+329
+328
+327
+326
+325
+324
+2
+5
+1000
+2
+5
+10k
+2
+5
+100k
+fantassins (borne basse ; trait : borne haute)
+cavaliers (borne basse ; trait : borne haute)
+année (av. J.-C.)
+hommes
+Source : Ronds : effectif de l'armée ou effectif engagé ; triangles : renfort ou sous-ensemble. Échelle logarithmique. Plutarque 66 (325) donne le maximum atteint en Inde, pas l'effectif entré en Gédrosie.
+2. Besoins journaliers : hypothèses déclarées, chacune avec sa source
+0
+10
+20
+30
+40
+4
+6
+8
+10
+12
+14
+moyenne des maxima journaliers du mois (°C)
+eau d'un homme (L/jour)
+besoin	valeur	source
+blé, homme	0,845 kg/j	Hérodote 7.187 (1 chénice) ; Smith ; USDA
+orge, cheval	7,57 kg/j	Polybe 6.39 (7 médimnes/mois) ; Smith ; USDA
+eau, homme	W(T) : 6 L à 25 °C, ± 0,3 L/°C, entre 4,5 et 25 L	OMS 2020 (hypothèse)
+eau, cheval	26–39 L/j (39 L dès 30 °C)	OMAFRA 2023, d'après NRC 1989
+vitesse de route	30 km/j	ORBIS v2 ; Hérodote 5.53 : 150 stades/j
+
+Recoupement : la ration antique couvre-t-elle le besoin énergétique moderne ?
+
+ration	kg	kcal	couverture
+Hérodote 7.187 : 1 chénice de blé	0,845	2 763	66 % – 87 %
+Polybe 6.39 : ⅔ de médimne de blé par mois (fantassin)	0,902	2 948	70 % – 92 %
+Thucydide 4.16 : 2 chénices de farine d'orge (et vin, viande)	1,352	4 664	111 % – 146 %
+
+Lecture
+
+Une chénice de blé par jour (Hérodote, Polybe) ne couvre que 66 à 92 % d'un besoin de 3 191 à 4 191 kcal (FAO, activité vigoureuse) ; la ration de Thucydide (deux chénices de farine d'orge) le dépasse. Les rations antiques citées ne visent pas toutes la même situation : c'est un ordre de grandeur, pas une mesure de la ration de l'armée d'Alexandre.
+
+3. Autonomie, pénuries et bêtes de somme
+observation	passage	catégorie	valeur	extrait
+SU01	Plut. Alex. 15	vivres emportés	30 jours	« Duris speaks of maintenance for only thirty days »
+SU02	Arr. Anab. 3.21	vivres emportés	2 jours	« His own men took with them nothing but their arms and provisions for two days »
+SU03	Curt. 7.11	vivres emportés	2 jours	« Illi alimentis in biduum sumptis »
+SU04	Diod. XVII.49	autonomie en eau	4 jours	« In four days their water had given out »
+SU05	Arr. Anab. 3.28	pénurie (Hindou Kouch)		« marching through deep snow and his soldiers experiencing scarcity of provisions and severe hardship »
+SU06	Curt. 7.4	bêtes de somme abattues (Hindou Kouch)		« iumenta, quibus onera portabant, caedere iussi sunt »
+SU07	Arr. Anab. 6.23	manque d'eau (Gédrosie)		« in many places there was no water for the army »
+SU08	Arr. Anab. 6.24	pertes dues à la chaleur et à la soif (Gédrosie)		« The scorching heat and lack of water destroyed a great part of the army, and especially the beasts of burden »
+SU09	Arr. Anab. 6.24	étapes allongées par le manque d'eau (Gédrosie)		« the lack of water often compelled them to make the marches of unusual length »
+SU10	Arr. Anab. 6.25	bêtes de somme abattues (Gédrosie)		« slaughtered most of the horses and mules »
+SU11	Arr. Anab. 6.25	crue subite (Gédrosie)		« sweep away all the royal baggage as well as all the beasts of burden still remaining »
+SU12	Arr. Anab. 6.25	camp à distance de l'eau (Gédrosie)	20 stades	« at a distance of about twenty stades from it »
+SU13	Diod. XVII.105	famine (Gédrosie)		« Many died of hunger »
+SU14	Curt. 9.10	famine (Gédrosie)		« iumenta caedere adgressi ne equis quidem abstinebant »
+SU15	Plut. Alex. 66	pertes (Gédrosie)		« grievous diseases, wretched food, parching heats, and, worst of all, famine destroyed them »
+SU16	Curt. 4.9	bagages déposés avant la bataille		« commeatuum sarcinarumque maiore parte deposita »
+SU17	Diod. XVII.64	séjour de ravitaillement	30 jours (au moins)	« remained more than thirty days in the city because food was plentiful »
+SU18	Diod. XVII.89	séjour de ravitaillement	30 jours	« rested for thirty days in the midst of a vast plenty of provisions »
+SU19	Plut. Alex. 42	manque d'eau (poursuite)		« most of his horsemen gave out, and chiefly for lack of water »
+
+Limites
+
+Armement et bêtes de somme : les sources ne donnent aucun effectif d'ensemble de l'armée en marche ; pour les cas étudiés, elles rapportent seulement que des bêtes furent abattues (Quinte-Curce 7.4 ; Arrien 6.25). Les mentions ponctuelles relevées ensuite (tableau ci-dessous) ne sont ni extrapolées ni utilisées. Autonomie : en jours, faute de charge documentée des bêtes ; les quatre jours d'eau viennent d'une marche au désert (Siwa), pas des trois cas.
+
+keyboard_arrow_right
+
+Mentions d'équipement, de bêtes de somme, de chariots et de vivres (122 extraits vérifiés)

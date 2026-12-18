@@ -1,0 +1,14 @@
+'incertitude réaliste' -> surables de façon homogène, et les conclusions d’optimalité deviennent instables sous une incertitude réaliste. Perspectives : intégrer les données numismatiques datées, un modèle numérique de terrain
+'tout le front' -> les solutions supportées, alors que la méthode ε-contrainte (Haimes  et al. 1971) atteint tout le front de Pareto (Ehrgott 2005) ; l’hypervolume (Zitzler et Thiele  1999) et l’espacement (Schott 1995)
+'corrélation' -> absent
+'40,2' -> nd profit et diﬀiculté sont corrélés. En multicritère, l’ε-contrainte retrouve en moyenne 40,2 % des points du front exact (ratio d’hypervolume 0,959), contre 17,2 % pour la somme pondérée exacte (rat
+'1e-4' -> absent
+'10-4' -> absent
+'départage' -> absent
+'normalis' -> ur Gaza (XVII.48). Le rapprochement événements–lieux Pleiades se fait par égalité de noms normalisés. Les homo- nymes (deux Gaza, deux Babylone, plusieurs Arbèles) ne sont jamais tranchés automatiquem
+'non supporté' ->  (ratio 0,669). Ces résultats confirment la théorie : la somme pondérée manque les points non supportés. 10 20 30 40 50 60 nombre de sommets n 10−4 10−3 10−2 10−1 100 101 temps (s, échelle log) Temps 
+'Engels' -> encé au livre et au chapitre de l’Anabase. Les questions logistiques ont été étudiées par Engels (Engels 1978) ; la reconstruction de l’itinéraire mésopotamien de 331 reste débattue (Marciak et al. 20
+'Bosworth' ->  2 Contexte historique Notre chronologie de référence suit la datation conventionnelle de Bosworth (Bosworth  1993) ; Arrien, notre source narrative principale (Arrien 1884), date les événements par a
+'Quinte-Curce' -> absent
+'n’a pas été obtenu' -> absent
+'non obtenu' -> absent

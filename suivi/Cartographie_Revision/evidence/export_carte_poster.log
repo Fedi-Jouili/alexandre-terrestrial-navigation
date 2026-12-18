@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-18T12:50:18",
+ "outil": "tools/export_carte_poster.py",
+ "carte_historique_relief": [
+  "results/final/figures/cartographie/carte_historique_relief.png",
+  "results/final/figures/cartographie/carte_historique_relief.svg",
+  "results/final/figures/cartographie/carte_historique_relief.pdf"
+ ],
+ "carte_relief_hydrographie": [
+  "results/final/figures/cartographie/carte_relief_hydrographie.png",
+  "results/final/figures/cartographie/carte_relief_hydrographie.svg",
+  "results/final/figures/cartographie/carte_relief_hydrographie.pdf"
+ ],
+ "solutions_abstraites_19_reseaux": [
+  "results/final/figures/cartographie/solutions_abstraites_19_reseaux.png",
+  "results/final/figures/cartographie/solutions_abstraites_19_reseaux.svg",
+  "results/final/figures/cartographie/solutions_abstraites_19_reseaux.pdf"
+ ]
+}

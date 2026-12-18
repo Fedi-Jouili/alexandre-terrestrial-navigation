@@ -1,0 +1,2 @@
+﻿rapport_final.tex écrit
+{'etapes': [('xelatex', 0), ('biber', 0), ('xelatex', 0), ('xelatex', 0)], 'erreurs': 0, 'pages': 27, 'citations_indefinies': 0, 'boites_trop_pleines': 1}

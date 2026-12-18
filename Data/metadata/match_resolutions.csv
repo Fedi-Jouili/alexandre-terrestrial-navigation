@@ -1,0 +1,10 @@
+event_id,chosen_place_id,rule,justification
+E01,pleiades:550595,cohérence régionale,"Ilion de Troade (39.96°N, 26.24°E) ; écarté : Troia d'Égypte (727252)"
+E04,pleiades:599799,cohérence régionale + type,"Milet d'Ionie (port, site archéologique) ; écarté : « Miletos? » (550742), identification marquée incertaine par Pleiades, en Mysie"
+E08,pleiades:678437,cohérence régionale,"Tyr de Phénicie (33.27°N, 35.20°E) ; écartés : Tyrus de Transjordanie (697757) et Tyros de Laconie (570759)"
+E09,pleiades:687902,cohérence régionale,"Gaza de Palestine (31.52°N, 34.45°E) ; l'autre Gaza (59826) est en Sogdiane (40.15°N, 69.36°E), autre épisode (Arr. Anab. 4.2)"
+E12,pleiades:874478,titre exact,Lieu intitulé « Gaugamela » ; les candidats Arbela sont des homonymes ou la ville voisine qu'Arrien distingue explicitement du champ de bataille (Arr. Anab. 6.11)
+E13,pleiades:893951,cohérence régionale,Babylone de Mésopotamie ; écarté : Babylon/Vieux-Caire (727082) en Égypte
+E19,pleiades:59687,cohérence régionale,"Aornos indien (34.72°N, 73.28°E ; région de l'Indus, cf. Arr. Anab. 4.28) ; écarté : Aornos de Bactriane (971696). L'identification moderne du rocher reste débattue : incertitude élevée"
+E24,pleiades:894056,titre exact,"Lieu intitulé « Opis » ; l'autre candidat (894178, Veh Ardashir/Coche) ne porte Opis que comme nom associé"
+E25,pleiades:893951,cohérence régionale,Même lieu que E13

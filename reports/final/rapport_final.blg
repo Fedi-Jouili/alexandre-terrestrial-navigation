@@ -1,0 +1,15 @@
+[0] Config.pm:344> INFO - This is Biber 2.24
+[1] Config.pm:347> INFO - Logfile is 'rapport_final.blg'
+[211] biber-MSWIN64:357> INFO - === 
+[308] Biber.pm:434> INFO - Reading 'rapport_final.bcf'
+[553] Biber.pm:1017> INFO - Found 18 citekeys in bib section 0
+[572] Biber.pm:4507> INFO - Processing section 0
+[600] Biber.pm:4700> INFO - Looking for bibtex file '../../references/references.bib' for section 0
+[750] bibtex.pm:1752> INFO - LaTeX decoding ...
+[822] bibtex.pm:1558> INFO - Found BibTeX data source '../../references/references.bib'
+[2216] UCollate.pm:95> INFO - Overriding locale 'fr-FR' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[2229] UCollate.pm:95> INFO - Overriding locale 'fr-FR' defaults 'variable = shifted' with 'variable = non-ignorable'
+[2229] Biber.pm:4336> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'fr-FR'
+[2229] Biber.pm:4342> INFO - No sort tailoring available for locale 'fr-FR'
+[2481] bbl.pm:707> INFO - Writing 'rapport_final.bbl' with encoding 'UTF-8'
+[2566] bbl.pm:810> INFO - Output to rapport_final.bbl

@@ -1,0 +1,137 @@
+Aide à la décision sur réseaux expérimentaux
+Neo4j → Cypher → modèle → solveur → résultats : comparer deux scénarios de déplacement sur un réseau abstrait enregistré dans le graphe
+
+Démonstration mathématique (graphe fictif)scénarios comparables
+
+Nature
+
+Les réseaux de cette page sont expérimentaux et abstraits (nœuds S, A, B, N07…) : aucun ne correspond à un lieu réel. Ils servent à démontrer le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel.
+
+Réseau expérimental (lu dans Neo4j)
+
+30 km/j
+vitesse du véhicule (convoi générique (abstrait))
+4 j
+eau emportée (contrainte APPLIES_TO)
+30 j
+vivres emportés (contrainte APPLIES_TO)
+120 j
+horizon de planification
+
+Col saisonnier contre plaine. Le col (4 j) est fermé de décembre à février et enneigé de janvier à mars ; la plaine (10 j) est toujours ouverte.
+
+keyboard_arrow_right
+
+Requêtes Cypher exécutées et données extraites
+
+Contraintes saisonnières lues dans le graphe (Leg -SUBJECT_TO-> Constraint -APPLIES_TO-> Vehicle)
+
+Comparer deux scénarios
+
+Scénario 1
+
+mois de départ
+
+janvier
+
+janvier
+
+décembre
+
+méthode
+
+étiquetage (programmation dynamique)
+
+PLNE (SCIP)
+
+information transmise au solveur
+
+complète (graphe)
+
+incomplète (sans SUBJECT_TO saisonnier)
+
+facteur de neige s
+
+0.50
+
+0.20
+
+1.00
+
+budget ε de jours sans eau (−1 = sans limite)
+
+attente permise aux étapes
+
+Scénario 2
+
+mois de départ
+
+juillet
+
+janvier
+
+décembre
+
+méthode
+
+étiquetage (programmation dynamique)
+
+PLNE (SCIP)
+
+information transmise au solveur
+
+complète (graphe)
+
+incomplète (sans SUBJECT_TO saisonnier)
+
+facteur de neige s
+
+0.50
+
+0.20
+
+1.00
+
+budget ε de jours sans eau (−1 = sans limite)
+
+attente permise aux étapes
+
+Pourquoi les résultats diffèrent
+
+Les mois de départ diffèrent : les fermetures et la neige lues dans le graphe ne s'appliquent pas aux mêmes dates.
+
+L
+P
+S
+T
+itinéraire du scénario 1
+itinéraire du scénario 2
+étapes
+Source : Graphe abstrait (pas une carte). Points : vert = eau disponible, gris = inconnue, rouge = absente. Pointillés rouges : arcs fermés au mois de départ du scénario 1 (contrainte lue dans Neo4j).
+keyboard_arrow_down
+
+Étapes réellement exécutées (chaîne Neo4j → Cypher → modèle → solveur → résultats)
+
+Compromis multicritères et front exact (scénario 1, information complète)
+8
+8,5
+9
+9,5
+10
+0
+0,5
+1
+1,5
+2
+durée sans attente (jours)
+jours sans eau
+Source : 2 itinéraires élémentaires ; vert : efficaces sur 5 critères (durée, jours sans eau, ressources hommes et animaux, difficulté) ; rouge : empruntent un arc fermé ce mois-là. Itinéraires efficaces : 1, dont supportés (optimaux pour une somme pondérée) : 1.
+point	arrivée	jours sans eau	arcs
+1	jour 10	2	p1 → p2
+2	jour 68	0	c1 → c2
+Source : Front exact (arrivée, jours sans eau) par ε-contrainte (ε ← déficit − 1), avec attente.
+keyboard_arrow_right
+
+Sensibilité au mois de départ (scénario 1)
+
+Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j

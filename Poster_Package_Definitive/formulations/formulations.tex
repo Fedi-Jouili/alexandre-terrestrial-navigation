@@ -1,0 +1,115 @@
+% Formulations mathématiques — Aide à la navigation terrestre par la recherche opérationnelle (F. Jouili, ESSAI).
+% Chaque modèle ci-dessous est EXÉCUTÉ et testé (fichier de code indiqué) ; la Proposition 1 est un résultat théorique
+% démontré dans suivi/Audit/10. Compilation : xelatex 03_Formulations_mathematiques.tex
+\documentclass[10pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage[french]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2cm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\begin{document}
+\section*{Formulations vérifiées}
+
+\subsection*{1. Chemin tri-objectif (comparaison d'algorithmes et testabilité, \texttt{src/optimization/})}
+Graphe orienté $G=(V,A)$, source $s$, puits $t$, $x_{ij}\in\{0,1\}$, $y_i\in\{0,1\}$, $u_i\ge 0$ :
+\[
+\max P=\sum_{i}P_iy_i,\qquad \min D=\sum_iD_iy_i,\qquad \min C=\sum_{(i,j)\in A}C_{ij}x_{ij}
+\]
+\[
+\sum_jx_{ij}-\sum_jx_{ji}=\begin{cases}1&i=s\\-1&i=t\\0&\text{sinon}\end{cases},\qquad
+y_i=\sum_j x_{ji}\ (i\neq s),\qquad u_i-u_j+n\,x_{ij}\le n-1\ \ (\text{MTZ}).
+\]
+
+\subsection*{2. M1 --- Plus court chemin sous contraintes de ressources dépendant du temps (\texttt{src/logistics/model.py})}
+Réseau espace-temps $G_T$ : sommets $(i,t)$, $t=0,\dots,H$ ; arc de marche $(i,t)\to(j,t+\tau_{ij}(t))$ avec
+$\tau_{ij}(t)=\bigl\lceil d_{ij}f/(v\,m_{ij}\,s_{ij}(t))\bigr\rceil$ ; arc d'attente $(i,t)\to(i,t+1)$.
+Consommations $c^W_a,c^F_a$ (jours ; nulles pour une attente à une étape qui fournit la ressource) ;
+$L_W,L_F$ : étapes où l'eau / les vivres sont disponibles ; autonomies $\bar W$ (eau), $\bar F$ (vivres).
+
+\textbf{Programmation dynamique (étiquetage).} Étiquette $(i,t,w,f,\delta)$. Extension par un arc de marche :
+admissible si $f\ge\tau$ et $\delta+(\tau-w)^+\le\varepsilon$, puis
+\[
+w'=\begin{cases}\bar W& j\in L_W\\(w-\tau)^+&\text{sinon}\end{cases},\quad
+f'=\begin{cases}\bar F& j\in L_F\\ f-\tau&\text{sinon}\end{cases},\quad \delta'=\delta+(\tau-w)^+ .
+\]
+Dominance à $(i,t)$ égal : $(w,f,\delta)\succeq(w',f',\delta')$ si $w\ge w'$, $f\ge f'$, $\delta\le\delta'$.
+Comme $\tau\ge1$, les étiquettes sont traitées par date croissante ; l'optimum est la première date atteignant la
+destination (déficit $\delta$ minimal à cette date).
+
+\textbf{PLNE (OR-Tools, SCIP).} $x_a\in\{0,1\}$, $W_v\in[0,\bar W]$, $F_v\in[0,\bar F]$, $\Delta_v\in[0,\varepsilon]$,
+$g_a\ge0$ :
+\[
+\min\ \sum_{a\to(\mathrm{dest},t)} t\,x_a+\frac{1}{H+2}\sum_{v=(\mathrm{dest},t)}\Delta_v
+\]
+\[
+\sum_{a\in\delta^+(s,0)}x_a=1,\quad \sum_{a\in\delta^-(v)}x_a=\sum_{a\in\delta^+(v)}x_a\ \ (v\neq(s,0),\ v\notin\mathrm{dest}),\quad
+\sum_{a\to \mathrm{dest}}x_a=1,\quad \Delta_{(s,0)}=0
+\]
+pour tout arc $a=(u\to v)$ :
+\[
+F_u\ge c^F_a x_a,\qquad F_v\le F_u-c^F_a+M_F(1-x_a)\ \ (v\notin L_F),
+\]
+\[
+g_a\ge c^W_a-W_u-M_W(1-x_a),\quad g_a\le c^W_a x_a,\quad W_v\le W_u-c^W_a+g_a+M_W(1-x_a)\ \ (v\notin L_W),
+\]
+\[
+\Delta_v\ge\Delta_u+g_a-M_\Delta(1-x_a),\qquad M_W=\bar W+c_{\max},\ M_F=\bar F+c_{\max},\ M_\Delta=\min(\varepsilon,H)+c_{\max}.
+\]
+\textbf{Fermetures saisonnières.} Un arc $(i,j)$ fermé les mois de $\Phi_{ij}$ (contrainte \texttt{SUBJECT\_TO} de type fermeture) n'est pas créé au départ $t$ si $\mathrm{mois}(t)\in\Phi_{ij}$, ni dans l'étiquetage ni dans le réseau espace-temps.
+
+Le front (arrivée, déficit) s'obtient par $\varepsilon$-contrainte exacte : $\varepsilon\leftarrow\delta^\ast-1$
+jusqu'à l'infaisabilité (objectifs entiers).
+
+\subsection*{3. M2 et M3 --- Ravitaillement : programme linéaire, dual et grand M}
+Itinéraire fixé, étapes $k=0,\dots,K-1$ (0 = base), besoin $\tau_k$ (jours) sur l'arc $k$, capacité $F$,
+coût $c_k$ = distance de la base à l'étape $k$. Primal (simplexe GLOP) :
+\[
+\min\ \sum_k c_kq_k\quad\text{s.c.}\quad
+\begin{aligned}[t]
+& r_0+q_0-y_0=0 && (u_0)\\
+& y_{k-1}+q_k+r_k-y_k=\tau_{k-1},\ k\ge1 && (u_k \text{ libre})\\
+& y_k\le F && (v_k\le0)\\
+& y_k\ge\tau_k && (w_k\ge0)\\
+& y,q,r\ge0,\ r_k=0 \text{ si } k\notin L_F .
+\end{aligned}
+\]
+Dual (écrit explicitement et résolu par le simplexe dual de HiGHS) :
+\[
+\max\ \sum_{k\ge1}\tau_{k-1}u_k+F\sum_kv_k+\sum_k\tau_kw_k\quad\text{s.c.}\quad
+-u_k+u_{k+1}+v_k+w_k\le0\ (y_k),\quad u_k\le c_k\ (q_k),\quad u_k\le0\ (r_k,\ k\in L_F),
+\]
+avec $u_K\equiv0$. Dualité forte $z^\ast_P=z^\ast_D$ et écarts complémentaires vérifiés ;
+coût marginal d'un jour de besoin sur l'arc $k$ : $\partial z^\ast/\partial\tau_k=u_{k+1}+w_k$, contrôlé par
+différences finies. Ouverture des dépôts (SCIP) : $z_k\in\{0,1\}$, $q_k\le F\,z_k$ (grand M serré,
+car $q_k\le F-a_k\le F$), $\sum_kz_k\le K'$ pour $K'=0,1,\dots$ ($\varepsilon$-contrainte sur le nombre de dépôts).
+
+\subsection*{3 bis. Couplage et rejeu d'un plan}
+Les données d'un réseau sont extraites par Cypher (\texttt{networks.lire\_neo4j}) puis transformées par
+\texttt{vers\_modele}. En configuration A, les contraintes saisonnières sont omises ($\Phi_{ij}=\emptyset$, pas de
+neige). Le plan obtenu (chemin et attentes) est \emph{rejoué} sous les contraintes complètes : il est réalisable si
+aucun arc fermé n'est emprunté, qu'aucun jour ne manque de vivres et que l'horizon et le budget $\varepsilon$ sont
+respectés ; le retard vaut arrivée réelle $-$ arrivée annoncée.
+
+\subsection*{4. Multicritère et incertitude}
+Alternatives $a$ de vecteur $F(a)\in\mathbb R^5$ (durée, jours sans eau, ressources pour 1\,000 hommes et pour
+1\,000 chevaux, $D$), toutes à minimiser. $a\succ b$ si $F(a)\le F(b)$ et $F(a)\ne F(b)$.
+$\varepsilon$-contrainte : $\min F_1(a)$ s.c. $F_2(a)\le\varepsilon$. Somme pondérée normalisée :
+$G_k=(F_k-\min F_k)/(\max F_k-\min F_k)$, $\min_a w^\top G(a)$. Une alternative efficace $a$ est
+\emph{supportée} si $\max\{\delta : w\ge\delta,\ \mathbf 1^\top w=1,\ w^\top(G(a)-G(b))\le0\ \forall b\}>0$.
+
+\textbf{Proposition 1} (suivi/Audit/10 ; hypothèses H1–H4, ici au niveau des alternatives) : avec des boîtes
+$[\ell_a,h_a]$, $a$ est \emph{possiblement efficace} $\iff$ $a$ est efficace pour $(\ell_a,h_{-a})$ ;
+\emph{nécessairement efficace} $\iff$ $a$ est efficace pour $(h_a,\ell_{-a})$.
+
+\subsection*{5. Résistance rapportée (descriptif, \texttt{src/decision/resistance.py})}
+Critères $R_1$ à $R_5$ en intervalles $[\ell_{ir},h_{ir}]$, normalisés. Dominance nécessaire :
+$i\succ_N j$ si $\ell_{ir}\ge h_{jr}$ pour tout critère documenté commun (au moins un strict) ; diagramme de Hasse
+par réduction transitive. SMAA-2 : $w\sim\mathrm{Dirichlet}(\mathbf 1)$, valeurs uniformes dans les intervalles,
+acceptabilité de rang $b_i^r=\Pr[\mathrm{rang}(i)=r]$, 20\,000 tirages (graine 20261213).
+
+\subsection*{6. Sensibilité}
+Interprétation des duaux : le coût optimal $z^\ast(F)$ est convexe en $F$ et $y(F)=\sum_kv_k$ en est un
+sous-gradient, d'où $y(F)\le z^\ast(F+1)-z^\ast(F)\le y(F+1)$ ; vérifié sur $F=26,\dots,40$, avec égalité hors du
+point de rupture $F=26$ (dégénérescence) ; balayage paramétrique de la vitesse $v$ et de l'autonomie $\bar W$ pour le RCSPP.
+\end{document}

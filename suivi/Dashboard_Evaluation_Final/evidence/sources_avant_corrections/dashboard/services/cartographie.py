@@ -1,0 +1,62 @@
+"""Services de la page 18 : données historiques (Neo4j, ou instantané déclaré), couches préparées, trajectoires."""
+from __future__ import annotations
+
+import json
+import math
+import sys
+from pathlib import Path
+
+import pandas as pd
+import streamlit as st
+
+ROOT = Path(__file__).resolve().parents[2]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from src.maps import carto  # noqa: E402
+
+from . import graph  # noqa: E402
+
+
+def historique() -> tuple[dict, str]:
+    """Renvoie (données, mode) : mode = « neo4j » (5 requêtes exécutées maintenant) ou « instantané »."""
+    g = graph.client()
+    if g is not None:
+        try:
+            return _historique_neo4j(), "neo4j"
+        except Exception as err:  # noqa: BLE001 — base arrêtée pendant la session
+            st.session_state["_carto_err"] = f"{type(err).__name__}: {err}"
+    return carto.lire_instantane(), "instantané"
+
+
+@st.cache_data(ttl=300, show_spinner=False)
+def _historique_neo4j() -> dict:
+    return carto.lire_historique(graph.client().driver)
+
+
+@st.cache_data(show_spinner=False)
+def couches() -> dict:
+    out = {k: carto.couche(k) for k in ("mer", "land", "lakes", "rivers", "awmc_eau", "empires")}
+    reg = pd.read_csv(carto.CARTO / "regions_lieux.csv")
+    out["regions"] = dict(zip(reg.place_id, reg.region))
+    out["regions_table"] = reg.to_dict("records")
+    hy = pd.read_csv(ROOT / "Data/processed/case_hydrography_nodes.csv")
+    cn = pd.read_csv(ROOT / "Data/processed/case_nodes.csv")[["node_id", "place_id"]].dropna()
+    hy = hy.merge(cn, on="node_id", how="left")
+    fmt = (lambda n, d: "—" if pd.isna(d) else f"{n} à {d:.0f} km")
+    out["hydro_lieux"] = {r.place_id: dict(riviere=fmt(r.riviere_la_plus_proche, r.distance_riviere_km),
+                                           awmc=("—" if pd.isna(r.distance_eau_awmc_km) else f"{r.distance_eau_awmc_km:.0f} km"))
+                          for r in hy.itertuples() if isinstance(r.place_id, str)}
+    e5 = pd.read_csv(ROOT / "Data/processed/climate_era5_crosscheck.csv")
+    out["era5"] = e5.groupby("point_id").ecart_tmax_c.mean().round(2).to_dict()
+    return out
+
+
+@st.cache_data(ttl=3600, show_spinner=False, max_entries=256)
+def trajectoires(djson: str, params: tuple, methode: str, complet: bool, desactivees: tuple = ()) -> dict:
+    d = carto.sans_contraintes(json.loads(djson), desactivees)
+    return carto.trajectoires(d, dict(params), methode=methode, complet=complet)
+
+
+def params_tuple(mois: int, s: float = 0.5, attente: bool = True, epsilon: float = math.inf) -> tuple:
+    return tuple(sorted(dict(mois=int(mois), s=float(s), attente=bool(attente), epsilon=epsilon).items()))

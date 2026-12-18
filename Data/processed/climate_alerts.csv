@@ -1,0 +1,153 @@
+point_id,nom,type,place_id,lat,lon,altitude_m,mois,tmax_c,tmoy_c,tmin_c,tmax_sd_c,tmax_abs_c,pluie_mm_j,neige_mm_j,alerte_chaleur,alerte_neige,alerte_pluie,alerte_altitude
+E03,Reddition de Sardes,étape (épisode),pleiades:550867,38.4883,28.0403,112.0,7,35.86,26.86,18.48,1.37,43.21,0.24,0.0,True,False,False,False
+E03,Reddition de Sardes,étape (épisode),pleiades:550867,38.4883,28.0403,112.0,8,36.27,27.25,19.21,1.33,42.03,0.19,0.0,True,False,False,False
+E04,Siège de Milet,étape (épisode),pleiades:599799,37.5305,27.2788,5.0,7,37.34,29.57,22.42,1.19,44.22,0.13,0.0,True,False,False,False
+E04,Siège de Milet,étape (épisode),pleiades:599799,37.5305,27.2788,5.0,8,37.18,29.53,22.59,1.04,43.78,0.1,0.0,True,False,False,False
+E07,Bataille d'Issos,étape (épisode),pleiades:658490,36.8537,36.157,16.0,7,36.18,27.66,21.21,1.24,44.64,0.2,0.0,True,False,False,False
+E07,Bataille d'Issos,étape (épisode),pleiades:658490,36.8537,36.157,16.0,8,36.02,27.79,21.96,1.07,44.05,0.34,0.0,True,False,False,False
+E10,Arrivée à Memphis,étape (épisode),pleiades:736963,29.8495,31.2551,26.0,6,37.45,28.53,19.98,1.11,45.41,0.01,0.0,True,False,False,False
+E10,Arrivée à Memphis,étape (épisode),pleiades:736963,29.8495,31.2551,26.0,7,38.79,29.95,21.74,0.89,45.32,0.01,0.0,True,False,False,False
+E10,Arrivée à Memphis,étape (épisode),pleiades:736963,29.8495,31.2551,26.0,8,38.53,29.9,22.18,0.77,44.81,0.0,0.0,True,False,False,False
+E10,Arrivée à Memphis,étape (épisode),pleiades:736963,29.8495,31.2551,26.0,9,35.91,27.48,20.41,0.89,42.42,0.01,0.0,True,False,False,False
+E11,Visite de l'oracle d'Ammon (Siwa),étape (épisode),pleiades:716520,29.2052,25.5435,-9.0,6,36.56,28.92,21.01,1.17,45.71,0.0,0.0,True,False,False,False
+E11,Visite de l'oracle d'Ammon (Siwa),étape (épisode),pleiades:716520,29.2052,25.5435,-9.0,7,37.65,30.17,22.44,0.94,45.26,0.0,0.0,True,False,False,False
+E11,Visite de l'oracle d'Ammon (Siwa),étape (épisode),pleiades:716520,29.2052,25.5435,-9.0,8,37.48,30.23,23.11,0.82,43.01,0.0,0.0,True,False,False,False
+E12,Bataille de Gaugamèles,étape (épisode),pleiades:874478,36.5733,43.4943,338.0,6,39.54,30.94,22.84,1.05,46.58,0.15,0.0,True,False,False,False
+E12,Bataille de Gaugamèles,étape (épisode),pleiades:874478,36.5733,43.4943,338.0,7,43.11,34.68,26.78,0.89,48.8,0.05,0.0,True,False,False,False
+E12,Bataille de Gaugamèles,étape (épisode),pleiades:874478,36.5733,43.4943,338.0,8,42.81,34.22,26.73,1.17,49.09,0.05,0.0,True,False,False,False
+E12,Bataille de Gaugamèles,étape (épisode),pleiades:874478,36.5733,43.4943,338.0,9,37.62,29.32,22.31,1.44,44.48,0.07,0.0,True,False,False,False
+E13,Entrée à Babylone,étape (épisode),pleiades:893951,32.5373,44.425,31.0,5,38.5,30.23,22.24,1.31,47.17,0.19,0.0,True,False,False,False
+E13,Entrée à Babylone,étape (épisode),pleiades:893951,32.5373,44.425,31.0,6,43.86,35.38,27.17,1.12,50.36,0.0,0.0,True,False,False,False
+E13,Entrée à Babylone,étape (épisode),pleiades:893951,32.5373,44.425,31.0,7,46.0,37.7,29.7,1.19,52.83,0.0,0.0,True,False,False,False
+E13,Entrée à Babylone,étape (épisode),pleiades:893951,32.5373,44.425,31.0,8,46.28,37.51,29.47,1.2,52.22,0.01,0.0,True,False,False,False
+E13,Entrée à Babylone,étape (épisode),pleiades:893951,32.5373,44.425,31.0,9,42.32,33.35,25.48,1.3,49.57,0.02,0.0,True,False,False,False
+E13,Entrée à Babylone,étape (épisode),pleiades:893951,32.5373,44.425,31.0,10,35.65,27.1,20.31,1.37,43.62,0.33,0.0,True,False,False,False
+E14,Prise de Suse,étape (épisode),pleiades:912936,32.1899,48.2535,83.0,5,40.44,31.75,23.61,1.56,49.02,0.29,0.0,True,False,False,False
+E14,Prise de Suse,étape (épisode),pleiades:912936,32.1899,48.2535,83.0,6,46.43,37.2,28.45,1.01,52.61,0.18,0.0,True,False,False,False
+E14,Prise de Suse,étape (épisode),pleiades:912936,32.1899,48.2535,83.0,7,48.25,39.31,30.98,0.99,53.77,0.13,0.0,True,False,False,False
+E14,Prise de Suse,étape (épisode),pleiades:912936,32.1899,48.2535,83.0,8,48.2,39.05,31.07,0.96,52.23,0.0,0.0,True,False,False,False
+E14,Prise de Suse,étape (épisode),pleiades:912936,32.1899,48.2535,83.0,9,44.13,34.87,27.16,1.19,50.11,0.02,0.0,True,False,False,False
+E14,Prise de Suse,étape (épisode),pleiades:912936,32.1899,48.2535,83.0,10,37.22,28.68,22.24,1.2,45.22,0.42,0.0,True,False,False,False
+E15,Portes persiques,étape (épisode),pleiades:922697,30.0932,51.9099,2054.0,6,35.31,25.98,17.51,1.01,39.39,0.09,0.0,True,False,False,False
+E15,Portes persiques,étape (épisode),pleiades:922697,30.0932,51.9099,2054.0,7,37.28,28.43,20.49,0.75,41.32,0.13,0.0,True,False,False,False
+E15,Portes persiques,étape (épisode),pleiades:922697,30.0932,51.9099,2054.0,8,36.23,27.42,19.5,0.79,40.58,0.12,0.0,True,False,False,False
+E16,Persépolis,étape (épisode),pleiades:922695,29.9352,52.8904,1625.0,6,35.41,26.04,16.86,0.98,39.42,0.09,0.0,True,False,False,False
+E16,Persépolis,étape (épisode),pleiades:922695,29.9352,52.8904,1625.0,7,37.06,28.18,19.51,1.06,41.41,0.13,0.0,True,False,False,False
+E16,Persépolis,étape (épisode),pleiades:922695,29.9352,52.8904,1625.0,8,35.39,26.46,17.78,1.2,40.58,0.09,0.0,True,False,False,False
+E17,Ecbatane,étape (épisode),pleiades:903021,34.8056,48.5164,1807.0,7,35.21,25.57,16.31,0.99,40.17,0.08,0.0,True,False,False,False
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,1,11.41,4.83,0.0,2.18,20.31,1.48,0.4,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,2,12.9,6.58,1.44,2.27,22.43,3.32,0.81,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,3,18.0,11.74,5.89,2.41,30.58,2.91,0.21,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,4,23.25,17.17,10.83,2.34,32.41,2.75,0.05,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,5,28.61,22.54,15.37,2.67,40.08,1.55,0.01,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,6,31.96,26.05,19.23,1.71,39.9,2.23,0.0,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,7,30.44,25.61,20.54,1.59,38.03,4.61,0.0,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,8,28.39,23.9,19.44,1.6,35.66,4.26,0.0,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,9,26.86,21.38,16.38,1.34,33.96,2.0,0.0,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,10,23.65,16.83,11.19,1.27,30.36,1.19,0.04,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,11,18.61,11.32,6.15,1.49,26.38,0.92,0.05,False,False,False,True
+E19,Rocher d'Aornos,étape (épisode),pleiades:59687,34.7219,73.2846,3145.0,12,14.22,7.09,2.32,1.48,23.26,0.86,0.16,False,False,False,True
+E20,Bataille de l'Hydaspe,étape (épisode),pleiades:59837,33.2566,73.6335,403.0,6,37.11,30.79,23.63,1.87,45.13,2.96,0.0,True,False,False,False
+E20,Bataille de l'Hydaspe,étape (épisode),pleiades:59837,33.2566,73.6335,403.0,7,34.24,29.49,24.29,1.85,43.15,6.38,0.0,False,False,True,False
+E20,Bataille de l'Hydaspe,étape (épisode),pleiades:59837,33.2566,73.6335,403.0,8,32.27,27.67,23.14,1.33,40.34,5.53,0.0,False,False,True,False
+E21,Refus de l'armée sur l'Hyphase,étape (épisode),pleiades:59839,31.7301,75.5472,236.0,4,36.46,28.39,20.97,2.25,44.92,0.78,0.0,True,False,False,False
+E21,Refus de l'armée sur l'Hyphase,étape (épisode),pleiades:59839,31.7301,75.5472,236.0,5,41.2,33.98,26.13,1.82,48.36,0.77,0.0,True,False,False,False
+E21,Refus de l'armée sur l'Hyphase,étape (épisode),pleiades:59839,31.7301,75.5472,236.0,6,41.79,35.64,28.92,1.89,49.43,2.99,0.0,True,False,False,False
+E21,Refus de l'armée sur l'Hyphase,étape (épisode),pleiades:59839,31.7301,75.5472,236.0,7,37.5,33.13,28.04,2.44,47.86,6.82,0.0,True,False,True,False
+E21,Refus de l'armée sur l'Hyphase,étape (épisode),pleiades:59839,31.7301,75.5472,236.0,8,34.9,30.92,26.39,2.17,43.22,6.54,0.0,False,False,True,False
+E22,Campagne contre les Malles,étape (épisode),pleiades:59911,30.5606,72.6074,158.0,4,38.47,29.64,21.28,2.26,46.41,0.44,0.0,True,False,False,False
+E22,Campagne contre les Malles,étape (épisode),pleiades:59911,30.5606,72.6074,158.0,5,43.46,35.55,27.06,1.83,50.42,0.4,0.0,True,False,False,False
+E22,Campagne contre les Malles,étape (épisode),pleiades:59911,30.5606,72.6074,158.0,6,44.29,38.05,31.07,1.42,50.51,1.0,0.0,True,False,False,False
+E22,Campagne contre les Malles,étape (épisode),pleiades:59911,30.5606,72.6074,158.0,7,42.18,37.32,31.54,2.01,49.39,1.69,0.0,True,False,False,False
+E22,Campagne contre les Malles,étape (épisode),pleiades:59911,30.5606,72.6074,158.0,8,41.01,35.82,29.91,2.09,46.84,1.19,0.0,True,False,False,False
+E22,Campagne contre les Malles,étape (épisode),pleiades:59911,30.5606,72.6074,158.0,9,39.52,32.71,26.2,1.44,46.6,1.26,0.0,True,False,False,False
+E22,Campagne contre les Malles,étape (épisode),pleiades:59911,30.5606,72.6074,158.0,10,36.18,27.72,20.32,1.28,42.58,0.13,0.0,True,False,False,False
+E23,Traversée de la Gédrosie,étape (épisode),pleiades:29573,26.6083,63.8958,909.0,5,39.57,31.08,22.8,1.44,45.69,0.13,0.0,True,False,False,False
+E23,Traversée de la Gédrosie,étape (épisode),pleiades:29573,26.6083,63.8958,909.0,6,41.51,32.54,24.34,1.1,46.59,0.29,0.0,True,False,False,False
+E23,Traversée de la Gédrosie,étape (épisode),pleiades:29573,26.6083,63.8958,909.0,7,40.23,31.51,24.33,2.13,46.37,0.21,0.0,True,False,False,False
+E23,Traversée de la Gédrosie,étape (épisode),pleiades:29573,26.6083,63.8958,909.0,8,39.48,30.59,23.04,1.62,46.37,0.13,0.0,True,False,False,False
+E23,Traversée de la Gédrosie,étape (épisode),pleiades:29573,26.6083,63.8958,909.0,9,37.76,28.36,20.51,0.91,42.37,0.04,0.0,True,False,False,False
+E24,Mutinerie d'Opis,étape (épisode),pleiades:894056,33.1844,44.7015,32.0,5,38.04,29.68,21.97,1.58,46.93,0.29,0.0,True,False,False,False
+E24,Mutinerie d'Opis,étape (épisode),pleiades:894056,33.1844,44.7015,32.0,6,43.86,35.12,26.74,1.05,50.45,0.0,0.0,True,False,False,False
+E24,Mutinerie d'Opis,étape (épisode),pleiades:894056,33.1844,44.7015,32.0,7,46.29,37.82,29.65,1.12,51.91,0.02,0.0,True,False,False,False
+E24,Mutinerie d'Opis,étape (épisode),pleiades:894056,33.1844,44.7015,32.0,8,46.47,37.71,29.72,1.16,51.63,0.01,0.0,True,False,False,False
+E24,Mutinerie d'Opis,étape (épisode),pleiades:894056,33.1844,44.7015,32.0,9,42.28,33.49,25.81,1.3,49.01,0.04,0.0,True,False,False,False
+E24,Mutinerie d'Opis,étape (épisode),pleiades:894056,33.1844,44.7015,32.0,10,35.44,27.25,20.9,1.32,43.63,0.46,0.0,True,False,False,False
+E25,Retour à Babylone et mort,étape (épisode),pleiades:893951,32.5373,44.425,31.0,5,38.5,30.23,22.24,1.31,47.17,0.19,0.0,True,False,False,False
+E25,Retour à Babylone et mort,étape (épisode),pleiades:893951,32.5373,44.425,31.0,6,43.86,35.38,27.17,1.12,50.36,0.0,0.0,True,False,False,False
+E25,Retour à Babylone et mort,étape (épisode),pleiades:893951,32.5373,44.425,31.0,7,46.0,37.7,29.7,1.19,52.83,0.0,0.0,True,False,False,False
+E25,Retour à Babylone et mort,étape (épisode),pleiades:893951,32.5373,44.425,31.0,8,46.28,37.51,29.47,1.2,52.22,0.01,0.0,True,False,False,False
+E25,Retour à Babylone et mort,étape (épisode),pleiades:893951,32.5373,44.425,31.0,9,42.32,33.35,25.48,1.3,49.57,0.02,0.0,True,False,False,False
+E25,Retour à Babylone et mort,étape (épisode),pleiades:893951,32.5373,44.425,31.0,10,35.65,27.1,20.31,1.37,43.62,0.33,0.0,True,False,False,False
+P59668,Alexandrie du Caucase (Kapisa),lieu de passage,pleiades:59668,34.9925,69.3105,1481.0,1,3.3,-2.88,-7.47,2.57,11.99,1.22,1.09,False,True,False,False
+P59668,Alexandrie du Caucase (Kapisa),lieu de passage,pleiades:59668,34.9925,69.3105,1481.0,2,5.02,-1.5,-6.25,3.06,15.63,1.99,1.63,False,True,False,False
+P971746,Drapsaka,lieu de passage,pleiades:971746,36.7169,68.8607,409.0,6,37.16,29.82,22.34,1.53,45.01,0.11,0.0,True,False,False,False
+P971746,Drapsaka,lieu de passage,pleiades:971746,36.7169,68.8607,409.0,7,39.26,31.9,24.64,0.92,45.73,0.03,0.0,True,False,False,False
+P971746,Drapsaka,lieu de passage,pleiades:971746,36.7169,68.8607,409.0,8,37.18,29.99,23.02,0.78,43.76,0.03,0.0,True,False,False,False
+P961886,Bactres (Zariaspa),lieu de passage,pleiades:961886,36.7679,66.9011,344.0,6,38.74,30.8,22.81,1.31,46.42,0.03,0.0,True,False,False,False
+P961886,Bactres (Zariaspa),lieu de passage,pleiades:961886,36.7679,66.9011,344.0,7,40.65,32.65,24.92,0.98,47.8,0.0,0.0,True,False,False,False
+P961886,Bactres (Zariaspa),lieu de passage,pleiades:961886,36.7679,66.9011,344.0,8,38.41,30.48,22.86,0.86,46.23,0.0,0.0,True,False,False,False
+P59987,Patala,lieu de passage,pleiades:59987,24.7224,68.0651,9.0,3,36.38,26.52,18.68,1.48,43.46,0.09,0.0,True,False,False,False
+P59987,Patala,lieu de passage,pleiades:59987,24.7224,68.0651,9.0,4,40.28,30.48,22.81,1.17,47.03,0.06,0.0,True,False,False,False
+P59987,Patala,lieu de passage,pleiades:59987,24.7224,68.0651,9.0,5,41.27,32.5,26.12,0.94,47.31,0.23,0.0,True,False,False,False
+P59987,Patala,lieu de passage,pleiades:59987,24.7224,68.0651,9.0,6,40.07,33.27,28.37,0.89,47.64,0.48,0.0,True,False,False,False
+P59987,Patala,lieu de passage,pleiades:59987,24.7224,68.0651,9.0,7,37.17,31.72,27.9,1.36,44.58,2.34,0.0,True,False,False,False
+P59987,Patala,lieu de passage,pleiades:59987,24.7224,68.0651,9.0,8,35.72,30.16,26.31,1.47,42.41,2.68,0.0,True,False,False,False
+P59987,Patala,lieu de passage,pleiades:59987,24.7224,68.0651,9.0,9,36.82,30.04,25.08,1.97,43.83,1.02,0.0,True,False,False,False
+P59987,Patala,lieu de passage,pleiades:59987,24.7224,68.0651,9.0,10,37.95,29.3,22.17,1.78,44.04,0.18,0.0,True,False,False,False
+P59675,Rhambakia (Orites),lieu de passage,pleiades:59675,26.1307,66.4597,111.0,4,38.75,29.43,21.77,1.69,46.32,0.11,0.0,True,False,False,False
+P59675,Rhambakia (Orites),lieu de passage,pleiades:59675,26.1307,66.4597,111.0,5,42.12,32.77,25.14,1.07,51.11,0.35,0.0,True,False,False,False
+P59675,Rhambakia (Orites),lieu de passage,pleiades:59675,26.1307,66.4597,111.0,6,41.13,32.95,26.98,1.26,49.05,0.43,0.0,True,False,False,False
+P59675,Rhambakia (Orites),lieu de passage,pleiades:59675,26.1307,66.4597,111.0,7,38.23,31.44,26.87,1.63,46.44,0.97,0.0,True,False,False,False
+P59675,Rhambakia (Orites),lieu de passage,pleiades:59675,26.1307,66.4597,111.0,8,37.04,30.18,25.41,1.84,43.08,1.52,0.0,True,False,False,False
+P59675,Rhambakia (Orites),lieu de passage,pleiades:59675,26.1307,66.4597,111.0,9,37.35,29.39,23.81,1.43,43.47,0.51,0.0,True,False,False,False
+P59675,Rhambakia (Orites),lieu de passage,pleiades:59675,26.1307,66.4597,111.0,10,36.58,27.73,20.84,1.46,42.46,0.13,0.0,True,False,False,False
+P59881,Kokala,lieu de passage,pleiades:59881,25.6558,66.4551,7.0,5,35.38,30.13,26.32,0.84,42.96,0.45,0.0,True,False,False,False
+P29586,Harmozeia,lieu de passage,pleiades:29586,27.1616,56.2224,3.0,5,36.19,31.49,27.49,0.82,43.71,0.02,0.0,True,False,False,False
+P29586,Harmozeia,lieu de passage,pleiades:29586,27.1616,56.2224,3.0,6,38.21,33.8,30.22,0.9,45.06,0.26,0.0,True,False,False,False
+P29586,Harmozeia,lieu de passage,pleiades:29586,27.1616,56.2224,3.0,7,38.09,34.48,31.5,0.92,45.17,0.07,0.0,True,False,False,False
+P29586,Harmozeia,lieu de passage,pleiades:29586,27.1616,56.2224,3.0,8,37.66,34.14,31.29,0.98,43.56,0.01,0.0,True,False,False,False
+P29586,Harmozeia,lieu de passage,pleiades:29586,27.1616,56.2224,3.0,9,36.36,32.72,29.87,0.77,41.46,0.02,0.0,True,False,False,False
+P29517,Carmanie (région),lieu de passage,pleiades:29517,27.4993,57.0291,461.0,4,35.85,27.35,20.71,1.99,43.46,0.22,0.0,True,False,False,False
+P29517,Carmanie (région),lieu de passage,pleiades:29517,27.4993,57.0291,461.0,5,41.54,32.85,25.44,1.19,50.37,0.04,0.0,True,False,False,False
+P29517,Carmanie (région),lieu de passage,pleiades:29517,27.4993,57.0291,461.0,6,43.5,35.38,28.62,1.14,49.5,0.3,0.0,True,False,False,False
+P29517,Carmanie (région),lieu de passage,pleiades:29517,27.4993,57.0291,461.0,7,42.78,35.74,29.97,1.25,49.13,0.08,0.0,True,False,False,False
+P29517,Carmanie (région),lieu de passage,pleiades:29517,27.4993,57.0291,461.0,8,42.06,34.9,29.35,1.26,49.2,0.03,0.0,True,False,False,False
+P29517,Carmanie (région),lieu de passage,pleiades:29517,27.4993,57.0291,461.0,9,40.1,32.53,26.9,0.9,46.22,0.01,0.0,True,False,False,False
+P29517,Carmanie (région),lieu de passage,pleiades:29517,27.4993,57.0291,461.0,10,36.62,28.81,23.07,0.75,42.99,0.09,0.0,True,False,False,False
+P630721027,Vieux Kandahar (Arachosie),lieu de passage,pleiades:630721027,31.6026,65.6589,1000.0,5,35.72,27.06,18.21,1.99,42.42,0.15,0.0,True,False,False,False
+P630721027,Vieux Kandahar (Arachosie),lieu de passage,pleiades:630721027,31.6026,65.6589,1000.0,6,39.75,31.0,21.67,1.05,44.64,0.23,0.0,True,False,False,False
+P630721027,Vieux Kandahar (Arachosie),lieu de passage,pleiades:630721027,31.6026,65.6589,1000.0,7,41.04,32.78,24.09,1.0,44.88,0.11,0.0,True,False,False,False
+P630721027,Vieux Kandahar (Arachosie),lieu de passage,pleiades:630721027,31.6026,65.6589,1000.0,8,39.04,30.76,22.41,1.09,44.69,0.22,0.0,True,False,False,False
+P630721027,Vieux Kandahar (Arachosie),lieu de passage,pleiades:630721027,31.6026,65.6589,1000.0,9,35.17,26.04,17.45,1.28,41.03,0.12,0.0,True,False,False,False
+P29718,Prophthasia (Drangiane),lieu de passage,pleiades:29718,32.3821,62.1117,659.0,5,37.01,28.45,19.61,1.85,45.09,0.15,0.0,True,False,False,False
+P29718,Prophthasia (Drangiane),lieu de passage,pleiades:29718,32.3821,62.1117,659.0,6,41.6,32.62,23.33,1.37,48.21,0.11,0.0,True,False,False,False
+P29718,Prophthasia (Drangiane),lieu de passage,pleiades:29718,32.3821,62.1117,659.0,7,43.55,34.46,25.64,1.03,49.09,0.0,0.0,True,False,False,False
+P29718,Prophthasia (Drangiane),lieu de passage,pleiades:29718,32.3821,62.1117,659.0,8,41.6,32.33,23.27,0.96,48.42,0.02,0.0,True,False,False,False
+P29718,Prophthasia (Drangiane),lieu de passage,pleiades:29718,32.3821,62.1117,659.0,9,37.3,27.27,18.29,1.34,44.09,0.02,0.0,True,False,False,False
+HK1,"corridor Kapisa → Drapsaka, point 1",point d'échantillonnage (corridor modélisé),,35.2081,69.2543,2764.0,1,3.3,-2.88,-7.47,2.57,11.99,1.22,1.09,False,True,False,False
+HK1,"corridor Kapisa → Drapsaka, point 1",point d'échantillonnage (corridor modélisé),,35.2081,69.2543,2764.0,2,5.02,-1.5,-6.25,3.06,15.63,1.99,1.63,False,True,False,False
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,1,-1.55,-7.34,-12.0,2.4,7.65,1.16,1.08,False,True,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,2,-0.26,-6.1,-10.72,2.69,10.15,1.74,1.57,False,True,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,3,5.34,-0.36,-5.21,2.45,20.15,1.74,1.19,False,True,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,4,11.02,4.67,-0.88,2.0,21.16,1.67,0.67,False,False,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,5,15.67,8.8,2.38,2.07,25.61,0.87,0.09,False,False,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,6,20.29,12.58,5.27,1.74,29.24,0.45,0.01,False,False,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,7,23.17,14.84,7.43,1.02,29.68,0.47,0.0,False,False,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,8,22.23,13.75,6.31,0.78,28.11,0.47,0.0,False,False,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,9,18.82,9.97,3.43,1.16,27.03,0.49,0.03,False,False,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,10,12.95,5.24,-0.08,1.39,23.1,0.38,0.09,False,False,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,11,6.47,0.17,-3.97,1.68,16.58,0.88,0.59,False,False,False,True
+HK2,"corridor Kapisa → Drapsaka, point 2",point d'échantillonnage (corridor modélisé),,35.4236,69.1981,4160.0,12,1.4,-4.52,-8.41,1.75,10.58,0.71,0.64,False,False,False,True
+HK3,"corridor Kapisa → Drapsaka, point 3",point d'échantillonnage (corridor modélisé),,35.6392,69.1418,1635.0,1,-1.55,-7.34,-12.0,2.4,7.65,1.16,1.08,False,True,False,False
+HK3,"corridor Kapisa → Drapsaka, point 3",point d'échantillonnage (corridor modélisé),,35.6392,69.1418,1635.0,2,-0.26,-6.1,-10.72,2.69,10.15,1.74,1.57,False,True,False,False
+HK3,"corridor Kapisa → Drapsaka, point 3",point d'échantillonnage (corridor modélisé),,35.6392,69.1418,1635.0,3,5.34,-0.36,-5.21,2.45,20.15,1.74,1.19,False,True,False,False
+HK4,"corridor Kapisa → Drapsaka, point 4",point d'échantillonnage (corridor modélisé),,35.8547,69.0856,2134.0,2,4.05,-1.73,-5.98,2.43,15.98,1.63,1.17,False,True,False,False
+HK5,"corridor Kapisa → Drapsaka, point 5",point d'échantillonnage (corridor modélisé),,36.0703,69.0294,983.0,2,13.23,5.94,0.77,2.62,28.64,1.52,1.01,False,True,False,False
+HK5,"corridor Kapisa → Drapsaka, point 5",point d'échantillonnage (corridor modélisé),,36.0703,69.0294,983.0,7,36.51,29.44,22.57,0.93,42.81,0.14,0.0,True,False,False,False
+HK6,"corridor Kapisa → Drapsaka, point 6",point d'échantillonnage (corridor modélisé),,36.2858,68.9732,1131.0,6,37.16,29.82,22.34,1.53,45.01,0.11,0.0,True,False,False,False
+HK6,"corridor Kapisa → Drapsaka, point 6",point d'échantillonnage (corridor modélisé),,36.2858,68.9732,1131.0,7,39.26,31.9,24.64,0.92,45.73,0.03,0.0,True,False,False,False
+HK6,"corridor Kapisa → Drapsaka, point 6",point d'échantillonnage (corridor modélisé),,36.2858,68.9732,1131.0,8,37.18,29.99,23.02,0.78,43.76,0.03,0.0,True,False,False,False
+HK7,"corridor Kapisa → Drapsaka, point 7",point d'échantillonnage (corridor modélisé),,36.5014,68.917,479.0,6,37.16,29.82,22.34,1.53,45.01,0.11,0.0,True,False,False,False
+HK7,"corridor Kapisa → Drapsaka, point 7",point d'échantillonnage (corridor modélisé),,36.5014,68.917,479.0,7,39.26,31.9,24.64,0.92,45.73,0.03,0.0,True,False,False,False
+HK7,"corridor Kapisa → Drapsaka, point 7",point d'échantillonnage (corridor modélisé),,36.5014,68.917,479.0,8,37.18,29.99,23.02,0.78,43.76,0.03,0.0,True,False,False,False

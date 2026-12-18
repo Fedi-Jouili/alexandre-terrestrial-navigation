@@ -1,0 +1,41 @@
+﻿.................................................................F...... [ 21%]
+........................................................................ [ 42%]
+........................................................................ [ 64%]
+........................................................................ [ 85%]
+................................................                         [100%]
+================================== FAILURES ===================================
+______________ test_report_and_poster_quote_current_key_numbers _______________
+
+    @pytest.mark.skipif(not KEYS.exists(), reason="chiffres clés non calculés")
+    def test_report_and_poster_quote_current_key_numbers():
+        """Les chiffres du rapport et du poster doivent être ceux de key_numbers.json (aucune saisie manuelle)."""
+        sys.path.insert(0, str(ROOT / "tools"))
+        from build_report import fmt
+        K = json.loads(KEYS.read_text(encoding="utf-8"))
+        from src.evaluation.key_numbers import compute
+        fresh = compute()
+>       assert fresh == K, "key_numbers.json n'est plus à jour : relancer le notebook 10"
+E       AssertionError: key_numbers.json n'est plus à jour : relancer le notebook 10
+E       assert {'raw_files':...': 42545, ...} == {'raw_files':...': 42545, ...}
+E         
+E         Omitting 43 identical items, use -vv to show
+E         Differing items:
+E         {'raw_files': 278} != {'raw_files': 274}
+E         {'raw_size_mb': 489.7} != {'raw_size_mb': 373.1}
+E         Use -v to get more diff
+
+tests\test_data.py:101: AssertionError
+============================== warnings summary ===============================
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_data.py::test_report_and_poster_quote_current_key_numbers
+1 failed, 335 passed, 3 warnings in 144.02s (0:02:24)

@@ -1,0 +1,189 @@
+{
+ "arcs": [
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 90.0,
+   "leg_id": "a1",
+   "option": "par A",
+   "vers": "A",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "A",
+   "km": 90.0,
+   "leg_id": "a2",
+   "option": "par A",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 150.0,
+   "leg_id": "b1",
+   "option": "par B",
+   "vers": "B",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "B",
+   "km": 60.0,
+   "leg_id": "b2",
+   "option": "par B",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 120.0,
+   "leg_id": "c1",
+   "option": "par C",
+   "vers": "C",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "C",
+   "km": 120.0,
+   "leg_id": "c2",
+   "option": "par C",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 150.0,
+   "leg_id": "d1",
+   "option": "par D",
+   "vers": "D",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "D",
+   "km": 150.0,
+   "leg_id": "d2",
+   "option": "par D",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  }
+ ],
+ "contraintes": [],
+ "description": "Front (arrivée, jours sans eau) à trois points : par A (6 ; 2), par B (7 ; 1), par C (8 ; 0) ; par D dominé.",
+ "destination": "T",
+ "generateur": "src/logistics/networks.py",
+ "horizon": 40,
+ "mois": 1,
+ "nature": "expérimental abstrait (aucun lieu réel)",
+ "net_id": "NET-PARETO",
+ "noeuds": [
+  {
+   "eau": "oui",
+   "node_id": "S",
+   "vivres": "oui",
+   "x": 0,
+   "y": 0,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "non",
+   "node_id": "A",
+   "vivres": "non",
+   "x": 1,
+   "y": 1.2,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "B",
+   "vivres": "non",
+   "x": 1,
+   "y": 0.4,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "C",
+   "vivres": "oui",
+   "x": 1,
+   "y": -0.4,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "non",
+   "node_id": "D",
+   "vivres": "non",
+   "x": 1,
+   "y": -1.2,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "T",
+   "vivres": "oui",
+   "x": 2,
+   "y": 0,
+   "zone_id": "Z-T"
+  }
+ ],
+ "nom": "Plusieurs solutions efficaces",
+ "origine": "S",
+ "role": "front de Pareto non trivial",
+ "topologie": "compromis",
+ "vehicule": {
+  "autonomie_eau_j": 4,
+  "autonomie_vivres_j": 30,
+  "autonomie_vivres_legere_j": 2,
+  "cheval_eau_bas_l": 26.0,
+  "cheval_eau_haut_l": 39.0,
+  "eau_25_l": 6.0,
+  "eau_max_l": 25.0,
+  "eau_min_l": 4.5,
+  "nom": "convoi générique (abstrait)",
+  "note": "ordres de grandeur de référence déclarés (protocole v3, section B), pour un véhicule abstrait",
+  "orge_kg": 7.57,
+  "ration_kg": 0.845,
+  "vitesse_km_j": 30.0
+ },
+ "zones": [
+  {
+   "nom": "zone tempérée (synthétique)",
+   "tmax": [
+    14.0,
+    15.1,
+    18.0,
+    22.0,
+    26.0,
+    28.9,
+    30.0,
+    28.9,
+    26.0,
+    22.0,
+    18.0,
+    15.1
+   ],
+   "zone_id": "Z-T"
+  }
+ ]
+}

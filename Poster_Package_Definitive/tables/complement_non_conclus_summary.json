@@ -1,0 +1,21 @@
+{
+ "statut": "vérification complémentaire hors protocole ; les résultats confirmatoires ne sont pas modifiés",
+ "cas": 19,
+ "cas_abc": 18,
+ "cas_banc": 1,
+ "plafond_exhaustif": 1000000,
+ "limite_plne_s": 600,
+ "etiquetage_deterministe": 19,
+ "exhaustif_conclus": 17,
+ "exhaustif_accord": 17,
+ "plne_conclus": 19,
+ "plne_accord": 19,
+ "plne_s_median_conclus": 66.9,
+ "plne_s_max_conclus": 238.9,
+ "plne_conclus_sous_120_s": 15,
+ "confirmes_par_au_moins_une_methode": 19,
+ "desaccords": 0,
+ "non_confirmes": 0,
+ "secondes": 865.5,
+ "conditions": "2 processus en parallèle ; machine sans le service tiers observé pendant l'expérience, mémoire chargée à plus de 90 % : temps indicatifs"
+}

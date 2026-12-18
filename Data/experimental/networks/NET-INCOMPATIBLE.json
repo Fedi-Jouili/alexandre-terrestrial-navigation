@@ -1,0 +1,152 @@
+{
+ "arcs": [
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 90.0,
+   "leg_id": "x1",
+   "option": "par X",
+   "vers": "X",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "X",
+   "km": 90.0,
+   "leg_id": "x2",
+   "option": "par X",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "S",
+   "km": 1200.0,
+   "leg_id": "y1",
+   "option": "par Y",
+   "vers": "Y",
+   "zones": [
+    "Z-T"
+   ]
+  },
+  {
+   "alt": 0.0,
+   "de": "Y",
+   "km": 60.0,
+   "leg_id": "y2",
+   "option": "par Y",
+   "vers": "T",
+   "zones": [
+    "Z-T"
+   ]
+  }
+ ],
+ "contraintes": [
+  {
+   "arcs": {
+    "x1": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "c_id": "K-FERM-X",
+   "description": "passage par X interdit toute l'année",
+   "type": "fermeture",
+   "valeur": null
+  }
+ ],
+ "description": "Itinéraire par X fermé toute l'année ; itinéraire par Y : un arc de 40 jours sans vivres (> 30 j d'autonomie).",
+ "destination": "T",
+ "generateur": "src/logistics/networks.py",
+ "horizon": 120,
+ "mois": 1,
+ "nature": "expérimental abstrait (aucun lieu réel)",
+ "net_id": "NET-INCOMPATIBLE",
+ "noeuds": [
+  {
+   "eau": "oui",
+   "node_id": "S",
+   "vivres": "oui",
+   "x": 0,
+   "y": 0,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "X",
+   "vivres": "oui",
+   "x": 1,
+   "y": 0.8,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "Y",
+   "vivres": "non",
+   "x": 1,
+   "y": -0.8,
+   "zone_id": "Z-T"
+  },
+  {
+   "eau": "oui",
+   "node_id": "T",
+   "vivres": "oui",
+   "x": 2,
+   "y": 0,
+   "zone_id": "Z-T"
+  }
+ ],
+ "nom": "Contraintes incompatibles",
+ "origine": "S",
+ "role": "infaisabilité expliquée",
+ "topologie": "contraintes incompatibles",
+ "vehicule": {
+  "autonomie_eau_j": 4,
+  "autonomie_vivres_j": 30,
+  "autonomie_vivres_legere_j": 2,
+  "cheval_eau_bas_l": 26.0,
+  "cheval_eau_haut_l": 39.0,
+  "eau_25_l": 6.0,
+  "eau_max_l": 25.0,
+  "eau_min_l": 4.5,
+  "nom": "convoi générique (abstrait)",
+  "note": "ordres de grandeur de référence déclarés (protocole v3, section B), pour un véhicule abstrait",
+  "orge_kg": 7.57,
+  "ration_kg": 0.845,
+  "vitesse_km_j": 30.0
+ },
+ "zones": [
+  {
+   "nom": "zone tempérée (synthétique)",
+   "tmax": [
+    14.0,
+    15.1,
+    18.0,
+    22.0,
+    26.0,
+    28.9,
+    30.0,
+    28.9,
+    26.0,
+    22.0,
+    18.0,
+    15.1
+   ],
+   "zone_id": "Z-T"
+  }
+ ]
+}

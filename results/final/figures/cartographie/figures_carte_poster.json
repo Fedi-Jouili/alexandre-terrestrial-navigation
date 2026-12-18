@@ -1,0 +1,676 @@
+{
+ "date": "2026-12-18T12:50:18",
+ "outil": "tools/export_carte_poster.py",
+ "fond": {
+  "relief_ombre": "Natural Earth SR_50M (relief ombré 1:50 m) ; terres, lacs 1:10 m",
+  "relief_couleur": "Natural Earth HYP_50M_SR_W (teintes hypsométriques, relief ombré, eau)",
+  "toponymes": "Natural Earth 1:10 m (name_fr) ; AWMC (ODbL)"
+ },
+ "carte_historique_relief": {
+  "fichiers": [
+   "results/final/figures/cartographie/carte_historique_relief.png",
+   "results/final/figures/cartographie/carte_historique_relief.svg",
+   "results/final/figures/cartographie/carte_historique_relief.pdf"
+  ],
+  "etiquettes_placees": 47,
+  "etiquettes_candidates": 84,
+  "episodes": 24,
+  "itineraires": 5,
+  "source": "Neo4j (5 requêtes Cypher de l'espace historique)",
+  "cadre_lon": [
+   23.043,
+   78.047
+  ],
+  "sha256": {
+   "results/final/figures/cartographie/carte_historique_relief.png": "9b7c10c7bcb4ffd70aa0ed2481d53b95d06df08a7b2f6e1c648b1f0b0797c3ae",
+   "results/final/figures/cartographie/carte_historique_relief.svg": "0512204a83fd282b82f82df4c8a418ba2456d95d6895bd797a2a60dcb3258d64",
+   "results/final/figures/cartographie/carte_historique_relief.pdf": "f8b601c59ed7ce45ef7297b7d331e319a88b3e4e9f617db2282e1750e816fbf9"
+  }
+ },
+ "carte_relief_hydrographie": {
+  "fichiers": [
+   "results/final/figures/cartographie/carte_relief_hydrographie.png",
+   "results/final/figures/cartographie/carte_relief_hydrographie.svg",
+   "results/final/figures/cartographie/carte_relief_hydrographie.pdf"
+  ],
+  "etiquettes_placees": 47,
+  "etiquettes_candidates": 84,
+  "episodes": 24,
+  "itineraires": 5,
+  "source": "Neo4j (5 requêtes Cypher de l'espace historique)",
+  "cadre_lon": [
+   23.043,
+   78.047
+  ],
+  "sha256": {
+   "results/final/figures/cartographie/carte_relief_hydrographie.png": "b46acee59e0d9f8f5083f31e8791a2e9bc4a29c7c5afb23da84165438c955751",
+   "results/final/figures/cartographie/carte_relief_hydrographie.svg": "e2c2b382755593cd3c056e5bf305fac909a5cfef03f5bcf94d53235c48a03a50",
+   "results/final/figures/cartographie/carte_relief_hydrographie.pdf": "8d431ea9b19b718afe6cfe387c42117961808c80cc0bbce40eae8b2db55e084d"
+  }
+ },
+ "solutions_abstraites_19_reseaux": {
+  "fichiers": [
+   "results/final/figures/cartographie/solutions_abstraites_19_reseaux.png",
+   "results/final/figures/cartographie/solutions_abstraites_19_reseaux.svg",
+   "results/final/figures/cartographie/solutions_abstraites_19_reseaux.pdf"
+  ],
+  "source": "Neo4j",
+  "reseaux": [
+   {
+    "net_id": "NET-DYN",
+    "statut": "optimal",
+    "duree_min": [
+     6,
+     0,
+     [
+      "d1",
+      "d2"
+     ]
+    ],
+    "deficit_min": [
+     6,
+     0
+    ],
+    "front": [
+     [
+      6,
+      0
+     ]
+    ],
+    "sans_contraintes": null,
+    "configuration_a": [
+     6,
+     6,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-G08-1",
+    "statut": "optimal",
+    "duree_min": [
+     18,
+     15,
+     [
+      "e001",
+      "e005",
+      "e007",
+      "e012"
+     ]
+    ],
+    "deficit_min": [
+     109,
+     10
+    ],
+    "front": [
+     [
+      18,
+      15
+     ],
+     [
+      100,
+      11
+     ],
+     [
+      109,
+      10
+     ]
+    ],
+    "sans_contraintes": 17,
+    "configuration_a": [
+     17,
+     25,
+     false
+    ]
+   },
+   {
+    "net_id": "NET-G08-2",
+    "statut": "optimal",
+    "duree_min": [
+     13,
+     4,
+     [
+      "e002",
+      "e003",
+      "e009"
+     ]
+    ],
+    "deficit_min": [
+     13,
+     4
+    ],
+    "front": [
+     [
+      13,
+      4
+     ]
+    ],
+    "sans_contraintes": 13,
+    "configuration_a": [
+     13,
+     13,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-G08-3",
+    "statut": "optimal",
+    "duree_min": [
+     12,
+     4,
+     [
+      "e002",
+      "e003",
+      "e006",
+      "e010"
+     ]
+    ],
+    "deficit_min": [
+     12,
+     4
+    ],
+    "front": [
+     [
+      12,
+      4
+     ]
+    ],
+    "sans_contraintes": 12,
+    "configuration_a": [
+     12,
+     12,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-G12-1",
+    "statut": "optimal",
+    "duree_min": [
+     11,
+     0,
+     [
+      "e001",
+      "e013",
+      "e019"
+     ]
+    ],
+    "deficit_min": [
+     11,
+     0
+    ],
+    "front": [
+     [
+      11,
+      0
+     ]
+    ],
+    "sans_contraintes": 11,
+    "configuration_a": [
+     11,
+     11,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-G12-2",
+    "statut": "optimal",
+    "duree_min": [
+     15,
+     12,
+     [
+      "e003",
+      "e008",
+      "e018",
+      "e021"
+     ]
+    ],
+    "deficit_min": [
+     99,
+     11
+    ],
+    "front": [
+     [
+      15,
+      12
+     ],
+     [
+      99,
+      11
+     ]
+    ],
+    "sans_contraintes": 14,
+    "configuration_a": [
+     14,
+     21,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-G12-3",
+    "statut": "optimal",
+    "duree_min": [
+     9,
+     0,
+     [
+      "e001",
+      "e009",
+      "e021"
+     ]
+    ],
+    "deficit_min": [
+     9,
+     0
+    ],
+    "front": [
+     [
+      9,
+      0
+     ]
+    ],
+    "sans_contraintes": 9,
+    "configuration_a": [
+     9,
+     9,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-G16-1",
+    "statut": "optimal",
+    "duree_min": [
+     25,
+     10,
+     [
+      "e005",
+      "e018",
+      "e027",
+      "e029"
+     ]
+    ],
+    "deficit_min": [
+     101,
+     4
+    ],
+    "front": [
+     [
+      25,
+      10
+     ],
+     [
+      26,
+      7
+     ],
+     [
+      99,
+      6
+     ],
+     [
+      101,
+      4
+     ]
+    ],
+    "sans_contraintes": 20,
+    "configuration_a": [
+     20,
+     27,
+     false
+    ]
+   },
+   {
+    "net_id": "NET-G16-2",
+    "statut": "optimal",
+    "duree_min": [
+     21,
+     9,
+     [
+      "e003",
+      "e008",
+      "e014",
+      "e022",
+      "e032"
+     ]
+    ],
+    "deficit_min": [
+     97,
+     8
+    ],
+    "front": [
+     [
+      21,
+      9
+     ],
+     [
+      97,
+      8
+     ]
+    ],
+    "sans_contraintes": 15,
+    "configuration_a": [
+     15,
+     28,
+     false
+    ]
+   },
+   {
+    "net_id": "NET-G16-3",
+    "statut": "optimal",
+    "duree_min": [
+     19,
+     11,
+     [
+      "e004",
+      "e016",
+      "e025",
+      "e032"
+     ]
+    ],
+    "deficit_min": [
+     105,
+     10
+    ],
+    "front": [
+     [
+      19,
+      11
+     ],
+     [
+      105,
+      10
+     ]
+    ],
+    "sans_contraintes": 18,
+    "configuration_a": [
+     18,
+     30,
+     false
+    ]
+   },
+   {
+    "net_id": "NET-G20-1",
+    "statut": "optimal",
+    "duree_min": [
+     76,
+     19,
+     [
+      "e005",
+      "e015",
+      "e023",
+      "e030",
+      "e040"
+     ]
+    ],
+    "deficit_min": [
+     107,
+     7
+    ],
+    "front": [
+     [
+      76,
+      19
+     ],
+     [
+      93,
+      16
+     ],
+     [
+      96,
+      14
+     ],
+     [
+      99,
+      12
+     ],
+     [
+      107,
+      7
+     ]
+    ],
+    "sans_contraintes": 17,
+    "configuration_a": [
+     17,
+     31,
+     false
+    ]
+   },
+   {
+    "net_id": "NET-G20-2",
+    "statut": "optimal",
+    "duree_min": [
+     20,
+     5,
+     [
+      "e003",
+      "e012",
+      "e015",
+      "e028",
+      "e034"
+     ]
+    ],
+    "deficit_min": [
+     98,
+     3
+    ],
+    "front": [
+     [
+      20,
+      5
+     ],
+     [
+      98,
+      3
+     ]
+    ],
+    "sans_contraintes": 18,
+    "configuration_a": [
+     18,
+     26,
+     false
+    ]
+   },
+   {
+    "net_id": "NET-G20-3",
+    "statut": "optimal",
+    "duree_min": [
+     16,
+     3,
+     [
+      "e006",
+      "e026",
+      "e036"
+     ]
+    ],
+    "deficit_min": [
+     16,
+     3
+    ],
+    "front": [
+     [
+      16,
+      3
+     ]
+    ],
+    "sans_contraintes": 16,
+    "configuration_a": [
+     16,
+     16,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-INCOMPATIBLE",
+    "statut": "infaisable",
+    "duree_min": [
+     null,
+     null,
+     null
+    ],
+    "deficit_min": [
+     null,
+     null
+    ],
+    "front": [],
+    "sans_contraintes": 6,
+    "configuration_a": [
+     6,
+     6,
+     false
+    ]
+   },
+   {
+    "net_id": "NET-MULTICRITERE",
+    "statut": "optimal",
+    "duree_min": [
+     11,
+     7,
+     [
+      "m5"
+     ]
+    ],
+    "deficit_min": [
+     14,
+     6
+    ],
+    "front": [
+     [
+      11,
+      7
+     ],
+     [
+      14,
+      6
+     ]
+    ],
+    "sans_contraintes": 9,
+    "configuration_a": [
+     9,
+     14,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-PARETO",
+    "statut": "optimal",
+    "duree_min": [
+     6,
+     2,
+     [
+      "a1",
+      "a2"
+     ]
+    ],
+    "deficit_min": [
+     8,
+     0
+    ],
+    "front": [
+     [
+      6,
+      2
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      0
+     ]
+    ],
+    "sans_contraintes": null,
+    "configuration_a": [
+     6,
+     6,
+     true
+    ]
+   },
+   {
+    "net_id": "NET-RESSOURCES",
+    "statut": "infaisable",
+    "duree_min": [
+     null,
+     null,
+     null
+    ],
+    "deficit_min": [
+     null,
+     null
+    ],
+    "front": [],
+    "sans_contraintes": null,
+    "configuration_a": [
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "net_id": "NET-SAISON",
+    "statut": "optimal",
+    "duree_min": [
+     10,
+     2,
+     [
+      "p1",
+      "p2"
+     ]
+    ],
+    "deficit_min": [
+     68,
+     0
+    ],
+    "front": [
+     [
+      10,
+      2
+     ],
+     [
+      68,
+      0
+     ]
+    ],
+    "sans_contraintes": 4,
+    "configuration_a": [
+     4,
+     8,
+     false
+    ]
+   },
+   {
+    "net_id": "NET-SIMPLE",
+    "statut": "optimal",
+    "duree_min": [
+     6,
+     2,
+     [
+      "a1",
+      "a2"
+     ]
+    ],
+    "deficit_min": [
+     7,
+     1
+    ],
+    "front": [
+     [
+      6,
+      2
+     ],
+     [
+      7,
+      1
+     ]
+    ],
+    "sans_contraintes": null,
+    "configuration_a": [
+     6,
+     6,
+     true
+    ]
+   }
+  ],
+  "sha256": {
+   "results/final/figures/cartographie/solutions_abstraites_19_reseaux.png": "c7f6c3e7cecab3b8816abc300d2f0a760949361bc086eb48461b859716ed0353",
+   "results/final/figures/cartographie/solutions_abstraites_19_reseaux.svg": "4fa26342e1f097fb4138a841a459f40dc1ef9f7d1cf6f1893816c2f0cc262a86",
+   "results/final/figures/cartographie/solutions_abstraites_19_reseaux.pdf": "e2e861a13fce74a82f5203429fe5cf107ede92d91af54997a4b369a3c8b56edd"
+  }
+ }
+}

@@ -1,0 +1,181 @@
+episode,critere,documente,bas,haut,n,sources,scenario
+E02,R1,True,1.0,1.0,0,règle : engagement unique,enveloppe
+E02,R2,True,40000.0,,3,"R001, R002, A001",enveloppe
+E02,R3,True,34.0,129.0,3,"R023, A004, A005",enveloppe
+E02,R4,True,12000.0,,2,"A002, A003",enveloppe
+E02,R5,True,2.0,2.0,1,cote R5 (Arrien),enveloppe
+E04,R1,False,,,0,—,enveloppe
+E04,R2,False,,,0,—,enveloppe
+E04,R3,False,,,0,—,enveloppe
+E04,R4,False,,,0,—,enveloppe
+E04,R5,True,3.0,3.0,1,cote R5 (Arrien),enveloppe
+E05,R1,False,,,0,—,enveloppe
+E05,R2,False,,,0,—,enveloppe
+E05,R3,True,56.0,,1,R024,enveloppe
+E05,R4,True,1170.0,,1,R025,enveloppe
+E05,R5,True,3.0,3.0,1,cote R5 (Arrien),enveloppe
+E07,R1,True,1.0,1.0,0,règle : engagement unique,enveloppe
+E07,R2,True,500000.0,,4,"R003, R004, R005, R006",enveloppe
+E07,R3,True,280.0,452.0,3,"A019, A022, A024",enveloppe
+E07,R4,True,71000.0,,5,"A017, A018, A020, A021, A023",enveloppe
+E07,R5,True,2.0,2.0,1,cote R5 (Arrien),enveloppe
+E08,R1,True,210.0,210.0,3,"O01, O02, A029",enveloppe
+E08,R2,False,,,0,—,enveloppe
+E08,R3,True,400.0,400.0,1,A028,enveloppe
+E08,R4,True,6000.0,,3,"R020, R021, A027",enveloppe
+E08,R5,True,4.0,4.0,1,cote R5 (Arrien),enveloppe
+E09,R1,True,60.0,60.0,1,O08,enveloppe
+E09,R2,False,,,0,—,enveloppe
+E09,R3,False,,,0,—,enveloppe
+E09,R4,True,10000.0,10000.0,1,A030,enveloppe
+E09,R5,True,3.0,3.0,1,cote R5 (Arrien),enveloppe
+E12,R1,True,1.0,1.0,0,règle : engagement unique,enveloppe
+E12,R2,True,500000.0,,4,"R007, R008, R009, A040",enveloppe
+E12,R3,True,,500.0,3,"K0043, A037, A039",enveloppe
+E12,R4,True,40000.0,,3,"K0044, A036, A038",enveloppe
+E12,R5,True,1.0,1.0,1,cote R5 (Arrien),enveloppe
+E15,R1,False,,,0,—,enveloppe
+E15,R2,True,25000.0,,3,"R010, R011, R012",enveloppe
+E15,R3,False,,,0,—,enveloppe
+E15,R4,False,,,0,—,enveloppe
+E15,R5,True,2.0,2.0,1,cote R5 (Arrien),enveloppe
+E18,R1,False,,,0,—,enveloppe
+E18,R2,True,30000.0,30000.0,1,R013,enveloppe
+E18,R3,True,30.0,30.0,1,A062,enveloppe
+E18,R4,False,,,0,—,enveloppe
+E18,R5,True,5.0,5.0,1,cote R5 (Arrien),enveloppe
+E19,R1,True,4.0,,2,"R022, K0100",enveloppe
+E19,R2,False,,,0,—,enveloppe
+E19,R3,False,,,0,—,enveloppe
+E19,R4,False,,,0,—,enveloppe
+E19,R5,True,5.0,5.0,1,cote R5 (Arrien),enveloppe
+E20,R1,True,1.0,1.0,0,règle : engagement unique,enveloppe
+E20,R2,True,34000.0,,3,"R014, R015, R016",enveloppe
+E20,R3,True,310.0,,2,"A070, A072",enveloppe
+E20,R4,True,12000.0,,2,"K0105, A071",enveloppe
+E20,R5,True,2.0,2.0,1,cote R5 (Arrien),enveloppe
+E22,R1,False,,,0,—,enveloppe
+E22,R2,True,90000.0,100000.0,2,"R017, R018",enveloppe
+E22,R3,False,,,0,—,enveloppe
+E22,R4,True,5000.0,,1,A081,enveloppe
+E22,R5,True,3.0,3.0,1,cote R5 (Arrien),enveloppe
+E02,R1,True,1.0,1.0,0,règle : engagement unique,arrien
+E02,R2,True,40000.0,40000.0,1,A001,arrien
+E02,R3,True,34.0,115.0,2,"R023, A004",arrien
+E02,R4,False,,,0,—,arrien
+E02,R5,True,2.0,2.0,1,cote R5 (Arrien),arrien
+E04,R1,False,,,0,—,arrien
+E04,R2,False,,,0,—,arrien
+E04,R3,False,,,0,—,arrien
+E04,R4,False,,,0,—,arrien
+E04,R5,True,3.0,3.0,1,cote R5 (Arrien),arrien
+E05,R1,False,,,0,—,arrien
+E05,R2,False,,,0,—,arrien
+E05,R3,True,56.0,,1,R024,arrien
+E05,R4,True,1170.0,,1,R025,arrien
+E05,R5,True,3.0,3.0,1,cote R5 (Arrien),arrien
+E07,R1,True,1.0,1.0,0,règle : engagement unique,arrien
+E07,R2,True,600000.0,600000.0,1,R003,arrien
+E07,R3,False,,,0,—,arrien
+E07,R4,True,100000.0,100000.0,1,A017,arrien
+E07,R5,True,2.0,2.0,1,cote R5 (Arrien),arrien
+E08,R1,False,,,0,—,arrien
+E08,R2,False,,,0,—,arrien
+E08,R3,True,400.0,400.0,1,A028,arrien
+E08,R4,True,8000.0,8000.0,1,A027,arrien
+E08,R5,True,4.0,4.0,1,cote R5 (Arrien),arrien
+E09,R1,False,,,0,—,arrien
+E09,R2,False,,,0,—,arrien
+E09,R3,False,,,0,—,arrien
+E09,R4,False,,,0,—,arrien
+E09,R5,True,3.0,3.0,1,cote R5 (Arrien),arrien
+E12,R1,True,1.0,1.0,0,règle : engagement unique,arrien
+E12,R2,True,1040000.0,1040000.0,1,R007,arrien
+E12,R3,True,100.0,100.0,1,K0043,arrien
+E12,R4,True,300000.0,300000.0,1,K0044,arrien
+E12,R5,True,1.0,1.0,1,cote R5 (Arrien),arrien
+E15,R1,False,,,0,—,arrien
+E15,R2,True,40700.0,40700.0,1,R010,arrien
+E15,R3,False,,,0,—,arrien
+E15,R4,False,,,0,—,arrien
+E15,R5,True,2.0,2.0,1,cote R5 (Arrien),arrien
+E18,R1,False,,,0,—,arrien
+E18,R2,False,,,0,—,arrien
+E18,R3,True,30.0,30.0,1,A062,arrien
+E18,R4,False,,,0,—,arrien
+E18,R5,True,5.0,5.0,1,cote R5 (Arrien),arrien
+E19,R1,True,4.0,,1,K0100,arrien
+E19,R2,False,,,0,—,arrien
+E19,R3,False,,,0,—,arrien
+E19,R4,False,,,0,—,arrien
+E19,R5,True,5.0,5.0,1,cote R5 (Arrien),arrien
+E20,R1,True,1.0,1.0,0,règle : engagement unique,arrien
+E20,R2,True,34000.0,34000.0,1,R014,arrien
+E20,R3,True,310.0,310.0,1,A070,arrien
+E20,R4,True,23000.0,23000.0,1,K0105,arrien
+E20,R5,True,2.0,2.0,1,cote R5 (Arrien),arrien
+E22,R1,False,,,0,—,arrien
+E22,R2,False,,,0,—,arrien
+E22,R3,False,,,0,—,arrien
+E22,R4,True,5000.0,,1,A081,arrien
+E22,R5,True,3.0,3.0,1,cote R5 (Arrien),arrien
+E02,R1,True,1.0,1.0,0,règle : engagement unique,vulgate
+E02,R2,True,110000.0,,2,"R001, R002",vulgate
+E02,R3,True,129.0,129.0,1,A005,vulgate
+E02,R4,True,12000.0,,1,A002,vulgate
+E02,R5,True,2.0,2.0,1,cote R5 (Arrien),vulgate
+E04,R1,False,,,0,—,vulgate
+E04,R2,False,,,0,—,vulgate
+E04,R3,False,,,0,—,vulgate
+E04,R4,False,,,0,—,vulgate
+E04,R5,True,3.0,3.0,1,cote R5 (Arrien),vulgate
+E05,R1,False,,,0,—,vulgate
+E05,R2,False,,,0,—,vulgate
+E05,R3,False,,,0,—,vulgate
+E05,R4,False,,,0,—,vulgate
+E05,R5,True,3.0,3.0,1,cote R5 (Arrien),vulgate
+E07,R1,True,1.0,1.0,0,règle : engagement unique,vulgate
+E07,R2,True,500000.0,,2,"R004, R006",vulgate
+E07,R3,True,280.0,452.0,3,"A019, A022, A024",vulgate
+E07,R4,True,71000.0,,3,"A018, A021, A023",vulgate
+E07,R5,True,2.0,2.0,1,cote R5 (Arrien),vulgate
+E08,R1,True,210.0,210.0,2,"O02, A029",vulgate
+E08,R2,False,,,0,—,vulgate
+E08,R3,False,,,0,—,vulgate
+E08,R4,True,6000.0,,2,"R020, R021",vulgate
+E08,R5,True,4.0,4.0,1,cote R5 (Arrien),vulgate
+E09,R1,True,60.0,60.0,1,O08,vulgate
+E09,R2,False,,,0,—,vulgate
+E09,R3,False,,,0,—,vulgate
+E09,R4,True,10000.0,10000.0,1,A030,vulgate
+E09,R5,True,3.0,3.0,1,cote R5 (Arrien),vulgate
+E12,R1,True,1.0,1.0,0,règle : engagement unique,vulgate
+E12,R2,True,500000.0,,3,"R008, R009, A040",vulgate
+E12,R3,True,,500.0,2,"A037, A039",vulgate
+E12,R4,True,40000.0,,2,"A036, A038",vulgate
+E12,R5,True,1.0,1.0,1,cote R5 (Arrien),vulgate
+E15,R1,False,,,0,—,vulgate
+E15,R2,True,25000.0,,2,"R011, R012",vulgate
+E15,R3,False,,,0,—,vulgate
+E15,R4,False,,,0,—,vulgate
+E15,R5,True,2.0,2.0,1,cote R5 (Arrien),vulgate
+E18,R1,False,,,0,—,vulgate
+E18,R2,True,30000.0,30000.0,1,R013,vulgate
+E18,R3,False,,,0,—,vulgate
+E18,R4,False,,,0,—,vulgate
+E18,R5,True,5.0,5.0,1,cote R5 (Arrien),vulgate
+E19,R1,True,7.0,7.0,1,R022,vulgate
+E19,R2,False,,,0,—,vulgate
+E19,R3,False,,,0,—,vulgate
+E19,R4,False,,,0,—,vulgate
+E19,R5,True,5.0,5.0,1,cote R5 (Arrien),vulgate
+E20,R1,True,1.0,1.0,0,règle : engagement unique,vulgate
+E20,R2,True,34000.0,,2,"R015, R016",vulgate
+E20,R3,True,980.0,,1,A072,vulgate
+E20,R4,True,12000.0,,1,A071,vulgate
+E20,R5,True,2.0,2.0,1,cote R5 (Arrien),vulgate
+E22,R1,False,,,0,—,vulgate
+E22,R2,True,90000.0,100000.0,2,"R017, R018",vulgate
+E22,R3,False,,,0,—,vulgate
+E22,R4,False,,,0,—,vulgate
+E22,R5,True,3.0,3.0,1,cote R5 (Arrien),vulgate

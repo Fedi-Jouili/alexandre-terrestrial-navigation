@@ -1,0 +1,71 @@
+{
+ "url": "http://127.0.0.1:8501",
+ "1280": {
+  "exceptions": [],
+  "mesures": {
+   "carte": true,
+   "largeur": 820,
+   "hauteur": 657,
+   "points": 67,
+   "points_visibles": 67,
+   "part_cadre_occupee_par_les_donnees": 0.311,
+   "zoom": 3.25,
+   "centre": {
+    "lng": 52,
+    "lat": 33.5
+   },
+   "traces": [
+    "itinéraires décrits (survol)",
+    "étapes des itinéraires décrits",
+    "scattermap",
+    "localisation incertaine (fleuve, région, peuple, col)",
+    "épisodes datés (cliquer pour la fiche)"
+   ],
+   "etiquettes": {
+    "couches": 5,
+    "rendues": 14
+   }
+  }
+ },
+ "1920": {
+  "exceptions": [],
+  "mesures": {
+   "carte": true,
+   "largeur": 1190,
+   "hauteur": 675,
+   "points": 67,
+   "points_visibles": 67,
+   "part_cadre_occupee_par_les_donnees": 0.209,
+   "zoom": 3.25,
+   "centre": {
+    "lng": 52,
+    "lat": 33.5
+   },
+   "traces": [
+    "itinéraires décrits (survol)",
+    "étapes des itinéraires décrits",
+    "scattermap",
+    "localisation incertaine (fleuve, région, peuple, col)",
+    "épisodes datés (cliquer pour la fiche)"
+   ],
+   "etiquettes": {
+    "couches": 5,
+    "rendues": 14
+   }
+  }
+ },
+ "clics_1920": [
+  {
+   "episode": "E05",
+   "erreur": "TypeError: 'NoneType' object is not subscriptable"
+  },
+  {
+   "episode": "E10",
+   "erreur": "TypeError: 'NoneType' object is not subscriptable"
+  },
+  {
+   "episode": "E15",
+   "erreur": "TypeError: 'NoneType' object is not subscriptable"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+﻿........................................................................ [ 24%]
+........................................................................ [ 48%]
+........................................................................ [ 72%]
+..........................................FF............................ [ 96%]
+..F.........                                                             [100%]
+================================== FAILURES ===================================
+_____________ test_page_sans_exception[p12_atlas-Pr\xe9sentation] _____________
+
+path = WindowsPath('C:/Users/MSI/Desktop/RO/dashboard/pages/p12_atlas.py')
+mode = 'Présentation'
+
+    @pytest.mark.parametrize("mode", MODES)
+    @pytest.mark.parametrize("path", PAGES, ids=lambda p: p.stem)
+    def test_page_sans_exception(path, mode):
+        at = run_page(path, mode)
+>       assert not at.exception, [e.value for e in at.exception]
+E       AssertionError: ["'str' object is not callable"]
+E       assert not ElementList(_list=[Exception(message="'str' object is not callable", stack_trace=['File "C:\\Users\\MSI\\Desktop\\RO\\...(distance à la limite non calculée)") for x in out)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^'])])
+E        +  where ElementList(_list=[Exception(message="'str' object is not callable", stack_trace=['File "C:\\Users\\MSI\\Desktop\\RO\\...(distance à la limite non calculée)") for x in out)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^'])]) = AppTest(\n    _script_path='C:\\Users\\MSI\\Desktop\\RO\\dashboard\\pages\\p12_atlas.py',\n    default_timeout=180,\n    ... SpecialBlock(\n            type='event'\n        ),\n        3: SpecialBlock(\n            type='bottom'\n        )\n    }\n).exception
+
+dashboard\tests\test_dashboard.py:99: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-17 16:55:16.353 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-17 16:55:16.353 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-17 16:55:16.807 Uncaught app execution
+Traceback (most recent call last):
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 953, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <module>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <genexpr>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'str' object is not callable
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ERROR    streamlit.error_util:error_util.py:117 Uncaught app execution
+Traceback (most recent call last):
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 953, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <module>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <genexpr>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'str' object is not callable
+_______________ test_page_sans_exception[p12_atlas-Exploration] _______________
+
+path = WindowsPath('C:/Users/MSI/Desktop/RO/dashboard/pages/p12_atlas.py')
+mode = 'Exploration'
+
+    @pytest.mark.parametrize("mode", MODES)
+    @pytest.mark.parametrize("path", PAGES, ids=lambda p: p.stem)
+    def test_page_sans_exception(path, mode):
+        at = run_page(path, mode)
+>       assert not at.exception, [e.value for e in at.exception]
+E       AssertionError: ["'str' object is not callable"]
+E       assert not ElementList(_list=[Exception(message="'str' object is not callable", stack_trace=['File "C:\\Users\\MSI\\Desktop\\RO\\...(distance à la limite non calculée)") for x in out)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^'])])
+E        +  where ElementList(_list=[Exception(message="'str' object is not callable", stack_trace=['File "C:\\Users\\MSI\\Desktop\\RO\\...(distance à la limite non calculée)") for x in out)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^'])]) = AppTest(\n    _script_path='C:\\Users\\MSI\\Desktop\\RO\\dashboard\\pages\\p12_atlas.py',\n    default_timeout=180,\n    ... SpecialBlock(\n            type='event'\n        ),\n        3: SpecialBlock(\n            type='bottom'\n        )\n    }\n).exception
+
+dashboard\tests\test_dashboard.py:99: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-17 16:55:16.850 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-17 16:55:16.850 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-17 16:55:17.290 Uncaught app execution
+Traceback (most recent call last):
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 953, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <module>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <genexpr>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'str' object is not callable
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ERROR    streamlit.error_util:error_util.py:117 Uncaught app execution
+Traceback (most recent call last):
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 953, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <module>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <genexpr>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'str' object is not callable
+______________________ test_atlas_segments_v2_sans_trace ______________________
+
+    def test_atlas_segments_v2_sans_trace():
+        at = run_page(page("p12"))
+>       assert not at.exception
+E       assert not ElementList(_list=[Exception(message="'str' object is not callable", stack_trace=['File "C:\\Users\\MSI\\Desktop\\RO\\...(distance à la limite non calculée)") for x in out)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^'])])
+E        +  where ElementList(_list=[Exception(message="'str' object is not callable", stack_trace=['File "C:\\Users\\MSI\\Desktop\\RO\\...(distance à la limite non calculée)") for x in out)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^'])]) = AppTest(\n    _script_path='C:\\Users\\MSI\\Desktop\\RO\\dashboard\\pages\\p12_atlas.py',\n    default_timeout=180,\n    ... SpecialBlock(\n            type='event'\n        ),\n        3: SpecialBlock(\n            type='bottom'\n        )\n    }\n).exception
+
+dashboard\tests\test_dashboard.py:298: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-17 16:55:36.170 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-17 16:55:36.170 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-17 16:55:36.627 Uncaught app execution
+Traceback (most recent call last):
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 953, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <module>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <genexpr>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'str' object is not callable
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:542 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ERROR    streamlit.error_util:error_util.py:117 Uncaught app execution
+Traceback (most recent call last):
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 953, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <module>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py", line 152, in <genexpr>
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                 (f"({L.fr(x['empire_alexandre_distance_km'], 1)} km de la limite)" if x.get('empire_alexandre_distance_km') is not None
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  else "(distance à la limite non calculée)") for x in out)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'str' object is not callable
+============================== warnings summary ===============================
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+dashboard/tests/test_dashboard.py::test_cartes_sans_trait_entre_les_lieux[p12]
+dashboard/tests/test_dashboard.py::test_cartes_sans_trait_entre_les_lieux[p12]
+dashboard/tests/test_dashboard.py::test_page_sans_exception[p12_atlas-Pr\xe9sentation]
+dashboard/tests/test_dashboard.py::test_page_sans_exception[p12_atlas-Exploration]
+dashboard/tests/test_dashboard.py::test_atlas_segments_v2_sans_trace
+  C:\Users\MSI\Desktop\RO\dashboard\pages\p12_atlas.py:152: SyntaxWarning: 'str' object is not callable; perhaps you missed a comma?
+    + " ; ".join(f"{html.escape(ev.set_index('event_id').label_fr[x['event_id']])} "
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED dashboard/tests/test_dashboard.py::test_page_sans_exception[p12_atlas-Pr\xe9sentation]
+FAILED dashboard/tests/test_dashboard.py::test_page_sans_exception[p12_atlas-Exploration]
+FAILED dashboard/tests/test_dashboard.py::test_atlas_segments_v2_sans_trace
+3 failed, 297 passed, 8 warnings in 127.40s (0:02:07)

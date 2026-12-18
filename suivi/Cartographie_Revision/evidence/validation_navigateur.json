@@ -1,0 +1,150 @@
+{
+ "url": "http://127.0.0.1:8501",
+ "1280": {
+  "exceptions": [],
+  "neo4j": [
+   "Neo4j et Cypher",
+   "Neo4j 5.26.35 en service : 10 974 nœuds, 38 299 relations."
+  ],
+  "mesures_initiales": {
+   "carte": true,
+   "largeur": 820,
+   "hauteur": 700,
+   "zoom": 3.34,
+   "objets_cliquables": 56,
+   "objets_cliquables_visibles": 56,
+   "part_du_cadre_occupee": 0.33,
+   "etiquettes_demandees": 107,
+   "etiquettes_rendues": 70,
+   "episodes": 24,
+   "couches_image": 1
+  }
+ },
+ "1920": {
+  "exceptions": [],
+  "neo4j": [
+   "Neo4j et Cypher",
+   "Neo4j 5.26.35 en service : 10 974 nœuds, 38 299 relations."
+  ],
+  "mesures_initiales": {
+   "carte": true,
+   "largeur": 1190,
+   "hauteur": 700,
+   "zoom": 3.88,
+   "objets_cliquables": 56,
+   "objets_cliquables_visibles": 56,
+   "part_du_cadre_occupee": 0.479,
+   "etiquettes_demandees": 107,
+   "etiquettes_rendues": 81,
+   "episodes": 24,
+   "couches_image": 1
+  },
+  "clics": [
+   {
+    "cible": "E01",
+    "fiche": [
+     "n° 1 · Passage de l'Hellespont et visite d'Ilion — 334 av. J.-C."
+    ],
+    "exceptions": []
+   },
+   {
+    "cible": "E07",
+    "fiche": [
+     "n° 7 · Bataille d'Issos — 333 av. J.-C."
+    ],
+    "exceptions": []
+   },
+   {
+    "cible": "E12",
+    "fiche": [
+     "n° 12 · Bataille de Gaugamèles — 331 av. J.-C."
+    ],
+    "exceptions": []
+   },
+   {
+    "cible": "E13",
+    "fiche": [
+     "n° 13 · Entrée à Babylone — 331 av. J.-C."
+    ],
+    "exceptions": []
+   },
+   {
+    "cible": "E20",
+    "fiche": [
+     "n° 20 · Bataille de l'Hydaspe — 326 av. J.-C."
+    ],
+    "exceptions": []
+   },
+   {
+    "cible": "E23",
+    "fiche": [
+     "n° 23 · Traversée de la Gédrosie — 325 av. J.-C."
+    ],
+    "exceptions": []
+   },
+   {
+    "cible": "lieu:pleiades:961886",
+    "fiche": [
+     "Bactra/Zariaspa — étape d'un itinéraire décrit"
+    ],
+    "exceptions": []
+   },
+   {
+    "cible": "troncon:DOC-PG-PORTES:PG-1",
+    "fiche": [
+     "par les Portes persiques (Alexandre, hiver 331–330) — tronçon PG-1 (1ᵉʳ tronçon de l'itinéraire)"
+    ],
+    "exceptions": []
+   }
+  ],
+  "zoom_molette": {
+   "zoom_avant": 3.88,
+   "zoom_apres": 5.39
+  },
+  "periode_334_333": {
+   "carte": true,
+   "largeur": 1190,
+   "hauteur": 700,
+   "zoom": 4.09,
+   "objets_cliquables": 37,
+   "objets_cliquables_visibles": 37,
+   "part_du_cadre_occupee": 0.557,
+   "etiquettes_demandees": 91,
+   "etiquettes_rendues": 68,
+   "episodes": 7,
+   "couches_image": 1
+  },
+  "chronologie_jusqu_a_331": {
+   "carte": true,
+   "largeur": 1190,
+   "hauteur": 700,
+   "zoom": 4.07,
+   "objets_cliquables": 43,
+   "objets_cliquables_visibles": 43,
+   "part_du_cadre_occupee": 0.548,
+   "etiquettes_demandees": 98,
+   "etiquettes_rendues": 74,
+   "episodes": 14,
+   "couches_image": 1
+  },
+  "itineraire_hindou_kouch_seul": [
+   "DOC-HK"
+  ],
+  "couches_climat_empire_fond_couleur": {
+   "exceptions": [],
+   "carte": true,
+   "largeur": 1083,
+   "hauteur": 700,
+   "zoom": 3.74,
+   "objets_cliquables": 99,
+   "objets_cliquables_visibles": 99,
+   "part_du_cadre_occupee": 0.436,
+   "etiquettes_demandees": 107,
+   "etiquettes_rendues": 79,
+   "episodes": 24,
+   "couches_image": 1
+  },
+  "vue_ensemble_clic_ouvre": "NET-G16-2 — Réseau généré de 16 nœuds (graine 16002)",
+  "exceptions_fin": []
+ }
+}

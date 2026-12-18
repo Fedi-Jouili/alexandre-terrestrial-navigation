@@ -1,0 +1,68 @@
+........................................................................ [ 32%]
+........................................................................ [ 64%]
+........................................................................ [ 96%]
+......Windows fatal exception: access violation
+
+Thread 0x00000a70 (most recent call first):
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_async_compat\network\_bolt_socket.py", line 486 in _wait_for_io
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_async_compat\network\_bolt_socket.py", line 445 in _wait_for_read
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_async_compat\network\_bolt_socket.py", line 531 in recv_into
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_sync\io\_bolt\_common.py", line 278 in receive_into_buffer
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_sync\io\_bolt\_common.py", line 53 in _buffer_one_chunk
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_sync\io\_bolt\_common.py", line 76 in pop
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_sync\io\_bolt\_base.py", line 599 in fetch_message
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_sync\io\_common.py", line 59 in inner
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_sync\work\result.py", line 404 in __iter__
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_sync\work\result.py", line 454 in _buffer
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\neo4j\_sync\work\result.py", line 616 in single
+  File "C:\Users\MSI\Desktop\RO\src\logistics\coupling.py", line 100 in appliquer_modification
+  File "C:\Users\MSI\Desktop\RO\dashboard\tests\test_dashboard.py", line 344 in test_modification_dans_neo4j_visible_dans_le_tableau_de_bord
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\python.py", line 187 in pytest_pyfunc_call
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\python.py", line 1798 in runtest
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\runner.py", line 184 in pytest_runtest_call
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\runner.py", line 250 in <lambda>
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\runner.py", line 361 in from_call
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\runner.py", line 249 in call_and_report
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\runner.py", line 139 in runtestprotocol
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\runner.py", line 118 in pytest_runtest_protocol
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\main.py", line 411 in pytest_runtestloop
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\main.py", line 387 in _main
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\main.py", line 333 in wrap_session
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\main.py", line 380 in pytest_cmdline_main
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\config\__init__.py", line 262 in _main
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\_pytest\config\__init__.py", line 286 in _console_main
+  File "C:\Users\MSI\Desktop\RO\.venv\Lib\site-packages\pytest\__main__.py", line 9 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main
+
+Current thread's C stack trace (most recent call first):
+  <cannot get C stack on this system>
+...                                                                [100%]
+============================== warnings summary ===============================
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/test_coupling.py::test_fermeture_saisonniere_et_attente
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+225 passed, 3 warnings in 54.77s
+exit 0

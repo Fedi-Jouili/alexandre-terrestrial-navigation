@@ -1,0 +1,17 @@
+episode,libelle,annee,classable,D_bas,D_haut,source
+E02,Bataille du Granique,334,True,0.209,0.668,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E04,Siège de Milet,334,False,0.0,1.0,non classable : D inconnu dans [0 ; 1]
+E05,Siège d'Halicarnasse,334,True,0.335,0.779,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E07,Bataille d'Issos,333,True,0.327,0.886,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E08,Siège de Tyr,332,True,0.585,0.925,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E09,Siège de Gaza,332,True,0.378,0.755,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E12,Bataille de Gaugamèles,331,True,0.173,0.807,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E15,Portes persiques,330,False,0.0,1.0,non classable : D inconnu dans [0 ; 1]
+E18,Rocher sogdien,327,True,0.224,0.762,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E19,Rocher d'Aornos,326,False,0.0,1.0,non classable : D inconnu dans [0 ; 1]
+E20,Bataille de l'Hydaspe,326,True,0.281,0.789,"SMAA, enveloppe, quantiles 5 % et 95 %"
+E22,Campagne contre les Malles,325,True,0.368,0.767,"SMAA, enveloppe, quantiles 5 % et 95 %"
+X01,Prise de Thèbes,335,True,0.394,0.805,"SMAA, enveloppe, quantiles 5 % et 95 %"
+X02,Siège de Cyropolis,329,True,0.262,0.666,"SMAA, enveloppe, quantiles 5 % et 95 %"
+X03,Siège de Massaga,327,True,0.19,0.679,"SMAA, enveloppe, quantiles 5 % et 95 %"
+X04,Prise de Sangala,326,True,0.232,0.658,"SMAA, enveloppe, quantiles 5 % et 95 %"

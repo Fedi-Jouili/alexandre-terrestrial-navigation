@@ -1,0 +1,212 @@
+{
+ "resultats": {
+  "lab": {
+   "somme_ponderee": [
+    "Chemin choisi : 0-1-2-3-4 — P = 13, D = 8, C = 7"
+   ],
+   "budgets": [
+    "Chemin choisi : 0-1-2-3-4 — P = 13, D = 8, C = 7"
+   ],
+   "budgets_min": [],
+   "alertes": [
+    "Aucun chemin ne respecte ces budgets : le problème est inadmissible.",
+    "Chemin observé ou optimal indisponible pour ces réglages (budgets inadmissibles)."
+   ]
+  },
+  "neo4j_explorateur": {
+   "captions": [
+    "Relations entre nœuds d'un même type (non dessinées) : HistoricalEvent : FOLLOWED_BY (23) ; Place : GEOGRAPHIC_CONNECTION (3 160) ; VerifiedObservation : DUPLICATE_OF (37), NOT_COMPARABLE_WITH (24), DIVERGES_FROM (31), AGREES_WITH (28) ; Observation : AGREES_WITH (1).",
+    "51 nœuds, 50 relations (sous-graphe borné à 50 chemins de longueur ≤ 2 ; la base entière n'est jamais transférée au navigateur). Survoler un nœud affiche ses propriétés."
+   ],
+   "plots": 2
+  },
+  "neo4j_Q31": [
+   [
+    "reseau | topologie | role | version | arcs",
+    "NET-DYN | mise à jour dynamique | expérience de mise à jour dynamique (isolée) | 79 | 4",
+    "NET-G08-1 | couches | banc A/B/C (taille 8) | 1 | 12",
+    "NET-G08-2 | couches | banc A/B/C (taille 8) | 1 | 11"
+   ]
+  ],
+  "logistique_mois": "août",
+  "e1_ok": [],
+  "incertitude": [
+   [
+    "chemin | P | D | C | efficace | verdict",
+    "0-2-4 | 4 | 1 | 10 | true | P — possible seulement",
+    "0-2-3-4 | 10 | 6 | 8 | true | P — possible seulement",
+    "0-1-4 | 3 | 2 | 11 | false | P — possible seulement",
+    "0-1-3-4 | 9 | 7 | 9 | false | P — possible seulement",
+    "0-1-2-4 | 7 | 3 | 9 | true | P — possible seulement",
+    "0-1-2-3-4 | 13 | 8 | 7 | true | N — nécessairement efficace"
+   ]
+  ],
+  "contexte_widgets": {
+   "stSelectbox": [
+    "Événement"
+   ],
+   "stMultiSelect": [
+    "",
+    ""
+   ],
+   "stSlider": [
+    ""
+   ],
+   "stExpander": [
+    "keyboard_arrow_right"
+   ]
+  },
+  "atlas_widgets": {
+   "stSlider": [
+    "Année (av. J.-C., chronologie conventionnelle)"
+   ]
+  },
+  "episodes_extrait": [
+   "Douze épisodes de confrontation datés (334–325 av. J.-C.) : résistance RAPPORTÉE par les sources, ordre partiel, rangs probables (SMAA) et provenance — descriptif",
+   "Le classement porte sur des épisodes datés (par exemple « siège de Tyr, 332 av. J.-C. »), jamais sur des lieux actuels. Il décrit la résistance rapportée par les sources ; ce n'est ni une prédiction ni une recommandation.",
+   "accord des rangs Arrien / vulgate (n = 5, p = 0,083)",
+   "1. Rangs probables (SMAA-2) : un intervalle par épisode, pas un rang unique",
+   "rang (1 = résistance la plus forte) ; trait : 5e–95e centile",
+   "Sur 20 000 tirages (poids de Dirichlet valeurs uniformes dans les intervalles graine 20261213) seul le siège de Tyr est le plus souvent premier ; la plupart des épisodes occupent des rangs de 2 à 9 selon les tirages. Une seule dominance est certaine : Issos devant le Granique. Les données ne permettent pas un classement total."
+  ],
+  "menu_visible_par_defaut": [
+   "Accueil",
+   "Contexte historique",
+   "Atlas de la campagne",
+   "Données et qualité",
+   "Graphe Neo4j",
+   "Modélisation mathématique",
+   "Laboratoire d'optimisation",
+   "E1 — Algorithmes",
+   "E2 — Testabilité",
+   "Incertitude et sensibilité",
+   "View 8 more"
+  ]
+ },
+ "journal": [
+  {
+   "action": "goto",
+   "slug": "laboratoire",
+   "query": "",
+   "secondes": 26.3
+  },
+  {
+   "action": "radio Règle de décision = Budgets",
+   "secondes": 7.8,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "slider Budget de difficulté ['Home']",
+   "secondes": 7.9,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "slider Budget de coût ['Home']",
+   "secondes": 6.1,
+   "exceptions": 0,
+   "erreurs": [
+    "Aucun chemin ne respecte ces budgets : le problème est inadmissible."
+   ]
+  },
+  {
+   "action": "select Instance abstraite = ",
+   "secondes": 2.2,
+   "exceptions": 0,
+   "erreurs": [
+    "Aucun chemin ne respecte ces budgets : le problème est inadmissible."
+   ]
+  },
+  {
+   "action": "goto",
+   "slug": "neo4j",
+   "query": "",
+   "secondes": 40.3
+  },
+  {
+   "action": "select Type d'entité = Lieu d'un événement",
+   "secondes": 28.9,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "radio Profondeur = 2",
+   "secondes": 25.7,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "select Requête = Q31",
+   "secondes": 25.6,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "goto",
+   "slug": "logistique",
+   "query": "",
+   "secondes": 8.5
+  },
+  {
+   "action": "radio Cas d'étude = Gédrosie",
+   "secondes": 7.6,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "slider Mois ['End', 'ArrowLeft', 'ArrowLeft', 'ArrowLeft', 'ArrowLeft']",
+   "secondes": 12.5,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "goto",
+   "slug": "e1",
+   "query": "",
+   "secondes": 13.3
+  },
+  {
+   "action": "radio Strate = triviales",
+   "secondes": 2.1,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "goto",
+   "slug": "incertitude",
+   "query": "",
+   "secondes": 9.7
+  },
+  {
+   "action": "slider Incertitude relative ['End']",
+   "secondes": 6.6,
+   "exceptions": 0,
+   "erreurs": []
+  },
+  {
+   "action": "goto",
+   "slug": "contexte",
+   "query": "",
+   "secondes": 8.5
+  },
+  {
+   "action": "goto",
+   "slug": "atlas",
+   "query": "",
+   "secondes": 13.4
+  },
+  {
+   "action": "goto",
+   "slug": "episodes",
+   "query": "",
+   "secondes": 8.5
+  },
+  {
+   "action": "goto",
+   "slug": "accueil",
+   "query": "",
+   "secondes": 6.3
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+Conclusions
+Réponses aux quatre questions et à la problématique
+
+Données historiquesExpérience sur instances synthétiquesRésultat confirmatoire (protocole gelé)
+
+Réponses aux quatre questions
+
+Q1 — Que documentent les sources ? Le chemin suivi, très partiellement. Sur 137 mentions chiffrées d'Arrien lues une à une, 1 seule mesure un segment complet ; le coût complet n'est connu que pour 1 segment sur 24 (8 n'ont que des portions) ; aucun itinéraire non suivi n'est chiffré.
+
+Q2 — Que veut dire « optimal » à trois critères ? Être efficace (aucun autre chemin meilleur partout). Être optimal pour une pondération est plus fort : 75,0 % des chemins efficaces ne le sont pour aucune. Et même avec une information parfaite, les règles simples ratent souvent l'optimum (OP-C non trivial : glouton 21,8 %, recuit 41,7 %).
+
+Q3 — Quand un test est-il concluant ? Quand on connaît beaucoup d'alternatives (≈ 1 101 contre un tirage uniforme), des mesures à ±5 % près et au moins 4 décisions indépendantes. Même alors, l'efficacité ne distingue pas un optimisateur d'un décideur myope (LR 1,29) ; elle confirme mal mais réfute bien.
+
+Q4 — Ces conditions sont-elles réunies ? Non : 0 condition disponible sur 12 dans les sources lues.
+
+Réponse à la problématique
+
+Réponse
+
+La théorie des graphes et l'optimisation multicritère ne permettent de tester l'optimalité d'un itinéraire qu'à des conditions précises : l'ensemble des itinéraires possibles connu, des valeurs mesurées avec précision, plusieurs décisions indépendantes d'un décideur stable, et un modèle de décision fixé à l'avance. Les sources sur la campagne d'Alexandre ne satisfont aucune de ces conditions. L'hypothèse « l'itinéraire d'Alexandre résulte d'un compromis optimal entre valeur, difficulté et coût » n'est donc ni confirmée ni réfutée : elle n'est pas testable avec les sources disponibles. C'est un résultat sur l'information disponible, pas un jugement sur Alexandre.
+
+Hypothèses
+
+Aucune hypothèse n'est réfutée au sens strict : la seule non confirmée (effet de ρ) est non concluante, son intervalle couvrant à la fois l'absence d'effet et des effets notables. Sources : summary.json d'E1 et d'E2.
+
+Contributions et limites
+
+Contributions
+
+Les tests d'optimalité évalués comme des tests statistiques sur des graphes où la vérité est connue.
+Les conditions d'un test concluant, chiffrées (C-A à C-D).
+La Proposition 1 et ses corollaires, vérifiés numériquement ; le Corollaire 4 montre pourquoi, sans valeur ni difficulté, le test ne porte plus que sur le coût.
+Un inventaire vérifié des sources, traçable dans Neo4j jusqu'au passage.
+Une comparaison d'algorithmes conforme à un protocole gelé avant les calculs.
+
+Limites
+
+Instances synthétiques et décideurs simulés : d'autres modèles donneraient d'autres chiffres.
+Énumération exacte limitée à de petits graphes (n ≤ 18).
+Valeurs manquantes tirées au hasard et décisions supposées indépendantes : hypothèses favorables.
+Sources en traduction ; Quinte-Curce absent ; verdicts de lecture à relire par l'équipe.
+Une correction (A7) faite après la lecture des résultats, documentée, sans effet sur les conclusions.
+
+Perspectives. Un modèle nul « plus court chemin » pour isoler ce que le compromis ajoute au coût seul ; des scénarios de données manquantes structurées ; des décisions successives dépendantes ; la relecture et l'extension du corpus (Quinte-Curce).
+
+Bibliographie
+Arrien (1884). The Anabasis of Alexander; or, The History of the Wars and Conquests of Alexander the Great.
+Plutarque (1919). Lives, Volume VII: Demosthenes and Cicero. Alexander and Caesar.
+Diodore de Sicile (1963). Library of History, Volume VIII: Books 16.66–17.
+Bosworth, A. B. (1993). Conquest and Empire: The Reign of Alexander the Great. DOI : 10.1017/CBO9780511518539
+Engels, Donald W. (1978). Alexander the Great and the Logistics of the Macedonian Army.
+Marciak, Michał ; Sobiech, Marcin ; Pirowski, Tomasz (2022). Alexander the Great in Mesopotamia in 331 BCE. DOI : 10.1017/ann.2022.11
+Pleiades (s. d.). Pleiades: A Gazetteer of Past Places.
+de Graauw, Arthur ; Maione-Downing, Brendan ; McCormick, Michael (2013). Geodatabase of Ancient Ports and Harbours. DOI : 10.7910/DVN/3KQFUT
+Natural Earth (s. d.). Natural Earth: Free vector and raster map data at 1:10m.
+Golden, Bruce L. ; Levy, Larry ; Vohra, Rakesh (1987). The Orienteering Problem. DOI : 10.1002/1520-6750(198706)34:3<307::AID-NAV3220340302>3.0.CO;2-D
+Tsiligirides, T. (1984). Heuristic Methods Applied to Orienteering. DOI : 10.1057/jors.1984.162
+Vansteenwegen, Pieter ; Souffriau, Wouter ; Van Oudheusden, Dirk (2011). The Orienteering Problem: A Survey. DOI : 10.1016/j.ejor.2010.03.045
+Feillet, Dominique ; Dejax, Pierre ; Gendreau, Michel (2005). Traveling Salesman Problems with Profits. DOI : 10.1287/trsc.1030.0079
+Balas, Egon (1989). The Prize Collecting Traveling Salesman Problem. DOI : 10.1002/net.3230190602
+Miller, C. E. ; Tucker, A. W. ; Zemlin, R. A. (1960). Integer Programming Formulation of Traveling Salesman Problems. DOI : 10.1145/321043.321046
+Dijkstra, E. W. (1959). A Note on Two Problems in Connexion with Graphs. DOI : 10.1007/BF01386390
+Bellman, Richard (1958). On a Routing Problem. DOI : 10.1090/qam/102435
+Floyd, Robert W. (1962). Algorithm 97: Shortest Path. DOI : 10.1145/367766.368168
+Kirkpatrick, S. ; Gelatt, C. D. ; Vecchi, M. P. (1983). Optimization by Simulated Annealing. DOI : 10.1126/science.220.4598.671
+Haimes, Yacov Y. ; Lasdon, Leon S. ; Wismer, David A. (1971). On a Bicriterion Formulation of the Problems of Integrated System Identification and System Optimization. DOI : 10.1109/TSMC.1971.4308298
+Ehrgott, Matthias (2005). Multicriteria Optimization. DOI : 10.1007/3-540-27659-9
+Zitzler, Eckart ; Thiele, Lothar (1999). Multiobjective Evolutionary Algorithms: A Comparative Case Study and the Strength Pareto Approach. DOI : 10.1109/4235.797969
+Schott, Jason R. (1995). Fault Tolerant Design Using Single and Multicriteria Genetic Algorithm Optimization.
+Huangfu, Q. ; Hall, J. A. J. (2018). Parallelizing the Dual Revised Simplex Method. DOI : 10.1007/s12532-017-0130-5
+Hagberg, Aric A. ; Schult, Daniel A. ; Swart, Pieter J. (2008). Exploring Network Structure, Dynamics, and Function using NetworkX.
+Mitchell, Stuart ; O'Sullivan, Michael ; Dunning, Iain (2011). PuLP: A Linear Programming Toolkit for Python.
+Neo4j, Inc. (s. d.). Neo4j Operations Manual and Cypher Manual, version 5.
+Lahdelma, Risto ; Hokkanen, Joonas ; Salminen, Pekka (1998). SMAA – Stochastic multiobjective acceptability analysis. DOI : 10.1016/S0377-2217(97)00163-X
+Lahdelma, Risto ; Salminen, Pekka (2001). SMAA-2: Stochastic Multicriteria Acceptability Analysis for Group Decision Making. DOI : 10.1287/opre.49.3.444.11220
+Irnich, Stefan ; Desaulniers, Guy (2005). Shortest Path Problems with Resource Constraints. DOI : 10.1007/0-387-25486-2_2
+Kendall, Maurice G. (1938). A New Measure of Rank Correlation. DOI : 10.1093/biomet/30.1-2.81
+Gelaro, Ronald ; McCarty, Will ; Suárez, Max J. ; Todling, Ricardo ; others (2017). The Modern-Era Retrospective Analysis for Research and Applications, Version 2 (MERRA-2). DOI : 10.1175/JCLI-D-16-0758.1
+Scheidel, Walter (2015). Orbis: The Stanford Geospatial Network Model of the Roman World. DOI : 10.2139/ssrn.2609654
+NASA Langley Research Center (2026). POWER Project: climatologie et séries journalières (MERRA-2), 2001–2025.
+World Health Organization (2020). Domestic water quantity, service level and health.
+FAO/WHO/UNU (2004). Human energy requirements: report of a joint FAO/WHO/UNU expert consultation.
+Ontario Ministry of Agriculture, Food ; Agribusiness (2023). Water Requirements of Livestock.
+U.S. Department of Agriculture, Agricultural Research Service (2026). FoodData Central (SR Legacy).
+Smith, William ; Wayte, William ; Marindin, G. E. (1890). A Dictionary of Greek and Roman Antiquities.
+Perron, Laurent ; Furnon, Vincent (2025). OR-Tools.
+
+40 références de references/references.bib (DOI vérifiés via Crossref lors de leur saisie). Les références méthodologiques vérifiées de DM2 sont listées au §19 d'Audit/10.

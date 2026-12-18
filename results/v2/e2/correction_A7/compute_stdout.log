@@ -1,0 +1,76 @@
+38 instances à recalculer
+geo_n12_d0.5_r0.9 17 ok
+geo_n12_d0.5_r0.0 3 ok
+geo_n14_d0.35_r0.0 11 ok
+geo_n12_d0.5_r0.5 14 ok
+geo_n12_d0.5_r0.9 16 ok
+geo_n14_d0.35_r0.0 7 ok
+exp_n12_d0.35_r0.5 26 ok
+geo_n12_d0.5_r0.9 29 ok
+geo_n14_d0.35_r0.9 28 ok
+geo_n14_d0.35_r0.0 29 ok
+geo_n12_d0.5_r0.0 13 ok
+geo_n12_d0.5_r0.5 6 ok
+exp_n12_d0.35_r0.5 22 ok
+geo_n12_d0.35_r0.9 28 ok
+geo_n14_d0.35_r0.0 28 ok
+geo_n12_d0.35_r0.0 20 ok
+geo_n14_d0.35_r0.5 25 ok
+geo_n14_d0.2_r0.0 13 ok
+geo_n10_d0.5_r0.0 17 ok
+geo_n12_d0.35_r0.5 2 ok
+geo_n10_d0.5_r0.5 25 ok
+geo_n10_d0.35_r0.0 13 ok
+geo_n14_d0.2_r0.9 29 ok
+geo_n10_d0.35_r0.0 11 ok
+geo_n14_d0.2_r0.0 12 ok
+geo_n10_d0.5_r0.0 13 ok
+geo_n8_d0.5_r0.5 25 ok
+geo_n8_d0.5_r0.9 27 ok
+geo_n12_d0.35_r0.5 13 ok
+geo_n10_d0.35_r0.9 21 ok
+geo_n12_d0.35_r0.9 14 ok
+exp_n12_d0.35_r0.5 10 ok
+exp_n12_d0.35_r0.9 27 ok
+geo_n12_d0.5_r0.9 2 ok
+geo_n12_d0.5_r0.5 17 ok
+geo_n14_d0.35_r0.5 24 ok
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\tools\correct_e2_twins.py", line 106, in _compute_one
+    ok = np.flatnonzero((Fe[:, 1] <= bD + T.TOL) & (Fe[:, 2] <= bC + T.TOL))
+             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\experiments\run_e2.py", line 175, in process_instance
+    verd = {i: ev.verdict(i) for i in need}
+               ~~~~~~~~~~^^^
+  File "C:\Users\MSI\Desktop\RO\src\optimization\testability.py", line 229, in verdict
+    if not is_efficient(self.scenario(i, True), i):
+                        ~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\src\optimization\testability.py", line 213, in scenario
+    corrP, corrD, corrC = self._colsum(self.Nf, v, self.dP), self._colsum(self.Nf, v, self.dD), \
+                                                             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\src\optimization\testability.py", line 224, in _colsum
+    out += d[j] * M[:, j]
+           ~~~~~^~~~~~~~~
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 3.01 MiB for an array with shape (394605,) and data type float64
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\MSI\Desktop\RO\tools\correct_e2_twins.py", line 212, in <module>
+    tmp.write_text("".join(json.dumps(rows[r], ensure_ascii=False) + "\n" for r in sorted(rows)), encoding="utf-8")
+    tmp.replace(f)
+  File "C:\Users\MSI\Desktop\RO\tools\correct_e2_twins.py", line 212, in <lambda>
+    tmp.write_text("".join(json.dumps(rows[r], ensure_ascii=False) + "\n" for r in sorted(rows)), encoding="utf-8")
+                                                     ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\Desktop\RO\tools\correct_e2_twins.py", line 123, in compute
+    c_old, c_new = _oeps_old(Fe, eff, *u), T.oeps_choose(Fe, eff, *u)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MSI\AppData\Local\Python\pythoncore-3.14-64\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 3.01 MiB for an array with shape (394605,) and data type float64

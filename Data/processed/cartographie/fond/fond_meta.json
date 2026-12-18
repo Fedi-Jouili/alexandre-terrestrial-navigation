@@ -1,0 +1,98 @@
+{
+ "emprise": {
+  "ouest": 12.0,
+  "est": 88.0,
+  "sud": 8.0,
+  "nord": 53.0
+ },
+ "projection": "Web Mercator (EPSG:3857), lignes à latitude exacte",
+ "coins": [
+  [
+   12.0,
+   53.0
+  ],
+  [
+   88.0,
+   53.0
+  ],
+  [
+   88.0,
+   8.0
+  ],
+  [
+   12.0,
+   8.0
+  ]
+ ],
+ "regles_toponymes": {
+  "fleuves": "cours > 3,5° et à moins de 1.5° d'un lieu de la campagne",
+  "autres": "point d'étiquette à moins de 7.0° (mers : 10.0°) d'un lieu de la campagne",
+  "exclus": {
+   "Pendjab": "classé « désert » par Natural Earth, ce qui est inexact (c'est une région)"
+  },
+  "corrections_fr": {
+   "Alborz Mountains": "Elbourz",
+   "Montagne de Sulaiman-Too": "monts Sulaiman",
+   "Central Makran Range": "Makran central"
+  }
+ },
+ "sources": {
+  "relief_ombre": "Natural Earth SR_50M (relief ombré 1:50 m) ; terres, lacs 1:10 m",
+  "relief_couleur": "Natural Earth HYP_50M_SR_W (teintes hypsométriques, relief ombré, eau)",
+  "toponymes": "Natural Earth 1:10 m (name_fr) ; AWMC (ODbL)"
+ },
+ "licences": {
+  "natural_earth": "domaine public",
+  "awmc": "ODbL-1.0"
+ },
+ "fichiers": {
+  "relief_ombre_ecran.jpg": {
+   "pixels": [
+    1520,
+    1094
+   ],
+   "octets": 275781,
+   "sha256": "4373056e202675b1144d76345b96767b201e83d60bfa20d8deb35232cc5feda9"
+  },
+  "relief_couleur_ecran.jpg": {
+   "pixels": [
+    1520,
+    1094
+   ],
+   "octets": 258997,
+   "sha256": "a470a7be1eaf43049df9e11d2200795b9be86afe45f15f9848d17d4fcbdbdd09"
+  },
+  "relief_ombre_impression.jpg": {
+   "pixels": [
+    2280,
+    1641
+   ],
+   "octets": 691732,
+   "sha256": "7059a4e4f208a689e0ef433deff522aa916ac1e25fef5986b19bb8d673e517a2"
+  },
+  "relief_couleur_impression.jpg": {
+   "pixels": [
+    2280,
+    1641
+   ],
+   "octets": 666755,
+   "sha256": "0f2350e28ecfcf8613243e6f782e6f8152ae517b6827e2580e7273865e63a4ab"
+  },
+  "terres_etendues.geojson": {
+   "octets": 245909,
+   "sha256": "8204da78e9c468e5b94746bc28465fba40e00ad33c1a94ce38f0db6736f6aa28"
+  },
+  "toponymes.json": {
+   "octets": 18099,
+   "sha256": "4dcffbcdf4506d8468a0999fcc763749f7413cce9805db28beb562ed4a54705a"
+  }
+ },
+ "date": "2026-12-18T12:10:08",
+ "toponymes": {
+  "désert": 12,
+  "fleuve": 17,
+  "mer": 9,
+  "relief": 28,
+  "région antique": 18
+ }
+}

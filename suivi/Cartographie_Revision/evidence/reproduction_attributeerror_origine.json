@@ -1,0 +1,31 @@
+{
+ "corrige": false,
+ "pids": {
+  "none": 1772,
+  "auto": 8592
+ },
+ "avant_modification": {
+  "none": {
+   "exceptions": [],
+   "texte": "Cartographie (reproduction)\n\nPAGE VERSION 1 : version 1 de cartes.py"
+  },
+  "auto": {
+   "exceptions": [],
+   "texte": "Cartographie (reproduction)\n\nPAGE VERSION 1 : version 1 de cartes.py"
+  }
+ },
+ "apres_modification": {
+  "none": {
+   "exceptions": [
+    "AttributeError: module 'dashboard.components.cartes' has no attribute 'cible_du_clic'\nTraceback:\nFile \"C:\\Users\\MSI\\AppData\\Local\\Temp\\claude\\s\\650386475514\\scratchpad\\repro_stale\\dashboard\\app.py\", l"
+   ],
+   "texte": "Cartographie (reproduction)\n\nPAGE VERSION 2 : version 1 de cartes.py\n\nAttributeError: module 'dashboard.components.cartes' has no attribute 'cible_du_clic'\nTraceback:\nFile \"C:\\Users\\MSI\\AppData\\Local\\"
+  },
+  "auto": {
+   "exceptions": [
+    "AttributeError: module 'dashboard.components.cartes' has no attribute 'cible_du_clic'\nTraceback:\nFile \"C:\\Users\\MSI\\AppData\\Local\\Temp\\claude\\s\\650386475514\\scratchpad\\repro_stale\\dashboard\\app.py\", l"
+   ],
+   "texte": "Cartographie (reproduction)\n\nPAGE VERSION 2 : version 1 de cartes.py\n\nAttributeError: module 'dashboard.components.cartes' has no attribute 'cible_du_clic'\nTraceback:\nFile \"C:\\Users\\MSI\\AppData\\Local\\"
+  }
+ }
+}

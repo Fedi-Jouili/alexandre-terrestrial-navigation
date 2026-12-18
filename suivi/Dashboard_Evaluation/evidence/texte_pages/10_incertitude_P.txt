@@ -1,0 +1,160 @@
+Incertitude et analyse de sensibilité
+Que reste-t-il d'un test quand les valeurs ne sont connues qu'approximativement, ou pas du tout ?
+
+Démonstration mathématique (graphe fictif)Expérience sur instances synthétiquesQ3
+
+1. Efficacité possible et nécessaire
+
+Quand chaque paramètre n'est connu que dans un intervalle, un chemin est :
+
+nécessairement efficace (N) s'il est efficace pour toutes les valeurs possibles ;
+possiblement efficace (P) s'il l'est pour au moins une ;
+nécessairement dominé (D) s'il n'est efficace pour aucune.
+Proposition
+ 
+1.
+𝑝
+ possiblement efficace
+  
+⟺
+  
+𝑝
+∈
+𝐸
+(
+𝜃
++
+(
+𝑝
+)
+)
+,
+𝑝
+ 
+n
+e
+ˊ
+cessairement efficace
+  
+⟺
+  
+𝑝
+∈
+𝐸
+(
+𝜃
+−
+(
+𝑝
+)
+)
+Proposition 1.p possiblement efficace⟺p∈E(θ
++
+(p)),p n
+e
+ˊ
+cessairement efficace⟺p∈E(θ
+−
+(p))
+
+où 
+𝜃
++
+(
+𝑝
+)
+θ
++
+(p) est le scénario le plus favorable à 
+𝑝
+p (valeur haute et difficulté basse sur ses sommets, coût bas sur ses arcs, l'inverse ailleurs) et 
+𝜃
+−
+(
+𝑝
+)
+θ
+−
+(p) le plus défavorable. Deux calculs suffisent au lieu d'une infinité. Hypothèses : H1 critères additifs ; H2 chaque paramètre n'agit que sur un critère, dans un sens connu ; H3 intervalles indépendants (une « boîte ») ; H4 ensemble des chemins fixe ; H5 normalisation fixe (pour les régions de poids). C'est une adaptation de résultats classiques sur les données par intervalles, pas une nouveauté revendiquée.
+
+Hypothèses et contre-exemples
+
+Contre-exemples vérifiés quand une hypothèse tombe : (a) paramètres liés (H3) — la boîte peut déclarer un chemin « possible » alors qu'il est toujours dominé ; (b) biais d'échelle commun — un facteur inconnu commun à tous les coûts ne change pas les verdicts exacts, mais la boîte se trompe ; (c) normalisation dépendant des valeurs (H5) — les régions de poids peuvent rétrécir dans le scénario « favorable ».
+
+2. Démonstration sur le graphe jouet
+
+Incertitude relative ε (chaque valeur est connue à ±ε près)
+
+0.15
+
+0.00
+
+0.60
+
+Paramètres incertains
+
+P
+D
+C
+
+Boîte symétrique autour de la vraie valeur : les hypothèses H1–H4 sont vérifiées par construction, la démonstration est donc mathématiquement valide. Ce ne sont pas des incertitudes historiques estimées.
+
+0
+0,1
+0,2
+0,3
+0,4
+0,5
+0
+1
+2
+3
+4
+5
+6
+nécessairement dominés
+possibles seulement
+nécessairement efficaces
+Verdicts selon le niveau d'incertitude
+ε
+chemins (sur 6)
+
+Lecture
+
+À ε = 0, les verdicts coïncident avec l'efficacité exacte (4 chemins N, 2 D). Quand ε grandit, les certitudes disparaissent : les chemins passent en « possible », et le test perd son pouvoir de discrimination.
+
+3. Ce que montrent les 990 instances principales d'E2
+0,2
+0,4
+0%
+20%
+40%
+60%
+80%
+100%
+0,2
+0,4
+0,6
+0,8
+1
+1
+1,5
+2
+optimisateur jugé N
+myope jugé N
+hasard jugé N
+hasard jugé possible
+Part des chemins jugés nécessairement efficaces ou possibles
+ε : erreur relative de mesure
+m : part de P et D manquants (sans borne)
+κ : coût connu seulement à un facteur près
+
+Lecture
+
+Précision : un optimisateur n'est reconnu comme nécessairement efficace que dans 89,1 % des cas à ±5 %, 79,5 % à ±10 % : il faut des mesures à ±5 % près pour en reconnaître 80 % (C-B). Verdict « possible » : à ±50 %, 96,5 % des chemins tirés au hasard sont « possiblement optimaux » : ce verdict ne discrimine plus rien. Sans valeur ni difficulté (m = 1, identique à κ = 1), « nécessairement efficace » veut seulement dire « le moins cher » (Corollaire 4) : l'optimisateur tombe sur le chemin le moins cher dans 52,5 % des cas, le hasard rarement ; le LR reste élevé, mais il ne teste plus aucun compromis.
+
+Limites
+
+Les niveaux d'incertitude (ε, m, κ) sont des scénarios expérimentaux, pas des estimations de l'incertitude des sources antiques ; les valeurs manquantes y sont tirées au hasard, ce qui n'est pas le cas dans les textes.
+
+Source : results/v2/e2/analysis/incertitude_verdicts.csv (bloc principal) ; démonstration : graphe jouet du notebook 05

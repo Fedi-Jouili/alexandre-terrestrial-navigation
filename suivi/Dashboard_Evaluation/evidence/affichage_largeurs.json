@@ -1,0 +1,86 @@
+{
+ "cartographie_1280": {
+  "hauteur": 4041,
+  "scrollW": 980,
+  "clientW": 980,
+  "sidebar": 300,
+  "plots": [
+   423,
+   365,
+   365
+  ]
+ },
+ "decision_1280": {
+  "hauteur": 3577,
+  "scrollW": 980,
+  "clientW": 980,
+  "sidebar": 300,
+  "plots": [
+   820,
+   820
+  ]
+ },
+ "accueil_1280": {
+  "hauteur": 2452,
+  "scrollW": 980,
+  "clientW": 980,
+  "sidebar": 300,
+  "plots": []
+ },
+ "cartographie_1024": {
+  "hauteur": 4552,
+  "scrollW": 724,
+  "clientW": 724,
+  "sidebar": 300,
+  "plots": [
+   286,
+   246,
+   246
+  ]
+ },
+ "decision_1024": {
+  "hauteur": 3761,
+  "scrollW": 724,
+  "clientW": 724,
+  "sidebar": 300,
+  "plots": [
+   564,
+   564
+  ]
+ },
+ "accueil_1024": {
+  "hauteur": 3127,
+  "scrollW": 724,
+  "clientW": 724,
+  "sidebar": 300,
+  "plots": []
+ },
+ "cartographie_768": {
+  "hauteur": 5089,
+  "scrollW": 468,
+  "clientW": 468,
+  "sidebar": 300,
+  "plots": [
+   217,
+   187,
+   187
+  ]
+ },
+ "decision_768": {
+  "hauteur": 4088,
+  "scrollW": 468,
+  "clientW": 468,
+  "sidebar": 300,
+  "plots": [
+   436,
+   436
+  ]
+ },
+ "accueil_768": {
+  "hauteur": 3729,
+  "scrollW": 468,
+  "clientW": 468,
+  "sidebar": 300,
+  "plots": []
+ }
+}

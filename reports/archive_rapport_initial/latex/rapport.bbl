@@ -1,0 +1,1003 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{arrian_chinnock1884}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=be918eaae900588835d50c7df6bf3a93}{%
+           family={{Arrien}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \name{translator}{1}{}{%
+        {{hash=d31e1e789012b2283d155587dc30c187}{%
+           family={Chinnock},
+           familyi={C\bibinitperiod},
+           given={Edward\bibnamedelima James},
+           giveni={E\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{2}{%
+        {Hodder}%
+        {Stoughton}%
+      }
+      \strng{namehash}{be918eaae900588835d50c7df6bf3a93}
+      \strng{fullhash}{be918eaae900588835d50c7df6bf3a93}
+      \strng{fullhashraw}{be918eaae900588835d50c7df6bf3a93}
+      \strng{bibnamehash}{be918eaae900588835d50c7df6bf3a93}
+      \strng{authorbibnamehash}{be918eaae900588835d50c7df6bf3a93}
+      \strng{authornamehash}{be918eaae900588835d50c7df6bf3a93}
+      \strng{authorfullhash}{be918eaae900588835d50c7df6bf3a93}
+      \strng{authorfullhashraw}{be918eaae900588835d50c7df6bf3a93}
+      \strng{translatorbibnamehash}{d31e1e789012b2283d155587dc30c187}
+      \strng{translatornamehash}{d31e1e789012b2283d155587dc30c187}
+      \strng{translatorfullhash}{d31e1e789012b2283d155587dc30c187}
+      \strng{translatorfullhashraw}{d31e1e789012b2283d155587dc30c187}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Project Gutenberg, eBook n\textsuperscript{o} 46976, \url{https://www.gutenberg.org/ebooks/46976}}
+      \field{title}{The Anabasis of Alexander; or, The History of the Wars and Conquests of Alexander the Great}
+      \field{year}{1884}
+    \endentry
+    \entry{balas1989}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=01734dbb0b47a82196a5c1bf5b1ea27a}{%
+           family={Balas},
+           familyi={B\bibinitperiod},
+           given={Egon},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{01734dbb0b47a82196a5c1bf5b1ea27a}
+      \strng{fullhash}{01734dbb0b47a82196a5c1bf5b1ea27a}
+      \strng{fullhashraw}{01734dbb0b47a82196a5c1bf5b1ea27a}
+      \strng{bibnamehash}{01734dbb0b47a82196a5c1bf5b1ea27a}
+      \strng{authorbibnamehash}{01734dbb0b47a82196a5c1bf5b1ea27a}
+      \strng{authornamehash}{01734dbb0b47a82196a5c1bf5b1ea27a}
+      \strng{authorfullhash}{01734dbb0b47a82196a5c1bf5b1ea27a}
+      \strng{authorfullhashraw}{01734dbb0b47a82196a5c1bf5b1ea27a}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Networks}
+      \field{number}{6}
+      \field{title}{The Prize Collecting Traveling Salesman Problem}
+      \field{volume}{19}
+      \field{year}{1989}
+      \field{pages}{621\bibrangedash 636}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1002/net.3230190602
+      \endverb
+    \endentry
+    \entry{bellman1958}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=7bb51e859e70aaedef4ed1f3bb67779b}{%
+           family={Bellman},
+           familyi={B\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{fullhash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{fullhashraw}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{bibnamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorbibnamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authornamehash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorfullhash}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \strng{authorfullhashraw}{7bb51e859e70aaedef4ed1f3bb67779b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Quarterly of Applied Mathematics}
+      \field{number}{1}
+      \field{title}{On a Routing Problem}
+      \field{volume}{16}
+      \field{year}{1958}
+      \field{pages}{87\bibrangedash 90}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1090/qam/102435
+      \endverb
+    \endentry
+    \entry{bosworth1988}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=b51fccaaee75c5d6f501a08a8014b2f4}{%
+           family={Bosworth},
+           familyi={B\bibinitperiod},
+           given={A.\bibnamedelimi B.},
+           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{b51fccaaee75c5d6f501a08a8014b2f4}
+      \strng{fullhash}{b51fccaaee75c5d6f501a08a8014b2f4}
+      \strng{fullhashraw}{b51fccaaee75c5d6f501a08a8014b2f4}
+      \strng{bibnamehash}{b51fccaaee75c5d6f501a08a8014b2f4}
+      \strng{authorbibnamehash}{b51fccaaee75c5d6f501a08a8014b2f4}
+      \strng{authornamehash}{b51fccaaee75c5d6f501a08a8014b2f4}
+      \strng{authorfullhash}{b51fccaaee75c5d6f501a08a8014b2f4}
+      \strng{authorfullhashraw}{b51fccaaee75c5d6f501a08a8014b2f4}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{1re édition 1988 ; la DOI désigne l'édition de 1993 (Crossref, vérifié le 2026-12-12)}
+      \field{title}{Conquest and Empire: The Reign of Alexander the Great}
+      \field{year}{1993}
+      \verb{doi}
+      \verb 10.1017/CBO9780511518539
+      \endverb
+    \endentry
+    \entry{dijkstra1959}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=fa6182769b69c9f7b1559f8430d88929}{%
+           family={Dijkstra},
+           familyi={D\bibinitperiod},
+           given={E.\bibnamedelimi W.},
+           giveni={E\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa6182769b69c9f7b1559f8430d88929}
+      \strng{fullhash}{fa6182769b69c9f7b1559f8430d88929}
+      \strng{fullhashraw}{fa6182769b69c9f7b1559f8430d88929}
+      \strng{bibnamehash}{fa6182769b69c9f7b1559f8430d88929}
+      \strng{authorbibnamehash}{fa6182769b69c9f7b1559f8430d88929}
+      \strng{authornamehash}{fa6182769b69c9f7b1559f8430d88929}
+      \strng{authorfullhash}{fa6182769b69c9f7b1559f8430d88929}
+      \strng{authorfullhashraw}{fa6182769b69c9f7b1559f8430d88929}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Numerische Mathematik}
+      \field{title}{A Note on Two Problems in Connexion with Graphs}
+      \field{volume}{1}
+      \field{year}{1959}
+      \field{pages}{269\bibrangedash 271}
+      \range{pages}{3}
+      \verb{doi}
+      \verb 10.1007/BF01386390
+      \endverb
+    \endentry
+    \entry{diodorus_welles1963}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=2c051a7c3e6ae2e4c52406cf66995c31}{%
+           family={{Diodore de Sicile}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \name{translator}{1}{}{%
+        {{hash=11b6e117aec54890cc07d8b4d07e7aa8}{%
+           family={Welles},
+           familyi={W\bibinitperiod},
+           given={C.\bibnamedelimi Bradford},
+           giveni={C\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Harvard University Press}%
+      }
+      \strng{namehash}{2c051a7c3e6ae2e4c52406cf66995c31}
+      \strng{fullhash}{2c051a7c3e6ae2e4c52406cf66995c31}
+      \strng{fullhashraw}{2c051a7c3e6ae2e4c52406cf66995c31}
+      \strng{bibnamehash}{2c051a7c3e6ae2e4c52406cf66995c31}
+      \strng{authorbibnamehash}{2c051a7c3e6ae2e4c52406cf66995c31}
+      \strng{authornamehash}{2c051a7c3e6ae2e4c52406cf66995c31}
+      \strng{authorfullhash}{2c051a7c3e6ae2e4c52406cf66995c31}
+      \strng{authorfullhashraw}{2c051a7c3e6ae2e4c52406cf66995c31}
+      \strng{translatorbibnamehash}{11b6e117aec54890cc07d8b4d07e7aa8}
+      \strng{translatornamehash}{11b6e117aec54890cc07d8b4d07e7aa8}
+      \strng{translatorfullhash}{11b6e117aec54890cc07d8b4d07e7aa8}
+      \strng{translatorfullhashraw}{11b6e117aec54890cc07d8b4d07e7aa8}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Texte en ligne : LacusCurtius, \url{https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/}}
+      \field{number}{422}
+      \field{series}{Loeb Classical Library}
+      \field{title}{Library of History, Volume VIII: Books 16.66--17}
+      \field{year}{1963}
+    \endentry
+    \entry{ehrgott2005}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=dd52f015c9f959c6a328469399e09e4c}{%
+           family={Ehrgott},
+           familyi={E\bibinitperiod},
+           given={Matthias},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{dd52f015c9f959c6a328469399e09e4c}
+      \strng{fullhash}{dd52f015c9f959c6a328469399e09e4c}
+      \strng{fullhashraw}{dd52f015c9f959c6a328469399e09e4c}
+      \strng{bibnamehash}{dd52f015c9f959c6a328469399e09e4c}
+      \strng{authorbibnamehash}{dd52f015c9f959c6a328469399e09e4c}
+      \strng{authornamehash}{dd52f015c9f959c6a328469399e09e4c}
+      \strng{authorfullhash}{dd52f015c9f959c6a328469399e09e4c}
+      \strng{authorfullhashraw}{dd52f015c9f959c6a328469399e09e4c}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2}
+      \field{title}{Multicriteria Optimization}
+      \field{year}{2005}
+      \verb{doi}
+      \verb 10.1007/3-540-27659-9
+      \endverb
+    \endentry
+    \entry{engels1978}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=c983be6d312442028e4589eb91426261}{%
+           family={Engels},
+           familyi={E\bibinitperiod},
+           given={Donald\bibnamedelima W.},
+           giveni={D\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Berkeley}%
+      }
+      \list{publisher}{1}{%
+        {University of California Press}%
+      }
+      \strng{namehash}{c983be6d312442028e4589eb91426261}
+      \strng{fullhash}{c983be6d312442028e4589eb91426261}
+      \strng{fullhashraw}{c983be6d312442028e4589eb91426261}
+      \strng{bibnamehash}{c983be6d312442028e4589eb91426261}
+      \strng{authorbibnamehash}{c983be6d312442028e4589eb91426261}
+      \strng{authornamehash}{c983be6d312442028e4589eb91426261}
+      \strng{authorfullhash}{c983be6d312442028e4589eb91426261}
+      \strng{authorfullhashraw}{c983be6d312442028e4589eb91426261}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780520034334}
+      \field{title}{Alexander the Great and the Logistics of the Macedonian Army}
+      \field{year}{1978}
+    \endentry
+    \entry{feillet2005}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=f48bde3a77cd2db46cdb15aef89b27d2}{%
+           family={Feillet},
+           familyi={F\bibinitperiod},
+           given={Dominique},
+           giveni={D\bibinitperiod}}}%
+        {{hash=1645f771014ee0e37d8cee5947ea8ffd}{%
+           family={Dejax},
+           familyi={D\bibinitperiod},
+           given={Pierre},
+           giveni={P\bibinitperiod}}}%
+        {{hash=d4ebdd3fdc985c36f68c8295c5664c74}{%
+           family={Gendreau},
+           familyi={G\bibinitperiod},
+           given={Michel},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{fb9c3ad4173f24e1bbb2fd53d9a11c28}
+      \strng{fullhash}{eb544c074399e5eacaa2a0ff49adcb93}
+      \strng{fullhashraw}{eb544c074399e5eacaa2a0ff49adcb93}
+      \strng{bibnamehash}{eb544c074399e5eacaa2a0ff49adcb93}
+      \strng{authorbibnamehash}{eb544c074399e5eacaa2a0ff49adcb93}
+      \strng{authornamehash}{fb9c3ad4173f24e1bbb2fd53d9a11c28}
+      \strng{authorfullhash}{eb544c074399e5eacaa2a0ff49adcb93}
+      \strng{authorfullhashraw}{eb544c074399e5eacaa2a0ff49adcb93}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transportation Science}
+      \field{number}{2}
+      \field{title}{Traveling Salesman Problems with Profits}
+      \field{volume}{39}
+      \field{year}{2005}
+      \field{pages}{188\bibrangedash 205}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1287/trsc.1030.0079
+      \endverb
+    \endentry
+    \entry{floyd1962}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=6a7319445e476f9e3f352261abd48a4a}{%
+           family={Floyd},
+           familyi={F\bibinitperiod},
+           given={Robert\bibnamedelima W.},
+           giveni={R\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{6a7319445e476f9e3f352261abd48a4a}
+      \strng{fullhash}{6a7319445e476f9e3f352261abd48a4a}
+      \strng{fullhashraw}{6a7319445e476f9e3f352261abd48a4a}
+      \strng{bibnamehash}{6a7319445e476f9e3f352261abd48a4a}
+      \strng{authorbibnamehash}{6a7319445e476f9e3f352261abd48a4a}
+      \strng{authornamehash}{6a7319445e476f9e3f352261abd48a4a}
+      \strng{authorfullhash}{6a7319445e476f9e3f352261abd48a4a}
+      \strng{authorfullhashraw}{6a7319445e476f9e3f352261abd48a4a}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Communications of the ACM}
+      \field{number}{6}
+      \field{title}{Algorithm 97: Shortest Path}
+      \field{volume}{5}
+      \field{year}{1962}
+      \field{pages}{345}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1145/367766.368168
+      \endverb
+    \endentry
+    \entry{golden1987}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=a7a9c974d660ed7204544ab516785782}{%
+           family={Golden},
+           familyi={G\bibinitperiod},
+           given={Bruce\bibnamedelima L.},
+           giveni={B\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=d7c6f2ff48d271d476f2e98920b49c0f}{%
+           family={Levy},
+           familyi={L\bibinitperiod},
+           given={Larry},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7daad61c01d5d807ed36254db8ac7f84}{%
+           family={Vohra},
+           familyi={V\bibinitperiod},
+           given={Rakesh},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{970370b99e9dcec5220049d4c2897095}
+      \strng{fullhash}{788e6e9ddf1c8c7cd04def4780b004e8}
+      \strng{fullhashraw}{788e6e9ddf1c8c7cd04def4780b004e8}
+      \strng{bibnamehash}{788e6e9ddf1c8c7cd04def4780b004e8}
+      \strng{authorbibnamehash}{788e6e9ddf1c8c7cd04def4780b004e8}
+      \strng{authornamehash}{970370b99e9dcec5220049d4c2897095}
+      \strng{authorfullhash}{788e6e9ddf1c8c7cd04def4780b004e8}
+      \strng{authorfullhashraw}{788e6e9ddf1c8c7cd04def4780b004e8}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Naval Research Logistics}
+      \field{number}{3}
+      \field{title}{The Orienteering Problem}
+      \field{volume}{34}
+      \field{year}{1987}
+      \field{pages}{307\bibrangedash 318}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1002/1520-6750(198706)34:3<307::AID-NAV3220340302>3.0.CO;2-D
+      \endverb
+    \endentry
+    \entry{degraauw2014}{misc}{}{}
+      \name{author}{3}{}{%
+        {{hash=832073d71a18c273a1ae46e95a5a9403}{%
+           family={Graauw},
+           familyi={G\bibinitperiod},
+           given={Arthur},
+           giveni={A\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{hash=a1671c802dda968b5ba5d0670ed758b8}{%
+           family={Maione-Downing},
+           familyi={M\bibinithyphendelim D\bibinitperiod},
+           given={Brendan},
+           giveni={B\bibinitperiod}}}%
+        {{hash=bf17b8ccf2f49137b1ba52b09775f226}{%
+           family={McCormick},
+           familyi={M\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{7754724c157232af6a3c393ee1085aef}
+      \strng{fullhash}{360f5f4db2d1319fab661f92f5a0d7bd}
+      \strng{fullhashraw}{360f5f4db2d1319fab661f92f5a0d7bd}
+      \strng{bibnamehash}{360f5f4db2d1319fab661f92f5a0d7bd}
+      \strng{authorbibnamehash}{360f5f4db2d1319fab661f92f5a0d7bd}
+      \strng{authornamehash}{7754724c157232af6a3c393ee1085aef}
+      \strng{authorfullhash}{360f5f4db2d1319fab661f92f5a0d7bd}
+      \strng{authorfullhashraw}{360f5f4db2d1319fab661f92f5a0d7bd}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Harvard Dataverse, DARMC Scholarly Data Series}
+      \field{note}{conditions d'utilisation propres au jeu de données (« Custom terms ») ; métadonnées DataCite vérifiées le 2026-12-12}
+      \field{title}{Geodatabase of Ancient Ports and Harbours}
+      \field{year}{2013}
+      \verb{doi}
+      \verb 10.7910/DVN/3KQFUT
+      \endverb
+    \endentry
+    \entry{networkx2008}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=94707ad079516150870c2f9a2932df46}{%
+           family={Hagberg},
+           familyi={H\bibinitperiod},
+           given={Aric\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=12f80aa3aca50b90f024775e52dde170}{%
+           family={Schult},
+           familyi={S\bibinitperiod},
+           given={Daniel\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=58fb3a96810da0d56606677a3ce7e677}{%
+           family={Swart},
+           familyi={S\bibinitperiod},
+           given={Pieter\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{4e53a9c7f8f76fc36bfb13bfc9694edc}
+      \strng{fullhash}{3a1b2e51fcffd45628935c7b6334f944}
+      \strng{fullhashraw}{3a1b2e51fcffd45628935c7b6334f944}
+      \strng{bibnamehash}{3a1b2e51fcffd45628935c7b6334f944}
+      \strng{authorbibnamehash}{3a1b2e51fcffd45628935c7b6334f944}
+      \strng{authornamehash}{4e53a9c7f8f76fc36bfb13bfc9694edc}
+      \strng{authorfullhash}{3a1b2e51fcffd45628935c7b6334f944}
+      \strng{authorfullhashraw}{3a1b2e51fcffd45628935c7b6334f944}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 7th Python in Science Conference (SciPy 2008)}
+      \field{title}{Exploring Network Structure, Dynamics, and Function using {NetworkX}}
+      \field{year}{2008}
+      \field{pages}{11\bibrangedash 15}
+      \range{pages}{5}
+    \endentry
+    \entry{haimes1971}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=cf0a6ea825844fc35a72852afcaa22f0}{%
+           family={Haimes},
+           familyi={H\bibinitperiod},
+           given={Yacov\bibnamedelima Y.},
+           giveni={Y\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+        {{hash=e3a7fc02908cdb0857351fc91972a2f0}{%
+           family={Lasdon},
+           familyi={L\bibinitperiod},
+           given={Leon\bibnamedelima S.},
+           giveni={L\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=7d79baa0711cdd44592e6d555b36d5c9}{%
+           family={Wismer},
+           familyi={W\bibinitperiod},
+           given={David\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{ed4187d5154860aaa52c8f39ab2511ad}
+      \strng{fullhash}{ba748de914516fe4133215ea33e78731}
+      \strng{fullhashraw}{ba748de914516fe4133215ea33e78731}
+      \strng{bibnamehash}{ba748de914516fe4133215ea33e78731}
+      \strng{authorbibnamehash}{ba748de914516fe4133215ea33e78731}
+      \strng{authornamehash}{ed4187d5154860aaa52c8f39ab2511ad}
+      \strng{authorfullhash}{ba748de914516fe4133215ea33e78731}
+      \strng{authorfullhashraw}{ba748de914516fe4133215ea33e78731}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Systems, Man, and Cybernetics}
+      \field{number}{3}
+      \field{title}{On a Bicriterion Formulation of the Problems of Integrated System Identification and System Optimization}
+      \field{volume}{SMC-1}
+      \field{year}{1971}
+      \field{pages}{296\bibrangedash 297}
+      \range{pages}{2}
+      \verb{doi}
+      \verb 10.1109/TSMC.1971.4308298
+      \endverb
+    \endentry
+    \entry{huangfu2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=b8390b28eb7705707650d11e6d479d4f}{%
+           family={Huangfu},
+           familyi={H\bibinitperiod},
+           given={Q.},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=c454bcef6bc4f48080bcdec7e5bf52ae}{%
+           family={Hall},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi A.\bibnamedelimi J.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{a8350195cb2f2f5eee82f581b3ca9e57}
+      \strng{fullhash}{a8350195cb2f2f5eee82f581b3ca9e57}
+      \strng{fullhashraw}{a8350195cb2f2f5eee82f581b3ca9e57}
+      \strng{bibnamehash}{a8350195cb2f2f5eee82f581b3ca9e57}
+      \strng{authorbibnamehash}{a8350195cb2f2f5eee82f581b3ca9e57}
+      \strng{authornamehash}{a8350195cb2f2f5eee82f581b3ca9e57}
+      \strng{authorfullhash}{a8350195cb2f2f5eee82f581b3ca9e57}
+      \strng{authorfullhashraw}{a8350195cb2f2f5eee82f581b3ca9e57}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Mathematical Programming Computation}
+      \field{title}{Parallelizing the Dual Revised Simplex Method}
+      \field{volume}{10}
+      \field{year}{2018}
+      \field{pages}{119\bibrangedash 142}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1007/s12532-017-0130-5
+      \endverb
+    \endentry
+    \entry{kirkpatrick1983}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=7872b231407c202bb66a9588eac3de57}{%
+           family={Kirkpatrick},
+           familyi={K\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e003731305cfe4ccfbfc1e00b8d98686}{%
+           family={Gelatt},
+           familyi={G\bibinitperiod},
+           given={C.\bibnamedelimi D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=3d96d611a1c8ced8032677fa2b5020b6}{%
+           family={Vecchi},
+           familyi={V\bibinitperiod},
+           given={M.\bibnamedelimi P.},
+           giveni={M\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \strng{namehash}{96f9af867710312e870a066ebaf3b314}
+      \strng{fullhash}{4e64604b17f2f25156bbf67444c2ae54}
+      \strng{fullhashraw}{4e64604b17f2f25156bbf67444c2ae54}
+      \strng{bibnamehash}{4e64604b17f2f25156bbf67444c2ae54}
+      \strng{authorbibnamehash}{4e64604b17f2f25156bbf67444c2ae54}
+      \strng{authornamehash}{96f9af867710312e870a066ebaf3b314}
+      \strng{authorfullhash}{4e64604b17f2f25156bbf67444c2ae54}
+      \strng{authorfullhashraw}{4e64604b17f2f25156bbf67444c2ae54}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science}
+      \field{number}{4598}
+      \field{title}{Optimization by Simulated Annealing}
+      \field{volume}{220}
+      \field{year}{1983}
+      \field{pages}{671\bibrangedash 680}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1126/science.220.4598.671
+      \endverb
+    \endentry
+    \entry{marciak2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=09272cdca17af4da84f00fe286f44f8e}{%
+           family={Marciak},
+           familyi={M\bibinitperiod},
+           given={Micha{ł}},
+           giveni={M\bibinitperiod}}}%
+        {{hash=dc918fd0e34fcdd4cdc8c6ba799fa7c6}{%
+           family={Sobiech},
+           familyi={S\bibinitperiod},
+           given={Marcin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=f66ed24d05b0977f4ebe680eab3256ec}{%
+           family={Pirowski},
+           familyi={P\bibinitperiod},
+           given={Tomasz},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{0c60ee0039376575273761a595787d5a}
+      \strng{fullhash}{4f06ad87a4e216aa57d2954f66e0c143}
+      \strng{fullhashraw}{4f06ad87a4e216aa57d2954f66e0c143}
+      \strng{bibnamehash}{4f06ad87a4e216aa57d2954f66e0c143}
+      \strng{authorbibnamehash}{4f06ad87a4e216aa57d2954f66e0c143}
+      \strng{authornamehash}{0c60ee0039376575273761a595787d5a}
+      \strng{authorfullhash}{4f06ad87a4e216aa57d2954f66e0c143}
+      \strng{authorfullhashraw}{4f06ad87a4e216aa57d2954f66e0c143}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Antichthon}
+      \field{title}{Alexander the Great in Mesopotamia in 331 {BCE}}
+      \field{volume}{56}
+      \field{year}{2022}
+      \field{pages}{77\bibrangedash 104}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1017/ann.2022.11
+      \endverb
+    \endentry
+    \entry{mtz1960}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=5a3f2816a1e9cd18eeaaf9948d8d7f14}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={C.\bibnamedelimi E.},
+           giveni={C\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=abe84663e473b3d5529c054d04944729}{%
+           family={Tucker},
+           familyi={T\bibinitperiod},
+           given={A.\bibnamedelimi W.},
+           giveni={A\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=1ac7719a5b57505b39d00c2c2b9d689a}{%
+           family={Zemlin},
+           familyi={Z\bibinitperiod},
+           given={R.\bibnamedelimi A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{a389e833013ca5ef3b378fde32a0ae49}
+      \strng{fullhash}{7aba789d966893208ec919bc17c0ac35}
+      \strng{fullhashraw}{7aba789d966893208ec919bc17c0ac35}
+      \strng{bibnamehash}{7aba789d966893208ec919bc17c0ac35}
+      \strng{authorbibnamehash}{7aba789d966893208ec919bc17c0ac35}
+      \strng{authornamehash}{a389e833013ca5ef3b378fde32a0ae49}
+      \strng{authorfullhash}{7aba789d966893208ec919bc17c0ac35}
+      \strng{authorfullhashraw}{7aba789d966893208ec919bc17c0ac35}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the ACM}
+      \field{number}{4}
+      \field{title}{Integer Programming Formulation of Traveling Salesman Problems}
+      \field{volume}{7}
+      \field{year}{1960}
+      \field{pages}{326\bibrangedash 329}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1145/321043.321046
+      \endverb
+    \endentry
+    \entry{pulp}{misc}{}{}
+      \name{author}{3}{}{%
+        {{hash=61b8043abd04ec51730d402e4e5f8627}{%
+           family={Mitchell},
+           familyi={M\bibinitperiod},
+           given={Stuart},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c8b9f4ff9a617269b502d5d52689f63e}{%
+           family={O'Sullivan},
+           familyi={O\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6a09fd9d4b66412cec2802755aa5942e}{%
+           family={Dunning},
+           familyi={D\bibinitperiod},
+           given={Iain},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{60d76bc860c7c603f740f69bf429f7f7}
+      \strng{fullhash}{5a1d9d9bdcecec43034296fa89cdb0a0}
+      \strng{fullhashraw}{5a1d9d9bdcecec43034296fa89cdb0a0}
+      \strng{bibnamehash}{5a1d9d9bdcecec43034296fa89cdb0a0}
+      \strng{authorbibnamehash}{5a1d9d9bdcecec43034296fa89cdb0a0}
+      \strng{authornamehash}{60d76bc860c7c603f740f69bf429f7f7}
+      \strng{authorfullhash}{5a1d9d9bdcecec43034296fa89cdb0a0}
+      \strng{authorfullhashraw}{5a1d9d9bdcecec43034296fa89cdb0a0}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{The University of Auckland}
+      \field{note}{Version 4.3.1 utilisée}
+      \field{title}{{PuLP}: A Linear Programming Toolkit for {Python}}
+      \field{year}{2011}
+    \endentry
+    \entry{naturalearth}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=c00bd14e55353fa4dd3797b39a37e922}{%
+           family={{Natural Earth}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{fullhash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{fullhashraw}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{bibnamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authorbibnamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authornamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authorfullhash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authorfullhashraw}{c00bd14e55353fa4dd3797b39a37e922}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.naturalearthdata.com}}
+      \field{note}{Domaine public}
+      \field{title}{Natural Earth: Free vector and raster map data at 1:10m}
+    \endentry
+    \entry{neo4jdocs}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=2c62f21ebf40e60bcbdb27fa929899f6}{%
+           family={{Neo4j, Inc.}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{2c62f21ebf40e60bcbdb27fa929899f6}
+      \strng{fullhash}{2c62f21ebf40e60bcbdb27fa929899f6}
+      \strng{fullhashraw}{2c62f21ebf40e60bcbdb27fa929899f6}
+      \strng{bibnamehash}{2c62f21ebf40e60bcbdb27fa929899f6}
+      \strng{authorbibnamehash}{2c62f21ebf40e60bcbdb27fa929899f6}
+      \strng{authornamehash}{2c62f21ebf40e60bcbdb27fa929899f6}
+      \strng{authorfullhash}{2c62f21ebf40e60bcbdb27fa929899f6}
+      \strng{authorfullhashraw}{2c62f21ebf40e60bcbdb27fa929899f6}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://neo4j.com/docs/}}
+      \field{note}{Neo4j 5.26 Community Edition utilisé}
+      \field{title}{Neo4j Operations Manual and Cypher Manual, version 5}
+    \endentry
+    \entry{pleiades}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=3cfa96f2890f5d08c38c7053b2beab08}{%
+           family={{Pleiades}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{3cfa96f2890f5d08c38c7053b2beab08}
+      \strng{fullhash}{3cfa96f2890f5d08c38c7053b2beab08}
+      \strng{fullhashraw}{3cfa96f2890f5d08c38c7053b2beab08}
+      \strng{bibnamehash}{3cfa96f2890f5d08c38c7053b2beab08}
+      \strng{authorbibnamehash}{3cfa96f2890f5d08c38c7053b2beab08}
+      \strng{authornamehash}{3cfa96f2890f5d08c38c7053b2beab08}
+      \strng{authorfullhash}{3cfa96f2890f5d08c38c7053b2beab08}
+      \strng{authorfullhashraw}{3cfa96f2890f5d08c38c7053b2beab08}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeldatesource}{nodate}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://pleiades.stoa.org}}
+      \field{note}{Export CSV \og latest\fg{} téléchargé le 2026-12-09 (\url{https://atlantides.org/downloads/pleiades/dumps/})}
+      \field{title}{Pleiades: A Gazetteer of Past Places}
+    \endentry
+    \entry{plutarch_perrin1919}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=bc06ea7e3f791965fe811cf460da5220}{%
+           family={{Plutarque}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \name{translator}{1}{}{%
+        {{hash=0bc140a0eb7ec63792a04a2c1f5cd369}{%
+           family={Perrin},
+           familyi={P\bibinitperiod},
+           given={Bernadotte},
+           giveni={B\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Harvard University Press}%
+      }
+      \strng{namehash}{bc06ea7e3f791965fe811cf460da5220}
+      \strng{fullhash}{bc06ea7e3f791965fe811cf460da5220}
+      \strng{fullhashraw}{bc06ea7e3f791965fe811cf460da5220}
+      \strng{bibnamehash}{bc06ea7e3f791965fe811cf460da5220}
+      \strng{authorbibnamehash}{bc06ea7e3f791965fe811cf460da5220}
+      \strng{authornamehash}{bc06ea7e3f791965fe811cf460da5220}
+      \strng{authorfullhash}{bc06ea7e3f791965fe811cf460da5220}
+      \strng{authorfullhashraw}{bc06ea7e3f791965fe811cf460da5220}
+      \strng{translatorbibnamehash}{0bc140a0eb7ec63792a04a2c1f5cd369}
+      \strng{translatornamehash}{0bc140a0eb7ec63792a04a2c1f5cd369}
+      \strng{translatorfullhash}{0bc140a0eb7ec63792a04a2c1f5cd369}
+      \strng{translatorfullhashraw}{0bc140a0eb7ec63792a04a2c1f5cd369}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Texte TEI : Perseus canonical-greekLit, tlg0007.tlg047.perseus-eng2, \url{https://github.com/PerseusDL/canonical-greekLit}}
+      \field{number}{99}
+      \field{series}{Loeb Classical Library}
+      \field{title}{Lives, Volume VII: Demosthenes and Cicero. Alexander and Caesar}
+      \field{year}{1919}
+    \endentry
+    \entry{schott1995}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{hash=b8b71b86ffc02b2d1dd240528c05bb6d}{%
+           family={Schott},
+           familyi={S\bibinitperiod},
+           given={Jason\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Massachusetts Institute of Technology}%
+      }
+      \strng{namehash}{b8b71b86ffc02b2d1dd240528c05bb6d}
+      \strng{fullhash}{b8b71b86ffc02b2d1dd240528c05bb6d}
+      \strng{fullhashraw}{b8b71b86ffc02b2d1dd240528c05bb6d}
+      \strng{bibnamehash}{b8b71b86ffc02b2d1dd240528c05bb6d}
+      \strng{authorbibnamehash}{b8b71b86ffc02b2d1dd240528c05bb6d}
+      \strng{authornamehash}{b8b71b86ffc02b2d1dd240528c05bb6d}
+      \strng{authorfullhash}{b8b71b86ffc02b2d1dd240528c05bb6d}
+      \strng{authorfullhashraw}{b8b71b86ffc02b2d1dd240528c05bb6d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Fault Tolerant Design Using Single and Multicriteria Genetic Algorithm Optimization}
+      \field{type}{mathesis}
+      \field{year}{1995}
+    \endentry
+    \entry{tsiligirides1984}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=9633376c5ca63659f60a9c75b455eaa4}{%
+           family={Tsiligirides},
+           familyi={T\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{9633376c5ca63659f60a9c75b455eaa4}
+      \strng{fullhash}{9633376c5ca63659f60a9c75b455eaa4}
+      \strng{fullhashraw}{9633376c5ca63659f60a9c75b455eaa4}
+      \strng{bibnamehash}{9633376c5ca63659f60a9c75b455eaa4}
+      \strng{authorbibnamehash}{9633376c5ca63659f60a9c75b455eaa4}
+      \strng{authornamehash}{9633376c5ca63659f60a9c75b455eaa4}
+      \strng{authorfullhash}{9633376c5ca63659f60a9c75b455eaa4}
+      \strng{authorfullhashraw}{9633376c5ca63659f60a9c75b455eaa4}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Operational Research Society}
+      \field{number}{9}
+      \field{title}{Heuristic Methods Applied to Orienteering}
+      \field{volume}{35}
+      \field{year}{1984}
+      \field{pages}{797\bibrangedash 809}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1057/jors.1984.162
+      \endverb
+    \endentry
+    \entry{vansteenwegen2011}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=85b194412e9df03e17681d032860a348}{%
+           family={Vansteenwegen},
+           familyi={V\bibinitperiod},
+           given={Pieter},
+           giveni={P\bibinitperiod}}}%
+        {{hash=a12b232103bb8e3adbe9d1a1185dbd6a}{%
+           family={Souffriau},
+           familyi={S\bibinitperiod},
+           given={Wouter},
+           giveni={W\bibinitperiod}}}%
+        {{hash=5a9ed2f22934edeaa22de8f98f74e717}{%
+           family={Van\bibnamedelima Oudheusden},
+           familyi={V\bibinitperiod\bibinitdelim O\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{5f53467d119fde5326dc5487055e020b}
+      \strng{fullhash}{cab8caca5dfaa07c0e61825849241257}
+      \strng{fullhashraw}{cab8caca5dfaa07c0e61825849241257}
+      \strng{bibnamehash}{cab8caca5dfaa07c0e61825849241257}
+      \strng{authorbibnamehash}{cab8caca5dfaa07c0e61825849241257}
+      \strng{authornamehash}{5f53467d119fde5326dc5487055e020b}
+      \strng{authorfullhash}{cab8caca5dfaa07c0e61825849241257}
+      \strng{authorfullhashraw}{cab8caca5dfaa07c0e61825849241257}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{1}
+      \field{title}{The Orienteering Problem: A Survey}
+      \field{volume}{209}
+      \field{year}{2011}
+      \field{pages}{1\bibrangedash 10}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1016/j.ejor.2010.03.045
+      \endverb
+    \endentry
+    \entry{zitzler1999}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=69e40d953c66ad25defd15441930b1f3}{%
+           family={Zitzler},
+           familyi={Z\bibinitperiod},
+           given={Eckart},
+           giveni={E\bibinitperiod}}}%
+        {{hash=443849b4c8bfc03386052ff0243f508c}{%
+           family={Thiele},
+           familyi={T\bibinitperiod},
+           given={Lothar},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{e94333fff8d48a109f60b9b8f74c9151}
+      \strng{fullhash}{e94333fff8d48a109f60b9b8f74c9151}
+      \strng{fullhashraw}{e94333fff8d48a109f60b9b8f74c9151}
+      \strng{bibnamehash}{e94333fff8d48a109f60b9b8f74c9151}
+      \strng{authorbibnamehash}{e94333fff8d48a109f60b9b8f74c9151}
+      \strng{authornamehash}{e94333fff8d48a109f60b9b8f74c9151}
+      \strng{authorfullhash}{e94333fff8d48a109f60b9b8f74c9151}
+      \strng{authorfullhashraw}{e94333fff8d48a109f60b9b8f74c9151}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Evolutionary Computation}
+      \field{number}{4}
+      \field{title}{Multiobjective Evolutionary Algorithms: A Comparative Case Study and the Strength {Pareto} Approach}
+      \field{volume}{3}
+      \field{year}{1999}
+      \field{pages}{257\bibrangedash 271}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1109/4235.797969
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

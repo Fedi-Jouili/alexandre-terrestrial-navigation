@@ -1,0 +1,15 @@
+cas,leg_id,de,vers,cours_d_eau_coupes,noms,distance_orthodromique_km
+HK,HK-a,KAP,HK4,0,,98.0
+HK,HK-b,HK4,DRA,0,,98.0
+HK,HK-c,DRA,AOR,0,,105.0
+HK,HK-d,AOR,BAC,0,,70.3
+GD,GD-c1,PAT,ARA,1,Indus,129.3
+GD,GD-c2,ARA,RHA,0,,133.9
+GD,GD-c3,RHA,GED,0,,260.9
+GD,GD-c4,GED,CAR,0,,687.1
+GD,GD-i1,PAT,KAN,1,Indus,800.5
+GD,GD-i2,KAN,PRO,1,Helmand,345.6
+GD,GD-i3,PRO,CAR,0,,731.0
+PG,PG-1,SUS,PGA,0,,418.8
+PG,PG-2,PGA,PER,0,,96.0
+PG,PG-3,SUS,PER,0,,507.8

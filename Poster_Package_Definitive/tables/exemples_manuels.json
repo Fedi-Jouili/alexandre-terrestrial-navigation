@@ -1,0 +1,247 @@
+{
+ "M1": {
+  "enonce": "réseau S, A, B, T ; vitesse 30 km/j ; eau emportée 4 jours ; eau en S, B, T ; arcs S–A 90 km, A–T 90 km, S–B 150 km, B–T 60 km, S–T 240 km",
+  "calcul_manuel": {
+   "par A": {
+    "jours": 6,
+    "deficit_eau": 2
+   },
+   "par B": {
+    "jours": 7,
+    "deficit_eau": 1
+   },
+   "direct": {
+    "jours": 8,
+    "deficit_eau": 4
+   }
+  },
+  "detail_manuel": [
+   "par A : 3 + 3 = 6 jours ; arrivée en A avec 1 jour d'eau, A–T en demande 3 : 2 jours sans eau",
+   "par B : 5 + 2 = 7 jours ; S–B dépasse l'autonomie d'1 jour ; plein en B ; B–T : 0",
+   "direct : 8 jours ; 8 − 4 = 4 jours sans eau"
+  ],
+  "simulation": {
+   "par A": [
+    6,
+    2
+   ],
+   "par B": [
+    7,
+    1
+   ],
+   "direct": [
+    8,
+    4
+   ]
+  },
+  "accord_simulation": true,
+  "front_etiquetage": [
+   [
+    6,
+    2
+   ],
+   [
+    7,
+    1
+   ]
+  ],
+  "front_plne": [
+   [
+    6,
+    2
+   ],
+   [
+    7,
+    1
+   ]
+  ],
+  "front_manuel": [
+   [
+    6,
+    2
+   ],
+   [
+    7,
+    1
+   ]
+  ],
+  "accord_front": true,
+  "pareto_manuel": {
+   "par A": true,
+   "par B": true,
+   "direct": false
+  }
+ },
+ "M2": {
+  "enonce": "un arc de 120 km ; neige pendant la période 1 (jours 0–29) avec s = 0,1 ; 30 jours de vivres",
+  "calcul_manuel": {
+   "sans_attente_jours": 40,
+   "sans_attente_faisable": false,
+   "attente_jours": 30,
+   "arrivee": 34
+  },
+  "sans_attente_jours": 40,
+  "sans_attente_jours_sans_vivres": 10,
+  "etiquetage": {
+   "arrivee": 34,
+   "attente": 30
+  },
+  "plne": {
+   "arrivee": 34,
+   "attente": 30
+  },
+  "accord": true
+ },
+ "M3": {
+  "enonce": "chaîne S–A–B–C–T, arcs de 300, 450, 360 et 420 km à 30 km/j, soit 10, 15, 12 et 14 jours ; 30 jours de vivres emportés au plus ; vivres seulement en S et T ; coût d'un jour livré = distance de S au dépôt (jour·km)",
+  "calcul_manuel": {
+   "livraisons": {
+    "A": 10,
+    "B": 11
+   },
+   "cout": 11250,
+   "raisonnement": "51 jours de besoin − 30 emportés = 21 jours à livrer ; on remplit A (10 j, 300 km) puis B juste assez pour finir (11 j, 750 km) : 3 000 + 8 250 = 11 250",
+   "duaux_besoin": {
+    "a1": 300,
+    "a2": 750,
+    "a3": 750,
+    "a4": 750
+   },
+   "duaux_capacite": {
+    "S": -300,
+    "A": -450,
+    "B": 0,
+    "C": 0
+   }
+  },
+  "glop": {
+   "cout": 11249.999999999998,
+   "livraisons": {
+    "A": 10.0,
+    "B": 10.999999999999996
+   },
+   "duaux_besoin": {
+    "a1": 300.0,
+    "a2": 750.0,
+    "a3": 750.0,
+    "a4": 750.0
+   },
+   "duaux_capacite": {
+    "S": -300.0,
+    "A": -450.0,
+    "B": 0.0,
+    "C": 0.0
+   }
+  },
+  "differences_finies": {
+   "besoin": {
+    "a1": 300.0000000010914,
+    "a2": 749.999999998181,
+    "a3": 750.0,
+    "a4": 750.0
+   },
+   "capacite": {
+    "S": -299.9999999992724,
+    "A": -450.0000000025466,
+    "B": 0.0,
+    "C": 0.0
+   }
+  },
+  "dual_explicite": {
+   "faisable": true,
+   "primal": 11250.0,
+   "dual": 11250.0,
+   "ecart_dualite": 0.0,
+   "u": [
+    -0.0,
+    300.0,
+    750.0,
+    750.0
+   ],
+   "v": [
+    -300.0,
+    -450.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -750.0
+   ],
+   "x": [
+    30.0,
+    30.0,
+    26.0,
+    14.0,
+    30.0,
+    10.0,
+    11.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ecarts_complementaires_max": 0.0,
+   "iterations_primal": 4
+  },
+  "accord": true,
+  "grand_M": [
+   {
+    "max_depots": 0,
+    "faisable": false,
+    "cout": null,
+    "depots": null
+   },
+   {
+    "max_depots": 1,
+    "faisable": true,
+    "cout": 15750.0,
+    "depots": [
+     "B"
+    ]
+   },
+   {
+    "max_depots": 2,
+    "faisable": true,
+    "cout": 11250.0,
+    "depots": [
+     "A",
+     "B"
+    ]
+   },
+   {
+    "max_depots": 3,
+    "faisable": true,
+    "cout": 11250.0,
+    "depots": [
+     "A",
+     "B"
+    ]
+   }
+  ],
+  "force_brute": [
+   {
+    "max_depots": 0,
+    "faisable": false,
+    "cout": null
+   },
+   {
+    "max_depots": 1,
+    "faisable": true,
+    "cout": 15750.0
+   },
+   {
+    "max_depots": 2,
+    "faisable": true,
+    "cout": 11250.0
+   },
+   {
+    "max_depots": 3,
+    "faisable": true,
+    "cout": 11250.0
+   }
+  ],
+  "accord_grand_M": true
+ }
+}

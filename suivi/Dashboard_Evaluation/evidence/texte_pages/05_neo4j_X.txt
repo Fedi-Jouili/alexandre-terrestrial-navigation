@@ -1,0 +1,200 @@
+Graphe de provenance (Neo4j)
+Qui dit quoi, où, et avec quelle preuve : la base relie lieux, événements, sources, passages, mentions et conditions de testabilité
+
+Données historiquesQ1 · Q4
+
+Base Neo4j 5.26.35 (community) en service : 10 974 nœuds, 38 299 relations. Les résultats ci-dessous sont calculés à la volée.
+
+1. Le modèle de graphe
+Army
+ArmyDivision
+Author
+ConditionComponent
+Constraint
+DocumentedDecision
+HistoricalEvent
+HistoricalPeriod
+InformationGap
+Leg
+NarrativeSegment
+NetConstraint
+NetLeg
+NetNode
+NetVehicle
+NetZone
+Network
+Observation
+Parameter
+Passage
+Place
+ResistanceCriterion
+Resource
+Route
+Source
+TestabilityCondition
+Tradition
+VerifiedObservation
+WeatherZone
+WRITTEN_BY (24)
+BELONGS_TO_PERIOD (25)
+DOCUMENTED_BY (25)
+OCCURRED_AT (24)
+BELONGS_TO_PERIOD (30 136)
+HAS_OBSERVATION (8)
+MENTIONED_IN (100)
+HAS_OBSERVATION (92)
+IN_SOURCE (210)
+EXTRACTED_FROM (360)
+FROM_EVENT (24) · TO_EVENT (24)
+DOCUMENTS (91)
+DOCUMENTS (98)
+INFORMS (212)
+DUPLICATE_OF (3)
+IN_TRADITION (206)
+IN_TRADITION (8)
+AT_SEGMENT (10)
+AT_EVENT (5)
+AT_SEGMENT (3)
+EVIDENCED_BY (26)
+EVIDENCED_BY (10)
+COMPONENT_OF (20)
+MISSING_FOR (71)
+CONCERNS (22)
+CONCERNS (32)
+CONCERNS (8)
+AGREES_WITH (2)
+INFORMS (3)
+INFORMS (32)
+INFORMS (8)
+DEPARTS_FROM (14) · ARRIVES_AT (14)
+CROSSES (34)
+LOCATED_AT (36)
+FROM_SOURCE (22)
+ASSESSES (60)
+MEASURES (58)
+MEASURES (3)
+HAS_RESOURCE (34)
+APPLIES_TO (7)
+SUBJECT_TO (44)
+FOR_ARMY (5)
+HAS_LEG (14)
+IN_NETWORK (19)
+IN_NETWORK (46)
+IN_NETWORK (199)
+IN_NETWORK (345)
+DEPARTS_FROM (345) · ARRIVES_AT (345)
+CROSSES (345)
+IN_NETWORK (73)
+APPLIES_TO (73)
+SUBJECT_TO (938)
+Source : schéma calculé sur la base en service ; flèches : sens des relations, nombre entre parenthèses
+
+Relations entre nœuds d'un même type (non dessinées) : HistoricalEvent : FOLLOWED_BY (23) ; Place : GEOGRAPHIC_CONNECTION (3 160) ; VerifiedObservation : DUPLICATE_OF (37), NOT_COMPARABLE_WITH (24), DIVERGES_FROM (31), AGREES_WITH (28) ; Observation : AGREES_WITH (1).
+
+Lecture
+
+Les relations « documentaires » (DOCUMENTED_BY, EXTRACTED_FROM, IN_SOURCE, MENTIONED_IN…) portent toutes leur source (source_id). Les relations « d'analyse » (DIVERGES_FROM, AGREES_WITH, INFORMS…) traduisent notre lecture vérifiée, pas un fait de source. GEOGRAPHIC_CONNECTION reprend la relation non datée « connectsWith » du gazetteer Pleiades ; FOLLOWED_BY et les segments narratifs décrivent l'ordre du récit : aucune de ces relations n'est une route antique attestée.
+
+Nœuds par type
+
+base Neo4j en service
+
+Relations par type
+
+base Neo4j en service
+
+Validation de la base (2026-12-16T16:35:52) : VALIDÉ — 15 contrôles réussis sur 15 : connexion authentifiée, contraintes d'unicité, index, comptes identiques aux fichiers sources, rattachements_v2, statuts_v2_vocabulaire, provenance, types de relation classés, unicité des identifiants, orphelins justifiés, separation_historique_experimental, connexions non présentées comme routes, segments non présentés comme routes, idempotence du ré-import, requêtes scientifiques exécutées.
+
+{
+"connexion_et_authentification":true
+"contraintes_unicite":true
+"index":true
+"comparaison_sources_base":true
+"rattachements_v2":true
+"statuts_v2_vocabulaire":true
+"provenance_relations_documentaires":true
+"types_de_relation_connus":true
+"unicite_identifiants":true
+"orphelins":true
+"separation_historique_experimental":true
+"connexions_non_presentees_comme_routes":true
+"segments_non_presentes_comme_routes":true
+"idempotence_reimport":true
+"requetes_scientifiques":true
+}
+Source : neo4j/validation/validation_report.json (tools/neo4j_validate.py)
+2. Explorer le voisinage d'une entité
+
+Type d'entité
+
+Entité
+
+Profondeur
+
+1
+
+2
+
+Chemins max.
+
+50
+
+10
+
+120
+
+Types de nœuds affichés
+
+HistoricalEvent
+HistoricalPeriod
+InformationGap
+NarrativeSegment
+Place
+Source
+Passage de l'Hellespont et visite d'Ili…
+Bataille du Granique
+Campagnes d Alexandre (334-323 av. J.-C…
+Source
+Ilium/Troia
+E01->E02
+D
+P
+HistoricalEvent
+HistoricalPeriod
+Source
+Place
+NarrativeSegment
+InformationGap
+BELONGS_TO_PERIOD
+DOCUMENTED_BY
+OCCURRED_AT
+FOLLOWED_BY
+FROM_EVENT
+CONCERNS
+CONCERNS
+
+8 nœuds, 7 relations (sous-graphe borné à 50 chemins de longueur ≤ 1 ; la base entière n'est jamais transférée au navigateur). Survoler un nœud affiche ses propriétés.
+
+Provenance des relations affichées
+
+3. Requêtes scientifiques documentées
+
+Requête
+
+Question. Sur quels passages, de quelles œuvres et de quels auteurs repose une condition donnée ?
+Fonctionnement. Parcours de chemins à cinq sauts auteur → œuvre → passage → mention → condition : c'est le type de requête qu'une base relationnelle exprime mal (P2-16).
+Limites. Seules les mentions classées sont reliées à une condition.
+
+Condition
+
+keyboard_arrow_right
+
+Texte Cypher
+
+62 lignes — base Neo4j en service
+
+Exporter le résultat (CSV)
+
+Limites
+
+Neo4j est ici un registre de provenance interrogeable : il ne calcule pas d'itinéraire et ne classe aucun lieu. Sa valeur est de rendre chaque affirmation du projet traçable jusqu'au passage de la source.
