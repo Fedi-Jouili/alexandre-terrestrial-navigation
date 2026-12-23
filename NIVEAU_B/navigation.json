@@ -1,0 +1,158 @@
+[
+ {
+  "etape": "accueil_clavier",
+  "url": "/cartographie?vue=civil",
+  "largeur": 1440,
+  "debord": 0,
+  "erreurs": [],
+  "exceptions": 0,
+  "absente": false,
+  "preuve": true,
+  "calcul": false,
+  "tableaux": [
+   "A · Composition du parcours",
+   "B · Composition du parcours",
+   "Compromis de durée et d’exposition",
+   "Étapes retenues dans l’ordre",
+   "Extrémités des tracés"
+  ],
+  "titres": [
+   "Carte des trajets civils A et B",
+   "Fronts de durée et exposition"
+  ],
+  "focus": "BODY",
+  "selection": true,
+  "accessible": 5,
+  "texte": "Comparer deux trajets civils\nTransport civil · durée et exposition au climat sec\n\nSimulations de caravane dans l’espace d’Alexandre. Les sou"
+ },
+ {
+  "etape": "calcul_clavier",
+  "url": "/cartographie?vue=civil",
+  "largeur": 1440,
+  "debord": 0,
+  "erreurs": [],
+  "exceptions": 0,
+  "absente": false,
+  "preuve": true,
+  "calcul": true,
+  "tableaux": [
+   "A · Composition du parcours",
+   "B · Composition du parcours",
+   "Compromis de durée et d’exposition",
+   "Étapes retenues dans l’ordre",
+   "Extrémités des tracés"
+  ],
+  "titres": [
+   "Carte des trajets civils A et B",
+   "Fronts de durée et exposition"
+  ],
+  "focus": "BUTTON",
+  "selection": true,
+  "accessible": 5,
+  "texte": "Comparer deux trajets civils\nTransport civil · durée et exposition au climat sec\n\nSimulations de caravane dans l’espace d’Alexandre. Les sou"
+ },
+ {
+  "etape": "tableaux_clavier",
+  "url": "/cartographie?vue=civil",
+  "largeur": 1440,
+  "debord": 0,
+  "erreurs": [],
+  "exceptions": 0,
+  "absente": false,
+  "preuve": true,
+  "calcul": true,
+  "tableaux": [
+   "A · Composition du parcours",
+   "B · Composition du parcours",
+   "Compromis de durée et d’exposition",
+   "Étapes retenues dans l’ordre",
+   "Extrémités des tracés"
+  ],
+  "titres": [
+   "Carte des trajets civils A et B",
+   "Fronts de durée et exposition"
+  ],
+  "focus": "A · Composition du parcours",
+  "selection": true,
+  "accessible": 5,
+  "texte": "Comparer deux trajets civils\nTransport civil · durée et exposition au climat sec\n\nSimulations de caravane dans l’espace d’Alexandre. Les sou"
+ },
+ {
+  "etape": "direct_320",
+  "url": "/cartographie?vue=civil",
+  "largeur": 320,
+  "debord": 0,
+  "erreurs": [],
+  "exceptions": 0,
+  "absente": false,
+  "preuve": true,
+  "calcul": false,
+  "tableaux": [
+   "A · Composition du parcours",
+   "B · Composition du parcours",
+   "Compromis de durée et d’exposition",
+   "Étapes retenues dans l’ordre",
+   "Extrémités des tracés"
+  ],
+  "titres": [
+   "Carte des trajets civils A et B",
+   "Fronts de durée et exposition"
+  ],
+  "focus": "BODY",
+  "selection": true,
+  "accessible": 5,
+  "texte": "Comparer deux trajets civils\nTransport civil · durée et exposition au climat sec\n\nSimulations de caravane dans l’espace d’Alexandre. Les sou"
+ },
+ {
+  "etape": "direct_420",
+  "url": "/cartographie?vue=civil",
+  "largeur": 420,
+  "debord": 0,
+  "erreurs": [],
+  "exceptions": 0,
+  "absente": false,
+  "preuve": true,
+  "calcul": false,
+  "tableaux": [
+   "A · Composition du parcours",
+   "B · Composition du parcours",
+   "Compromis de durée et d’exposition",
+   "Étapes retenues dans l’ordre",
+   "Extrémités des tracés"
+  ],
+  "titres": [
+   "Carte des trajets civils A et B",
+   "Fronts de durée et exposition"
+  ],
+  "focus": "BODY",
+  "selection": true,
+  "accessible": 5,
+  "texte": "Comparer deux trajets civils\nTransport civil · durée et exposition au climat sec\n\nSimulations de caravane dans l’espace d’Alexandre. Les sou"
+ },
+ {
+  "etape": "direct_1440",
+  "url": "/cartographie?vue=civil",
+  "largeur": 1440,
+  "debord": 0,
+  "erreurs": [],
+  "exceptions": 0,
+  "absente": false,
+  "preuve": true,
+  "calcul": false,
+  "tableaux": [
+   "A · Composition du parcours",
+   "B · Composition du parcours",
+   "Compromis de durée et d’exposition",
+   "Étapes retenues dans l’ordre",
+   "Extrémités des tracés"
+  ],
+  "titres": [
+   "Carte des trajets civils A et B",
+   "Fronts de durée et exposition"
+  ],
+  "focus": "BODY",
+  "selection": true,
+  "accessible": 5,
+  "texte": "Comparer deux trajets civils\nTransport civil · durée et exposition au climat sec\n\nSimulations de caravane dans l’espace d’Alexandre. Les sou"
+ }
+]

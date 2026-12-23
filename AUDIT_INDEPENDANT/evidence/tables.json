@@ -1,0 +1,141 @@
+{
+ "orbis_noeuds": {
+  "emprise": [
+   0.0,
+   0.0,
+   42.219,
+   47.2678
+  ],
+  "origine_fausse": 23
+ },
+ "orbis_aretes": {
+  "emprise": [
+   0.0,
+   0.0,
+   42.219,
+   47.2678
+  ],
+  "origine_fausse": 102,
+  "km_plus_courts_vol_oiseau": 236
+ },
+ "economic_indicators": {
+  "dimensions": [
+   [
+    46,
+    7
+   ],
+   [
+    46,
+    7
+   ]
+  ],
+  "memes_colonnes": true,
+  "vides": 46,
+  "doublons": 0
+ },
+ "geographical_features": {
+  "dimensions": [
+   [
+    69,
+    6
+   ],
+   [
+    69,
+    6
+   ]
+  ],
+  "memes_colonnes": true,
+  "vides": 46,
+  "doublons": 0
+ },
+ "historical_connections": {
+  "dimensions": [
+   [
+    4491,
+    9
+   ],
+   [
+    4491,
+    9
+   ]
+  ],
+  "memes_colonnes": true,
+  "vides": 13404,
+  "doublons": 19
+ },
+ "historical_events": {
+  "dimensions": [
+   [
+    25,
+    22
+   ],
+   [
+    25,
+    22
+   ]
+  ],
+  "memes_colonnes": true,
+  "vides": 20,
+  "doublons": 0
+ },
+ "historical_observations": {
+  "dimensions": [
+   [
+    8,
+    13
+   ],
+   [
+    8,
+    13
+   ]
+  ],
+  "memes_colonnes": true,
+  "vides": 4,
+  "doublons": 0
+ },
+ "places": {
+  "dimensions": [
+   [
+    9040,
+    14
+   ],
+   [
+    9040,
+    14
+   ]
+  ],
+  "memes_colonnes": true,
+  "vides": 8683,
+  "doublons": 0
+ },
+ "place_names": {
+  "dimensions": [
+   [
+    14034,
+    8
+   ],
+   [
+    14034,
+    8
+   ]
+  ],
+  "memes_colonnes": true,
+  "vides": 15633,
+  "doublons": 0
+ },
+ "sources": {
+  "dimensions": [
+   [
+    34,
+    17
+   ],
+   [
+    34,
+    17
+   ]
+  ],
+  "memes_colonnes": true,
+  "vides": 12,
+  "doublons": 0
+ }
+}

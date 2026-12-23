@@ -1,0 +1,31 @@
+﻿n,seed,methode,avant,apres,perdus,ajoutes,identique
+9,0,Somme pondérée (PLNE),3,3,[],[],True
+9,0,Epsilon-contrainte (PLNE),9,9,[],[],True
+9,1,Somme pondérée (PLNE),7,7,[],[],True
+9,1,Epsilon-contrainte (PLNE),14,14,[],[],True
+9,2,Somme pondérée (PLNE),5,5,"[(21.72, 17.63, 325.0)]","[(np.float64(21.72), np.float64(17.63), np.float64(322.3))]",False
+9,2,Epsilon-contrainte (PLNE),12,12,[],[],True
+9,3,Somme pondérée (PLNE),6,6,[],[],True
+9,3,Epsilon-contrainte (PLNE),17,17,[],[],True
+9,4,Somme pondérée (PLNE),6,6,[],[],True
+9,4,Epsilon-contrainte (PLNE),15,15,[],[],True
+11,0,Somme pondérée (PLNE),7,7,[],[],True
+11,0,Epsilon-contrainte (PLNE),14,14,[],[],True
+11,1,Somme pondérée (PLNE),7,7,[],[],True
+11,1,Epsilon-contrainte (PLNE),21,21,[],[],True
+11,2,Somme pondérée (PLNE),12,12,[],[],True
+11,2,Epsilon-contrainte (PLNE),20,20,[],[],True
+11,3,Somme pondérée (PLNE),8,8,[],[],True
+11,3,Epsilon-contrainte (PLNE),17,17,[],[],True
+11,4,Somme pondérée (PLNE),11,11,[],[],True
+11,4,Epsilon-contrainte (PLNE),25,25,"[(36.96, 36.79, 393.8)]","[(np.float64(36.96), np.float64(36.79), np.float64(390.5))]",False
+13,0,Somme pondérée (PLNE),7,7,[],[],True
+13,0,Epsilon-contrainte (PLNE),20,20,[],[],True
+13,1,Somme pondérée (PLNE),13,13,[],[],True
+13,1,Epsilon-contrainte (PLNE),23,23,[],[],True
+13,2,Somme pondérée (PLNE),10,10,[],[],True
+13,2,Epsilon-contrainte (PLNE),18,18,[],[],True
+13,3,Somme pondérée (PLNE),12,12,[],[],True
+13,3,Epsilon-contrainte (PLNE),27,27,[],[],True
+13,4,Somme pondérée (PLNE),10,10,[],[],True
+13,4,Epsilon-contrainte (PLNE),17,17,[],[],True

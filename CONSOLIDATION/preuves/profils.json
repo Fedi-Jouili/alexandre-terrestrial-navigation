@@ -1,0 +1,37 @@
+{
+ "gel": "cb7270303cb1734c7def37a48c10b028fdb50a1fe818917bce9c5f784a78ff97",
+ "controles": {
+  "S1": {
+   "etapes": 117050,
+   "positions": 26727826,
+   "segments": 61464,
+   "ecarts": 0,
+   "sha_etapes": "944f231a050f2ebbdd0f42abaeaef38d1107cd6857cb10e36ba6627efda9005d",
+   "sha_segments": "ce4c9ba8708e0dbc5b41f54a6336eeec6ef26a426c759803d179bfd2534d87ae"
+  },
+  "S2": {
+   "etapes": 626,
+   "positions": 1080,
+   "segments": 628,
+   "ecarts": 0,
+   "sha_etapes": "38f94fce1852f4f95ccd90d505e205a8faa72c47ebf871104a53f15f7cf40d1e",
+   "sha_segments": "25b435ace2715c123b055b70da16a480365ae5d1b457d9bc040f6be44eac3716"
+  },
+  "S3": {
+   "etapes": 31306,
+   "positions": 5161934,
+   "segments": 13933,
+   "ecarts": 0,
+   "sha_etapes": "a2f7d892168c683b4ef5c68f34062ffa26fe43b5a63fca0a380d1a2c777b7aec",
+   "sha_segments": "ed2f931395867eca30ef5dbf06656c19b60ce02d2f7fd0a0cf085c6bfcf2df78"
+  },
+  "X1": {
+   "etapes": 276,
+   "positions": 324,
+   "segments": 232,
+   "ecarts": 0,
+   "sha_etapes": "ee30087a8e46e224c874e6afcf0b6f7b4dbc51d9a81409a9996d574f56f6b0d5",
+   "sha_segments": "33bd19b002e8f0ef994b64554800217efee9decb91dbad0c608bf2fad2bfd229"
+  }
+ }
+}

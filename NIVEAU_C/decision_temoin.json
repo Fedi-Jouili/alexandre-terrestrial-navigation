@@ -1,0 +1,13 @@
+{
+  "prediction": "57bfe007726a6fd69c5050b1209505ea5f29ea72a6754276f09845db5d887c5b",
+  "temoin": [
+    "pleiades:678301",
+    "pleiades:687928"
+  ],
+  "codage_local": "non concluant",
+  "motif": "distance manquante et périmètre des segments ambigu",
+  "milles_retenus": null,
+  "verdict_metrique": null,
+  "codage_independant_recu": false,
+  "autre_trajet_recherche": false
+}

@@ -1,0 +1,7 @@
+{
+ "mode": "fichiers",
+ "port": "49331",
+ "base_accessible": false,
+ "pilote": 0,
+ "serveur_arrete": true
+}

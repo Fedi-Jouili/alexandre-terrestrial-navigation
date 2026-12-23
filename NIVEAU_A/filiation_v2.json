@@ -1,0 +1,89 @@
+{
+  "candidats_examines": 506,
+  "ecarts_initiaux": [
+    {
+      "fichier": "suivi/Audit/10_DM2_Experimental_Protocol.md",
+      "gel": "adcd0570d8ac64ff465aab7f42000472a747f368af744f8cccca5536447855c1",
+      "actuel": "82e4b267620a148d630122562d7195ce37b6f01f29b02171fe111c15916548e8",
+      "HEAD_conforme": "False",
+      "revisions": "1",
+      "version_retrouvee": "",
+      "candidats": [
+        {
+          "source": "experiments/PROTOCOL_v2.md",
+          "format": "brut"
+        },
+        {
+          "source": "suivi/Audit/archive/10_DM2_Experimental_Protocol_v1.0_2026-12-11.md",
+          "format": "brut"
+        },
+        {
+          "source": "archive/diffusion/RO_sources.zip!RO/experiments/PROTOCOL_v2.md",
+          "format": "brut"
+        },
+        {
+          "source": "e5b81389fd46180cecfd1a586e8c306eb19867be experiments/PROTOCOL_v2.md",
+          "format": "brut"
+        }
+      ],
+      "journal": [
+        "84c5348 2026-12-18"
+      ]
+    },
+    {
+      "fichier": "experiments/run_e2.py",
+      "gel": "652c3c868f8051fde5a0e4daf12be7950aaddbbfbd100a15c9a5209dac45f78b",
+      "actuel": "dfa152329e35a4da48fcd2571a94c77eba1ce5faac507480b6e7f8747eb3815e",
+      "HEAD_conforme": "False",
+      "revisions": "1",
+      "version_retrouvee": "",
+      "candidats": [],
+      "journal": [
+        "84c5348 2026-12-18"
+      ]
+    },
+    {
+      "fichier": "src/optimization/testability.py",
+      "gel": "f3ae45bb56aba38798491ff64f00cb166256b638f47921e7814ca5600749b213",
+      "actuel": "94c8f4700ceb095c6ea92ca1ee6e24f277ac7f19eac14116d273201a41f07237",
+      "HEAD_conforme": "False",
+      "revisions": "1",
+      "version_retrouvee": "",
+      "candidats": [],
+      "journal": [
+        "84c5348 2026-12-18"
+      ]
+    },
+    {
+      "fichier": "tests/test_testability.py",
+      "gel": "82f52acfd11ea3e4a91430f77082a66be9048b1674c8fab0de367a794cab6828",
+      "actuel": "379800d169d46453ef0906c1a0cf445ca40471216880d5c7d7c8b8286f53cf5e",
+      "HEAD_conforme": "False",
+      "revisions": "1",
+      "version_retrouvee": "",
+      "candidats": [],
+      "journal": [
+        "84c5348 2026-12-18"
+      ]
+    },
+    {
+      "fichier": "requirements.txt",
+      "gel": "59f6cfa89e074138d1363dd70bb181d1231ec1b432985d3228d35378304cd22e",
+      "actuel": "bdbeed147a7f154bbffc82a8f599ce8ef4b937e361a6e2b7fdc75c3411dac5dd",
+      "HEAD_conforme": "False",
+      "revisions": "1",
+      "version_retrouvee": "",
+      "candidats": [],
+      "journal": [
+        "84c5348 2026-12-18"
+      ]
+    }
+  ],
+  "evolution_A": {
+    "fichier": "src/optimization/exact.py",
+    "avant": "41a9a2f92205a111860f99aaf9d648140b14cc8e39d40e77f0940958e600a80e",
+    "apres": "0cb8d64c7acee08dbe83d1c7bf5c4c88b77a0039963686a559a909003f0b3db8",
+    "raison": "M04 résolution lexicographique",
+    "original": "sources_avant.zip"
+  }
+}

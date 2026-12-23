@@ -1,0 +1,32 @@
+{
+  "code": "X1",
+  "lieux": 39,
+  "sans_terre": 0,
+  "composantes_terrestres": 1,
+  "initial": 122,
+  "nouveau": 122,
+  "inter_avant": 0,
+  "inter_apres": 0,
+  "retirees": 0,
+  "proposees": 0,
+  "conflit_documentaire": 0,
+  "hypothese_retiree": 0,
+  "hypothese_ajoutee": 0,
+  "sans_corridor": 0,
+  "avant": {
+    "composantes": [
+      39
+    ],
+    "isoles": 0,
+    "passage": true,
+    "directions": 244
+  },
+  "apres": {
+    "composantes": [
+      39
+    ],
+    "isoles": 0,
+    "passage": true,
+    "directions": 244
+  }
+}

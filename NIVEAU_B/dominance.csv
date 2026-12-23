@@ -1,0 +1,7 @@
+﻿scenario,variante,paires,manques_transitifs,triplets,paires_tous_criteres,inconnues
+enveloppe,principale,1,0,[],1,9
+enveloppe,V1_sans_R4,2,0,[],1,2
+enveloppe,V2_sans_R5,1,0,[],1,1
+enveloppe,V3_sans_R1_batailles,1,0,[],0,13
+arrien,principale,2,0,[],0,6
+vulgate,principale,1,0,[],1,4

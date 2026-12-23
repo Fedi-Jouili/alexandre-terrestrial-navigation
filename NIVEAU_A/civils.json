@@ -1,0 +1,326 @@
+{
+ "S3": {
+  "1": {
+   "points": 1,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 2,
+    "cible": 50,
+    "pearson": null,
+    "cv_ratio": null,
+    "proportionnels": true
+   },
+   "plus_rapide": {
+    "heures": 31.97,
+    "capacite": 35,
+    "ecart": -3.03,
+    "depassements": 1,
+    "plafond_etapes": 6
+   }
+  },
+  "4": {
+   "points": 1,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 2,
+    "cible": 50,
+    "pearson": null,
+    "cv_ratio": null,
+    "proportionnels": true
+   },
+   "plus_rapide": {
+    "heures": 31.97,
+    "capacite": 35,
+    "ecart": -3.03,
+    "depassements": 1,
+    "plafond_etapes": 6
+   }
+  },
+  "7": {
+   "points": 1,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 2,
+    "cible": 50,
+    "pearson": 1.0,
+    "cv_ratio": 0.0,
+    "proportionnels": true
+   },
+   "plus_rapide": {
+    "heures": 31.97,
+    "capacite": 35,
+    "ecart": -3.03,
+    "depassements": 1,
+    "plafond_etapes": 6
+   }
+  },
+  "10": {
+   "points": 1,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 2,
+    "cible": 50,
+    "pearson": null,
+    "cv_ratio": null,
+    "proportionnels": true
+   },
+   "plus_rapide": {
+    "heures": 31.97,
+    "capacite": 35,
+    "ecart": -3.03,
+    "depassements": 1,
+    "plafond_etapes": 6
+   }
+  }
+ },
+ "S2": {
+  "1": {
+   "points": 0,
+   "motif": "graphe",
+   "H2": {
+    "n": 0,
+    "examines": 0,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 0,
+    "cible": 50
+   },
+   "plus_rapide": null
+  },
+  "4": {
+   "points": 0,
+   "motif": "graphe",
+   "H2": {
+    "n": 0,
+    "examines": 0,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 0,
+    "cible": 50
+   },
+   "plus_rapide": null
+  },
+  "7": {
+   "points": 0,
+   "motif": "graphe",
+   "H2": {
+    "n": 0,
+    "examines": 0,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 0,
+    "cible": 50
+   },
+   "plus_rapide": null
+  },
+  "10": {
+   "points": 0,
+   "motif": "graphe",
+   "H2": {
+    "n": 0,
+    "examines": 0,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 0,
+    "cible": 50
+   },
+   "plus_rapide": null
+  }
+ },
+ "X1": {
+  "1": {
+   "points": 1,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 2,
+    "cible": 50,
+    "pearson": null,
+    "cv_ratio": null,
+    "proportionnels": true
+   },
+   "plus_rapide": {
+    "heures": 345.18,
+    "capacite": 343,
+    "ecart": 2.18,
+    "depassements": 5,
+    "plafond_etapes": 54
+   }
+  },
+  "4": {
+   "points": 1,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 10,
+    "cible": 50,
+    "pearson": 0.5898635629901334,
+    "cv_ratio": 0.02102761797854968,
+    "proportionnels": false
+   },
+   "plus_rapide": {
+    "heures": 345.18,
+    "capacite": 343,
+    "ecart": 2.18,
+    "depassements": 5,
+    "plafond_etapes": 54
+   }
+  },
+  "7": {
+   "points": 9,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 2,
+    "cible": 50,
+    "pearson": 1.0,
+    "cv_ratio": 0.0,
+    "proportionnels": true
+   },
+   "plus_rapide": {
+    "heures": 345.18,
+    "capacite": 343,
+    "ecart": 2.18,
+    "depassements": 5,
+    "plafond_etapes": 54
+   }
+  },
+  "10": {
+   "points": 17,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 21,
+    "cible": 50,
+    "pearson": 0.7865175950259998,
+    "cv_ratio": 0.015571954101868261,
+    "proportionnels": false
+   },
+   "plus_rapide": {
+    "heures": 347.53,
+    "capacite": 343,
+    "ecart": 4.53,
+    "depassements": 5,
+    "plafond_etapes": 54
+   }
+  }
+ },
+ "S1": {
+  "1": {
+   "points": 5,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 6,
+    "cible": 50,
+    "pearson": 0.05279842599459383,
+    "cv_ratio": 0.04117475951823136,
+    "proportionnels": false
+   },
+   "plus_rapide": {
+    "heures": 747.09,
+    "capacite": 693,
+    "ecart": 54.09,
+    "depassements": 25,
+    "plafond_etapes": 124
+   }
+  },
+  "4": {
+   "points": 5,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 7,
+    "cible": 50,
+    "pearson": null,
+    "cv_ratio": 0.038457999196894056,
+    "proportionnels": false
+   },
+   "plus_rapide": {
+    "heures": 717.38,
+    "capacite": 686,
+    "ecart": 31.38,
+    "depassements": 17,
+    "plafond_etapes": 115
+   }
+  },
+  "7": {
+   "points": 42,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 1,
+    "cible": 50,
+    "pearson": null,
+    "cv_ratio": 0.0,
+    "proportionnels": true
+   },
+   "plus_rapide": {
+    "heures": 714.37,
+    "capacite": 686,
+    "ecart": 28.37,
+    "depassements": 16,
+    "plafond_etapes": 114
+   }
+  },
+  "10": {
+   "points": 3,
+   "motif": "solution",
+   "H2": {
+    "n": 50,
+    "examines": 50,
+    "fermes": 0,
+    "hors_horizon": 0,
+    "vecteurs": 8,
+    "cible": 50,
+    "pearson": null,
+    "cv_ratio": 0.0929648302092,
+    "proportionnels": false
+   },
+   "plus_rapide": {
+    "heures": 714.68,
+    "capacite": 686,
+    "ecart": 28.68,
+    "depassements": 16,
+    "plafond_etapes": 114
+   }
+  }
+ }
+}

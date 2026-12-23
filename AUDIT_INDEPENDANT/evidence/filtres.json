@@ -1,0 +1,245 @@
+{
+ "url": "http://127.0.0.1:8501",
+ "navigateur": "Edge sans interface, émulation CDP",
+ "pages": [],
+ "actions": [
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSelectbox|Réseau expérimental (lu dans Neo4j)|0",
+   "avant": [
+    "Réseau expérimental (lu dans Neo4j)",
+    [
+     [
+      "text",
+      "NET-SAISON — Col saisonnier contre plaine",
+      false
+     ]
+    ],
+    1
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stMultiSelect|type d'épisode|0",
+   "avant": [
+    "type d'épisode\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège\nséjour",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    9
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+   "avant": [
+    "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)\n\nK-FERM\nK-NEIGE",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    4
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|trajectoires affichées|0",
+   "avant": [
+    "trajectoires affichées\n\ndurée minimale (rouge)\ndéficit minimal (vert)\npoint choisi du front (orange)",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    5
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSlider|point du front de Pareto|0",
+   "avant": [
+    "point du front de Pareto\n\n1 : jour 10, 2 j sans eau\n\n1 : jour 10, 2 j sans eau\n\n2 : jour 64, 0 j sans eau",
+    [
+     [
+      "range",
+      "0",
+      false
+     ]
+    ],
+    0
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stCheckbox|Appliquer aussi les budgets à la somme pondérée|0",
+   "avant": [
+    "Appliquer aussi les budgets à la somme pondérée",
+    [
+     [
+      "checkbox",
+      "on",
+      false
+     ]
+    ],
+    0
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stMultiSelect|Types de nœuds affichés|0",
+   "avant": [
+    "Types de nœuds affichés\n\nHistoricalEvent\nHistoricalPeriod\nInformationGap\nNarrativeSegment\nPlace\nSource",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    8
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stMultiSelect|Type d'événement|0",
+   "avant": [
+    "Type d'événement\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège\nséjour",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    9
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stMultiSelect|Livre de l'Anabase d'Arrien|0",
+   "avant": [
+    "Livre de l'Anabase d'Arrien\n\n1\n2\n3\n4\n5\n6\n7",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    9
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stMultiSelect|ρ|0",
+   "avant": [
+    "ρ\n\n0.0\n0.5\n0.9",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    5
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stMultiSelect|β|0",
+   "avant": [
+    "β\n\n0.5\n1.0",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    4
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stMultiSelect|Blocs|0",
+   "avant": [
+    "Blocs\n\ncouches\nprincipal\nrobustesse",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    5
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "incertitude",
+   "onglet": "",
+   "widget": "stMultiSelect|Paramètres incertains|0",
+   "avant": [
+    "Paramètres incertains\n\nP\nD\nC",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    5
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "widget": "stMultiSelect|Auteurs|0",
+   "avant": [
+    "Auteurs\n\nArrien\nDiodore de Sicile\nHérodote\nJustin\nPline l'Ancien\nPlutarque\nQuinte-Curce\nStrabon\nXénophon",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    11
+   ],
+   "incident": "'NoneType' object is not subscriptable"
+  }
+ ]
+}

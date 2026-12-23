@@ -1,0 +1,44 @@
+{
+ "collectes": 480,
+ "executes": 458,
+ "hors_perimetre": [
+  "tests/test_civil.py::test_livrables_civils",
+  "tests/test_data.py::test_report_and_poster_quote_current_key_numbers",
+  "tests/test_final_report.py::test_chiffres_du_rapport_a_jour",
+  "tests/test_final_report.py::test_pdf_compile_et_plus_recent_que_la_source",
+  "tests/test_final_report.py::test_contenu_scientifique_present",
+  "tests/test_final_report.py::test_pdf_lisible_et_coherent",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[atteint tout le front]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[incertitude r\\xe9aliste]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[encadr]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[DM1]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[DM2]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[ V1 ]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[ V2 ]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[ V3 ]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[(v2)]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[(v3)]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[A7]",
+  "tests/test_final_report.py::test_affirmations_et_appellations_retirees[conqu\\xe9rant optimal]",
+  "tests/test_final_report.py::test_affirmations_en_prose_gardees_par_les_donnees",
+  "tests/test_poster_package.py::test_chiffres_du_dossier_egaux_au_recalcul",
+  "tests/test_poster_package.py::test_ressources_referencees_presentes_et_archive_integre",
+  "tests/test_poster_package.py::test_identite_problematique_et_absences"
+ ],
+ "statuts": {
+  "passed": 458
+ },
+ "retour": 0,
+ "secondes": 168.03,
+ "atteintes": 10587,
+ "lignes": 21466,
+ "pct": 49.32,
+ "python": "3.14.2",
+ "pytest": "9.2.0",
+ "repertoires": [
+  "src",
+  "experiments",
+  "dashboard",
+  "tools"
+ ]
+}

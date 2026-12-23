@@ -1,0 +1,7 @@
+{
+ "restauration": true,
+ "port_interface": "56797",
+ "interface": 0,
+ "reseaux_restaures": true,
+ "clone_arrete": true
+}

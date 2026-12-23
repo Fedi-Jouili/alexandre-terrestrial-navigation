@@ -1,0 +1,172 @@
+﻿carnet,cellule,ordre,sorties,debut,indicateurs
+01,4,1,1,"import sys, os, json, gzip, zipfile, hashlib, time, re, io, shutil, platform, importlib,",corr
+01,5,2,3,# ---- Racine du projet : on remonte depuis le dossier courant jusqu'à RO/,
+01,7,3,0,"pd.set_option(""display.max_columns"", 60)",save
+01,9,4,0,"PERIOD = (-334, -323)                        # années astronomiques négatives",save
+01,11,5,1,"DOWNLOAD_LOG = META / ""download_log.csv""",corr test connect
+01,13,6,2,"def S(source_id, name, institution, official_url, download_url, license_, fmt, geo, time",connect
+01,15,7,38,"urls = [(r.source_id, r.official_url) for r in SRC.itertuples() if str(r.official_url).s",
+01,17,8,2,QUERIES = {,duplicat
+01,20,9,53,DIRECT_FILES = [,test
+01,22,10,2,"def github_tree(owner, repo, branch=""master""):",groupby
+01,23,11,20,"# Sélection prudente : couches hydrographie/littoral/lieux/voies en GeoJSON/CSV, ≤ 40 Mo",
+01,25,12,3,"def github_dir(owner, repo, path):",test
+01,27,13,5,LOG = pd.read_csv(DOWNLOAD_LOG) if DOWNLOAD_LOG.exists() else pd.DataFrame(columns=LOG_C,groupby pd.read
+01,29,14,2,"SUCCESS = {""Téléchargé et validé"", ""Déjà disponible localement""}",groupby duplicat pd.read
+01,31,15,0,"SUBDIR2SRC = {""pleiades"": ""pleiades"", ""awmc"": ""awmc"", ""whg"": ""whg"", ""poleis"": ""poleis"", ",isna dropna duplicat pd.read
+01,33,16,92,"EXPLORED, ABSENT = [], []",
+01,36,17,1,"f_places = next((p for p in list_raw(""pleiades"") if ""places"" in p.name.lower() and p.nam",pd.read
+01,37,18,3,"def pick(df, *cands):",test isna
+01,39,19,6,"if P is not None and C[""types""]:",isna dropna save
+01,41,20,4,if P is not None:,save
+01,43,21,6,"f_names = next((p for p in list_raw(""pleiades"") if ""names"" in p.name.lower() and p.name.",test groupby save pd.read
+01,45,22,5,"def base_map(ax, title=""""):",save pd.read
+01,48,23,3,"ECON_SUBDIRS = [""pella"", ""nomisma"", ""coin_hoards"", ""seshat"", ""persepolis"", ""cdli"", ""anci",dropna save
+01,50,24,2,"if P is not None and C[""types""]:",
+01,53,25,1,AUTEURS = pd.DataFrame([,
+01,55,26,2,def html_to_text(path):,corr duplicat
+01,57,27,5,LOOKUP = {},groupby dropna
+01,59,28,2,"TERMS = [""siege"", ""besieg"", ""stormed"", ""assault"", ""wounded"", ""killed"", ""slain"", ""massacr",
+01,61,29,1,"DIVERGENCES = pd.DataFrame(columns=[""episode"", ""auteur"", ""référence_passage"", ""citation_",
+01,64,30,2,GEO = {},pd.read
+01,65,31,1,# HydroRIVERS (si téléchargé) : lecture restreinte à l'emprise,pd.read
+01,66,32,1,"# Rasters / grilles d'altitude présents localement (Copernicus DEM, GEBCO) — traitement ",save
+01,67,33,2,if GEO:,save
+01,70,34,1,"PLEIADES_URI = re.compile(r""pleiades\.stoa\.org/places/(\d+)"")",corr dropna
+01,71,35,2,# 2) Rapprochement exploratoire par nom normalisé entre Pleiades et un jeu externe dispo,corr test groupby dropna duplicat
+01,72,36,1,# 3) Cohérence des textes avec Pleiades : taux de mentions ambiguës (voir 8.3) et recouv,
+01,75,37,1,QROWS = [],isna duplicat
+01,77,38,1,VAR_PATTERNS = {,
+01,80,39,1,INVENTORY = write_metadata(),groupby
+01,84,40,6,INVENTORY = build_inventory(),groupby
+02,2,1,0,import sys,
+02,4,2,4,places = pp.load_places(),dropna assert
+02,6,3,2,names = pp.load_names(set(places.pleiades_id)),
+02,8,4,3,ch = pp.arrian_chapters(),assert
+02,10,5,2,obs = pp.verified_observations(),assert
+02,12,6,3,tables = pp.run()   # exécute toute la chaîne et écrit Data/processed/,pd.read
+02,14,7,1,"eco = tables[""economic_indicators""]; geo = tables[""geographical_features""]",
+02,16,8,2,"conn = tables[""historical_connections""]",connect
+02,18,9,2,"tl = pd.read_csv(pp.PROC / ""transformation_log.csv"")",pd.read
+03,2,1,2,import sys,dropna connect pd.read
+03,4,2,2,grid = pd.DataFrame([,test save
+03,6,3,1,"port = eco[eco.indicator == ""port_antique_a_moins_de_10km""].merge(loc[[""place_id"", ""titl",duplicat
+03,8,4,3,"fig, ax = plt.subplots(figsize=(11, 4.2))",groupby save
+03,10,5,3,"succ = conn[conn.relation == ""SUCCESSION_NARRATIVE""].copy()",duplicat
+03,11,6,1,import geopandas as gpd,duplicat save pd.read
+03,13,7,2,"pl = places.dropna(subset=[""lat"", ""lon""])",groupby dropna save
+04,3,1,1,import sys,connect
+04,5,2,2,import time,assert
+04,7,3,5,"nodes = kg.q(drv, ""MATCH (n) RETURN labels(n)[0] AS type, count(*) AS n ORDER BY n DESC""",assert pd.read
+04,9,4,2,"chrono = kg.q(drv, '''MATCH (e:HistoricalEvent)-[d:DOCUMENTED_BY]->(:Source)",
+04,11,5,2,"edges = kg.q(drv, ""MATCH (a)-[r]->(b) RETURN elementId(a) AS a, elementId(b) AS b, type(",groupby connect
+04,13,6,2,"top = deg.assign(id=list(G)).query(""type == 'Place'"").nlargest(5, ""degré"")",save
+04,15,7,7,"summary = pd.DataFrame([dict(id=q[""id""], titre=q[""titre""], lignes=len(Q.run(g, q[""id""]))",
+04,17,8,1,"sub = kg.q(drv, '''MATCH (e:HistoricalEvent)-[r]->(x) WHERE type(r) IN ['OCCURRED_AT','F",save
+04,19,9,0,g.close(),
+05,5,1,0,import sys,
+05,7,2,4,toy = toy_instance(),connect save
+05,9,3,2,rows = [],assert
+05,11,4,2,checks = [,assert
+05,13,5,2,import pulp,seed
+06,2,1,0,import sys,test
+06,4,2,3,ok = 0,test groupby seed save
+06,6,3,2,rows = [],seed
+06,8,4,2,rows = [],groupby seed save
+07,2,1,1,import sys,corr seed
+07,4,2,2,"exact, n_paths = exact_front_enumeration(inst)",assert
+07,6,3,3,"ideal = dict(P=E.P.max(), D=E.D.min(), C=E.C.min()); nadir = dict(P=E.P.min(), D=E.D.max",
+07,8,4,1,"sp_, sd_, sc_ = ideal[""P""] - nadir[""P""], nadir[""D""] - ideal[""D""], nadir[""C""] - ideal[""C""",duplicat
+07,10,5,1,"fig, axes = plt.subplots(1, 3, figsize=(13, 3.8))",save
+07,12,6,1,"fig = plt.figure(figsize=(6.5, 5)); ax = fig.add_subplot(projection=""3d"")",save
+07,14,7,2,rows = [],groupby save sensib
+07,16,8,1,"corr = E[[""P"", ""D"", ""C""]].corr(method=""spearman"")",corr save
+07,18,9,1,"Em = to_min(E[[""P"", ""D"", ""C""]].values)",
+08,2,1,1,import sys,corr groupby seed pd.read
+08,4,2,2,"milp = raw[raw.method.str.startswith(""PLNE"")]",groupby
+08,6,3,2,"q = raw[~raw.method.str.startswith(""PLNE"")].groupby([""scalarization"", ""method""]).agg(",groupby save
+08,8,4,3,"t = raw.groupby([""n"", ""method""]).time_s.agg([""median"", lambda s: s.quantile(0.9)]).renam",groupby save quantile
+08,10,5,1,"eff = raw[~raw.method.str.startswith(""PLNE"")].groupby([""density"", ""correlation"", ""method",corr groupby
+08,12,6,1,"sa = raw[raw.method == ""Recuit simulé""].groupby([""n"", ""scalarization""]).gap_abs.agg([""me",std groupby
+08,14,7,3,"summ = fq.groupby(""method"").agg(points=(""n_points"", ""mean""), couverture_pct=(""coverage"",",groupby assert save
+09,2,1,0,import sys,connect pd.read
+09,4,2,2,"display(ev[[""event_id"", ""year_bce"", ""label_fr"", ""event_type"", ""citation"", ""match_method""",
+09,7,3,3,"seq = ev.dropna(subset=[""place_id""]).sort_values(""event_id"").reset_index(drop=True)",isna dropna
+09,9,4,2,import copy,corr groupby seed save quantile
+10,2,1,1,import sys,
+10,4,2,1,from matplotlib.patches import FancyBboxPatch,save sensib
+10,6,3,1,import networkx as nx,corr seed save
+10,8,4,2,"cat_path = figs.FIG_DIR / ""figure_catalog.csv""",duplicat assert pd.read
+10,10,5,1,k = K,sensib
+11,2,1,1,import sys,
+11,4,2,1,"display(pd.read_csv(E1 / ""trivialite_par_n.csv"").round(3))",pd.read
+11,6,3,2,"t = pd.DataFrame(S[""taux""])",
+11,8,4,2,"a = pd.DataFrame(S[""E1A""])",
+11,11,5,1,"b = pd.DataFrame(S[""E1B""])",
+11,13,6,1,"display(pd.read_csv(E1 / ""exploratoire_gee_par_probleme.csv"").round(4))",pd.read
+11,15,7,1,"display(pd.DataFrame(S[""correlation_empirique""]).pivot_table(index=""n"", columns=""rho"", v",corr std
+11,17,8,3,"display(pd.DataFrame(S[""ecarts""]).round(3))",pd.read
+11,19,9,2,"print(json.dumps(S[""cas_OPCD_n10""], indent=1, ensure_ascii=False))",
+11,21,10,1,"display(pd.read_csv(E1 / ""comparaison_v1_sous_ensemble.csv""))",pd.read
+11,23,11,1,"V = ROOT / ""results"" / ""v2"" / ""validation""",
+12,2,1,1,import sys,
+12,5,2,2,"base = pd.read_csv(E2 / ""taux_de_base_par_cellule.csv"")",pd.read
+12,7,3,1,"print(json.dumps(S[""E2A""], indent=1, ensure_ascii=False))",
+12,9,4,3,"lr = pd.DataFrame(S[""LR_I0_principal""]).T",pd.read
+12,11,5,1,"print(""dimensions des régions des chemins efficaces :"", S[""dimensions_regions_chemins_ef",
+12,13,6,3,"U = pd.read_csv(E2 / ""incertitude_verdicts.csv"")",pd.read sensib
+12,16,7,3,"display(pd.read_csv(E2 / ""decisions_multiples.csv"").round(4))",pd.read
+12,18,8,3,"print(""AUC de δ_W :"", {k: round(v, 3) for k, v in S[""AUC_deltaW""].items()})",
+12,20,9,2,"C7 = ROOT / ""results"" / ""v2"" / ""e2"" / ""correction_A7""",corr pd.read
+12,22,10,1,"for name in (""e2_recompute.json"", ""e2_recompute_jumeaux.json""):",
+13,2,1,2,import sys,pd.read
+13,4,2,1,"utile = ver[ver.portee.isin([""segment_complet"", ""trajet_partiel"", ""duree_evenement"", ""pe",test
+13,6,3,2,"display(cov[[""segment"", ""cout_segment_complet"", ""cout_partiel_n"", ""sejours_n"", ""citation",
+13,8,4,2,"cross = pd.read_csv(D / ""metadata"" / ""verified_cross_source_observations.csv"")",pd.read
+13,10,5,1,"display(mat[[""code"", ""condition"", ""statut"", ""constat"", ""consequence_pour_le_test""]])",test
+13,12,6,10,import json,
+14,2,1,1,import sys,test
+14,4,2,2,"inc = pd.DataFrame(L.incidence_matrix(toy), index=[f""sommet {v}"" for v in range(toy.n)],",
+14,6,3,7,lp_sp = L.shortest_path_lp(toy),test assert
+14,8,4,3,y = S.duals(tab),assert
+14,10,5,1,rng_tab = pd.DataFrame(S.cost_ranging(tab)),
+14,12,6,2,"eff = [""0-2-4"", ""0-1-2-4"", ""0-2-3-4"", ""0-1-2-3-4""]",
+14,14,7,2,res = {},assert
+14,16,8,3,"lp, st_p, tab_p, rivals = res[""0-2-3-4""]",assert
+14,18,9,2,"lp_eps = L.epsilon_lp(toy, 6)",
+14,20,10,3,bb = S.branch_and_bound(lp_eps),assert save
+15,2,1,1,import sys,connect
+15,4,2,1,"D = ROOT / ""Data""",isna pd.read
+15,6,3,3,"print(pd.DataFrame(g.run(nw.Q[""liste""])).to_string(index=False))",
+15,7,4,1,egaux = [],
+15,9,5,3,"for nid in (""NET-SIMPLE"", ""NET-PARETO"", ""NET-SAISON""):",
+15,11,6,2,"net, b, d, _ = cp.charger(""NET-RESSOURCES"", ""C"", g.driver)",
+15,13,7,1,"fr = lm.depots_front(net, lm.Scenario(f=1.0), b, ch)",
+15,15,8,1,"net, b, d, _ = cp.charger(""NET-MULTICRITERE"", ""C"", g.driver)",
+15,17,9,2,"net, b, d, _ = cp.charger(""NET-SAISON"", ""C"", g.driver)",groupby
+15,19,10,2,"S = json.loads((ROOT / ""results/final/summary.json"").read_text(encoding=""utf-8""))",
+15,20,11,2,res = cp.experience_dynamique(g.driver),
+15,22,12,4,"Bc = S[""banc""]",groupby pd.read
+15,24,13,2,"Cm = json.loads((ROOT / ""results/final/complement_non_conclus_summary.json"").read_text(e",pd.read
+15,26,14,1,"R = json.loads((ROOT / ""results/v3/historical/retrospective_validation.json"").read_text(",
+15,28,15,1,from src.maps import carto,connect
+15,30,16,0,g.close(),
+16,2,1,1,import sys,pd.read
+16,4,2,4,"src = pd.read_csv(META / ""sources.csv"")",groupby duplicat pd.read
+16,7,3,1,"L = gpd.read_file(GEO / ""lieux_pleiades_zone.gpkg"")",test save pd.read
+16,10,4,4,"t = pd.crosstab(L.region, L.compat_alexandre, margins=True, margins_name=""total"").reinde",test groupby save
+16,13,5,4,"R = gpd.read_file(GEO / ""routes_antiques.gpkg"", layer=""awmc_barrington"")",groupby save pd.read
+16,16,6,2,"rel = H.lire_geotiff(GEO / ""relief_gmted2010_1min.tif"")",save
+16,17,7,2,"M = pd.read_csv(GEO / ""mnt_gmted_vs_copernicus.csv"")",corr save pd.read
+16,20,8,2,"HR = gpd.read_file(GEO / ""hydrographie_hydrorivers.gpkg"")",groupby save pd.read
+16,23,9,1,"P = pd.read_parquet(GEO / ""climat_power_grille.parquet"")",corr power save pd.read
+16,24,10,2,"cyc = P.groupby([""region"", ""variable"", ""mois""]).valeur.median().unstack(""variable"")",corr groupby dropna power save
+16,27,11,3,"O = pd.read_csv(GEO / ""observations_antiques.csv"")",save pd.read sensib
+16,30,12,2,from shapely import STRtree,groupby save
+16,33,13,2,"def maille(lon, lat):",test save pd.read
+16,36,14,2,"U = pd.read_csv(META / ""uncertainty_register.csv"")",groupby duplicat power pd.read
+17,2,1,2,"import sys, json",duplicat connect assert pd.read
+17,4,2,3,"print(civil.Q_PARAM, civil.Q_ARCS, civil.Q_GEOMETRIE)",connect assert
+17,5,3,3,"for v in [jan,juil]:",assert
+17,7,4,3,"for k,r in ref.items():",test assert
+17,8,5,4,"display(tab.groupby([""code"",""parametre""],dropna=False).agg(cas=(""T"",""size""),faisables=(""",groupby dropna pd.read sensib

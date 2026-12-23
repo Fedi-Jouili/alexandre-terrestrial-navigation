@@ -1,0 +1,130 @@
+{
+ "ignores": [
+  ".env",
+  "CONSOLIDATION/prive/avant_heures/neo4j.dump",
+  "CONSOLIDATION/prive/avant_consolidation.zip",
+  "dashboard/etapes_reference.json",
+  "NIVEAU_A/sauvegarde/neo4j.dump",
+  "Data/processed/geo/climat_worldclim_points.parquet"
+ ],
+ "licence_racine": [],
+ "absents": [],
+ "exclus": [
+  "CONSOLIDATION/preuves/diffusion.json",
+  "CONSOLIDATION/preuves/verification.json"
+ ],
+ "suivis": {
+  "fichiers": 1706,
+  "octets": 217568563,
+  "maximum": [
+   15946794,
+   "Data/raw/awmc/Physical Data__inland_water__inland-water-OSM.geojson"
+  ],
+  "bruts": 252,
+  "plus_20": [],
+  "plus_50": 0,
+  "plus_100": 0,
+  "noms_sensibles": [],
+  "motif_secret": [],
+  "mot_de_passe_actif": [],
+  "chemins_prives": 37,
+  "exemples_chemins": [
+   "notebooks/01_Data_Collection_and_Exploration.ipynb",
+   "notebooks/02_Data_Preprocessing_and_Integration.ipynb",
+   "results/final/evidence/enrichissement_climat_geo.log",
+   "results/final/evidence/enrichissement_climat_geo_calculs.log",
+   "results/final/evidence/enrichissement_climat_geo_reprise.log",
+   "results/final/evidence/enrichissement_climat_geo_reprise2.log",
+   "results/final/evidence/notebook15_execution.log",
+   "results/final/evidence/pytest_controle_apres_relance_docker.log"
+  ]
+ },
+ "ajoutables": {
+  "fichiers": 757,
+  "octets": 71978564,
+  "maximum": [
+   8814599,
+   "Data/processed/geo/relief_gmted2010_1min.tif"
+  ],
+  "bruts": 241,
+  "plus_20": [],
+  "plus_50": 0,
+  "plus_100": 0,
+  "noms_sensibles": [],
+  "motif_secret": [],
+  "mot_de_passe_actif": [],
+  "chemins_prives": 0,
+  "exemples_chemins": []
+ },
+ "historique": {
+  "fichiers": 1681,
+  "octets": 421474518,
+  "maximum": [
+   22828508,
+   "Data/raw/awmc/Physical Data__open_water_osm_edits__OW_Iberia.geojson"
+  ],
+  "bruts": 274,
+  "plus_20": [
+   {
+    "chemin": "Data/raw/awmc/Physical Data__open_water_osm_edits__OW_Iberia.geojson",
+    "octets": 22828508
+   }
+  ],
+  "plus_50": 0,
+  "plus_100": 0,
+  "noms_sensibles": [],
+  "motif_secret": [],
+  "mot_de_passe_actif": [],
+  "chemins_prives": 37,
+  "exemples_chemins": [
+   "notebooks/01_Data_Collection_and_Exploration.ipynb",
+   "notebooks/02_Data_Preprocessing_and_Integration.ipynb",
+   "results/final/evidence/enrichissement_climat_geo.log",
+   "results/final/evidence/enrichissement_climat_geo_calculs.log",
+   "results/final/evidence/enrichissement_climat_geo_reprise.log",
+   "results/final/evidence/enrichissement_climat_geo_reprise2.log",
+   "results/final/evidence/notebook15_execution.log",
+   "results/final/evidence/pytest_controle_apres_relance_docker.log"
+  ]
+ },
+ "inventaire": {
+  "à vérifier": 57,
+  "oui (2026-12-19)": 8,
+  "—": 3
+ },
+ "git_index_modifie": false,
+ "ignores_volumineux": {
+  "plus_50": 7,
+  "plus_100": 2,
+  "elements": [
+   [
+    147329024,
+    "neo4j/data/transactions/system/neostore.transaction.db.0"
+   ],
+   [
+    108936909,
+    "NIVEAU_A/sauvegarde/neo4j.dump"
+   ],
+   [
+    103092056,
+    "results/geo/confirmatoire/S1/entrees.json.gz"
+   ],
+   [
+    102197904,
+    "Data/raw/natural_earth/HYP_50M_SR_W.zip"
+   ],
+   [
+    90510995,
+    "Data/raw/hydrography/hydrorivers/HydroRIVERS_v10_as_shp.zip"
+   ],
+   [
+    80286946,
+    "CONSOLIDATION/prive/avant_heures/neo4j.dump"
+   ],
+   [
+    67648957,
+    "Data/raw/hydrography/hydrorivers/HydroRIVERS_v10_eu_shp.zip"
+   ]
+  ]
+ }
+}

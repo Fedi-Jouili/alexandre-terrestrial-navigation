@@ -1,0 +1,1926 @@
+{
+ "n": {
+  "lignes": [
+   {
+    "n": 88663
+   }
+  ],
+  "ms": 2308.9
+ },
+ "r": {
+  "lignes": [
+   {
+    "n": 270628
+   }
+  ],
+  "ms": 145.56
+ },
+ "labels": {
+  "lignes": [
+   {
+    "label": "AnalysisRegion",
+    "n": 3
+   },
+   {
+    "label": "AncientRoad",
+    "n": 1064
+   },
+   {
+    "label": "Army",
+    "n": 1
+   },
+   {
+    "label": "ArmyDivision",
+    "n": 8
+   },
+   {
+    "label": "Author",
+    "n": 23
+   },
+   {
+    "label": "ClimateCell",
+    "n": 241
+   },
+   {
+    "label": "ConditionComponent",
+    "n": 20
+   },
+   {
+    "label": "Constraint",
+    "n": 7
+   },
+   {
+    "label": "DocumentedDecision",
+    "n": 10
+   },
+   {
+    "label": "GeoHypothesis",
+    "n": 6
+   },
+   {
+    "label": "GeoParameters",
+    "n": 4
+   },
+   {
+    "label": "GeoScenario",
+    "n": 5
+   },
+   {
+    "label": "GeoSegment",
+    "n": 76257
+   },
+   {
+    "label": "GeoSolution",
+    "n": 87
+   },
+   {
+    "label": "HistoricalEvent",
+    "n": 25
+   },
+   {
+    "label": "HistoricalPeriod",
+    "n": 182
+   },
+   {
+    "label": "InformationGap",
+    "n": 71
+   },
+   {
+    "label": "Leg",
+    "n": 14
+   },
+   {
+    "label": "NarrativeSegment",
+    "n": 24
+   },
+   {
+    "label": "NetConstraint",
+    "n": 73
+   },
+   {
+    "label": "NetLeg",
+    "n": 345
+   },
+   {
+    "label": "NetNode",
+    "n": 199
+   },
+   {
+    "label": "NetVehicle",
+    "n": 19
+   },
+   {
+    "label": "NetZone",
+    "n": 46
+   },
+   {
+    "label": "Network",
+    "n": 19
+   },
+   {
+    "label": "Observation",
+    "n": 100
+   },
+   {
+    "label": "Parameter",
+    "n": 22
+   },
+   {
+    "label": "Passage",
+    "n": 210
+   },
+   {
+    "label": "Place",
+    "n": 9041
+   },
+   {
+    "label": "ResistanceCriterion",
+    "n": 60
+   },
+   {
+    "label": "Resource",
+    "n": 4
+   },
+   {
+    "label": "Route",
+    "n": 5
+   },
+   {
+    "label": "Source",
+    "n": 29
+   },
+   {
+    "label": "TestabilityCondition",
+    "n": 12
+   },
+   {
+    "label": "Tradition",
+    "n": 7
+   },
+   {
+    "label": "TravelObservation",
+    "n": 12
+   },
+   {
+    "label": "UncertaintyStatus",
+    "n": 5
+   },
+   {
+    "label": "VerifiedObservation",
+    "n": 360
+   },
+   {
+    "label": "WeatherZone",
+    "n": 43
+   }
+  ],
+  "ms": 345.7
+ },
+ "types": {
+  "lignes": [
+   {
+    "type": "AGREES_WITH",
+    "n": 31
+   },
+   {
+    "type": "APPLIES_TO",
+    "n": 80
+   },
+   {
+    "type": "ARRIVES_AT",
+    "n": 364
+   },
+   {
+    "type": "ASSESSES",
+    "n": 60
+   },
+   {
+    "type": "ASSUMES",
+    "n": 30
+   },
+   {
+    "type": "AT_EVENT",
+    "n": 5
+   },
+   {
+    "type": "AT_SEGMENT",
+    "n": 13
+   },
+   {
+    "type": "BELONGS_TO_PERIOD",
+    "n": 30161
+   },
+   {
+    "type": "COMPONENT_OF",
+    "n": 20
+   },
+   {
+    "type": "CONCERNS",
+    "n": 62
+   },
+   {
+    "type": "CROSSES",
+    "n": 379
+   },
+   {
+    "type": "DEPARTS_FROM",
+    "n": 364
+   },
+   {
+    "type": "DIVERGES_FROM",
+    "n": 31
+   },
+   {
+    "type": "DOCUMENTED_BY",
+    "n": 25
+   },
+   {
+    "type": "DOCUMENTS",
+    "n": 189
+   },
+   {
+    "type": "DUPLICATE_OF",
+    "n": 40
+   },
+   {
+    "type": "EVIDENCED_BY",
+    "n": 36
+   },
+   {
+    "type": "EXTRACTED_FROM",
+    "n": 360
+   },
+   {
+    "type": "FOLLOWED_BY",
+    "n": 23
+   },
+   {
+    "type": "FOR_ARMY",
+    "n": 5
+   },
+   {
+    "type": "FROM_EVENT",
+    "n": 24
+   },
+   {
+    "type": "FROM_SOURCE",
+    "n": 1098
+   },
+   {
+    "type": "GEOGRAPHIC_CONNECTION",
+    "n": 3160
+   },
+   {
+    "type": "GEO_STEP",
+    "n": 149258
+   },
+   {
+    "type": "HAS_LEG",
+    "n": 14
+   },
+   {
+    "type": "HAS_OBSERVATION",
+    "n": 100
+   },
+   {
+    "type": "HAS_RESOURCE",
+    "n": 34
+   },
+   {
+    "type": "HAS_SOLUTION",
+    "n": 87
+   },
+   {
+    "type": "HAS_STATUS",
+    "n": 1413
+   },
+   {
+    "type": "INFORMS",
+    "n": 255
+   },
+   {
+    "type": "IN_NETWORK",
+    "n": 682
+   },
+   {
+    "type": "IN_PERIOD",
+    "n": 677
+   },
+   {
+    "type": "IN_REGION",
+    "n": 3493
+   },
+   {
+    "type": "IN_SOURCE",
+    "n": 210
+   },
+   {
+    "type": "IN_TRADITION",
+    "n": 214
+   },
+   {
+    "type": "LOCATED_AT",
+    "n": 36
+   },
+   {
+    "type": "MEASURES",
+    "n": 61
+   },
+   {
+    "type": "MENTIONED_IN",
+    "n": 100
+   },
+   {
+    "type": "MISSING_FOR",
+    "n": 71
+   },
+   {
+    "type": "NOT_COMPARABLE_WITH",
+    "n": 24
+   },
+   {
+    "type": "OCCURRED_AT",
+    "n": 24
+   },
+   {
+    "type": "SUBJECT_TO",
+    "n": 982
+   },
+   {
+    "type": "TO_EVENT",
+    "n": 24
+   },
+   {
+    "type": "USES_PARAMETERS",
+    "n": 4
+   },
+   {
+    "type": "USES_SEGMENT",
+    "n": 76257
+   },
+   {
+    "type": "USES_SOURCE",
+    "n": 20
+   },
+   {
+    "type": "VALIDATES",
+    "n": 4
+   },
+   {
+    "type": "WRITTEN_BY",
+    "n": 24
+   }
+  ],
+  "ms": 357.35
+ },
+ "unicite": {
+  "lignes": [
+   {
+    "name": "analysis_region",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "AnalysisRegion"
+    ],
+    "properties": [
+     "region"
+    ]
+   },
+   {
+    "name": "ancient_road_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "AncientRoad"
+    ],
+    "properties": [
+     "road_id"
+    ]
+   },
+   {
+    "name": "army_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Army"
+    ],
+    "properties": [
+     "army_id"
+    ]
+   },
+   {
+    "name": "author_name",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Author"
+    ],
+    "properties": [
+     "name"
+    ]
+   },
+   {
+    "name": "climate_cell_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "ClimateCell"
+    ],
+    "properties": [
+     "cell_id"
+    ]
+   },
+   {
+    "name": "component_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "ConditionComponent"
+    ],
+    "properties": [
+     "component_id"
+    ]
+   },
+   {
+    "name": "cond_code",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "TestabilityCondition"
+    ],
+    "properties": [
+     "code"
+    ]
+   },
+   {
+    "name": "constraint_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Constraint"
+    ],
+    "properties": [
+     "constraint_id"
+    ]
+   },
+   {
+    "name": "crit_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "ResistanceCriterion"
+    ],
+    "properties": [
+     "crit_id"
+    ]
+   },
+   {
+    "name": "decision_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "DocumentedDecision"
+    ],
+    "properties": [
+     "did"
+    ]
+   },
+   {
+    "name": "division_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "ArmyDivision"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "event_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "HistoricalEvent"
+    ],
+    "properties": [
+     "event_id"
+    ]
+   },
+   {
+    "name": "gap_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "InformationGap"
+    ],
+    "properties": [
+     "gap_id"
+    ]
+   },
+   {
+    "name": "geo_hypothesis",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "GeoHypothesis"
+    ],
+    "properties": [
+     "code"
+    ]
+   },
+   {
+    "name": "geo_parameters_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "GeoParameters"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "geo_scenario",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "GeoScenario"
+    ],
+    "properties": [
+     "scenario_id"
+    ]
+   },
+   {
+    "name": "geo_segment_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "GeoSegment"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "geo_solution",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "GeoSolution"
+    ],
+    "properties": [
+     "solution_id"
+    ]
+   },
+   {
+    "name": "geo_step_id",
+    "type": "RELATIONSHIP_UNIQUENESS",
+    "labelsOrTypes": [
+     "GEO_STEP"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "leg_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Leg"
+    ],
+    "properties": [
+     "leg_id"
+    ]
+   },
+   {
+    "name": "net_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Network"
+    ],
+    "properties": [
+     "net_id"
+    ]
+   },
+   {
+    "name": "netconstraint_uid",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "NetConstraint"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netleg_uid",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "NetLeg"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netnode_uid",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "NetNode"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netroute_uid",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "NetRoute"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netvehicle_uid",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "NetVehicle"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netzone_uid",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "NetZone"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "obs_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Observation"
+    ],
+    "properties": [
+     "obs_id"
+    ]
+   },
+   {
+    "name": "param_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Parameter"
+    ],
+    "properties": [
+     "param_id"
+    ]
+   },
+   {
+    "name": "passage_cit",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Passage"
+    ],
+    "properties": [
+     "citation"
+    ]
+   },
+   {
+    "name": "period_name",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "HistoricalPeriod"
+    ],
+    "properties": [
+     "name"
+    ]
+   },
+   {
+    "name": "place_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Place"
+    ],
+    "properties": [
+     "place_id"
+    ]
+   },
+   {
+    "name": "resource_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Resource"
+    ],
+    "properties": [
+     "res_id"
+    ]
+   },
+   {
+    "name": "route_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Route"
+    ],
+    "properties": [
+     "route_id"
+    ]
+   },
+   {
+    "name": "segment_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "NarrativeSegment"
+    ],
+    "properties": [
+     "segment"
+    ]
+   },
+   {
+    "name": "source_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Source"
+    ],
+    "properties": [
+     "source_id"
+    ]
+   },
+   {
+    "name": "tradition_name",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "Tradition"
+    ],
+    "properties": [
+     "name"
+    ]
+   },
+   {
+    "name": "travel_obs_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "TravelObservation"
+    ],
+    "properties": [
+     "obs_id"
+    ]
+   },
+   {
+    "name": "uncertainty_status",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "UncertaintyStatus"
+    ],
+    "properties": [
+     "code"
+    ]
+   },
+   {
+    "name": "verified_obs",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "VerifiedObservation"
+    ],
+    "properties": [
+     "cand_id"
+    ]
+   },
+   {
+    "name": "zone_id",
+    "type": "UNIQUENESS",
+    "labelsOrTypes": [
+     "WeatherZone"
+    ],
+    "properties": [
+     "zone_id"
+    ]
+   }
+  ],
+  "ms": 156.95
+ },
+ "index": {
+  "lignes": [
+   {
+    "name": "analysis_region",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "AnalysisRegion"
+    ],
+    "properties": [
+     "region"
+    ]
+   },
+   {
+    "name": "ancient_road_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "AncientRoad"
+    ],
+    "properties": [
+     "road_id"
+    ]
+   },
+   {
+    "name": "army_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Army"
+    ],
+    "properties": [
+     "army_id"
+    ]
+   },
+   {
+    "name": "author_name",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Author"
+    ],
+    "properties": [
+     "name"
+    ]
+   },
+   {
+    "name": "climate_cell_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "ClimateCell"
+    ],
+    "properties": [
+     "cell_id"
+    ]
+   },
+   {
+    "name": "component_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "ConditionComponent"
+    ],
+    "properties": [
+     "component_id"
+    ]
+   },
+   {
+    "name": "cond_code",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "TestabilityCondition"
+    ],
+    "properties": [
+     "code"
+    ]
+   },
+   {
+    "name": "constraint_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Constraint"
+    ],
+    "properties": [
+     "constraint_id"
+    ]
+   },
+   {
+    "name": "crit_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "ResistanceCriterion"
+    ],
+    "properties": [
+     "crit_id"
+    ]
+   },
+   {
+    "name": "decision_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "DocumentedDecision"
+    ],
+    "properties": [
+     "did"
+    ]
+   },
+   {
+    "name": "division_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "ArmyDivision"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "event_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "HistoricalEvent"
+    ],
+    "properties": [
+     "event_id"
+    ]
+   },
+   {
+    "name": "event_year",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "HistoricalEvent"
+    ],
+    "properties": [
+     "year_bce"
+    ]
+   },
+   {
+    "name": "gap_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "InformationGap"
+    ],
+    "properties": [
+     "gap_id"
+    ]
+   },
+   {
+    "name": "geo_hypothesis",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "GeoHypothesis"
+    ],
+    "properties": [
+     "code"
+    ]
+   },
+   {
+    "name": "geo_parameters_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "GeoParameters"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "geo_scenario",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "GeoScenario"
+    ],
+    "properties": [
+     "scenario_id"
+    ]
+   },
+   {
+    "name": "geo_segment_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "GeoSegment"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "geo_solution",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "GeoSolution"
+    ],
+    "properties": [
+     "solution_id"
+    ]
+   },
+   {
+    "name": "geo_step_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "GEO_STEP"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "geo_step_scenario",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "GEO_STEP"
+    ],
+    "properties": [
+     "scenario",
+     "leg"
+    ]
+   },
+   {
+    "name": "index_343aff4e",
+    "type": "LOOKUP",
+    "state": "ONLINE",
+    "labelsOrTypes": null,
+    "properties": null
+   },
+   {
+    "name": "index_f7700477",
+    "type": "LOOKUP",
+    "state": "ONLINE",
+    "labelsOrTypes": null,
+    "properties": null
+   },
+   {
+    "name": "leg_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Leg"
+    ],
+    "properties": [
+     "leg_id"
+    ]
+   },
+   {
+    "name": "net_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Network"
+    ],
+    "properties": [
+     "net_id"
+    ]
+   },
+   {
+    "name": "netconstraint_uid",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "NetConstraint"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netleg_uid",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "NetLeg"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netnode_uid",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "NetNode"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netroute_uid",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "NetRoute"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netvehicle_uid",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "NetVehicle"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "netzone_uid",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "NetZone"
+    ],
+    "properties": [
+     "uid"
+    ]
+   },
+   {
+    "name": "obs_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Observation"
+    ],
+    "properties": [
+     "obs_id"
+    ]
+   },
+   {
+    "name": "param_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Parameter"
+    ],
+    "properties": [
+     "param_id"
+    ]
+   },
+   {
+    "name": "passage_cit",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Passage"
+    ],
+    "properties": [
+     "citation"
+    ]
+   },
+   {
+    "name": "period_name",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "HistoricalPeriod"
+    ],
+    "properties": [
+     "name"
+    ]
+   },
+   {
+    "name": "place_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Place"
+    ],
+    "properties": [
+     "place_id"
+    ]
+   },
+   {
+    "name": "place_title",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Place"
+    ],
+    "properties": [
+     "title"
+    ]
+   },
+   {
+    "name": "resource_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Resource"
+    ],
+    "properties": [
+     "res_id"
+    ]
+   },
+   {
+    "name": "route_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Route"
+    ],
+    "properties": [
+     "route_id"
+    ]
+   },
+   {
+    "name": "segment_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "NarrativeSegment"
+    ],
+    "properties": [
+     "segment"
+    ]
+   },
+   {
+    "name": "source_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Source"
+    ],
+    "properties": [
+     "source_id"
+    ]
+   },
+   {
+    "name": "tradition_name",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "Tradition"
+    ],
+    "properties": [
+     "name"
+    ]
+   },
+   {
+    "name": "travel_obs_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "TravelObservation"
+    ],
+    "properties": [
+     "obs_id"
+    ]
+   },
+   {
+    "name": "uncertainty_status",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "UncertaintyStatus"
+    ],
+    "properties": [
+     "code"
+    ]
+   },
+   {
+    "name": "verified_obs",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "VerifiedObservation"
+    ],
+    "properties": [
+     "cand_id"
+    ]
+   },
+   {
+    "name": "zone_id",
+    "type": "RANGE",
+    "state": "ONLINE",
+    "labelsOrTypes": [
+     "WeatherZone"
+    ],
+    "properties": [
+     "zone_id"
+    ]
+   }
+  ],
+  "ms": 58.34
+ },
+ "isolés": {
+  "lignes": [
+   {
+    "labels": [
+     "Place"
+    ],
+    "n": 673
+   }
+  ],
+  "ms": 153.31
+ },
+ "boucles": {
+  "lignes": [
+   {
+    "t": "GEOGRAPHIC_CONNECTION",
+    "n": 4
+   }
+  ],
+  "ms": 148.85
+ },
+ "multi": {
+  "lignes": [],
+  "ms": 62.45
+ },
+ "croisements": {
+  "lignes": [],
+  "ms": 1210.24
+ },
+ "pas_id": {
+  "lignes": [
+   {
+    "n": 0
+   }
+  ],
+  "ms": 36277.22
+ },
+ "types_geo": {
+  "lignes": [
+   {
+    "jours": "INTEGER NOT NULL",
+    "sec": "LIST<FLOAT NOT NULL> NOT NULL",
+    "altitude": "INTEGER NOT NULL",
+    "n": 149258
+   }
+  ],
+  "ms": 4056.48
+ },
+ "segments": {
+  "lignes": [
+   {
+    "statut": "attestée non datée",
+    "nature": "documentée",
+    "n": 39609,
+    "sources": 39609,
+    "formes": 39609,
+    "dmin": 0.09215450175372379,
+    "zmax": 2755.0
+   },
+   {
+    "statut": "hypothétique",
+    "nature": "raccordement",
+    "n": 2887,
+    "sources": 2887,
+    "formes": 2887,
+    "dmin": 0.06338611202884871,
+    "zmax": 2272.75
+   },
+   {
+    "statut": "hypothétique",
+    "nature": "hypothétique",
+    "n": 10154,
+    "sources": 10154,
+    "formes": 10154,
+    "dmin": 1.7810501893012836,
+    "zmax": 3461.75
+   },
+   {
+    "statut": "attestée à une autre époque",
+    "nature": "documentée",
+    "n": 21852,
+    "sources": 21852,
+    "formes": 21852,
+    "dmin": 0.0872813107616359,
+    "zmax": 2194.25
+   },
+   {
+    "statut": "attestée à l'époque",
+    "nature": "documentée",
+    "n": 1682,
+    "sources": 1682,
+    "formes": 1682,
+    "dmin": 0.2390808342423063,
+    "zmax": 1587.25
+   },
+   {
+    "statut": "attestée non datée",
+    "nature": "connexion Pleiades",
+    "n": 73,
+    "sources": 73,
+    "formes": 73,
+    "dmin": 3.8733021901631406,
+    "zmax": 1275.75
+   }
+  ],
+  "ms": 641.54
+ },
+ "climat": {
+  "lignes": [
+   {
+    "mois": 12,
+    "n": 221
+   },
+   {
+    "mois": null,
+    "n": 20
+   }
+  ],
+  "ms": 43.3
+ },
+ "requete_reelle": {
+  "lignes": [
+   {
+    "id": "GEO-PILOTE",
+    "nature": "pilote",
+    "horizon": null,
+    "prevu": null,
+    "solutions": 0
+   },
+   {
+    "id": "GEO-S2",
+    "nature": "confirmatoire",
+    "horizon": 90,
+    "prevu": [
+     626,
+     624
+    ],
+    "solutions": 0
+   },
+   {
+    "id": "GEO-S3",
+    "nature": "confirmatoire",
+    "horizon": 30,
+    "prevu": [
+     31306,
+     30672
+    ],
+    "solutions": 4
+   },
+   {
+    "id": "GEO-S1",
+    "nature": "confirmatoire",
+    "horizon": 180,
+    "prevu": [
+     117050,
+     112787
+    ],
+    "solutions": 55
+   },
+   {
+    "id": "GEO-X1",
+    "nature": "exploratoire",
+    "horizon": 150,
+    "prevu": [
+     276,
+     276
+    ],
+    "solutions": 28
+   }
+  ],
+  "ms": 174.09
+ },
+ "sources": {
+  "lignes": [
+   {
+    "id": "GEO-S2",
+    "sources": [
+     "gmted2010",
+     "pleiades",
+     "awmc",
+     "nasa_power_grille",
+     "worldclim_21"
+    ]
+   },
+   {
+    "id": "GEO-S3",
+    "sources": [
+     "nasa_power_grille",
+     "worldclim_21",
+     "pleiades",
+     "awmc",
+     "gmted2010"
+    ]
+   },
+   {
+    "id": "GEO-S1",
+    "sources": [
+     "pleiades",
+     "nasa_power_grille",
+     "gmted2010",
+     "awmc",
+     "worldclim_21"
+    ]
+   },
+   {
+    "id": "GEO-X1",
+    "sources": [
+     "nasa_power_grille",
+     "gmted2010",
+     "worldclim_21",
+     "awmc",
+     "pleiades"
+    ]
+   }
+  ],
+  "ms": 45.56
+ },
+ "liens_geo": {
+  "lignes": [
+   {
+    "type": "USES_SEGMENT",
+    "n": 76257
+   }
+  ],
+  "ms": 67.31
+ },
+ "usage_climat": {
+  "lignes": [
+   {
+    "type": "HAS_STATUS",
+    "n": 241
+   },
+   {
+    "type": "IN_REGION",
+    "n": 241
+   }
+  ],
+  "ms": 23.28
+ },
+ "precisions": {
+  "lignes": [
+   {
+    "statut": "attestée non datée",
+    "periode": "",
+    "n": 39682
+   },
+   {
+    "statut": "attestée à une autre époque",
+    "periode": "RL",
+    "n": 14542
+   },
+   {
+    "statut": "hypothétique",
+    "periode": "",
+    "n": 13041
+   },
+   {
+    "statut": "attestée à une autre époque",
+    "periode": "R",
+    "n": 6554
+   },
+   {
+    "statut": "attestée à l'époque",
+    "periode": "H?R?",
+    "n": 476
+   },
+   {
+    "statut": "attestée à une autre époque",
+    "periode": "L",
+    "n": 474
+   },
+   {
+    "statut": "attestée à l'époque",
+    "periode": "HRL",
+    "n": 348
+   },
+   {
+    "statut": "attestée à l'époque",
+    "periode": "C",
+    "n": 336
+   },
+   {
+    "statut": "attestée à l'époque",
+    "periode": "H?R",
+    "n": 314
+   },
+   {
+    "statut": "attestée à une autre époque",
+    "periode": "R?L",
+    "n": 214
+   },
+   {
+    "statut": "attestée à l'époque",
+    "periode": "C?R?",
+    "n": 168
+   },
+   {
+    "statut": "attestée à une autre époque",
+    "periode": "A",
+    "n": 68
+   },
+   {
+    "statut": "attestée à l'époque",
+    "periode": "CR",
+    "n": 40
+   }
+  ],
+  "ms": 323.44
+ },
+ "doublons_relations": {
+  "lignes": [
+   {
+    "t": "EVIDENCED_BY",
+    "paires": 5,
+    "surplus": 5,
+    "max": 2
+   },
+   {
+    "t": "HAS_RESOURCE",
+    "paires": 3,
+    "surplus": 30,
+    "max": 15
+   },
+   {
+    "t": "GEO_STEP",
+    "paires": 31718,
+    "surplus": 31718,
+    "max": 2
+   }
+  ],
+  "ms": 1112.76
+ },
+ "geosolutions": {
+  "lignes": [
+   {
+    "id": "GEO-S3",
+    "n": 4,
+    "complets": 4
+   },
+   {
+    "id": "GEO-S1",
+    "n": 55,
+    "complets": 55
+   },
+   {
+    "id": "GEO-X1",
+    "n": 28,
+    "complets": 28
+   }
+  ],
+  "ms": 91.7
+ },
+ "null_geo": {
+  "lignes": [
+   {
+    "n": 0
+   }
+  ],
+  "ms": 11559.77
+ },
+ "compte_legs": {
+  "lignes": [
+   {
+    "scenario": "GEO-S2",
+    "n": 626,
+    "ids": 626
+   },
+   {
+    "scenario": "GEO-S3",
+    "n": 31306,
+    "ids": 31306
+   },
+   {
+    "scenario": "GEO-S1",
+    "n": 117050,
+    "ids": 117050
+   },
+   {
+    "scenario": "GEO-X1",
+    "n": 276,
+    "ids": 276
+   }
+  ],
+  "ms": 186.97
+ },
+ "sans_identifiants": {
+  "AnalysisRegion": 0,
+  "AncientRoad": 0,
+  "Army": 0,
+  "Author": 0,
+  "ClimateCell": 0,
+  "ConditionComponent": 0,
+  "TestabilityCondition": 0,
+  "Constraint": 0,
+  "ResistanceCriterion": 0,
+  "DocumentedDecision": 0,
+  "ArmyDivision": 0,
+  "HistoricalEvent": 0,
+  "InformationGap": 0,
+  "GeoHypothesis": 0,
+  "GeoParameters": 0,
+  "GeoScenario": 0,
+  "GeoSegment": 0,
+  "GeoSolution": 0,
+  "GEO_STEP": 0,
+  "Leg": 0,
+  "Network": 0,
+  "NetConstraint": 0,
+  "NetLeg": 0,
+  "NetNode": 0,
+  "NetRoute": 0,
+  "NetVehicle": 0,
+  "NetZone": 0,
+  "Observation": 0,
+  "Parameter": 0,
+  "Passage": 0,
+  "HistoricalPeriod": 0,
+  "Place": 0,
+  "Resource": 0,
+  "Route": 0,
+  "NarrativeSegment": 0,
+  "Source": 0,
+  "Tradition": 0,
+  "TravelObservation": 0,
+  "UncertaintyStatus": 0,
+  "VerifiedObservation": 0,
+  "WeatherZone": 0
+ },
+ "profil_arcs": [
+  "ProduceResults@neo4j",
+  0,
+  30672,
+  [
+   [
+    "Projection@neo4j",
+    61344,
+    30672,
+    [
+     [
+      "CacheProperties@neo4j",
+      122688,
+      30672,
+      [
+       [
+        "ValueHashJoin@neo4j",
+        30893,
+        30672,
+        [
+         [
+          "Filter@neo4j",
+          241,
+          221,
+          [
+           [
+            "NodeByLabelScan@neo4j",
+            242,
+            241,
+            []
+           ]
+          ]
+         ],
+         [
+          "Filter@neo4j",
+          211236,
+          30672,
+          [
+           [
+            "Expand(All)@neo4j",
+            199341,
+            149258,
+            [
+             [
+              "NodeByLabelScan@neo4j",
+              9042,
+              9041,
+              []
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ ],
+ "profil_depart": [
+  "ProduceResults@neo4j",
+  0,
+  1,
+  [
+   [
+    "Projection@neo4j",
+    2,
+    1,
+    [
+     [
+      "CacheProperties@neo4j",
+      10,
+      1,
+      [
+       [
+        "Filter@neo4j",
+        3,
+        1,
+        [
+         [
+          "Expand(All)@neo4j",
+          9,
+          1,
+          [
+           [
+            "Filter@neo4j",
+            1,
+            1,
+            [
+             [
+              "Expand(All)@neo4j",
+              4,
+              1,
+              [
+               [
+                "Filter@neo4j",
+                1,
+                1,
+                [
+                 [
+                  "Expand(All)@neo4j",
+                  5,
+                  1,
+                  [
+                   [
+                    "NodeUniqueIndexSeek@neo4j",
+                    2,
+                    1,
+                    []
+                   ]
+                  ]
+                 ]
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ ],
+ "profil_geom": [
+  "ProduceResults@neo4j",
+  0,
+  92,
+  [
+   [
+    "Projection@neo4j",
+    0,
+    92,
+    [
+     [
+      "CacheProperties@neo4j",
+      736,
+      92,
+      [
+       [
+        "Apply@neo4j",
+        0,
+        92,
+        [
+         [
+          "PartialSort@neo4j",
+          0,
+          92,
+          [
+           [
+            "Unwind@neo4j",
+            2,
+            92,
+            [
+             [
+              "Apply@neo4j",
+              0,
+              2,
+              [
+               [
+                "Sort@neo4j",
+                0,
+                2,
+                [
+                 [
+                  "Unwind@neo4j",
+                  0,
+                  2,
+                  []
+                 ]
+                ]
+               ],
+               [
+                "DirectedRelationshipIndexSeek@neo4j",
+                4,
+                2,
+                []
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ],
+         [
+          "NodeUniqueIndexSeek@neo4j",
+          184,
+          92,
+          []
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ ]
+}

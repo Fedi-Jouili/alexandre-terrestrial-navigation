@@ -1,0 +1,74 @@
+{
+ "S1": {
+  "n": 55,
+  "avec_depassement": 55,
+  "ecart_net_positif": 55,
+  "min_ecart": 2.02,
+  "max_ecart": 54.09,
+  "juillet": {
+   "code": "S1",
+   "mois": 7,
+   "rang": 0,
+   "T": 98,
+   "E": 98.0,
+   "attente": 0,
+   "marche": 98,
+   "etapes": 22,
+   "etapes_neige": 0,
+   "h_hors_neige": 714.37,
+   "capacite_hors_neige": 686,
+   "ecart_h": 28.37,
+   "depassements": 16,
+   "max_depassement_h": 3.38,
+   "j_ceil_hors_neige": 114
+  }
+ },
+ "S3": {
+  "n": 4,
+  "avec_depassement": 4,
+  "ecart_net_positif": 0,
+  "min_ecart": -3.03,
+  "max_ecart": -3.03,
+  "juillet": {
+   "code": "S3",
+   "mois": 7,
+   "rang": 0,
+   "T": 5,
+   "E": 5.0,
+   "attente": 0,
+   "marche": 5,
+   "etapes": 2,
+   "etapes_neige": 0,
+   "h_hors_neige": 31.97,
+   "capacite_hors_neige": 35,
+   "ecart_h": -3.03,
+   "depassements": 1,
+   "max_depassement_h": 0.07,
+   "j_ceil_hors_neige": 6
+  }
+ },
+ "X1": {
+  "n": 28,
+  "avec_depassement": 28,
+  "ecart_net_positif": 20,
+  "min_ecart": -6.99,
+  "max_ecart": 7.99,
+  "juillet": {
+   "code": "X1",
+   "mois": 7,
+   "rang": 0,
+   "T": 49,
+   "E": 49.0,
+   "attente": 0,
+   "marche": 49,
+   "etapes": 7,
+   "etapes_neige": 0,
+   "h_hors_neige": 345.18,
+   "capacite_hors_neige": 343,
+   "ecart_h": 2.18,
+   "depassements": 5,
+   "max_depassement_h": 2.23,
+   "j_ceil_hors_neige": 54
+  }
+ }
+}

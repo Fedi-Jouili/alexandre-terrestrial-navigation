@@ -1,0 +1,141 @@
+{
+ "ancien": 31,
+ "ecarts": [
+  {
+   "libelle": "sources obtenues / inventoriées",
+   "attente": "36 / 68",
+   "page_initiale": "p01",
+   "page_verifiee": "p03",
+   "indices": [
+    "36 sources sur 68"
+   ],
+   "etat": "correspondance"
+  },
+  {
+   "libelle": "mentions chiffrées lues",
+   "attente": "160",
+   "page_initiale": "p01",
+   "page_verifiee": "p03",
+   "indices": [
+    "160 mentions chiffrées"
+   ],
+   "etat": "correspondance"
+  },
+  {
+   "libelle": "événements localisés / total",
+   "attente": "24 / 25",
+   "page_initiale": "p01",
+   "page_verifiee": "p01",
+   "indices": [
+    "24/25"
+   ],
+   "etat": "correspondance"
+  },
+  {
+   "libelle": "lieux candidats Pleiades",
+   "attente": "9 040",
+   "page_initiale": "p01",
+   "page_verifiee": "p03",
+   "indices": [
+    "places.csv 9040"
+   ],
+   "etat": "correspondance"
+  },
+  {
+   "libelle": "Q4 : conditions disponibles",
+   "attente": "0 condition disponible sur 12",
+   "page_initiale": "p11",
+   "page_verifiee": "p11",
+   "indices": [
+    "sur 12 conditions, 1 documentée(s), 4 partiellement"
+   ],
+   "etat": "nouvelle matrice V2, ne pas comparer les deux statuts"
+  },
+  {
+   "libelle": "Q1 : segment complet",
+   "attente": "1 segment sur 24 (8 n'ont que des portions)",
+   "page_initiale": "p11",
+   "page_verifiee": "p03",
+   "indices": [
+    "1 segment sur 24 ; 8 n'ont que des portions"
+   ],
+   "etat": "correspondance"
+  },
+  {
+   "libelle": "instances E1 · résolutions PLNE",
+   "attente": "840 · 1 680 PLNE",
+   "page_initiale": "p01",
+   "page_verifiee": "p07",
+   "indices": [
+    "720 instances principales (+ 120 de robustesse)",
+    "1680 résolutions sur 1680"
+   ],
+   "etat": "correspondance"
+  },
+  {
+   "libelle": "exécutions d'heuristiques",
+   "attente": "20 160 exécutions",
+   "page_initiale": "p01",
+   "page_verifiee": "p07",
+   "indices": [],
+   "etat": "total non retrouvé"
+  },
+  {
+   "libelle": "Q2 : glouton et recuit, OP-C non trivial",
+   "attente": "glouton 21,8 %, recuit 41,7 %",
+   "page_initiale": "p11",
+   "page_verifiee": "p07",
+   "indices": [
+    "21,8 % des cas"
+   ],
+   "etat": "partiel, glouton retrouvé, recuit absent du résumé"
+  },
+  {
+   "libelle": "instances E2 · groupes",
+   "attente": "1 440 · 825",
+   "page_initiale": "p01",
+   "page_verifiee": "p08",
+   "indices": [],
+   "etat": "couple de totaux non retrouvé"
+  },
+  {
+   "libelle": "LR contre hasard uniforme / marche au hasard",
+   "attente": "par 5,6 en médiane",
+   "page_initiale": "p01",
+   "page_verifiee": "p08",
+   "indices": [
+    "LR médian 5,6"
+   ],
+   "etat": "correspondance"
+  },
+  {
+   "libelle": "H2d",
+   "attente": "38,3 % de ses choix ne sont pas supportés",
+   "page_initiale": "p01",
+   "page_verifiee": "p08",
+   "indices": [
+    "38,3 %"
+   ],
+   "etat": "correspondance"
+  },
+  {
+   "libelle": "Q2 : non supportés",
+   "attente": "75,0 % des chemins efficaces",
+   "page_initiale": "p11",
+   "page_verifiee": "p08",
+   "indices": [
+    "75,0 % des chemins efficaces"
+   ],
+   "etat": "correspondance"
+  }
+ ],
+ "concordances": 9,
+ "audit": "suivi/Audit/11_DM2_Experimental_Results.md",
+ "valeurs_retrouvees": {
+  "LR médian T-PE contre R1": "5,63",
+  "H2c": "1,29",
+  "H2d": "38,3 %",
+  "C-A": "1 101",
+  "glouton OP-C non trivial": "21,8 %"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "etapes": {
+  "S1": {
+   "n": 117050,
+   "actifs": 112787,
+   "heures": 117050,
+   "positions": 26727826,
+   "signatures_integrales": true,
+   "segments": 61464,
+   "ecarts": 0,
+   "fronts": {
+    "solutions": 55,
+    "mois": 4,
+    "sha256": "4ddc6397f1cd19f594e864c91e1ddf8227603383a5029278607496097695a02e"
+   }
+  },
+  "S2": {
+   "n": 626,
+   "actifs": 624,
+   "heures": 626,
+   "positions": 1080,
+   "signatures_integrales": true,
+   "segments": 628,
+   "ecarts": 0,
+   "fronts": {
+    "solutions": 0,
+    "mois": 4,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+   }
+  },
+  "S3": {
+   "n": 31306,
+   "actifs": 30672,
+   "heures": 31306,
+   "positions": 5161934,
+   "signatures_integrales": true,
+   "segments": 13933,
+   "ecarts": 0,
+   "fronts": {
+    "solutions": 4,
+    "mois": 4,
+    "sha256": "702cac9896580435ff0aac97974c07246543282a1b54626667f1e3db7287af66"
+   }
+  },
+  "X1": {
+   "n": 276,
+   "actifs": 276,
+   "heures": 276,
+   "positions": 324,
+   "signatures_integrales": true,
+   "segments": 232,
+   "ecarts": 0,
+   "fronts": {
+    "solutions": 28,
+    "mois": 4,
+    "sha256": "e7c88e4fd8e142dd4c360e18ef585d497260b28450aa8d726d2a58c5f63c80ac"
+   }
+  }
+ },
+ "importeur_ancien": "yield dict(uid=ident+\"/\"+k, u=a[\"de\"], v=a[\"vers\"], leg=k, days=a[\"jours\"], alt=a[\"alt_max\"],",
+ "importeur_actif": "yield dict(uid=ident+\"/\"+k, u=a[\"de\"], v=a[\"vers\"], leg=k, days=a[\"jours\"], hours=a[\"heures\"], alt=a[\"alt_max\"],",
+ "gel": "cb7270303cb1734c7def37a48c10b028fdb50a1fe818917bce9c5f784a78ff97",
+ "profils": "306f2789341982524148ad84930567da4935ca5972476f4de4509218e62b2881",
+ "lecture_seule": true
+}

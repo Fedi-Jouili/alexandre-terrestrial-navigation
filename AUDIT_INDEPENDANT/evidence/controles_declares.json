@@ -1,0 +1,551 @@
+{
+ "dashboard/app.py": [
+  [
+   69,
+   "radio",
+   "\"Mode d'affichage\""
+  ]
+ ],
+ "dashboard/components/civil.py": [
+  [
+   164,
+   "multiselect",
+   "'Couches cartographiques'"
+  ],
+  [
+   144,
+   "form_submit_button",
+   "'Calculer A et B depuis Neo4j'"
+  ],
+  [
+   135,
+   "selectbox",
+   "'Trajet ' + tag"
+  ],
+  [
+   138,
+   "selectbox",
+   "'Départ ' + tag"
+  ],
+  [
+   139,
+   "selectbox",
+   "'Col fermé dès (m) · ' + tag"
+  ],
+  [
+   141,
+   "selectbox",
+   "'Vitesse sous neige · ' + tag"
+  ],
+  [
+   142,
+   "number_input",
+   "'Plafond sec (j) · ' + tag"
+  ]
+ ],
+ "dashboard/pages/p02_contexte_historique.py": [
+  [
+   108,
+   "selectbox",
+   "'Événement'"
+  ],
+  [
+   36,
+   "slider",
+   "'Années (av. J.-C.)'"
+  ],
+  [
+   37,
+   "multiselect",
+   "\"Type d'événement\""
+  ],
+  [
+   38,
+   "multiselect",
+   "\"Livre de l'Anabase d'Arrien\""
+  ],
+  [
+   47,
+   "checkbox",
+   "'Afficher aussi les lieux antiques candidats de Pleiades (contexte, non datés finement)'"
+  ]
+ ],
+ "dashboard/pages/p04_graphe_neo4j.py": [
+  [
+   125,
+   "selectbox",
+   "'réseau'"
+  ],
+  [
+   196,
+   "tabs",
+   "['Propriétés', 'Relations et contraintes', 'Provenance', 'Requêtes Cypher']"
+  ],
+  [
+   224,
+   "select_slider",
+   "'mois de départ'"
+  ],
+  [
+   312,
+   "selectbox",
+   "'Requête'"
+  ],
+  [
+   198,
+   "radio",
+   "'type de nœud'"
+  ],
+  [
+   273,
+   "selectbox",
+   "\"Type d'entité\""
+  ],
+  [
+   276,
+   "selectbox",
+   "'Entité'"
+  ],
+  [
+   277,
+   "radio",
+   "'Profondeur'"
+  ],
+  [
+   278,
+   "slider",
+   "'Chemins max.'"
+  ],
+  [
+   282,
+   "multiselect",
+   "'Types de nœuds affichés'"
+  ],
+  [
+   318,
+   "selectbox",
+   "'Condition'"
+  ],
+  [
+   323,
+   "selectbox",
+   "'Événement'"
+  ],
+  [
+   334,
+   "download_button",
+   "'Exporter le résultat (CSV)'"
+  ],
+  [
+   320,
+   "selectbox",
+   "'Auteur'"
+  ]
+ ],
+ "dashboard/pages/p05_modelisation.py": [
+  [
+   52,
+   "tabs",
+   "['M1 — itinéraire (plus court chemin sous ressources)', 'Front multicritère', 'M2 — PL des dépô"
+  ]
+ ],
+ "dashboard/pages/p06_laboratoire.py": [
+  [
+   22,
+   "selectbox",
+   "'Instance abstraite'"
+  ],
+  [
+   29,
+   "slider",
+   "'Poids de la valeur P'"
+  ],
+  [
+   30,
+   "slider",
+   "'Poids de la difficulté D'"
+  ],
+  [
+   31,
+   "slider",
+   "'Poids du coût C'"
+  ],
+  [
+   34,
+   "radio",
+   "'Règle de décision'"
+  ],
+  [
+   90,
+   "selectbox",
+   "'Décision observée (chemin efficace)'"
+  ],
+  [
+   119,
+   "radio",
+   "\"D'où vient le chemin « observé » ?\""
+  ],
+  [
+   37,
+   "checkbox",
+   "'Appliquer aussi les budgets à la somme pondérée'"
+  ],
+  [
+   38,
+   "slider",
+   "'Budget de difficulté b_D'"
+  ],
+  [
+   39,
+   "slider",
+   "'Budget de coût b_C'"
+  ],
+  [
+   125,
+   "number_input",
+   "'Graine du tirage'"
+  ],
+  [
+   129,
+   "selectbox",
+   "'Chemin observé'"
+  ]
+ ],
+ "dashboard/pages/p07_resultats_e1.py": [
+  [
+   44,
+   "radio",
+   "'Strate'"
+  ],
+  [
+   153,
+   "selectbox",
+   "'Problème'"
+  ],
+  [
+   154,
+   "multiselect",
+   "'ρ'"
+  ],
+  [
+   155,
+   "multiselect",
+   "'β'"
+  ],
+  [
+   156,
+   "checkbox",
+   "'Non triviales seulement'"
+  ]
+ ],
+ "dashboard/pages/p08_resultats_e2.py": [
+  [
+   51,
+   "multiselect",
+   "'Blocs'"
+  ],
+  [
+   150,
+   "slider",
+   "'w_P'"
+  ],
+  [
+   150,
+   "slider",
+   "'w_D'"
+  ],
+  [
+   151,
+   "slider",
+   "'w_C'"
+  ]
+ ],
+ "dashboard/pages/p09_incertitude.py": [
+  [
+   42,
+   "slider",
+   "'Incertitude relative ε (chaque valeur est connue à ±ε près)'"
+  ],
+  [
+   43,
+   "multiselect",
+   "'Paramètres incertains'"
+  ]
+ ],
+ "dashboard/pages/p10_testabilite_historique.py": [
+  [
+   79,
+   "multiselect",
+   "'Auteurs'"
+  ],
+  [
+   80,
+   "multiselect",
+   "'Conditions'"
+  ],
+  [
+   134,
+   "selectbox",
+   "'Condition'"
+  ],
+  [
+   140,
+   "tabs",
+   "['Observations', 'Concordances et contradictions', 'Manques (Neo4j)']"
+  ]
+ ],
+ "dashboard/pages/p12_atlas.py": [
+  [
+   173,
+   "select_slider",
+   "'Année (av. J.-C., chronologie conventionnelle)'"
+  ],
+  [
+   119,
+   "checkbox",
+   "'Empire perse'"
+  ],
+  [
+   120,
+   "checkbox",
+   "\"Empire d'Alexandre\""
+  ],
+  [
+   121,
+   "checkbox",
+   "'Noms de régions'"
+  ],
+  [
+   122,
+   "checkbox",
+   "'Noms de peuples'"
+  ],
+  [
+   123,
+   "checkbox",
+   "'Noms attestés seulement après 330'"
+  ]
+ ],
+ "dashboard/pages/p13_fiche_armee.py": [
+  [
+   126,
+   "selectbox",
+   "'catégorie'"
+  ]
+ ],
+ "dashboard/pages/p14_resistance.py": [
+  [
+   85,
+   "selectbox",
+   "'Épisode'"
+  ]
+ ],
+ "dashboard/pages/p15_logistique_climat.py": [
+  [
+   33,
+   "radio",
+   "\"Cas d'étude\""
+  ],
+  [
+   34,
+   "select_slider",
+   "'Mois'"
+  ]
+ ],
+ "dashboard/pages/p16_scenarios.py": [
+  [
+   45,
+   "selectbox",
+   "'Réseau expérimental (lu dans Neo4j)' if mode == 'neo4j' else 'Réseau expérimental (fichier)'"
+  ],
+  [
+   213,
+   "button",
+   "f'Contrôler les deux scénarios par la PLNE (limite interactive {resolution.LIMITE_INTERACTIVE_S"
+  ],
+  [
+   319,
+   "button",
+   "\"Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j\""
+  ],
+  [
+   98,
+   "select_slider",
+   "'mois de départ'"
+  ],
+  [
+   99,
+   "radio",
+   "'information transmise au solveur'"
+  ],
+  [
+   102,
+   "slider",
+   "'facteur de neige s'"
+  ],
+  [
+   103,
+   "number_input",
+   "'budget ε de jours sans eau (−1 = sans limite)'"
+  ],
+  [
+   104,
+   "checkbox",
+   "'attente permise aux étapes'"
+  ]
+ ],
+ "dashboard/pages/p17_validation_couplage.py": [
+  [
+   77,
+   "button",
+   "'Ajouter la fermeture de d1 dans Neo4j'"
+  ],
+  [
+   80,
+   "button",
+   "'Restaurer NET-DYN'"
+  ]
+ ],
+ "dashboard/pages/p18_cartographie.py": [
+  [
+   65,
+   "tabs",
+   "['Carte historique (descriptive)', 'Transport civil', \"Vue d'ensemble des 19 réseaux (solveurs)"
+  ],
+  [
+   213,
+   "multiselect",
+   "'couches affichées'"
+  ],
+  [
+   215,
+   "selectbox",
+   "'fond de carte'"
+  ],
+  [
+   219,
+   "select_slider",
+   "\"chronologie : épisodes jusqu'à\""
+  ],
+  [
+   222,
+   "select_slider",
+   "'mois (climat moderne)'"
+  ],
+  [
+   226,
+   "pills",
+   "\"périodes affichées (couleur des épisodes ; nombre d'épisodes localisés)\""
+  ],
+  [
+   229,
+   "pills",
+   "'itinéraires décrits enregistrés dans Neo4j (5)'"
+  ],
+  [
+   232,
+   "toggle",
+   "'cadrage automatique'"
+  ],
+  [
+   236,
+   "toggle",
+   "'grande carte'"
+  ],
+  [
+   238,
+   "toggle",
+   "'noms des épisodes'"
+  ],
+  [
+   397,
+   "selectbox",
+   "'réseau (lu dans Neo4j)'"
+  ],
+  [
+   402,
+   "select_slider",
+   "'mois de départ'"
+  ],
+  [
+   404,
+   "slider",
+   "'facteur de neige s'"
+  ],
+  [
+   405,
+   "number_input",
+   "'budget ε (j sans eau ; −1 = aucun)'"
+  ],
+  [
+   407,
+   "toggle",
+   "'contraintes SUBJECT_TO transmises'"
+  ],
+  [
+   409,
+   "toggle",
+   "'attente permise aux étapes'"
+  ],
+  [
+   241,
+   "multiselect",
+   "\"type d'épisode\""
+  ],
+  [
+   243,
+   "multiselect",
+   "'région (étiquette AWMC la plus proche)'"
+  ],
+  [
+   299,
+   "selectbox",
+   "\"fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)\""
+  ],
+  [
+   413,
+   "multiselect",
+   "'contraintes actives (désactiver = scénario modifié, recalcul en mémoire)'"
+  ],
+  [
+   434,
+   "multiselect",
+   "'trajectoires affichées'"
+  ],
+  [
+   480,
+   "multiselect",
+   "'critères comparés (critères des modèles du projet)'"
+  ],
+  [
+   517,
+   "button",
+   "f'Contrôler ce scénario par la PLNE (limite interactive {resolution.LIMITE_INTERACTIVE_S:.0f} s"
+  ],
+  [
+   547,
+   "select_slider",
+   "'scénario 2 : mois de départ'"
+  ],
+  [
+   549,
+   "toggle",
+   "'scénario 2 : transmettre les contraintes SUBJECT_TO'"
+  ],
+  [
+   606,
+   "button",
+   "\"Fermer d1 toute l'année dans Neo4j (NET-DYN)\""
+  ],
+  [
+   609,
+   "button",
+   "'Restaurer NET-DYN'"
+  ],
+  [
+   443,
+   "select_slider",
+   "'point du front de Pareto'"
+  ]
+ ]
+}

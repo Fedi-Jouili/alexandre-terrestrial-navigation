@@ -1,0 +1,167 @@
+{
+ "sources": {
+  "total": 4468,
+  "distincts": 4449,
+  "doublons": 19,
+  "couples_repetes": 19,
+  "boucles": 4,
+  "paires_importables": 3160,
+  "traductions": 4,
+  "isoles": {
+   "aucune connexion historique listée": 629,
+   "autre extrémité absente du socle": 44
+  }
+ },
+ "abc": {
+  "ensemble": {
+   "reseaux": 19,
+   "avec_annonce": 18,
+   "echecs": 11,
+   "annonces": 72,
+   "avec_echec": 8,
+   "accord_BC": 76,
+   "taux_moyen_reseau": 0.1527777777777778,
+   "retrait_un_reseau": [
+    0.10294117647058823,
+    0.16176470588235295
+   ]
+  },
+  "genere": {
+   "reseaux": 12,
+   "avec_annonce": 12,
+   "echecs": 6,
+   "annonces": 48,
+   "avec_echec": 6,
+   "accord_BC": 48,
+   "taux_moyen_reseau": 0.125,
+   "retrait_un_reseau": [
+    0.11363636363636363,
+    0.13636363636363635
+   ],
+   "bootstrap_reseaux": [
+    0.125,
+    0.0625,
+    0.1875
+   ]
+  },
+  "pedagogique": {
+   "reseaux": 7,
+   "avec_annonce": 6,
+   "echecs": 5,
+   "annonces": 24,
+   "avec_echec": 2,
+   "accord_BC": 28,
+   "taux_moyen_reseau": 0.20833333333333334,
+   "retrait_un_reseau": [
+    0.05,
+    0.25
+   ]
+  }
+ },
+ "statistique": [
+  {
+   "deux_problemes": {
+    "glouton_moins_recherche_locale": [
+     -0.05555555555555555,
+     -0.06944444444444445,
+     -0.04236111111111111
+    ],
+    "glouton_moins_recuit": [
+     -0.1765277777777778,
+     -0.1990972222222222,
+     -0.1545121527777778
+    ],
+    "recherche_locale_moins_recuit": [
+     -0.12097222222222222,
+     -0.14027777777777778,
+     -0.10243055555555555
+    ]
+   },
+   "OP-C": {
+    "glouton_moins_recherche_locale": [
+     -0.03888888888888889,
+     -0.05416666666666667,
+     -0.025
+    ],
+    "glouton_moins_recuit": [
+     -0.16305555555555556,
+     -0.18833680555555557,
+     -0.13832986111111117
+    ],
+    "recherche_locale_moins_recuit": [
+     -0.12416666666666668,
+     -0.1473611111111111,
+     -0.10222222222222221
+    ]
+   },
+   "OP-CD": {
+    "glouton_moins_recherche_locale": [
+     -0.07222222222222222,
+     -0.09166666666666666,
+     -0.05416666666666667
+    ],
+    "glouton_moins_recuit": [
+     -0.19,
+     -0.21833333333333332,
+     -0.16291666666666665
+    ],
+    "recherche_locale_moins_recuit": [
+     -0.11777777777777777,
+     -0.14041666666666666,
+     -0.09541666666666668
+    ]
+   }
+  },
+  {
+   "principal": {
+    "graines": 990,
+    "base": [
+     -0.9078242835365014,
+     -0.937056720744763,
+     -0.8785918463282397
+    ],
+    "avec_rho": [
+     -0.9130548866091817,
+     -0.9420287478088897,
+     -0.8840810254094736
+    ],
+    "avec_taille_rho": [
+     -1.0319901211822549,
+     -1.065381335512233,
+     -0.9985989068522767
+    ]
+   },
+   "couches": {
+    "graines": 360,
+    "base": [
+     -0.6568255108280379,
+     -0.7280971797149095,
+     -0.5855538419411662
+    ],
+    "avec_rho": [
+     -0.677056117736206,
+     -0.7371777198229129,
+     -0.6169345156494991
+    ]
+   }
+  }
+ ],
+ "rangs": {
+  "variantes": 6,
+  "manques": 0,
+  "essais": 88,
+  "premier_modifie": 9,
+  "maximum": {
+   "scenario": "enveloppe",
+   "variante": "principale",
+   "essai": "ensemble",
+   "critere": "tous",
+   "borne": 0.0,
+   "premier": "E08",
+   "premier_apres": "E07",
+   "tau": 0.4444444444444444,
+   "plus_sensible": "E02",
+   "delta_rang": -1.5908999999999995
+  }
+ }
+}

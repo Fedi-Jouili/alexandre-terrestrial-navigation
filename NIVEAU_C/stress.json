@@ -1,0 +1,146 @@
+{
+  "graine": 20261221,
+  "repetitions": 2000,
+  "pixels_mois": 2697,
+  "blocs_saisons": 52,
+  "arcs": 237,
+  "passages": 1712,
+  "options": 87,
+  "budgets": [
+    0,
+    25,
+    40,
+    50,
+    55,
+    65,
+    100
+  ],
+  "independant": {
+    "S2": {
+      "comparaisons": 56000,
+      "doubles_absences": 56000,
+      "gains": 0,
+      "pertes": 0,
+      "changement_option": 0,
+      "inchange_realisable": 0,
+      "changements": 0,
+      "taux": 0.0,
+      "conditionnel": null
+    },
+    "X1": {
+      "comparaisons": 56000,
+      "doubles_absences": 4000,
+      "gains": 0,
+      "pertes": 4322,
+      "changement_option": 2178,
+      "inchange_realisable": 45500,
+      "changements": 6500,
+      "taux": 0.11607142857142858,
+      "conditionnel": 0.125
+    },
+    "S3": {
+      "comparaisons": 56000,
+      "doubles_absences": 2000,
+      "gains": 0,
+      "pertes": 3923,
+      "changement_option": 0,
+      "inchange_realisable": 50077,
+      "changements": 3923,
+      "taux": 0.07005357142857142,
+      "conditionnel": 0.07264814814814814
+    },
+    "S1": {
+      "comparaisons": 56000,
+      "doubles_absences": 6000,
+      "gains": 0,
+      "pertes": 4000,
+      "changement_option": 7423,
+      "inchange_realisable": 38577,
+      "changements": 11423,
+      "taux": 0.20398214285714286,
+      "conditionnel": 0.22846
+    },
+    "ensemble": {
+      "comparaisons": 224000,
+      "doubles_absences": 68000,
+      "gains": 0,
+      "pertes": 12245,
+      "changement_option": 9601,
+      "inchange_realisable": 134154,
+      "changements": 21846,
+      "taux": 0.09752678571428572,
+      "conditionnel": 0.14003846153846153,
+      "ecart_type_tirage": 0.011236751451573953,
+      "erreur_mc": 0.00025126140091988797,
+      "quantiles_taux": [
+        0.08035714285714286,
+        0.09821428571428571,
+        0.11607142857142858
+      ]
+    }
+  },
+  "blocs": {
+    "S2": {
+      "comparaisons": 56000,
+      "doubles_absences": 56000,
+      "gains": 0,
+      "pertes": 0,
+      "changement_option": 0,
+      "inchange_realisable": 0,
+      "changements": 0,
+      "taux": 0.0,
+      "conditionnel": null
+    },
+    "X1": {
+      "comparaisons": 56000,
+      "doubles_absences": 4000,
+      "gains": 0,
+      "pertes": 4120,
+      "changement_option": 2806,
+      "inchange_realisable": 45074,
+      "changements": 6926,
+      "taux": 0.12367857142857143,
+      "conditionnel": 0.1331923076923077
+    },
+    "S3": {
+      "comparaisons": 56000,
+      "doubles_absences": 2000,
+      "gains": 0,
+      "pertes": 2171,
+      "changement_option": 0,
+      "inchange_realisable": 51829,
+      "changements": 2171,
+      "taux": 0.038767857142857146,
+      "conditionnel": 0.04020370370370371
+    },
+    "S1": {
+      "comparaisons": 56000,
+      "doubles_absences": 6000,
+      "gains": 0,
+      "pertes": 4172,
+      "changement_option": 7489,
+      "inchange_realisable": 38339,
+      "changements": 11661,
+      "taux": 0.20823214285714287,
+      "conditionnel": 0.23322
+    },
+    "ensemble": {
+      "comparaisons": 224000,
+      "doubles_absences": 68000,
+      "gains": 0,
+      "pertes": 10463,
+      "changement_option": 10295,
+      "inchange_realisable": 135242,
+      "changements": 20758,
+      "taux": 0.09266964285714285,
+      "conditionnel": 0.13306410256410256,
+      "ecart_type_tirage": 0.015544113178231076,
+      "erreur_mc": 0.0003475769371647499,
+      "quantiles_taux": [
+        0.0625,
+        0.08928571428571429,
+        0.11607142857142858
+      ]
+    }
+  }
+}

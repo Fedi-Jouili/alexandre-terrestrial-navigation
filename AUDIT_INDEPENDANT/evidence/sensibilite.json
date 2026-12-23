@@ -1,0 +1,50 @@
+{
+ "S1": {
+  "comparables": 60,
+  "changement_statut": 0,
+  "changements": {
+   "T": 34,
+   "E_j": 37,
+   "min_E_j": 28,
+   "points": 31,
+   "km": 37
+  },
+  "temps_inchange_front_different": 5
+ },
+ "S2": {
+  "comparables": 0,
+  "changement_statut": 0,
+  "changements": {
+   "T": 0,
+   "E_j": 0,
+   "min_E_j": 0,
+   "points": 0,
+   "km": 0
+  },
+  "temps_inchange_front_different": 0
+ },
+ "S3": {
+  "comparables": 60,
+  "changement_statut": 0,
+  "changements": {
+   "T": 12,
+   "E_j": 3,
+   "min_E_j": 3,
+   "points": 0,
+   "km": 8
+  },
+  "temps_inchange_front_different": 0
+ },
+ "X1": {
+  "comparables": 56,
+  "changement_statut": 4,
+  "changements": {
+   "T": 21,
+   "E_j": 17,
+   "min_E_j": 12,
+   "points": 15,
+   "km": 19
+  },
+  "temps_inchange_front_different": 3
+ }
+}

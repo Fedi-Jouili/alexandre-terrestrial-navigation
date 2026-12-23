@@ -1,0 +1,25 @@
+test_decision (__main__.Climat.test_decision) ... ok
+test_medianes_sans_fuite (__main__.Climat.test_medianes_sans_fuite) ... ok
+test_menu_vide (__main__.Climat.test_menu_vide) ... ok
+test_reference (__main__.Climat.test_reference) ... ok
+test_saison_et_coupure (__main__.Climat.test_saison_et_coupure) ... ok
+test_tirages_partages (__main__.Climat.test_tirages_partages) ... ok
+test_zones_tampons (__main__.Climat.test_zones_tampons) ... ok
+test_horizon (__main__.Replication.test_horizon) ... ok
+test_isolement_et_alteration (__main__.Replication.test_isolement_et_alteration) ... ok
+test_moteur_du_projet (__main__.Replication.test_moteur_du_projet) ... ok
+test_aveugle (__main__.Temoin.test_aveugle) ... ok
+test_enregistrement (__main__.Temoin.test_enregistrement) ... ok
+test_lectures_incompatibles (__main__.Temoin.test_lectures_incompatibles) ... ok
+test_absence_et_iles (__main__.Terrestre.test_absence_et_iles) ... ok
+test_alignement (__main__.Terrestre.test_alignement) ... ok
+test_aucun_franchissement_propose (__main__.Terrestre.test_aucun_franchissement_propose) ... ok
+test_coincidence (__main__.Terrestre.test_coincidence) ... ok
+test_coupure_etapes (__main__.Terrestre.test_coupure_etapes) ... ok
+test_dimensions (__main__.Terrestre.test_dimensions) ... ok
+test_s2_front (__main__.Terrestre.test_s2_front) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.214s
+
+OK

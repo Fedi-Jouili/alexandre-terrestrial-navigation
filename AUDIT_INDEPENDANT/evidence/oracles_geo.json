@@ -1,0 +1,651 @@
+{
+ "S2": {
+  "arcs": 626,
+  "actifs": 624,
+  "temps_lecture": 0.194,
+  "segments_absents": 0,
+  "sans_usage": 0,
+  "noeuds": 75,
+  "mois": {
+   "1": {
+    "oracle_identique": true,
+    "points": 0,
+    "temoins_et_coordonnees": 0,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 0,
+    "indices_supportes": [],
+    "nb_supportes": 0,
+    "sans_attente": [],
+    "avec_attente_positive": 0,
+    "plafond50": [],
+    "temps_oracle": 0.012
+   },
+   "4": {
+    "oracle_identique": true,
+    "points": 0,
+    "temoins_et_coordonnees": 0,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 0,
+    "indices_supportes": [],
+    "nb_supportes": 0,
+    "sans_attente": [],
+    "avec_attente_positive": 0,
+    "plafond50": [],
+    "temps_oracle": 0.01
+   },
+   "7": {
+    "oracle_identique": true,
+    "points": 0,
+    "temoins_et_coordonnees": 0,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 0,
+    "indices_supportes": [],
+    "nb_supportes": 0,
+    "sans_attente": [],
+    "avec_attente_positive": 0,
+    "plafond50": [],
+    "temps_oracle": 0.011
+   },
+   "10": {
+    "oracle_identique": true,
+    "points": 0,
+    "temoins_et_coordonnees": 0,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 0,
+    "indices_supportes": [],
+    "nb_supportes": 0,
+    "sans_attente": [],
+    "avec_attente_positive": 0,
+    "plafond50": [],
+    "temps_oracle": 0.009
+   }
+  }
+ },
+ "S3": {
+  "arcs": 31306,
+  "actifs": 30672,
+  "temps_lecture": 41.618,
+  "segments_absents": 0,
+  "sans_usage": 0,
+  "noeuds": 430,
+  "mois": {
+   "1": {
+    "oracle_identique": true,
+    "points": 1,
+    "temoins_et_coordonnees": 1,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 0,
+    "indices_supportes": [
+     0
+    ],
+    "nb_supportes": 1,
+    "sans_attente": [
+     [
+      5,
+      0
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      5,
+      0.0,
+      0
+     ]
+    ],
+    "temps_oracle": 0.436
+   },
+   "4": {
+    "oracle_identique": true,
+    "points": 1,
+    "temoins_et_coordonnees": 1,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 0,
+    "indices_supportes": [
+     0
+    ],
+    "nb_supportes": 1,
+    "sans_attente": [
+     [
+      5,
+      0
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      5,
+      0.0,
+      0
+     ]
+    ],
+    "temps_oracle": 0.076
+   },
+   "7": {
+    "oracle_identique": true,
+    "points": 1,
+    "temoins_et_coordonnees": 1,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 0,
+    "indices_supportes": [
+     0
+    ],
+    "nb_supportes": 1,
+    "sans_attente": [
+     [
+      5,
+      500
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      5,
+      5.0,
+      0
+     ]
+    ],
+    "temps_oracle": 0.067
+   },
+   "10": {
+    "oracle_identique": true,
+    "points": 1,
+    "temoins_et_coordonnees": 1,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 0,
+    "indices_supportes": [
+     0
+    ],
+    "nb_supportes": 1,
+    "sans_attente": [
+     [
+      5,
+      0
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      5,
+      0.0,
+      0
+     ]
+    ],
+    "temps_oracle": 0.062
+   }
+  }
+ },
+ "X1": {
+  "arcs": 276,
+  "actifs": 276,
+  "temps_lecture": 0.665,
+  "segments_absents": 0,
+  "sans_usage": 0,
+  "noeuds": 39,
+  "mois": {
+   "1": {
+    "oracle_identique": true,
+    "points": 1,
+    "temoins_et_coordonnees": 1,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 1,
+    "indices_supportes": [
+     0
+    ],
+    "nb_supportes": 1,
+    "sans_attente": [
+     [
+      49,
+      0
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      49,
+      0.0,
+      0
+     ]
+    ],
+    "temps_oracle": 0.224
+   },
+   "4": {
+    "oracle_identique": true,
+    "points": 1,
+    "temoins_et_coordonnees": 1,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 1,
+    "indices_supportes": [
+     0
+    ],
+    "nb_supportes": 1,
+    "sans_attente": [
+     [
+      49,
+      2258
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      49,
+      22.58,
+      0
+     ]
+    ],
+    "temps_oracle": 0.106
+   },
+   "7": {
+    "oracle_identique": true,
+    "points": 9,
+    "temoins_et_coordonnees": 9,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 5,
+    "indices_supportes": [
+     0,
+     8
+    ],
+    "nb_supportes": 2,
+    "sans_attente": [
+     [
+      49,
+      4900
+     ]
+    ],
+    "avec_attente_positive": 8,
+    "plafond50": [
+     [
+      49,
+      49.0,
+      0
+     ]
+    ],
+    "temps_oracle": 0.099
+   },
+   "10": {
+    "oracle_identique": true,
+    "points": 17,
+    "temoins_et_coordonnees": 17,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 12,
+    "indices_supportes": [
+     0,
+     2,
+     10,
+     15,
+     16
+    ],
+    "nb_supportes": 5,
+    "sans_attente": [
+     [
+      49,
+      4199
+     ],
+     [
+      53,
+      3894
+     ],
+     [
+      56,
+      3507
+     ],
+     [
+      57,
+      3495
+     ],
+     [
+      60,
+      3368
+     ],
+     [
+      61,
+      3356
+     ],
+     [
+      69,
+      3332
+     ],
+     [
+      70,
+      3313
+     ],
+     [
+      71,
+      3213
+     ],
+     [
+      73,
+      3055
+     ],
+     [
+      77,
+      1745
+     ],
+     [
+      83,
+      1710
+     ],
+     [
+      86,
+      1571
+     ],
+     [
+      99,
+      434
+     ],
+     [
+      100,
+      353
+     ]
+    ],
+    "avec_attente_positive": 11,
+    "plafond50": [
+     [
+      49,
+      41.99,
+      0
+     ]
+    ],
+    "temps_oracle": 0.013
+   }
+  }
+ },
+ "S1": {
+  "arcs": 117050,
+  "actifs": 112787,
+  "temps_lecture": 97.164,
+  "segments_absents": 0,
+  "sans_usage": 0,
+  "noeuds": 1296,
+  "mois": {
+   "1": {
+    "oracle_identique": true,
+    "points": 5,
+    "temoins_et_coordonnees": 5,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 14,
+    "indices_supportes": [
+     0,
+     2,
+     4
+    ],
+    "nb_supportes": 3,
+    "sans_attente": [
+     [
+      99,
+      3429
+     ],
+     [
+      100,
+      2993
+     ],
+     [
+      101,
+      1946
+     ],
+     [
+      102,
+      1783
+     ],
+     [
+      103,
+      1219
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      99,
+      34.29,
+      0
+     ]
+    ],
+    "temps_oracle": 1.497
+   },
+   "4": {
+    "oracle_identique": true,
+    "points": 5,
+    "temoins_et_coordonnees": 5,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 12,
+    "indices_supportes": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "nb_supportes": 4,
+    "sans_attente": [
+     [
+      98,
+      5664
+     ],
+     [
+      99,
+      5600
+     ],
+     [
+      102,
+      4736
+     ],
+     [
+      105,
+      4470
+     ],
+     [
+      106,
+      4400
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      102,
+      47.36,
+      0
+     ]
+    ],
+    "temps_oracle": 1.509
+   },
+   "7": {
+    "oracle_identique": true,
+    "points": 42,
+    "temoins_et_coordonnees": 42,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 86,
+    "indices_supportes": [
+     0,
+     25,
+     28,
+     29,
+     35,
+     41
+    ],
+    "nb_supportes": 6,
+    "sans_attente": [
+     [
+      98,
+      9800
+     ],
+     [
+      129,
+      8969
+     ],
+     [
+      130,
+      8856
+     ],
+     [
+      131,
+      8802
+     ],
+     [
+      132,
+      8698
+     ],
+     [
+      134,
+      8477
+     ],
+     [
+      135,
+      8337
+     ],
+     [
+      137,
+      8137
+     ],
+     [
+      139,
+      8033
+     ],
+     [
+      140,
+      7837
+     ],
+     [
+      141,
+      7343
+     ],
+     [
+      142,
+      7187
+     ],
+     [
+      143,
+      7087
+     ],
+     [
+      144,
+      6943
+     ],
+     [
+      146,
+      6663
+     ],
+     [
+      148,
+      6559
+     ],
+     [
+      149,
+      5751
+     ],
+     [
+      150,
+      5742
+     ],
+     [
+      151,
+      5647
+     ],
+     [
+      153,
+      4899
+     ],
+     [
+      154,
+      4891
+     ],
+     [
+      155,
+      4795
+     ],
+     [
+      156,
+      4787
+     ],
+     [
+      157,
+      4275
+     ],
+     [
+      158,
+      3560
+     ],
+     [
+      159,
+      2833
+     ],
+     [
+      162,
+      2733
+     ],
+     [
+      163,
+      2669
+     ],
+     [
+      164,
+      2333
+     ],
+     [
+      165,
+      2176
+     ],
+     [
+      167,
+      2127
+     ],
+     [
+      170,
+      1970
+     ],
+     [
+      171,
+      1921
+     ],
+     [
+      179,
+      1817
+     ]
+    ],
+    "avec_attente_positive": 37,
+    "plafond50": [
+     [
+      153,
+      46.93,
+      22
+     ]
+    ],
+    "temps_oracle": 1.308
+   },
+   "10": {
+    "oracle_identique": true,
+    "points": 3,
+    "temoins_et_coordonnees": 3,
+    "avec_cycle": 0,
+    "arcs_chevauchant_mois": 4,
+    "indices_supportes": [
+     0,
+     1,
+     2
+    ],
+    "nb_supportes": 3,
+    "sans_attente": [
+     [
+      98,
+      944
+     ],
+     [
+      99,
+      57
+     ],
+     [
+      100,
+      0
+     ]
+    ],
+    "avec_attente_positive": 0,
+    "plafond50": [
+     [
+      98,
+      9.44,
+      0
+     ]
+    ],
+    "temps_oracle": 1.366
+   }
+  }
+ }
+}

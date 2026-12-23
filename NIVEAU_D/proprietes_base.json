@@ -1,0 +1,43 @@
+{
+  "reseaux": [
+    {
+      "scenario": "GEO-S1",
+      "etapes": 117050,
+      "heures": 0,
+      "jours": 117050,
+      "mailles": 117050,
+      "listes": 117050
+    },
+    {
+      "scenario": "GEO-S2",
+      "etapes": 626,
+      "heures": 0,
+      "jours": 626,
+      "mailles": 626,
+      "listes": 626
+    },
+    {
+      "scenario": "GEO-S3",
+      "etapes": 31306,
+      "heures": 0,
+      "jours": 31306,
+      "mailles": 31306,
+      "listes": 31306
+    },
+    {
+      "scenario": "GEO-X1",
+      "etapes": 276,
+      "heures": 0,
+      "jours": 276,
+      "mailles": 276,
+      "listes": 276
+    }
+  ],
+  "total": {
+    "etapes": 149258,
+    "heures": 0,
+    "jours": 149258,
+    "mailles": 149258,
+    "listes": 149258
+  }
+}

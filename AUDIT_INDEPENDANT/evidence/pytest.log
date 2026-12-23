@@ -1,0 +1,39 @@
+WARN `--no-project` was provided, but no project was found
+........................................................................ [ 17%]
+........................................................................ [ 35%]
+........................................................................ [ 53%]
+........................................................................ [ 71%]
+........................................................................ [ 89%]
+............................................                             [100%]
+============================== warnings summary ===============================
+tests/test_bicritere.py::test_front_a_la_main_ete_et_hiver
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+tests/test_bicritere.py::test_front_a_la_main_ete_et_hiver
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+tests/test_bicritere.py::test_front_a_la_main_ete_et_hiver
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============================ slowest 18 durations =============================
+5.65s call     tests/test_civil.py::test_dashboard_civil_calcul_et_trace
+4.57s call     dashboard/tests/test_dashboard.py::test_neo4j_indisponible_est_explicite
+3.61s call     tests/test_civil.py::test_cypher_contraintes_et_plne
+2.52s call     dashboard/tests/test_corrections_evaluation.py::test_pages_principales_hors_connexion[p18]
+2.50s call     dashboard/tests/test_cartographie_revision.py::test_page_sans_neo4j_carte_et_vue_d_ensemble
+2.43s call     dashboard/tests/test_dashboard.py::test_cartographie_sans_neo4j_utilise_l_instantane
+2.27s call     dashboard/tests/test_corrections_evaluation.py::test_d09_hors_connexion_sous_graphe_lu_dans_le_fichier
+2.27s call     dashboard/tests/test_dashboard.py::test_aide_a_la_decision_sans_neo4j_le_dit
+2.20s call     dashboard/tests/test_corrections_evaluation.py::test_pages_principales_hors_connexion[p01]
+2.01s call     dashboard/tests/test_corrections_evaluation.py::test_d02_changements_successifs_de_reseau_conservent_les_contraintes
+1.87s call     tests/test_testability.py::test_proposition1_against_all_box_vertices
+1.80s call     tests/test_integration_v2.py::test_e2_groups_contain_true_weights
+1.61s call     tests/test_statuts_resolution.py::test_plne_par_defaut_inchangee_pour_les_protocoles_geles
+1.29s call     tests/test_data.py::test_raw_files_match_logged_sha256
+1.28s call     tests/test_coupling.py::test_import_idempotent_des_reseaux
+1.19s call     dashboard/tests/test_corrections_evaluation.py::test_d02_menu_et_ouverture_directe_donnent_le_meme_resultat
+1.16s call     tests/test_geodata.py::test_sorties_geo_coherentes_et_tracees
+1.12s call     dashboard/tests/test_corrections_evaluation.py::test_d03_page_decision_controle_plne_sur_demande
+404 passed, 3 warnings in 113.49s (0:01:53)
+Statut pytest 0 secondes 116.05

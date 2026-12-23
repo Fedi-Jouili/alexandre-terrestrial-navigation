@@ -1,0 +1,48 @@
+{
+  "empreintes": {
+    "C1_codage_aveugle": "f34e38063a9c14e4e27221506cf07b6b8675fef96ac26be50fcc00f8114acb97",
+    "C4_replication": "9bdf8677af797101357fa7183c10537c3e660d62aa7fc8a01d6917a2df3019f0"
+  },
+  "controle_hors_depot": true,
+  "environnement": "win32",
+  "python": "3.14.2",
+  "options": "-I -S -B",
+  "alteration_detectee": true,
+  "concordance_modele": true,
+  "resultat": {
+    "31": {
+      "front": [
+        [
+          4,
+          300
+        ]
+      ],
+      "solution": null
+    },
+    "35": {
+      "front": [
+        [
+          4,
+          300
+        ],
+        [
+          32,
+          150
+        ]
+      ],
+      "solution": {
+        "E": 150,
+        "T": 32,
+        "arcs": [
+          "SA",
+          "AT"
+        ],
+        "departs": [
+          0,
+          30
+        ]
+      }
+    }
+  },
+  "replication_tierce": false
+}

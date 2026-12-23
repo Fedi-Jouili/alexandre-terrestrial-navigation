@@ -1,0 +1,42 @@
+{
+ "restauration": true,
+ "isoles": {
+  "socle": 673,
+  "extension": 604,
+  "mention_connexion": 44,
+  "total": 673
+ },
+ "S2": {
+  "etapes": 626,
+  "actives": 624,
+  "segments": 628,
+  "positions": 1080,
+  "temoins": 0,
+  "ecarts": 0
+ },
+ "X1": {
+  "etapes": 276,
+  "actives": 276,
+  "segments": 232,
+  "positions": 324,
+  "temoins": 28,
+  "ecarts": 0
+ },
+ "S3": {
+  "etapes": 31306,
+  "actives": 30672,
+  "segments": 13933,
+  "positions": 5161934,
+  "temoins": 4,
+  "ecarts": 0
+ },
+ "S1": {
+  "etapes": 117050,
+  "actives": 112787,
+  "segments": 61464,
+  "positions": 26727826,
+  "temoins": 55,
+  "ecarts": 0
+ },
+ "clone_arrete": true
+}

@@ -1,0 +1,42 @@
+{
+  "pieces": 1032,
+  "familles": {
+    "Repères de lecture": 11,
+    "Anciennes bibliographies": 1,
+    "Anciennes métadonnées": 14,
+    "Anciennes requêtes": 1,
+    "Anciennes tables": 2,
+    "Anciens outils": 1,
+    "Audits historiques": 26,
+    "Autres pièces du contrôle R05": 76,
+    "Calculs V1 archivés": 54,
+    "Captures du dashboard": 36,
+    "Contrôles A": 6,
+    "Contrôles B": 6,
+    "Démonstration après corrections": 155,
+    "Démonstration initiale": 162,
+    "Démonstration interne A": 1,
+    "E2 avant correction A7": 72,
+    "Essai C écarté": 2,
+    "Exemple autonome A": 1,
+    "Exécutions datées": 40,
+    "Guides antérieurs": 2,
+    "Instantanés avant finalisation et diffusion": 224,
+    "Lot autonome C4": 1,
+    "Lot de lecture C1": 1,
+    "Pilote géographique": 4,
+    "Pièces de référence indexées en B": 27,
+    "Révision de la carte": 70,
+    "Sauvegardes privées": 4,
+    "Validations antérieures du graphe": 3,
+    "Évaluation antérieure": 29
+  },
+  "octets": 369509469,
+  "groupes_identiques": 118,
+  "pieces_identiques": 266,
+  "equivalents_uniques": 80,
+  "groupes_R05": {
+    "divergence de contenu": 6,
+    "identique": 80
+  }
+}

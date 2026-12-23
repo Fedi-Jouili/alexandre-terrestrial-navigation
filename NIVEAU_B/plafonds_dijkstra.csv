@@ -1,0 +1,17 @@
+﻿code,mois,arrivee_stricte,accord
+S2,1,,True
+S2,4,,True
+S2,7,,True
+S2,10,,True
+X1,1,52,True
+X1,4,52,True
+X1,7,52,True
+X1,10,52,True
+S3,1,6,True
+S3,4,6,True
+S3,7,6,True
+S3,10,6,True
+S1,1,111,True
+S1,4,107,True
+S1,7,107,True
+S1,10,107,True

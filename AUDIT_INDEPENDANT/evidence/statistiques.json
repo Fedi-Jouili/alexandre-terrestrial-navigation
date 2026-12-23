@@ -1,0 +1,289 @@
+{
+ "abc": {
+  "n": 76,
+  "mois": {
+   "1": 19,
+   "4": 19,
+   "7": 19,
+   "10": 19
+  },
+  "donnees_B_egales_C": {
+   "True": 76
+  },
+  "B_faisable": {
+   "True": 68,
+   "False": 8
+  },
+  "B_egal_C": {
+   "True": 76
+  },
+  "A_faisable_annonce": {
+   "True": 72,
+   "False": 4
+  },
+  "A_realisable": {
+   "True": 61,
+   "False": 11,
+   "nan": 4
+  },
+  "plne_statut": {
+   "optimal": 50,
+   "limite de temps": 18,
+   "infaisable": 8
+  },
+  "etiquetage_egal_plne": {
+   "True": 58,
+   "nan": 18
+  },
+  "dupl": 0,
+  "echecs": {
+   "NET-INCOMPATIBLE": 4,
+   "NET-SAISON": 1,
+   "NET-G08-1": 1,
+   "NET-G16-1": 1,
+   "NET-G16-2": 1,
+   "NET-G16-3": 1,
+   "NET-G20-1": 1,
+   "NET-G20-2": 1
+  },
+  "median_s": {
+   "s_extraction_fichiers": 0.0008,
+   "s_extraction_cypher": 0.2307,
+   "s_resolution_B": 0.00185,
+   "s_resolution_C": 0.0012000000000000001
+  }
+ },
+ "banc_rcspp": {
+  "n": 100,
+  "mois": {
+   "1": 50,
+   "7": 50
+  },
+  "faisable": {
+   "True": 92,
+   "False": 8
+  },
+  "plne_statut": {
+   "optimal": 79,
+   "limite de temps": 17,
+   "infaisable": 4
+  },
+  "accord_etiq_plne": {
+   "True": 83,
+   "nan": 17
+  },
+  "accord_etiq_exhaustif": {
+   "True": 56,
+   "nan": 44
+  }
+ },
+ "banc_depots": {
+  "n": 50,
+  "faisable": {
+   "True": 32,
+   "False": 18
+  },
+  "dualite_forte": {
+   "True": 32,
+   "nan": 18
+  },
+  "grand_M_egal_enumeration": {
+   "True": 32,
+   "nan": 18
+  }
+ },
+ "complement_non_conclus": {
+  "n": 19,
+  "source": {
+   "A/B/C (configuration B)": 18,
+   "banc d'essai": 1
+  },
+  "mois": {
+   "1": 8,
+   "7": 4,
+   "10": 4,
+   "4": 3
+  },
+  "accord_exhaustif": {
+   "True": 17,
+   "nan": 2
+  },
+  "plne_statut": {
+   "optimal": 19
+  },
+  "accord_plne": {
+   "True": 19
+  },
+  "par_source": "plne_statut              optimal\nsource                          \nA/B/C (configuration B)       18\nbanc d'essai                   1"
+ },
+ "geo": {
+  "n": 256,
+  "statut": "statut  infaisable  optimal\ncode                       \nS1               0       64\nS2              64        0\nS3               0       64\nX1               4       60",
+  "infaisables": "parametre  alt_col  base  h_jour  kappa  phi_hors_route  reseau  s  seuil_neige  source\ncode                                                                                   \nS2               8     4       8      8               8       8  8            8       4\nX1               0     0       0      0               4       0  0            0       0",
+  "dijkstra_ecarts": 0,
+  "absents": {
+   "0": 256
+  }
+ },
+ "e1": {
+  "blocs": {
+   "principal": 1440,
+   "robustesse": 240
+  },
+  "statuts": {
+   "Optimal": 1440
+  },
+  "seeds": 840,
+  "principales": 720,
+  "plage": [
+   1000000,
+   1000839
+  ],
+  "doublons": 0,
+  "anomalies": 0,
+  "OP-C": {
+   "n": 720,
+   "trivial": 129,
+   "actif": 0,
+   "taux": {
+    "glouton": 0.35833333333333334,
+    "recherche_locale": 0.3972222222222222,
+    "recuit": 0.5213888888888889
+   },
+   "non_trivial": {
+    "glouton": 0.2182741116751269,
+    "recherche_locale": 0.2656514382402707,
+    "recuit": 0.41692047377326563
+   },
+   "paires": {
+    "glouton/recherche_locale": [
+     [
+      -0.03888888888888889,
+      -0.052812,
+      -0.025
+     ],
+     0,
+     28
+    ],
+    "glouton/recuit": [
+     [
+      -0.16305555555555556,
+      -0.188889,
+      -0.138611
+     ],
+     1,
+     148
+    ],
+    "recherche_locale/recuit": [
+     [
+      -0.12416666666666668,
+      -0.147917,
+      -0.102358
+     ],
+     4,
+     120
+    ]
+   }
+  },
+  "OP-CD": {
+   "n": 720,
+   "trivial": 254,
+   "actif": 582,
+   "taux": {
+    "glouton": 0.5027777777777778,
+    "recherche_locale": 0.575,
+    "recuit": 0.6927777777777778
+   },
+   "non_trivial": {
+    "glouton": 0.2317596566523605,
+    "recherche_locale": 0.34334763948497854,
+    "recuit": 0.5253218884120172
+   },
+   "paires": {
+    "glouton/recherche_locale": [
+     [
+      -0.07222222222222222,
+      -0.091701,
+      -0.054167
+     ],
+     0,
+     52
+    ],
+    "glouton/recuit": [
+     [
+      -0.19,
+      -0.218615,
+      -0.161941
+     ],
+     4,
+     171
+    ],
+    "recherche_locale/recuit": [
+     [
+      -0.11777777777777777,
+      -0.141389,
+      -0.095417
+     ],
+     6,
+     119
+    ]
+   }
+  }
+ },
+ "e2": {
+  "blocs": {
+   "principal": 990,
+   "couches": 360,
+   "robustesse": 90
+  },
+  "lignes": 1440,
+  "graines_brutes": 1440,
+  "graines": 1440,
+  "partage": 0,
+  "groupes": 1200,
+  "groupes_k": {
+   "2": 720,
+   "4": 336,
+   "8": 144
+  },
+  "ecarts": 0,
+  "echantillon": 206,
+  "violations": 0,
+  "max_ecart_aires": 6.661338147750939e-16,
+  "max_chemins": 568811,
+  "part_supportees": 0.2502390964431558,
+  "taux": {
+   "I0_PE_aR1": 0.29777938805254606,
+   "I0_PE_aR2": 0.4807593471973143,
+   "I0_WS_aR1": 0.14661759323244958
+  },
+  "logit_principal": [
+   -0.9078242835365014,
+   0.014914782842360051,
+   0.0
+  ],
+  "corr_principal": 0.7025098636979322,
+  "logit_couches": [
+   -0.677056117736206,
+   0.030674850436507223,
+   5.8700560409584865e-108
+  ],
+  "corr_couches": null,
+  "H2b": [
+   -0.18297995914476825,
+   -0.191187,
+   -0.174458
+  ],
+  "nuls_MY": 0,
+  "H2c": [
+   1.2944989241834173,
+   1.256283,
+   1.338688
+  ],
+  "H2d": [
+   0.3833171717171713,
+   0.371733,
+   0.394118
+  ]
+ }
+}

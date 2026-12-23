@@ -1,0 +1,42 @@
+{
+  "positions": 241,
+  "retenues": 220,
+  "periodes": [
+    [
+      "2001-2025"
+    ],
+    [
+      "1970-2000"
+    ]
+  ],
+  "validation": {
+    "ouest": {
+      "n": 888,
+      "mae_avant": 7.43606337880719,
+      "mae_apres": 8.506760734183697,
+      "desaccords_avant": 43,
+      "desaccords_apres": 42
+    },
+    "centre": {
+      "n": 708,
+      "mae_avant": 10.326081969940436,
+      "mae_apres": 9.680704692511615,
+      "desaccords_avant": 63,
+      "desaccords_apres": 53
+    },
+    "est": {
+      "n": 1044,
+      "mae_avant": 10.199271346384682,
+      "mae_apres": 9.649951656519482,
+      "desaccords_avant": 98,
+      "desaccords_apres": 91
+    },
+    "ensemble": {
+      "n": 2640,
+      "mae_avant": 9.303836969971295,
+      "mae_apres": 9.273671205931699,
+      "desaccords_avant": 204,
+      "desaccords_apres": 186
+    }
+  }
+}

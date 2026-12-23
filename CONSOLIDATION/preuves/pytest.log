@@ -1,0 +1,35 @@
+........................................................................ [ 15%]
+........................................................................ [ 31%]
+........................................................................ [ 47%]
+........................................................................ [ 62%]
+........................................................................ [ 78%]
+........................................................................ [ 94%]
+..........................                                               [100%]
+============================== warnings summary ===============================
+<frozen importlib._bootstrap>:491
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:491
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+<frozen importlib._bootstrap>:491
+  <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============================ slowest 14 durations =============================
+12.82s call     tests/test_civil.py::test_dashboard_civil_calcul_et_trace
+7.36s call     tests/test_civil.py::test_cypher_contraintes_et_plne
+4.99s call     dashboard/tests/test_dashboard.py::test_neo4j_indisponible_est_explicite
+4.95s call     tests/test_testability.py::test_proposition1_against_all_box_vertices
+4.14s call     tests/test_integration_v2.py::test_e2_groups_contain_true_weights
+3.10s call     dashboard/tests/test_corrections_evaluation.py::test_d02_changements_successifs_de_reseau_conservent_les_contraintes
+2.83s call     dashboard/tests/test_corrections_evaluation.py::test_pages_principales_hors_connexion[p18]
+2.80s call     dashboard/tests/test_dashboard.py::test_cartographie_sans_neo4j_utilise_l_instantane
+2.75s call     dashboard/tests/test_cartographie_revision.py::test_page_sans_neo4j_carte_et_vue_d_ensemble
+2.71s call     tests/test_logistics.py::test_proposition1_contre_echantillonnage
+2.51s call     dashboard/tests/test_corrections_evaluation.py::test_d09_hors_connexion_sous_graphe_lu_dans_le_fichier
+2.45s call     dashboard/tests/test_dashboard.py::test_aide_a_la_decision_sans_neo4j_le_dit
+2.39s call     dashboard/tests/test_corrections_evaluation.py::test_pages_principales_hors_connexion[p01]
+2.35s call     tests/test_statuts_resolution.py::test_plne_par_defaut_inchangee_pour_les_protocoles_geles
+458 passed, 22 deselected, 3 warnings in 166.38s (0:02:46)
+Couverture 10587 21466 49.32

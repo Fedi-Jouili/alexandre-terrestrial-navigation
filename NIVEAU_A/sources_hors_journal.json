@@ -1,0 +1,51 @@
+{
+  "Data/raw/pleiades_gis_data.zip": {
+    "sha256": "8ca2b69b8e41273531ddc22f1d0f392ad5bde2f881300aa9ce19af10fa6bfb68",
+    "taille": 35779406,
+    "crc_ok": true,
+    "dates_zip": [
+      "(2026, 10, 28)",
+      "(2026, 12, 8)"
+    ],
+    "notices": [
+      "__Data is updated several times each week.__ Last update to this \"README\" document: 28 May 2025"
+    ],
+    "utilise": "src/graphs/availability_v2.py",
+    "version_amont_prouvee": false
+  },
+  "Data/raw/logistics/climate/points.csv": {
+    "sha256": "7ee1e9d5a9c22f2d7cdc53101ffb5c8e1dd32421cb930fd37b56627d5104b1eb",
+    "taille": 3509,
+    "generateur": "tools/fetch_climate_terrain.py, points()",
+    "lignes": 43,
+    "egales": true,
+    "parents": [
+      "Data/processed/historical_events.csv",
+      "Data/processed/places.csv",
+      "WAYPOINTS",
+      "N_SAMPLES"
+    ]
+  },
+  "Data/raw/other_sources/search_results_documentary.csv": {
+    "sha256": "752a9c051be89c0ebc643e8c2d85dbc1aa6912790f38acd044e244c733adf942",
+    "taille": 11256,
+    "carnet": "01_Data_Collection_and_Exploration.ipynb",
+    "cellules": [
+      [
+        16,
+        "HITS.to_csv(OTHER / \"search_results_documentary.csv\", index=False)\n"
+      ],
+      [
+        16,
+        "print(f\"{len(HITS)} pistes enregistrées → raw/other_sources/search_results_documentary.csv\")\n"
+      ]
+    ],
+    "observations": 70,
+    "fournisseurs": {
+      "Zenodo": 28,
+      "Dataverse": 25,
+      "OpenAlex": 15,
+      "Gutendex": 2
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "python": "3.14.2",
+ "profils": {
+  "calculs_B": {
+   "fichier": "requirements_calculs_B.txt",
+   "paquets": 35,
+   "sha256": "fe4a8e0333eff4f9eedc201fdafb9825e4394b018c452a18881257a4816d3974"
+  },
+  "carnets": {
+   "fichier": "requirements_carnets.txt",
+   "paquets": 107,
+   "sha256": "5ae96255e591fd431b862e0c016321dd699789b0a71d6c4dc4354dcd7cbc5f4c"
+  },
+  "validation": {
+   "fichier": "requirements_validation.txt",
+   "paquets": 110,
+   "sha256": "bb68ab69958f0a6179e2161d65ed688e1191c726335f96daaf8359bc8d884bd2"
+  },
+  "dashboard_image": {
+   "fichier": "requirements_dashboard_image.txt",
+   "paquets": 43,
+   "sha256": "ac4721c680fa4d41f5e9f86c73b375016695a8aa976f1ee1dbf0008d4ac8baf4"
+  }
+ },
+ "images": [
+  {
+   "nom": "neo4j:5.26.35-community",
+   "identifiant_local": "sha256:11840c0d05d796e092205eea604aec64d447e3f259fb7bde105d0adc14c8dd4f"
+  },
+  {
+   "nom": "ro-alexandre-dashboard:1.1",
+   "identifiant_local": "sha256:d0e8b38184c6c3f272839c7a286422cdd5eb34fc30b1fd1c72a59fcaca4da8e1"
+  }
+ ]
+}

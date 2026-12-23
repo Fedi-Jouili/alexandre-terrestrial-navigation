@@ -1,0 +1,376 @@
+{
+ "pareto": {
+  "ecarts_masques": 13,
+  "ecarts_vecteurs": []
+ },
+ "S2": {
+  "fin": {
+   "n": 150,
+   "arcs": 636,
+   "isoles": 2,
+   "boucles": 0,
+   "C": [
+    93,
+    55,
+    1,
+    1
+   ],
+   "fortes": 4,
+   "accessibles": 55,
+   "dans_cycle": true,
+   "temps_min": null
+  },
+  "arcs_bruts": 636,
+  "classes": {
+   "documentée": 140,
+   "raccordement": 12,
+   "hypothétique": 484
+  },
+  "statuts": {
+   "attestée non datée": 140,
+   "hypothétique": 496
+  },
+  "composantes_extremites": [
+   [
+    "pleiades:912936",
+    55
+   ],
+   [
+    "pleiades:922695",
+    93
+   ]
+  ],
+  "isolés": [
+   {
+    "node_id": "pleiades:912851",
+    "nom": "Failaka/Tell Khazne",
+    "lon": 48.274487,
+    "lat": 29.433698
+   },
+   {
+    "node_id": "pleiades:912881",
+    "nom": "Kharg",
+    "lon": 50.309,
+    "lat": 29.2493
+   }
+  ],
+  "etapes_incidentes": {
+   "n": 75,
+   "arcs": 626,
+   "isoles": 0,
+   "boucles": 0,
+   "C": [
+    55,
+    20
+   ],
+   "fortes": 2,
+   "accessibles": 55,
+   "dans_cycle": true,
+   "temps_min": null
+  },
+  "ecarts_arrondi": {}
+ },
+ "X1": {
+  "fin": {
+   "n": 39,
+   "arcs": 244,
+   "isoles": 0,
+   "boucles": 0,
+   "C": [
+    39
+   ],
+   "fortes": 1,
+   "accessibles": 39,
+   "dans_cycle": true,
+   "temps_min": 341.97801792409723
+  },
+  "arcs_bruts": 244,
+  "classes": {
+   "hypothétique": 244
+  },
+  "statuts": {
+   "hypothétique": 244
+  },
+  "phi06_jadj20": {
+   "n": 38,
+   "arcs": 239,
+   "isoles": 0,
+   "boucles": 0,
+   "C": [
+    34,
+    2,
+    2
+   ],
+   "fortes": 3,
+   "accessibles": 34,
+   "dans_cycle": true,
+   "temps_min": null
+  },
+  "phi06_jadj40": {
+   "n": 39,
+   "arcs": 267,
+   "isoles": 0,
+   "boucles": 0,
+   "C": [
+    39
+   ],
+   "fortes": 1,
+   "accessibles": 39,
+   "dans_cycle": true,
+   "temps_min": 65
+  },
+  "etapes_incidentes": {
+   "n": 39,
+   "arcs": 276,
+   "isoles": 0,
+   "boucles": 0,
+   "C": [
+    39
+   ],
+   "fortes": 1,
+   "accessibles": 39,
+   "dans_cycle": true,
+   "temps_min": 49
+  },
+  "ecarts_arrondi": {
+   "1": {
+    "T": 49,
+    "n": 7,
+    "h_hors_neige": 345.18,
+    "h_nominales": 343,
+    "etapes_depassement": 5,
+    "h_max_par_jour": 8.115,
+    "j_plafond_hors_neige": 54
+   },
+   "4": {
+    "T": 49,
+    "n": 7,
+    "h_hors_neige": 345.18,
+    "h_nominales": 343,
+    "etapes_depassement": 5,
+    "h_max_par_jour": 8.115,
+    "j_plafond_hors_neige": 54
+   },
+   "7": {
+    "T": 49,
+    "n": 7,
+    "h_hors_neige": 345.18,
+    "h_nominales": 343,
+    "etapes_depassement": 5,
+    "h_max_par_jour": 8.115,
+    "j_plafond_hors_neige": 54
+   },
+   "10": {
+    "T": 49,
+    "n": 7,
+    "h_hors_neige": 347.53,
+    "h_nominales": 343,
+    "etapes_depassement": 5,
+    "h_max_par_jour": 9.77,
+    "j_plafond_hors_neige": 54
+   }
+  }
+ },
+ "S3": {
+  "fin": {
+   "n": 9397,
+   "arcs": 22448,
+   "isoles": 39,
+   "boucles": 0,
+   "C": [
+    8990,
+    92,
+    42,
+    31,
+    23,
+    22,
+    21,
+    19,
+    15,
+    12,
+    12,
+    8
+   ],
+   "fortes": 71,
+   "accessibles": 8990,
+   "dans_cycle": true,
+   "temps_min": 31.971084962123637
+  },
+  "arcs_bruts": 22514,
+  "classes": {
+   "documentée": 17062,
+   "raccordement": 1170,
+   "hypothétique": 4250,
+   "connexion Pleiades": 32
+  },
+  "statuts": {
+   "attestée à l'époque": 716,
+   "attestée non datée": 5122,
+   "attestée à une autre époque": 11256,
+   "hypothétique": 5420
+  },
+  "etapes_incidentes": {
+   "n": 699,
+   "arcs": 54644,
+   "isoles": 0,
+   "boucles": 0,
+   "C": [
+    486,
+    85,
+    31,
+    15,
+    12,
+    8,
+    7,
+    5,
+    5,
+    5,
+    5,
+    4
+   ],
+   "fortes": 24,
+   "accessibles": 486,
+   "dans_cycle": true,
+   "temps_min": 5
+  },
+  "ecarts_arrondi": {
+   "1": {
+    "T": 5,
+    "n": 2,
+    "h_hors_neige": 31.97,
+    "h_nominales": 35,
+    "etapes_depassement": 1,
+    "h_max_par_jour": 7.07,
+    "j_plafond_hors_neige": 6
+   },
+   "4": {
+    "T": 5,
+    "n": 2,
+    "h_hors_neige": 31.97,
+    "h_nominales": 35,
+    "etapes_depassement": 1,
+    "h_max_par_jour": 7.07,
+    "j_plafond_hors_neige": 6
+   },
+   "7": {
+    "T": 5,
+    "n": 2,
+    "h_hors_neige": 31.97,
+    "h_nominales": 35,
+    "etapes_depassement": 1,
+    "h_max_par_jour": 7.07,
+    "j_plafond_hors_neige": 6
+   },
+   "10": {
+    "T": 5,
+    "n": 2,
+    "h_hors_neige": 31.97,
+    "h_nominales": 35,
+    "etapes_depassement": 1,
+    "h_max_par_jour": 7.07,
+    "j_plafond_hors_neige": 6
+   }
+  }
+ },
+ "S1": {
+  "fin": {
+   "n": 37128,
+   "arcs": 83014,
+   "isoles": 313,
+   "boucles": 0,
+   "C": [
+    35465,
+    809,
+    51,
+    43,
+    42,
+    41,
+    31,
+    23,
+    21,
+    20,
+    19,
+    17
+   ],
+   "fortes": 364,
+   "accessibles": 35465,
+   "dans_cycle": true,
+   "temps_min": 694.727402066242
+  },
+  "arcs_bruts": 83094,
+  "classes": {
+   "documentée": 69602,
+   "raccordement": 3378,
+   "hypothétique": 10038,
+   "connexion Pleiades": 76
+  },
+  "statuts": {
+   "attestée non datée": 51214,
+   "attestée à une autre époque": 17410,
+   "attestée à l'époque": 1054,
+   "hypothétique": 13416
+  },
+  "etapes_incidentes": {
+   "n": 1536,
+   "arcs": 122749,
+   "isoles": 0,
+   "boucles": 0,
+   "C": [
+    1322,
+    58,
+    51,
+    31,
+    15,
+    12,
+    8,
+    7,
+    5,
+    4,
+    4,
+    3
+   ],
+   "fortes": 19,
+   "accessibles": 1322,
+   "dans_cycle": true,
+   "temps_min": 98
+  },
+  "ecarts_arrondi": {
+   "1": {
+    "T": 99,
+    "n": 26,
+    "h_hors_neige": 747.09,
+    "h_nominales": 693,
+    "etapes_depassement": 25,
+    "h_max_par_jour": 10.08,
+    "j_plafond_hors_neige": 124
+   },
+   "4": {
+    "T": 98,
+    "n": 23,
+    "h_hors_neige": 717.38,
+    "h_nominales": 686,
+    "etapes_depassement": 17,
+    "h_max_par_jour": 10.27,
+    "j_plafond_hors_neige": 115
+   },
+   "7": {
+    "T": 98,
+    "n": 22,
+    "h_hors_neige": 714.37,
+    "h_nominales": 686,
+    "etapes_depassement": 16,
+    "h_max_par_jour": 10.27,
+    "j_plafond_hors_neige": 114
+   },
+   "10": {
+    "T": 98,
+    "n": 23,
+    "h_hors_neige": 714.68,
+    "h_nominales": 686,
+    "etapes_depassement": 16,
+    "h_max_par_jour": 10.27,
+    "j_plafond_hors_neige": 114
+   }
+  }
+ }
+}

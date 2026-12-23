@@ -1,0 +1,61 @@
+{
+ "avant": {
+  "version": "5.26.35",
+  "edition": "community",
+  "nodes": 88663,
+  "relationships": 270628,
+  "etapes": [
+   {
+    "s": "GEO-S1",
+    "n": 117050,
+    "h": 0
+   },
+   {
+    "s": "GEO-S2",
+    "n": 626,
+    "h": 0
+   },
+   {
+    "s": "GEO-S3",
+    "n": 31306,
+    "h": 0
+   },
+   {
+    "s": "GEO-X1",
+    "n": 276,
+    "h": 0
+   }
+  ]
+ },
+ "reprise": {
+  "version": "5.26.35",
+  "edition": "community",
+  "nodes": 88663,
+  "relationships": 270628,
+  "etapes": [
+   {
+    "s": "GEO-S1",
+    "n": 117050,
+    "h": 0
+   },
+   {
+    "s": "GEO-S2",
+    "n": 626,
+    "h": 0
+   },
+   {
+    "s": "GEO-S3",
+    "n": 31306,
+    "h": 0
+   },
+   {
+    "s": "GEO-X1",
+    "n": 276,
+    "h": 0
+   }
+  ]
+ },
+ "octets": 80286946,
+ "sha256": "89cfa941fd4623cf7b431be289331c915d032e0f1aac8093598224d991135150",
+ "duree_arret_reprise_s": 35.82
+}

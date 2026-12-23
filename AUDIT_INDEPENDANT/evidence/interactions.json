@@ -1,0 +1,68 @@
+{
+ "pages_presentation": 18,
+ "pages_exploration": 18,
+ "captures": 21,
+ "plots": 60,
+ "exceptions_initiales": 0,
+ "onglets": 19,
+ "modes": [
+  "Exploration",
+  "Présentation"
+ ],
+ "tentatives_exploration": 102,
+ "categories": {
+  "bouton": 9,
+  "non établi": 2,
+  "variation vue": 91
+ },
+ "reprises": 14,
+ "exceptions": [
+  "decision / stButton|Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)|0",
+  "decision / stButton|Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j|0"
+ ],
+ "incidents": [],
+ "non_etablis": [
+  "decision / stSelectbox|Réseau expérimental (lu dans Neo4j)|0",
+  "neo4j / stMultiSelect|Types de nœuds affichés|0"
+ ],
+ "boutons": [
+  "stButton|Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)|0",
+  "stButton|Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j|0",
+  "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+  "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+  "stButton|Fermer d1 toute l'année dans Neo4j (NET-DYN)|0",
+  "stButton|Restaurer NET-DYN|0",
+  "stDownloadButton|Exporter le résultat (CSV)|0",
+  "stButton|Ajouter la fermeture de d1 dans Neo4j|0",
+  "stButton|Restaurer NET-DYN|0"
+ ],
+ "mode_reprise": "Streamlit local hors connexion Neo4j, après interruption",
+ "lecture_compteur": "Somme des éléments stException et des dialogues Page not found. Consulter detail_decision.json pour les mesures séparées.",
+ "etat_plne_reprise": [
+  {
+   "page": "decision",
+   "essai": 1,
+   "clic": true,
+   "exceptions": 1,
+   "incidents": [],
+   "controle": [
+    "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:49330 : ServiceUnavailable) : le couplage ne peut pas",
+    "Mode hors connexion · réseaux JSON locaux. Les solutions restent calculées, le couplage est inactif."
+   ]
+  },
+  {
+   "page": "decision",
+   "essai": 2,
+   "clic": true,
+   "exceptions": 1,
+   "incidents": [],
+   "controle": [
+    "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:49330 : ServiceUnavailable) : le couplage ne peut pas",
+    "Mode hors connexion · réseaux JSON locaux. Les solutions restent calculées, le couplage est inactif."
+   ]
+  }
+ ],
+ "actions_transmises_clone": 99,
+ "hors_vue_clone": 3,
+ "changements_supplementaires_fichiers": 12
+}

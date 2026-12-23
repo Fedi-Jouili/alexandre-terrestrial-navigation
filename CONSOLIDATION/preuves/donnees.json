@@ -1,0 +1,286 @@
+{
+ "versions": {
+  "points": {
+   "lignes": 1397,
+   "avant": [
+    {
+     "n": "9",
+     "seed": "2",
+     "method": "Somme pondérée (PLNE)",
+     "P": "21.72",
+     "D": "17.63",
+     "C": "325.0"
+    },
+    {
+     "n": "11",
+     "seed": "4",
+     "method": "Epsilon-contrainte (PLNE)",
+     "P": "36.96",
+     "D": "36.79",
+     "C": "393.8"
+    }
+   ],
+   "apres": [
+    {
+     "n": "9",
+     "seed": "2",
+     "method": "Somme pondérée (PLNE)",
+     "P": "21.72",
+     "D": "17.63",
+     "C": "322.3"
+    },
+    {
+     "n": "11",
+     "seed": "4",
+     "method": "Epsilon-contrainte (PLNE)",
+     "P": "36.96",
+     "D": "36.79",
+     "C": "390.5"
+    }
+   ]
+  },
+  "quality": {
+   "lignes": 60,
+   "avant": [
+    {
+     "n": "9",
+     "seed": "2",
+     "method": "Somme pondérée (PLNE)",
+     "n_paths": "16",
+     "exact_size": "13",
+     "n_points": "5",
+     "true_pareto_found": "4",
+     "coverage": "0.3076923076923077",
+     "hv_ratio": "0.7847508831799176",
+     "spacing": "41.55179635106047",
+     "time_s": "1.2190999999875203"
+    },
+    {
+     "n": "11",
+     "seed": "4",
+     "method": "Epsilon-contrainte (PLNE)",
+     "n_paths": "634",
+     "exact_size": "97",
+     "n_points": "25",
+     "true_pareto_found": "24",
+     "coverage": "0.24742268041237114",
+     "hv_ratio": "0.9469479975535989",
+     "spacing": "14.401568467820907",
+     "time_s": "4.480525999999372"
+    }
+   ],
+   "apres": [
+    {
+     "n": "9",
+     "seed": "2",
+     "method": "Somme pondérée (PLNE)",
+     "n_paths": "16",
+     "exact_size": "13",
+     "n_points": "5",
+     "true_pareto_found": "5",
+     "coverage": "0.38461538461538464",
+     "hv_ratio": "0.7865628128687724",
+     "spacing": "41.14209741858091",
+     "time_s": ""
+    },
+    {
+     "n": "11",
+     "seed": "4",
+     "method": "Epsilon-contrainte (PLNE)",
+     "n_paths": "634",
+     "exact_size": "97",
+     "n_points": "25",
+     "true_pareto_found": "25",
+     "coverage": "0.25773195876288657",
+     "hv_ratio": "0.9469553880431123",
+     "spacing": "14.580659598705862",
+     "time_s": ""
+    }
+   ]
+  }
+ },
+ "orbis": {
+  "noeuds": 275,
+  "aretes": 804,
+  "hors_bornes": 0,
+  "sha256": "cd6b2fad37602dbc75a2afce151668186e970c29723efc0d7dfb62108e2f2646",
+  "avant": [
+   298,
+   906
+  ],
+  "ecartes": [
+   23,
+   102
+  ],
+  "geometries_identiques": true
+ },
+ "civil": {
+  "comparaisons": 256,
+  "statuts": {
+   "optimal": 188,
+   "infaisable": 68
+  },
+  "sans_chemin": {
+   "S2": 64,
+   "X1": 4
+  },
+  "points_reference": 87
+ },
+ "reseaux": 19,
+ "gel": {
+  "Audit/10_DM2_Experimental_Protocol.md": false,
+  "experiments/PROTOCOL_v2.md": true,
+  "Audit/archive/10_DM2_Experimental_Protocol_v1.0_2026-12-11.md": true,
+  "experiments/run_e1.py": true,
+  "experiments/run_e2.py": false,
+  "experiments/e2_design.py": true,
+  "experiments/normalisation_rcell.json": true,
+  "experiments/calibrate_normalisation.py": true,
+  "experiments/stats_utils.py": true,
+  "experiments/analyze_e1.py": true,
+  "src/optimization/testability.py": false,
+  "src/optimization/instance.py": true,
+  "src/optimization/exact.py": false,
+  "src/optimization/heuristics.py": true,
+  "src/optimization/scalar.py": true,
+  "tests/test_testability.py": false,
+  "tests/test_stats_utils.py": true,
+  "requirements.txt": false,
+  "PROTOCOL_couplage_ABC.md": true,
+  "v3 A": true,
+  "v3 B-G": true,
+  "geo": "cb7270303cb1734c7def37a48c10b028fdb50a1fe818917bce9c5f784a78ff97"
+ },
+ "exceptions": [
+  "Audit/10_DM2_Experimental_Protocol.md",
+  "experiments/run_e2.py",
+  "requirements.txt",
+  "src/optimization/exact.py",
+  "src/optimization/testability.py",
+  "tests/test_testability.py"
+ ],
+ "metrologie": {
+  "M01": true,
+  "M02": true,
+  "M03": true,
+  "M04": true,
+  "M05": true,
+  "M06": true,
+  "M07": true,
+  "M08": true,
+  "M09": true,
+  "M10": true
+ },
+ "carnets": {
+  "01": {
+   "code": 40,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "02": {
+   "code": 9,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "03": {
+   "code": 7,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "04": {
+   "code": 9,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "05": {
+   "code": 5,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "06": {
+   "code": 4,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "07": {
+   "code": 9,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "08": {
+   "code": 7,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "09": {
+   "code": 4,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "10": {
+   "code": 5,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "11": {
+   "code": 11,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "12": {
+   "code": 10,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "13": {
+   "code": 6,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "14": {
+   "code": 10,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "15": {
+   "code": 16,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "16": {
+   "code": 14,
+   "non_executees": 0,
+   "erreurs": 0
+  },
+  "17": {
+   "code": 5,
+   "non_executees": 0,
+   "erreurs": 0
+  }
+ },
+ "bruts": {
+  "fichiers": 561,
+  "conformes_journal": 558,
+  "octets": 965341305,
+  "locaux": [
+   {
+    "fichier": "Data/raw/logistics/climate/points.csv",
+    "empreinte_locale": "7ee1e9d5a9c22f2d7cdc53101ffb5c8e1dd32421cb930fd37b56627d5104b1eb",
+    "octets": 3509
+   },
+   {
+    "fichier": "Data/raw/other_sources/search_results_documentary.csv",
+    "empreinte_locale": "752a9c051be89c0ebc643e8c2d85dbc1aa6912790f38acd044e244c733adf942",
+    "octets": 11256
+   },
+   {
+    "fichier": "Data/raw/pleiades_gis_data.zip",
+    "empreinte_locale": "8ca2b69b8e41273531ddc22f1d0f392ad5bde2f881300aa9ce19af10fa6bfb68",
+    "octets": 35779406
+   }
+  ],
+  "doublons": 0,
+  "erreurs": [],
+  "journal_absents": []
+ }
+}

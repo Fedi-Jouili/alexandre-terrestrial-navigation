@@ -1,0 +1,50 @@
+{
+ "noeuds": 88663,
+ "relations": 270628,
+ "contraintes": 41,
+ "origine_comptages": "base_reelle.json et base_apres.json avant interruption, aucune nouvelle requête",
+ "sauvegarde_clone": {
+  "version": "5.26.35",
+  "edition": "community",
+  "nodes": 88664,
+  "relationships": 270631
+ },
+ "apres_reprise": {
+  "modifies": [],
+  "apparus": [],
+  "disparus": []
+ },
+ "total_sur_20": 15.8,
+ "03": 12,
+ "04": 46,
+ "priorites": {
+  "P0": 4,
+  "P1": 24,
+  "P2": 17,
+  "P3": 1
+ },
+ "qualifications": {
+  "Erreur démontrée": 12,
+  "Limite établie": 23,
+  "Risque non confirmé": 10,
+  "Amélioration facultative": 1
+ },
+ "liens": "OK",
+ "csv": "OK",
+ "png": "OK",
+ "json": "OK",
+ "modifications_projet": {
+  "modifies": [],
+  "apparus": [],
+  "disparus": []
+ },
+ "livrables": {
+  "01_Executive_Summary.md": "3f3ba4d1ef3d51d468eafb7b65cb2f6123889a9a41fad303a03c49199cecae79",
+  "02_Diagnostic_Complet.md": "1e8152d2af1c70df9a13251e2278656d6ce45be1267384f64e0271c0a5c60cc3",
+  "03_Conformite_Consignes.csv": "e6e8104c4dfbaa3464a0cfbaf8c8b2da7b5eb53f6937965cbb3e9a50f0782c99",
+  "04_Registre_Problemes.csv": "52956f0038364f1664f251c7866791f0e3d03ae99c029dd64c7b68826576b603",
+  "05_Elements_Manquants.md": "680372802c39d4e07aeba1cf1ca582da3fe326a66a412d4a04fcb325c6a3c52a",
+  "06_Plan_Correction_Amelioration.md": "fa2846dc3e9c9986d2ba16ea6f2eac100b33f9b66c435a968fe4345ce6d87eb7",
+  "07_Evaluation_Academique.md": "bb034354c30ddb851ef661a46566cd1c9b191eb4fcfa7089d01e8a2aac08102b"
+ }
+}

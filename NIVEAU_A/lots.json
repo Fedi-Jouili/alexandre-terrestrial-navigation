@@ -1,0 +1,30 @@
+{
+  "exemple_autonome": {
+    "fichiers": [
+      "NIVEAU_A/exemple.py",
+      "LIRE.txt"
+    ],
+    "sha256": "70fe7f78c4046172e87e4ccbe494d290ada24942db27cecf25a894da921d22f4",
+    "code": 0,
+    "controle": "répertoire temporaire neuf, hors dépôt",
+    "dependances": "aucune"
+  },
+  "demonstration_interne": {
+    "fichiers": [
+      "NIVEAU_A/exemple.py",
+      "src/logistics/model.py",
+      "src/optimization/exact.py",
+      "src/optimization/pareto.py",
+      "src/optimization/instance.py",
+      "src/optimization/scalar.py",
+      "src/optimization/simplex.py",
+      "tests/test_niveau_a.py",
+      "requirements.txt",
+      "LIRE.txt"
+    ],
+    "sha256": "03701668ad87ae139117e4775d891fbcca547c8f705543815a7bedee80fc544d",
+    "code": 0,
+    "controle": "répertoire temporaire neuf, hors dépôt",
+    "dependances": "uv isolé, cache local"
+  }
+}

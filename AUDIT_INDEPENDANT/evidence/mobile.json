@@ -1,0 +1,284 @@
+{
+ "url": "http://127.0.0.1:8501",
+ "navigateur": "Edge sans interface, émulation CDP",
+ "pages": [
+  {
+   "avant": 300,
+   "apres": -300,
+   "view": {
+    "widgets": [
+     [
+      "stMultiSelect|couches affichées|0",
+      "stMultiSelect",
+      "couches affichées",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|fond de carte|0",
+      "stSelectbox",
+      "fond de carte",
+      false,
+      false
+     ],
+     [
+      "stSlider|chronologie : épisodes jusqu'à|0",
+      "stSlider",
+      "chronologie : épisodes jusqu'à",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois (climat moderne)|0",
+      "stSlider",
+      "mois (climat moderne)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|cadrage automatique|0",
+      "stCheckbox",
+      "cadrage automatique",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|grande carte|0",
+      "stCheckbox",
+      "grande carte",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|noms des épisodes|0",
+      "stCheckbox",
+      "noms des épisodes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|type d'épisode|0",
+      "stMultiSelect",
+      "type d'épisode",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|région (étiquette AWMC la plus proche)|0",
+      "stMultiSelect",
+      "région (étiquette AWMC la plus proche)",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)|0",
+      "stSelectbox",
+      "fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Trajet A|0",
+      "stSelectbox",
+      "Trajet A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Départ A|0",
+      "stSelectbox",
+      "Départ A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · A|0",
+      "stSelectbox",
+      "Col fermé dès (m) · A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · A|0",
+      "stSelectbox",
+      "Vitesse sous neige · A",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · A|0",
+      "stNumberInput",
+      "Plafond sec (j) · A",
+      true,
+      true
+     ],
+     [
+      "stSelectbox|Trajet B|0",
+      "stSelectbox",
+      "Trajet B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Départ B|0",
+      "stSelectbox",
+      "Départ B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · B|0",
+      "stSelectbox",
+      "Col fermé dès (m) · B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · B|0",
+      "stSelectbox",
+      "Vitesse sous neige · B",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · B|0",
+      "stNumberInput",
+      "Plafond sec (j) · B",
+      true,
+      true
+     ],
+     [
+      "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+      "stFormSubmitButton",
+      "Calculer A et B depuis Neo4j",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Couches cartographiques|0",
+      "stMultiSelect",
+      "Couches cartographiques",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|réseau (lu dans Neo4j)|0",
+      "stSelectbox",
+      "réseau (lu dans Neo4j)",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      false,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|budget ε (j sans eau ; −1 = aucun)|0",
+      "stNumberInput",
+      "budget ε (j sans eau ; −1 = aucun)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|contraintes SUBJECT_TO transmises|0",
+      "stCheckbox",
+      "contraintes SUBJECT_TO transmises",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+      "stMultiSelect",
+      "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|trajectoires affichées|0",
+      "stMultiSelect",
+      "trajectoires affichées",
+      false,
+      false
+     ],
+     [
+      "stSlider|point du front de Pareto|0",
+      "stSlider",
+      "point du front de Pareto",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|critères comparés (critères des modèles du projet)|0",
+      "stMultiSelect",
+      "critères comparés (critères des modèles du projet)",
+      false,
+      false
+     ],
+     [
+      "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+      "stButton",
+      "Contrôler ce scénario par la PLNE (limite interactive 30 s)",
+      false,
+      false
+     ],
+     [
+      "stSlider|scénario 2 : mois de départ|0",
+      "stSlider",
+      "scénario 2 : mois de départ",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|scénario 2 : transmettre les contraintes SUBJECT_TO|0",
+      "stCheckbox",
+      "scénario 2 : transmettre les contraintes SUBJECT_TO",
+      false,
+      false
+     ]
+    ],
+    "tabs": [
+     "Carte historique (descriptive)",
+     "Transport civil",
+     "Vue d'ensemble des 19 réseaux (solveurs)",
+     "Réseau expérimental (solutions calculées)",
+     "Comparer deux scénarios",
+     "Avant / après une modification dans Neo4j",
+     "Requêtes Cypher et provenance"
+    ],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 33,
+    "sansNom": 0,
+    "graphiques": 10,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Résultats enregistrés du solveur · S3 en janvier et juillet. Le bouton lance une nouvelle comparaison.",
+     "Durée optimale\n\n5 j",
+     "Exposition\n\n0.00 j",
+     "Durée optimale\n\n5 j",
+     "Exposition\n\n5.00 j"
+    ]
+   }
+  }
+ ],
+ "actions": []
+}

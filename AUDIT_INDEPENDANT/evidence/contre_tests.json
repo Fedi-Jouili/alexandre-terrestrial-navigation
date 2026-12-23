@@ -1,0 +1,487 @@
+{
+ "rcsp": {
+  "cas": 100,
+  "sans_chemin": 60,
+  "ecarts_pd": 0,
+  "ecarts_plne": 0
+ },
+ "depots": {
+  "cas": 324,
+  "ecarts": 0
+ },
+ "extra": {
+  "visites_repetees_M2": {
+   "resultat": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "noeuds": [
+     "S",
+     "A",
+     "B",
+     "A",
+     "T"
+    ],
+    "faisable": true,
+    "arcs_trop_longs": [],
+    "cout": 54.0,
+    "livraisons": {
+     "S": 3.0,
+     "A": 3.0,
+     "B": 3.0
+    },
+    "stocks": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "duaux_besoin": {
+     "0": 3.0,
+     "1": 6.0,
+     "2": 9.0,
+     "3": 9.0
+    },
+    "duaux_capacite": {
+     "S": -3.0,
+     "A": 0.0,
+     "B": -3.0
+    }
+   },
+   "livraison_attendue": 9,
+   "somme_affichee": 9.0
+  },
+  "visites_repetees_M3": {
+   "resultat": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "noeuds": [
+     "S",
+     "A",
+     "B",
+     "A",
+     "T"
+    ],
+    "faisable": true,
+    "arcs_trop_longs": [],
+    "cout": 54.0,
+    "livraisons": {
+     "S": 3.0,
+     "A": 3.0,
+     "B": 3.0
+    },
+    "stocks": [
+     3.0,
+     3.0,
+     3.0,
+     3.0
+    ],
+    "depots": [
+     "A",
+     "B",
+     "A"
+    ]
+   },
+   "livraison_attendue": 9,
+   "somme_affichee": 9.0
+  },
+  "cycle": {
+   "oracle": [
+    [
+     6,
+     4
+    ]
+   ],
+   "etiquetage": {
+    "faisable": true,
+    "statut": "optimal",
+    "solution": [
+     6,
+     4
+    ]
+   },
+   "enumeration_projet": {
+    "faisable": false,
+    "statut": "",
+    "solution": null
+   },
+   "plne": {
+    "faisable": true,
+    "statut": "optimal",
+    "solution": [
+     6,
+     4
+    ]
+   }
+  },
+  "origine_destination": {
+   "etiquetage": {
+    "faisable": true,
+    "statut": "optimal",
+    "solution": [
+     0,
+     0
+    ]
+   },
+   "plne": {
+    "faisable": false,
+    "statut": "infaisable",
+    "solution": null
+   }
+  },
+  "fermeture": {
+   "M1": {
+    "faisable": false,
+    "statut": "infaisable",
+    "solution": null
+   },
+   "M2": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     3.0
+    ],
+    "noeuds": [
+     "S",
+     "T"
+    ],
+    "faisable": true,
+    "arcs_trop_longs": [],
+    "cout": 0.0,
+    "livraisons": {
+     "S": 3.0
+    },
+    "stocks": [
+     3.0
+    ],
+    "duaux_besoin": {
+     "x": 0.0
+    },
+    "duaux_capacite": {
+     "S": 0.0
+    }
+   },
+   "M3": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     3.0
+    ],
+    "noeuds": [
+     "S",
+     "T"
+    ],
+    "faisable": true,
+    "arcs_trop_longs": [],
+    "cout": 0.0,
+    "livraisons": {
+     "S": 3.0
+    },
+    "stocks": [
+     3.0
+    ],
+    "depots": []
+   }
+  },
+  "attentes_courtes": {
+   "faisable": true,
+   "duree": 1,
+   "deficit_eau": 0,
+   "deficit_vivres": 0,
+   "R_hommes": 5.5,
+   "R_chevaux": 27.0,
+   "D": 0,
+   "jours_neige": 0,
+   "jours_chaleur": 0,
+   "episodes": "",
+   "violations": []
+  },
+  "non_contigu": {
+   "faisable": true,
+   "duree": 1,
+   "deficit_eau": 0,
+   "deficit_vivres": 0,
+   "R_hommes": 5.5,
+   "R_chevaux": 27.0,
+   "D": 0,
+   "jours_neige": 0,
+   "jours_chaleur": 0,
+   "episodes": "",
+   "violations": []
+  },
+  "temps_nul": {
+   "faisable": true,
+   "statut": "optimal",
+   "solution": [
+    3,
+    1
+   ]
+  },
+  "arc_negatif": {
+   "faisable": true,
+   "statut": "optimal",
+   "solution": [
+    1,
+    0
+   ]
+  },
+  "aucun_stock": {
+   "faisable": false,
+   "statut": "infaisable",
+   "solution": null
+  },
+  "climat_incomplet": "IndexError",
+  "vide_M2": "IndexError",
+  "solver_absent": "AttributeError",
+  "statut_injecte_ABNORMAL": {
+   "sans_details": {
+    "faisable": false,
+    "statut": "limite de temps",
+    "solution": null
+   },
+   "detail": {
+    "faisable": false,
+    "statut": "erreur",
+    "solution": null
+   },
+   "M2": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     1.0,
+     2.0
+    ],
+    "noeuds": [
+     "S",
+     "A",
+     "T"
+    ],
+    "faisable": false,
+    "arcs_trop_longs": []
+   },
+   "M3": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     1.0,
+     2.0
+    ],
+    "noeuds": [
+     "S",
+     "A",
+     "T"
+    ],
+    "faisable": false,
+    "arcs_trop_longs": []
+   }
+  },
+  "statut_injecte_NOT_SOLVED": {
+   "sans_details": {
+    "faisable": false,
+    "statut": "limite de temps",
+    "solution": null
+   },
+   "detail": {
+    "faisable": false,
+    "statut": "limite de temps",
+    "solution": null
+   },
+   "M2": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     1.0,
+     2.0
+    ],
+    "noeuds": [
+     "S",
+     "A",
+     "T"
+    ],
+    "faisable": false,
+    "arcs_trop_longs": []
+   },
+   "M3": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     1.0,
+     2.0
+    ],
+    "noeuds": [
+     "S",
+     "A",
+     "T"
+    ],
+    "faisable": false,
+    "arcs_trop_longs": []
+   }
+  },
+  "statut_injecte_INFEASIBLE": {
+   "sans_details": {
+    "faisable": false,
+    "statut": "infaisable",
+    "solution": null
+   },
+   "detail": {
+    "faisable": false,
+    "statut": "infaisable",
+    "solution": null
+   },
+   "M2": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     1.0,
+     2.0
+    ],
+    "noeuds": [
+     "S",
+     "A",
+     "T"
+    ],
+    "faisable": false,
+    "arcs_trop_longs": []
+   },
+   "M3": {
+    "ressource": "vivres",
+    "capacite": 3,
+    "jours_arcs": [
+     1.0,
+     2.0
+    ],
+    "noeuds": [
+     "S",
+     "A",
+     "T"
+    ],
+    "faisable": false,
+    "arcs_trop_longs": []
+   }
+  },
+  "troncature": {
+   "attendu": 51,
+   "obtenu": 50,
+   "dernier_attendu": [
+    162,
+    0
+   ],
+   "dernier_obtenu": [
+    161,
+    1
+   ]
+  },
+  "limite_1ms_reelle": {
+   "faisable": true,
+   "statut": "optimal",
+   "solution": [
+    112,
+    50
+   ]
+  },
+  "dual": {
+   "cout": 2.0,
+   "derivee": 1.9999999999997797,
+   "prix": 2.0
+  },
+  "attente_forcee_geo": {
+   "points": [
+    {
+     "T": 1,
+     "E": 100,
+     "arcs": [
+      "d"
+     ],
+     "departs": [
+      0
+     ],
+     "attente": 0
+    },
+    {
+     "T": 31,
+     "E": 0,
+     "arcs": [
+      "d"
+     ],
+     "departs": [
+      30
+     ],
+     "attente": 30
+    }
+   ],
+   "faisable": true
+  },
+  "equivalence": {
+   "marche": [
+    "x"
+   ],
+   "taille": 1
+  },
+  "plafond_H2": {
+   "n": 2,
+   "pearson": 0.9999999999999998,
+   "cv_ratio": 0.0,
+   "proportionnels": true
+  }
+ },
+ "pareto_test": {
+  "cas": 50,
+  "ecarts": [
+   2,
+   4,
+   7,
+   9,
+   11,
+   13,
+   16,
+   21,
+   29,
+   34,
+   41,
+   46,
+   48
+  ],
+  "F": [
+   [
+    0.0,
+    4.0
+   ],
+   [
+    2.0,
+    3.0
+   ],
+   [
+    4.0,
+    0.0
+   ],
+   [
+    2.0,
+    3.0
+   ]
+  ],
+  "efficaces": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "supportees": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "epsilon": 1
+ }
+}

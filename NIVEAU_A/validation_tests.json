@@ -1,0 +1,117 @@
+{
+ "sha_sauvegarde": "67cdfdee43ba5d76ae0d4f95f51ec4c111064eeeca47e4d8210b28f95ac52bf4",
+ "load": 0,
+ "redemarrage": {
+  "uri": "bolt://127.0.0.1:49254",
+  "version": "5.26.35",
+  "edition": "community",
+  "nodes": 88663,
+  "relationships": 270628
+ },
+ "restaure": true,
+ "contrainte_dynamique": {
+  "journal": [
+   {
+    "etape": "avant",
+    "version": 1,
+    "fermetures": [],
+    "fermeture_dans_le_modele": [],
+    "arrivee": 6,
+    "deficit": 0,
+    "arcs": [
+     "d1",
+     "d2"
+    ],
+    "faisable": true
+   },
+   {
+    "etape": "après modification",
+    "version": 2,
+    "fermetures": [
+     {
+      "arc": "d1",
+      "c": "K-DYN-FERMETURE",
+      "mois": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "source": "modification : expérience de mise à jour dynamique"
+     }
+    ],
+    "fermeture_dans_le_modele": [
+     "d1"
+    ],
+    "arrivee": 10,
+    "deficit": 2,
+    "arcs": [
+     "d3",
+     "d4"
+    ],
+    "faisable": true
+   },
+   {
+    "etape": "après restauration",
+    "version": 3,
+    "fermetures": [],
+    "fermeture_dans_le_modele": [],
+    "arrivee": 6,
+    "deficit": 0,
+    "arcs": [
+     "d1",
+     "d2"
+    ],
+    "faisable": true
+   }
+  ],
+  "modification": {
+   "version": 2,
+   "provenance": "modification : expérience de mise à jour dynamique"
+  },
+  "restauration": {
+   "version": 3
+  },
+  "controles": {
+   "1_modification_enregistree": true,
+   "2_cypher_recupere": true,
+   "3_modele_recoit": true,
+   "4_solveur_applique": true,
+   "5_resultat_recalcule": true,
+   "7_provenance": true,
+   "restauration": true
+  },
+  "tout_ok": true
+ },
+ "S3_juillet_horizon": [
+  [
+   30,
+   "optimal",
+   5,
+   1
+  ],
+  [
+   4,
+   "infaisable",
+   null,
+   0
+  ],
+  [
+   30,
+   "optimal",
+   5,
+   1
+  ]
+ ],
+ "pytest": 0,
+ "restauration_tests": true,
+ "clones_arretes": true
+}

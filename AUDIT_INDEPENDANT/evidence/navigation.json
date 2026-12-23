@@ -1,0 +1,3424 @@
+{
+ "url": "http://127.0.0.1:56467",
+ "navigateur": "Edge sans interface, émulation CDP",
+ "pages": [
+  {
+   "page": "accueil",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Aide à la navigation terrestre par la recherche opérationnelle",
+   "plots": 0,
+   "drawn": 0,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2688,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/01_accueil.png",
+   "largeur": 1440,
+   "hauteur_capture": 2688,
+   "secondes_avec_stabilisation": 12.29,
+   "bureau": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 0,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 0,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "contexte",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Contexte historique",
+   "plots": 2,
+   "drawn": 2,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2601,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/02_contexte.png",
+   "largeur": 1440,
+   "hauteur_capture": 2601,
+   "secondes_avec_stabilisation": 13.07,
+   "bureau": {
+    "widgets": [
+     [
+      "stSlider|Années (av. J.-C.)323334323334|0",
+      "stSlider",
+      "Années (av. J.-C.)323334323334",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Type d'événementbatailledécisiondéplacementmortredditionsiègeséjour|0",
+      "stMultiSelect",
+      "Type d'événementbatailledécisiondéplacementmortredditionsiègeséjour",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Livre de l'Anabase d'Arrien1234567|0",
+      "stMultiSelect",
+      "Livre de l'Anabase d'Arrien1234567",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Événement|0",
+      "stSelectbox",
+      "Événement",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 5,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSlider|Années (av. J.-C.)323334323334|0",
+      "stSlider",
+      "Années (av. J.-C.)323334323334",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Type d'événementbatailledécisiondéplacementmortredditionsiègeséjour|0",
+      "stMultiSelect",
+      "Type d'événementbatailledécisiondéplacementmortredditionsiègeséjour",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Livre de l'Anabase d'Arrien1234567|0",
+      "stMultiSelect",
+      "Livre de l'Anabase d'Arrien1234567",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Événement|0",
+      "stSelectbox",
+      "Événement",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 5,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "atlas",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Atlas de la campagne",
+   "plots": 4,
+   "drawn": 4,
+   "exceptions": 0,
+   "errors": [],
+   "height": 4252,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/02b_atlas.png",
+   "largeur": 1440,
+   "hauteur_capture": 4252,
+   "secondes_avec_stabilisation": 12.36,
+   "bureau": {
+    "widgets": [
+     [
+      "stSlider|Année (av. J.-C., chronologie conventionnelle)|0",
+      "stSlider",
+      "Année (av. J.-C., chronologie conventionnelle)",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 1,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSlider|Année (av. J.-C., chronologie conventionnelle)|0",
+      "stSlider",
+      "Année (av. J.-C., chronologie conventionnelle)",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 1,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "donnees",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Données et qualité",
+   "plots": 3,
+   "drawn": 3,
+   "exceptions": 0,
+   "errors": [],
+   "height": 3380,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/03_donnees.png",
+   "largeur": 1440,
+   "hauteur_capture": 3380,
+   "secondes_avec_stabilisation": 12.85,
+   "bureau": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 3,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Lieux dans l’emprise\n\n15 722",
+     "Cellules POWER\n\n241",
+     "Dalles de contrôle altimétrique\n\n16"
+    ]
+   },
+   "mobile": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 3,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Lieux dans l’emprise\n\n15 722",
+     "Cellules POWER\n\n241",
+     "Dalles de contrôle altimétrique\n\n16"
+    ]
+   }
+  },
+  {
+   "page": "neo4j",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Neo4j et Cypher : le graphe de connaissances",
+   "plots": 4,
+   "drawn": 4,
+   "exceptions": 0,
+   "errors": [],
+   "height": 6028,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/04_neo4j.png",
+   "largeur": 1440,
+   "hauteur_capture": 6028,
+   "secondes_avec_stabilisation": 13.43,
+   "bureau": {
+    "widgets": [
+     [
+      "stSelectbox|réseau|0",
+      "stSelectbox",
+      "réseau",
+      true,
+      false
+     ],
+     [
+      "stRadio|type de nœud|0",
+      "stRadio",
+      "type de nœud",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Type d'entité|0",
+      "stSelectbox",
+      "Type d'entité",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Entité|0",
+      "stSelectbox",
+      "Entité",
+      true,
+      false
+     ],
+     [
+      "stRadio|Profondeur|0",
+      "stRadio",
+      "Profondeur",
+      true,
+      false
+     ],
+     [
+      "stSlider|Chemins max.|0",
+      "stSlider",
+      "Chemins max.",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Types de nœuds affichés|0",
+      "stMultiSelect",
+      "Types de nœuds affichés",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Requête|0",
+      "stSelectbox",
+      "Requête",
+      true,
+      false
+     ],
+     [
+      "stDownloadButton|Exporter le résultat (CSV)|0",
+      "stDownloadButton",
+      "Exporter le résultat (CSV)",
+      true,
+      false
+     ]
+    ],
+    "tabs": [
+     "Propriétés",
+     "Relations et contraintes",
+     "Provenance",
+     "Requêtes Cypher"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 14,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Base Neo4j 5.26.35 (community) en service : 88 663 nœuds, 270 628 relations. Les résultats ci-dessous sont calculés à la volée."
+    ]
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSelectbox|réseau|0",
+      "stSelectbox",
+      "réseau",
+      true,
+      false
+     ],
+     [
+      "stRadio|type de nœud|0",
+      "stRadio",
+      "type de nœud",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Type d'entité|0",
+      "stSelectbox",
+      "Type d'entité",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Entité|0",
+      "stSelectbox",
+      "Entité",
+      true,
+      false
+     ],
+     [
+      "stRadio|Profondeur|0",
+      "stRadio",
+      "Profondeur",
+      true,
+      false
+     ],
+     [
+      "stSlider|Chemins max.|0",
+      "stSlider",
+      "Chemins max.",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Types de nœuds affichés|0",
+      "stMultiSelect",
+      "Types de nœuds affichés",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Requête|0",
+      "stSelectbox",
+      "Requête",
+      true,
+      false
+     ],
+     [
+      "stDownloadButton|Exporter le résultat (CSV)|0",
+      "stDownloadButton",
+      "Exporter le résultat (CSV)",
+      true,
+      false
+     ]
+    ],
+    "tabs": [
+     "Propriétés",
+     "Relations et contraintes",
+     "Provenance",
+     "Requêtes Cypher"
+    ],
+    "largeur": 420,
+    "debord": 69,
+    "champs": 14,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Base Neo4j 5.26.35 (community) en service : 88 663 nœuds, 270 628 relations. Les résultats ci-dessous sont calculés à la volée."
+    ]
+   }
+  },
+  {
+   "page": "modele",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Modèles mathématiques de recherche opérationnelle",
+   "plots": 1,
+   "drawn": 1,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2243,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/05_modele.png",
+   "largeur": 1440,
+   "hauteur_capture": 2243,
+   "secondes_avec_stabilisation": 13.41,
+   "bureau": {
+    "widgets": [],
+    "tabs": [
+     "M1 — itinéraire (plus court chemin sous ressources)",
+     "Front multicritère",
+     "M2 — PL des dépôts et dualité",
+     "M3 — PLNE à grand M",
+     "Modèle complémentaire (P/D/C)"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 1,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [],
+    "tabs": [
+     "M1 — itinéraire (plus court chemin sous ressources)",
+     "Front multicritère",
+     "M2 — PL des dépôts et dualité",
+     "M3 — PLNE à grand M",
+     "Modèle complémentaire (P/D/C)"
+    ],
+    "largeur": 420,
+    "debord": 17,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 1,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "laboratoire",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Laboratoire d'optimisation",
+   "plots": 4,
+   "drawn": 4,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2981,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/06_laboratoire.png",
+   "largeur": 1440,
+   "hauteur_capture": 2981,
+   "secondes_avec_stabilisation": 12.27,
+   "bureau": {
+    "widgets": [
+     [
+      "stSelectbox|Instance abstraite|0",
+      "stSelectbox",
+      "Instance abstraite",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids de la valeur P|0",
+      "stSlider",
+      "Poids de la valeur P",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids de la difficulté D|0",
+      "stSlider",
+      "Poids de la difficulté D",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids du coût C|0",
+      "stSlider",
+      "Poids du coût C",
+      true,
+      false
+     ],
+     [
+      "stRadio|Règle de décision|0",
+      "stRadio",
+      "Règle de décision",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Appliquer aussi les budgets à la somme pondérée|0",
+      "stCheckbox",
+      "Appliquer aussi les budgets à la somme pondérée",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Décision observée (chemin efficace)|0",
+      "stSelectbox",
+      "Décision observée (chemin efficace)",
+      true,
+      false
+     ],
+     [
+      "stRadio|D'où vient le chemin « observé » ?|0",
+      "stRadio",
+      "D'où vient le chemin « observé » ?",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 11,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSelectbox|Instance abstraite|0",
+      "stSelectbox",
+      "Instance abstraite",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids de la valeur P|0",
+      "stSlider",
+      "Poids de la valeur P",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids de la difficulté D|0",
+      "stSlider",
+      "Poids de la difficulté D",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids du coût C|0",
+      "stSlider",
+      "Poids du coût C",
+      true,
+      false
+     ],
+     [
+      "stRadio|Règle de décision|0",
+      "stRadio",
+      "Règle de décision",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Appliquer aussi les budgets à la somme pondérée|0",
+      "stCheckbox",
+      "Appliquer aussi les budgets à la somme pondérée",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Décision observée (chemin efficace)|0",
+      "stSelectbox",
+      "Décision observée (chemin efficace)",
+      true,
+      false
+     ],
+     [
+      "stRadio|D'où vient le chemin « observé » ?|0",
+      "stRadio",
+      "D'où vient le chemin « observé » ?",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 11,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "e1",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "E1 — Les méthodes simples trouvent-elles l'optimum ?",
+   "plots": 7,
+   "drawn": 7,
+   "exceptions": 0,
+   "errors": [],
+   "height": 3982,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/07_e1.png",
+   "largeur": 1440,
+   "hauteur_capture": 3982,
+   "secondes_avec_stabilisation": 12.81,
+   "bureau": {
+    "widgets": [
+     [
+      "stRadio|Strate|0",
+      "stRadio",
+      "Strate",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 3,
+    "sansNom": 0,
+    "graphiques": 7,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stRadio|Strate|0",
+      "stRadio",
+      "Strate",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 3,
+    "sansNom": 0,
+    "graphiques": 7,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "e2",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "E2 — Peut-on reconnaître un optimisateur à ses choix ?",
+   "plots": 7,
+   "drawn": 7,
+   "exceptions": 0,
+   "errors": [],
+   "height": 4548,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/08_e2.png",
+   "largeur": 1440,
+   "hauteur_capture": 4548,
+   "secondes_avec_stabilisation": 12.94,
+   "bureau": {
+    "widgets": [
+     [
+      "stSlider|w_P|0",
+      "stSlider",
+      "w_P",
+      true,
+      false
+     ],
+     [
+      "stSlider|w_D|0",
+      "stSlider",
+      "w_D",
+      true,
+      false
+     ],
+     [
+      "stSlider|w_C|0",
+      "stSlider",
+      "w_C",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 3,
+    "sansNom": 0,
+    "graphiques": 7,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "H2c — LR optimisateur contre myope (T-PE)\n\n1,29",
+     "H2d — choix d'O-EPS rejetés par T-WS\n\n38,3 %"
+    ]
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSlider|w_P|0",
+      "stSlider",
+      "w_P",
+      true,
+      false
+     ],
+     [
+      "stSlider|w_D|0",
+      "stSlider",
+      "w_D",
+      true,
+      false
+     ],
+     [
+      "stSlider|w_C|0",
+      "stSlider",
+      "w_C",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 44,
+    "champs": 3,
+    "sansNom": 0,
+    "graphiques": 7,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "H2c — LR optimisateur contre myope (T-PE)\n\n1,29",
+     "H2d — choix d'O-EPS rejetés par T-WS\n\n38,3 %"
+    ]
+   }
+  },
+  {
+   "page": "incertitude",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Incertitude et analyse de sensibilité",
+   "plots": 2,
+   "drawn": 2,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2672,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/09_incertitude.png",
+   "largeur": 1440,
+   "hauteur_capture": 2672,
+   "secondes_avec_stabilisation": 12.79,
+   "bureau": {
+    "widgets": [
+     [
+      "stSlider|Incertitude relative ε (chaque valeur est connue à ±ε près)|0",
+      "stSlider",
+      "Incertitude relative ε (chaque valeur est connue à ±ε près)",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Paramètres incertains|0",
+      "stMultiSelect",
+      "Paramètres incertains",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 2,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSlider|Incertitude relative ε (chaque valeur est connue à ±ε près)|0",
+      "stSlider",
+      "Incertitude relative ε (chaque valeur est connue à ±ε près)",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Paramètres incertains|0",
+      "stMultiSelect",
+      "Paramètres incertains",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 2,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "testabilite",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Testabilité historique",
+   "plots": 5,
+   "drawn": 5,
+   "exceptions": 0,
+   "errors": [],
+   "height": 9708,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/10_testabilite.png",
+   "largeur": 1440,
+   "hauteur_capture": 9708,
+   "secondes_avec_stabilisation": 12.54,
+   "bureau": {
+    "widgets": [
+     [
+      "stMultiSelect|Auteurs|0",
+      "stMultiSelect",
+      "Auteurs",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Conditions|0",
+      "stMultiSelect",
+      "Conditions",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Condition|0",
+      "stSelectbox",
+      "Condition",
+      true,
+      false
+     ]
+    ],
+    "tabs": [
+     "Observations",
+     "Concordances et contradictions",
+     "Manques (Neo4j)"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 3,
+    "sansNom": 0,
+    "graphiques": 5,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stMultiSelect|Auteurs|0",
+      "stMultiSelect",
+      "Auteurs",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Conditions|0",
+      "stMultiSelect",
+      "Conditions",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Condition|0",
+      "stSelectbox",
+      "Condition",
+      true,
+      false
+     ]
+    ],
+    "tabs": [
+     "Observations",
+     "Concordances et contradictions",
+     "Manques (Neo4j)"
+    ],
+    "largeur": 420,
+    "debord": 271,
+    "champs": 3,
+    "sansNom": 0,
+    "graphiques": 5,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "conclusions",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Conclusions",
+   "plots": 0,
+   "drawn": 0,
+   "exceptions": 0,
+   "errors": [],
+   "height": 3878,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/11_conclusions.png",
+   "largeur": 1440,
+   "hauteur_capture": 3878,
+   "secondes_avec_stabilisation": 12.37,
+   "bureau": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 0,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 0,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "armee",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Fiche du système de déplacement : l'armée d'Alexandre",
+   "plots": 2,
+   "drawn": 2,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2981,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/13_armee.png",
+   "largeur": 1440,
+   "hauteur_capture": 2981,
+   "secondes_avec_stabilisation": 12.3,
+   "bureau": {
+    "widgets": [
+     [
+      "stSelectbox|catégorie|0",
+      "stSelectbox",
+      "catégorie",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 1,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSelectbox|catégorie|0",
+      "stSelectbox",
+      "catégorie",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 69,
+    "champs": 1,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "episodes",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Analyse documentaire des épisodes",
+   "plots": 2,
+   "drawn": 2,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2796,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/14_episodes.png",
+   "largeur": 1440,
+   "hauteur_capture": 2796,
+   "secondes_avec_stabilisation": 12.27,
+   "bureau": {
+    "widgets": [
+     [
+      "stSelectbox|Épisode|0",
+      "stSelectbox",
+      "Épisode",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 1,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSelectbox|Épisode|0",
+      "stSelectbox",
+      "Épisode",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 76,
+    "champs": 1,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "logistique",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Logistique et climat",
+   "plots": 2,
+   "drawn": 2,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2569,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/15_logistique.png",
+   "largeur": 1440,
+   "hauteur_capture": 2569,
+   "secondes_avec_stabilisation": 12.82,
+   "bureau": {
+    "widgets": [
+     [
+      "stRadio|Cas d'étude|0",
+      "stRadio",
+      "Cas d'étude",
+      true,
+      false
+     ],
+     [
+      "stSlider|Mois|0",
+      "stSlider",
+      "Mois",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 4,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stRadio|Cas d'étude|0",
+      "stRadio",
+      "Cas d'étude",
+      true,
+      false
+     ],
+     [
+      "stSlider|Mois|0",
+      "stSlider",
+      "Mois",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 140,
+    "champs": 4,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "decision",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Aide à la décision et comparaison des scénarios",
+   "plots": 3,
+   "drawn": 3,
+   "exceptions": 0,
+   "errors": [],
+   "height": 3716,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/16_decision.png",
+   "largeur": 1440,
+   "hauteur_capture": 3716,
+   "secondes_avec_stabilisation": 12.82,
+   "bureau": {
+    "widgets": [
+     [
+      "stSelectbox|Réseau expérimental (lu dans Neo4j)|0",
+      "stSelectbox",
+      "Réseau expérimental (lu dans Neo4j)",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stRadio|information transmise au solveur|0",
+      "stRadio",
+      "information transmise au solveur",
+      true,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|budget ε de jours sans eau (−1 = sans limite)|0",
+      "stNumberInput",
+      "budget ε de jours sans eau (−1 = sans limite)",
+      true,
+      true
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|1",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stRadio|information transmise au solveur|1",
+      "stRadio",
+      "information transmise au solveur",
+      true,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|1",
+      "stSlider",
+      "facteur de neige s",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|budget ε de jours sans eau (−1 = sans limite)|1",
+      "stNumberInput",
+      "budget ε de jours sans eau (−1 = sans limite)",
+      true,
+      true
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|1",
+      "stCheckbox",
+      "attente permise aux étapes",
+      true,
+      false
+     ],
+     [
+      "stButton|Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)|0",
+      "stButton",
+      "Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 13,
+    "sansNom": 0,
+    "graphiques": 3,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stSelectbox|Réseau expérimental (lu dans Neo4j)|0",
+      "stSelectbox",
+      "Réseau expérimental (lu dans Neo4j)",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stRadio|information transmise au solveur|0",
+      "stRadio",
+      "information transmise au solveur",
+      true,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|budget ε de jours sans eau (−1 = sans limite)|0",
+      "stNumberInput",
+      "budget ε de jours sans eau (−1 = sans limite)",
+      true,
+      true
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|1",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stRadio|information transmise au solveur|1",
+      "stRadio",
+      "information transmise au solveur",
+      true,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|1",
+      "stSlider",
+      "facteur de neige s",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|budget ε de jours sans eau (−1 = sans limite)|1",
+      "stNumberInput",
+      "budget ε de jours sans eau (−1 = sans limite)",
+      true,
+      true
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|1",
+      "stCheckbox",
+      "attente permise aux étapes",
+      true,
+      false
+     ],
+     [
+      "stButton|Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)|0",
+      "stButton",
+      "Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 13,
+    "sansNom": 0,
+    "graphiques": 3,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "couplage",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Valeur ajoutée du couplage et validation des modèles",
+   "plots": 2,
+   "drawn": 2,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2855,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/17_couplage.png",
+   "largeur": 1440,
+   "hauteur_capture": 2855,
+   "secondes_avec_stabilisation": 12.25,
+   "bureau": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 420,
+    "debord": 16,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "cartographie",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Cartographie et comparaison des trajectoires",
+   "plots": 10,
+   "drawn": 10,
+   "exceptions": 0,
+   "errors": [],
+   "height": 3142,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/18_cartographie.png",
+   "largeur": 1440,
+   "hauteur_capture": 3142,
+   "secondes_avec_stabilisation": 14.1,
+   "bureau": {
+    "widgets": [
+     [
+      "stMultiSelect|couches affichées|0",
+      "stMultiSelect",
+      "couches affichées",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|fond de carte|0",
+      "stSelectbox",
+      "fond de carte",
+      true,
+      false
+     ],
+     [
+      "stSlider|chronologie : épisodes jusqu'à|0",
+      "stSlider",
+      "chronologie : épisodes jusqu'à",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois (climat moderne)|0",
+      "stSlider",
+      "mois (climat moderne)",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|cadrage automatique|0",
+      "stCheckbox",
+      "cadrage automatique",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|grande carte|0",
+      "stCheckbox",
+      "grande carte",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|noms des épisodes|0",
+      "stCheckbox",
+      "noms des épisodes",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|type d'épisodebatailledécisiondéplacementmortredditionsiègeséjour|0",
+      "stMultiSelect",
+      "type d'épisodebatailledécisiondéplacementmortredditionsiègeséjour",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|région (étiquette AWMC la plus proche)|0",
+      "stMultiSelect",
+      "région (étiquette AWMC la plus proche)",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)|0",
+      "stSelectbox",
+      "fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Trajet A|0",
+      "stSelectbox",
+      "Trajet A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Départ A|0",
+      "stSelectbox",
+      "Départ A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · A|0",
+      "stSelectbox",
+      "Col fermé dès (m) · A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · A|0",
+      "stSelectbox",
+      "Vitesse sous neige · A",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · A|0",
+      "stNumberInput",
+      "Plafond sec (j) · A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Trajet B|0",
+      "stSelectbox",
+      "Trajet B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Départ B|0",
+      "stSelectbox",
+      "Départ B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · B|0",
+      "stSelectbox",
+      "Col fermé dès (m) · B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · B|0",
+      "stSelectbox",
+      "Vitesse sous neige · B",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · B|0",
+      "stNumberInput",
+      "Plafond sec (j) · B",
+      false,
+      false
+     ],
+     [
+      "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+      "stFormSubmitButton",
+      "Calculer A et B depuis Neo4j",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|Couches cartographiques|0",
+      "stMultiSelect",
+      "Couches cartographiques",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|réseau (lu dans Neo4j)|0",
+      "stSelectbox",
+      "réseau (lu dans Neo4j)",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      false,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|budget ε (j sans eau ; −1 = aucun)|0",
+      "stNumberInput",
+      "budget ε (j sans eau ; −1 = aucun)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|contraintes SUBJECT_TO transmises|0",
+      "stCheckbox",
+      "contraintes SUBJECT_TO transmises",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+      "stMultiSelect",
+      "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|trajectoires affichées|0",
+      "stMultiSelect",
+      "trajectoires affichées",
+      false,
+      false
+     ],
+     [
+      "stSlider|point du front de Pareto|0",
+      "stSlider",
+      "point du front de Pareto",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|critères comparés (critères des modèles du projet)|0",
+      "stMultiSelect",
+      "critères comparés (critères des modèles du projet)",
+      false,
+      false
+     ],
+     [
+      "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+      "stButton",
+      "Contrôler ce scénario par la PLNE (limite interactive 30 s)",
+      false,
+      false
+     ],
+     [
+      "stSlider|scénario 2 : mois de départ|0",
+      "stSlider",
+      "scénario 2 : mois de départ",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|scénario 2 : transmettre les contraintes SUBJECT_TO|0",
+      "stCheckbox",
+      "scénario 2 : transmettre les contraintes SUBJECT_TO",
+      false,
+      false
+     ]
+    ],
+    "tabs": [
+     "Carte historique (descriptive)",
+     "Transport civil",
+     "Vue d'ensemble des 19 réseaux (solveurs)",
+     "Réseau expérimental (solutions calculées)",
+     "Comparer deux scénarios",
+     "Avant / après une modification dans Neo4j",
+     "Requêtes Cypher et provenance"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 33,
+    "sansNom": 0,
+    "graphiques": 10,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   },
+   "mobile": {
+    "widgets": [
+     [
+      "stMultiSelect|couches affichées|0",
+      "stMultiSelect",
+      "couches affichées",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|fond de carte|0",
+      "stSelectbox",
+      "fond de carte",
+      true,
+      false
+     ],
+     [
+      "stSlider|chronologie : épisodes jusqu'à|0",
+      "stSlider",
+      "chronologie : épisodes jusqu'à",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois (climat moderne)|0",
+      "stSlider",
+      "mois (climat moderne)",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|cadrage automatique|0",
+      "stCheckbox",
+      "cadrage automatique",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|grande carte|0",
+      "stCheckbox",
+      "grande carte",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|noms des épisodes|0",
+      "stCheckbox",
+      "noms des épisodes",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|type d'épisodebatailledécisiondéplacementmortredditionsiègeséjour|0",
+      "stMultiSelect",
+      "type d'épisodebatailledécisiondéplacementmortredditionsiègeséjour",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|région (étiquette AWMC la plus proche)|0",
+      "stMultiSelect",
+      "région (étiquette AWMC la plus proche)",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)|0",
+      "stSelectbox",
+      "fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Trajet A|0",
+      "stSelectbox",
+      "Trajet A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Départ A|0",
+      "stSelectbox",
+      "Départ A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · A|0",
+      "stSelectbox",
+      "Col fermé dès (m) · A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · A|0",
+      "stSelectbox",
+      "Vitesse sous neige · A",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · A|0",
+      "stNumberInput",
+      "Plafond sec (j) · A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Trajet B|0",
+      "stSelectbox",
+      "Trajet B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Départ B|0",
+      "stSelectbox",
+      "Départ B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · B|0",
+      "stSelectbox",
+      "Col fermé dès (m) · B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · B|0",
+      "stSelectbox",
+      "Vitesse sous neige · B",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · B|0",
+      "stNumberInput",
+      "Plafond sec (j) · B",
+      false,
+      false
+     ],
+     [
+      "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+      "stFormSubmitButton",
+      "Calculer A et B depuis Neo4j",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|Couches cartographiques|0",
+      "stMultiSelect",
+      "Couches cartographiques",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|réseau (lu dans Neo4j)|0",
+      "stSelectbox",
+      "réseau (lu dans Neo4j)",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      false,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|budget ε (j sans eau ; −1 = aucun)|0",
+      "stNumberInput",
+      "budget ε (j sans eau ; −1 = aucun)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|contraintes SUBJECT_TO transmises|0",
+      "stCheckbox",
+      "contraintes SUBJECT_TO transmises",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+      "stMultiSelect",
+      "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|trajectoires affichées|0",
+      "stMultiSelect",
+      "trajectoires affichées",
+      false,
+      false
+     ],
+     [
+      "stSlider|point du front de Pareto|0",
+      "stSlider",
+      "point du front de Pareto",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|critères comparés (critères des modèles du projet)|0",
+      "stMultiSelect",
+      "critères comparés (critères des modèles du projet)",
+      false,
+      false
+     ],
+     [
+      "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+      "stButton",
+      "Contrôler ce scénario par la PLNE (limite interactive 30 s)",
+      false,
+      false
+     ],
+     [
+      "stSlider|scénario 2 : mois de départ|0",
+      "stSlider",
+      "scénario 2 : mois de départ",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|scénario 2 : transmettre les contraintes SUBJECT_TO|0",
+      "stCheckbox",
+      "scénario 2 : transmettre les contraintes SUBJECT_TO",
+      false,
+      false
+     ]
+    ],
+    "tabs": [
+     "Carte historique (descriptive)",
+     "Transport civil",
+     "Vue d'ensemble des 19 réseaux (solveurs)",
+     "Réseau expérimental (solutions calculées)",
+     "Comparer deux scénarios",
+     "Avant / après une modification dans Neo4j",
+     "Requêtes Cypher et provenance"
+    ],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 33,
+    "sansNom": 0,
+    "graphiques": 10,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "civil",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Cartographie et comparaison des trajectoires",
+   "plots": 10,
+   "drawn": 10,
+   "exceptions": 0,
+   "errors": [],
+   "height": 2746,
+   "calcul_civil": true,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/18_civil.png",
+   "largeur": 1440,
+   "hauteur_capture": 2746,
+   "detail": {
+    "widgets": [
+     [
+      "stMultiSelect|couches affichées|0",
+      "stMultiSelect",
+      "couches affichées",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|fond de carte|0",
+      "stSelectbox",
+      "fond de carte",
+      false,
+      false
+     ],
+     [
+      "stSlider|chronologie : épisodes jusqu'à|0",
+      "stSlider",
+      "chronologie : épisodes jusqu'à",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois (climat moderne)|0",
+      "stSlider",
+      "mois (climat moderne)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|cadrage automatique|0",
+      "stCheckbox",
+      "cadrage automatique",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|grande carte|0",
+      "stCheckbox",
+      "grande carte",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|noms des épisodes|0",
+      "stCheckbox",
+      "noms des épisodes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|type d'épisode|0",
+      "stMultiSelect",
+      "type d'épisode",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|région (étiquette AWMC la plus proche)|0",
+      "stMultiSelect",
+      "région (étiquette AWMC la plus proche)",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)|0",
+      "stSelectbox",
+      "fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Trajet A|0",
+      "stSelectbox",
+      "Trajet A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Départ A|0",
+      "stSelectbox",
+      "Départ A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · A|0",
+      "stSelectbox",
+      "Col fermé dès (m) · A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · A|0",
+      "stSelectbox",
+      "Vitesse sous neige · A",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · A|0",
+      "stNumberInput",
+      "Plafond sec (j) · A",
+      true,
+      true
+     ],
+     [
+      "stSelectbox|Trajet B|0",
+      "stSelectbox",
+      "Trajet B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Départ B|0",
+      "stSelectbox",
+      "Départ B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · B|0",
+      "stSelectbox",
+      "Col fermé dès (m) · B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · B|0",
+      "stSelectbox",
+      "Vitesse sous neige · B",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · B|0",
+      "stNumberInput",
+      "Plafond sec (j) · B",
+      true,
+      true
+     ],
+     [
+      "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+      "stFormSubmitButton",
+      "Calculer A et B depuis Neo4j",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Couches cartographiques|0",
+      "stMultiSelect",
+      "Couches cartographiques",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|réseau (lu dans Neo4j)|0",
+      "stSelectbox",
+      "réseau (lu dans Neo4j)",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      false,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|budget ε (j sans eau ; −1 = aucun)|0",
+      "stNumberInput",
+      "budget ε (j sans eau ; −1 = aucun)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|contraintes SUBJECT_TO transmises|0",
+      "stCheckbox",
+      "contraintes SUBJECT_TO transmises",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+      "stMultiSelect",
+      "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|trajectoires affichées|0",
+      "stMultiSelect",
+      "trajectoires affichées",
+      false,
+      false
+     ],
+     [
+      "stSlider|point du front de Pareto|0",
+      "stSlider",
+      "point du front de Pareto",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|critères comparés (critères des modèles du projet)|0",
+      "stMultiSelect",
+      "critères comparés (critères des modèles du projet)",
+      false,
+      false
+     ],
+     [
+      "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+      "stButton",
+      "Contrôler ce scénario par la PLNE (limite interactive 30 s)",
+      false,
+      false
+     ],
+     [
+      "stSlider|scénario 2 : mois de départ|0",
+      "stSlider",
+      "scénario 2 : mois de départ",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|scénario 2 : transmettre les contraintes SUBJECT_TO|0",
+      "stCheckbox",
+      "scénario 2 : transmettre les contraintes SUBJECT_TO",
+      false,
+      false
+     ]
+    ],
+    "tabs": [
+     "Carte historique (descriptive)",
+     "Transport civil",
+     "Vue d'ensemble des 19 réseaux (solveurs)",
+     "Réseau expérimental (solutions calculées)",
+     "Comparer deux scénarios",
+     "Avant / après une modification dans Neo4j",
+     "Requêtes Cypher et provenance"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 33,
+    "sansNom": 0,
+    "graphiques": 10,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Dernier calcul direct · Neo4j → Cypher → programmation dynamique et Dijkstra",
+     "Durée optimale\n\n5 j",
+     "Exposition\n\n0.00 j",
+     "Durée optimale\n\n5 j",
+     "Exposition\n\n5.00 j"
+    ]
+   }
+  },
+  {
+   "page": "mobile",
+   "app": true,
+   "script": "notRunning",
+   "connection": "CONNECTED",
+   "running": "",
+   "skeleton": 0,
+   "title": "Cartographie et comparaison des trajectoires",
+   "plots": 10,
+   "drawn": 10,
+   "exceptions": 0,
+   "errors": [],
+   "height": 4860,
+   "calcul_civil": true,
+   "fichier": "AUDIT_INDEPENDANT/evidence/captures/18_mobile.png",
+   "largeur": 420,
+   "hauteur_capture": 4860,
+   "detail": {
+    "widgets": [
+     [
+      "stMultiSelect|couches affichées|0",
+      "stMultiSelect",
+      "couches affichées",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|fond de carte|0",
+      "stSelectbox",
+      "fond de carte",
+      false,
+      false
+     ],
+     [
+      "stSlider|chronologie : épisodes jusqu'à|0",
+      "stSlider",
+      "chronologie : épisodes jusqu'à",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois (climat moderne)|0",
+      "stSlider",
+      "mois (climat moderne)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|cadrage automatique|0",
+      "stCheckbox",
+      "cadrage automatique",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|grande carte|0",
+      "stCheckbox",
+      "grande carte",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|noms des épisodes|0",
+      "stCheckbox",
+      "noms des épisodes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|type d'épisode|0",
+      "stMultiSelect",
+      "type d'épisode",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|région (étiquette AWMC la plus proche)|0",
+      "stMultiSelect",
+      "région (étiquette AWMC la plus proche)",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)|0",
+      "stSelectbox",
+      "fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Trajet A|0",
+      "stSelectbox",
+      "Trajet A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Départ A|0",
+      "stSelectbox",
+      "Départ A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · A|0",
+      "stSelectbox",
+      "Col fermé dès (m) · A",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · A|0",
+      "stSelectbox",
+      "Vitesse sous neige · A",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · A|0",
+      "stNumberInput",
+      "Plafond sec (j) · A",
+      true,
+      true
+     ],
+     [
+      "stSelectbox|Trajet B|0",
+      "stSelectbox",
+      "Trajet B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Départ B|0",
+      "stSelectbox",
+      "Départ B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · B|0",
+      "stSelectbox",
+      "Col fermé dès (m) · B",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · B|0",
+      "stSelectbox",
+      "Vitesse sous neige · B",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · B|0",
+      "stNumberInput",
+      "Plafond sec (j) · B",
+      true,
+      true
+     ],
+     [
+      "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+      "stFormSubmitButton",
+      "Calculer A et B depuis Neo4j",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Couches cartographiques|0",
+      "stMultiSelect",
+      "Couches cartographiques",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|réseau (lu dans Neo4j)|0",
+      "stSelectbox",
+      "réseau (lu dans Neo4j)",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      false,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|budget ε (j sans eau ; −1 = aucun)|0",
+      "stNumberInput",
+      "budget ε (j sans eau ; −1 = aucun)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|contraintes SUBJECT_TO transmises|0",
+      "stCheckbox",
+      "contraintes SUBJECT_TO transmises",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+      "stMultiSelect",
+      "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|trajectoires affichées|0",
+      "stMultiSelect",
+      "trajectoires affichées",
+      false,
+      false
+     ],
+     [
+      "stSlider|point du front de Pareto|0",
+      "stSlider",
+      "point du front de Pareto",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|critères comparés (critères des modèles du projet)|0",
+      "stMultiSelect",
+      "critères comparés (critères des modèles du projet)",
+      false,
+      false
+     ],
+     [
+      "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+      "stButton",
+      "Contrôler ce scénario par la PLNE (limite interactive 30 s)",
+      false,
+      false
+     ],
+     [
+      "stSlider|scénario 2 : mois de départ|0",
+      "stSlider",
+      "scénario 2 : mois de départ",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|scénario 2 : transmettre les contraintes SUBJECT_TO|0",
+      "stCheckbox",
+      "scénario 2 : transmettre les contraintes SUBJECT_TO",
+      false,
+      false
+     ]
+    ],
+    "tabs": [
+     "Carte historique (descriptive)",
+     "Transport civil",
+     "Vue d'ensemble des 19 réseaux (solveurs)",
+     "Réseau expérimental (solutions calculées)",
+     "Comparer deux scénarios",
+     "Avant / après une modification dans Neo4j",
+     "Requêtes Cypher et provenance"
+    ],
+    "largeur": 420,
+    "debord": 0,
+    "champs": 33,
+    "sansNom": 0,
+    "graphiques": 10,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Dernier calcul direct · Neo4j → Cypher → programmation dynamique et Dijkstra",
+     "Durée optimale\n\n5 j",
+     "Exposition\n\n0.00 j",
+     "Durée optimale\n\n5 j",
+     "Exposition\n\n5.00 j"
+    ]
+   }
+  }
+ ],
+ "actions": [
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "etat": "onglet",
+   "actif": [
+    "Propriétés"
+   ]
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stDownloadButton|Exporter le résultat (CSV)|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "lecture": [
+    "Base Neo4j 5.26.35 (community) en service : 88 663 nœuds, 270 628 relations. Les résultats ci-dessous sont calculés à la volée."
+   ],
+   "secondes": 2.5
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSelectbox|réseau|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stRadio|type de nœud|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 1.45
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSlider|mois de départ|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSelectbox|Type d'entité|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSelectbox|Entité|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stRadio|Profondeur|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 3.03
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSlider|Chemins max.|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stMultiSelect|Types de nœuds affichés|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSelectbox|Requête|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Relations et contraintes",
+   "etat": "onglet",
+   "actif": [
+    "Relations et contraintes"
+   ]
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Provenance",
+   "etat": "onglet",
+   "actif": [
+    "Provenance"
+   ]
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Requêtes Cypher",
+   "etat": "onglet",
+   "actif": [
+    "Requêtes Cypher"
+   ]
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSelectbox|Instance abstraite|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Poids de la valeur P|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Poids de la difficulté D|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Poids du coût C|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stRadio|Règle de décision|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 2.45
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stCheckbox|Appliquer aussi les budgets à la somme pondérée|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSelectbox|Décision observée (chemin efficace)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stRadio|D'où vient le chemin « observé » ?|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 1.44
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Budget de difficulté b_D|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Budget de coût b_C|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stNumberInput|Graine du tirage|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 1.45
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stButton|Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "lecture": [],
+   "secondes": 2.45
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSelectbox|Réseau expérimental (lu dans Neo4j)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSlider|mois de départ|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stRadio|information transmise au solveur|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 1.94
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSlider|facteur de neige s|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stCheckbox|attente permise aux étapes|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 2.45
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSlider|mois de départ|1",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stRadio|information transmise au solveur|1",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 1.95
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSlider|facteur de neige s|1",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stCheckbox|attente permise aux étapes|1",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 1.95
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "etat": "onglet",
+   "actif": [
+    "Carte historique (descriptive)"
+   ]
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stMultiSelect|couches affichées|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stSelectbox|fond de carte|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stSlider|chronologie : épisodes jusqu'à|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stSlider|mois (climat moderne)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stCheckbox|cadrage automatique|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 2.52
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stCheckbox|grande carte|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 3.09
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stCheckbox|noms des épisodes|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 3.07
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stMultiSelect|type d'épisode|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stMultiSelect|région (étiquette AWMC la plus proche)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stSelectbox|fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "etat": "onglet",
+   "actif": [
+    "Transport civil"
+   ]
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "lecture": [
+    "Dernier calcul direct · Neo4j → Cypher → programmation dynamique et Dijkstra",
+    "Durée optimale\n\n5 j",
+    "Exposition\n\n0.00 j",
+    "Durée optimale\n\n5 j",
+    "Exposition\n\n5.00 j"
+   ],
+   "secondes": 6.08
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Trajet A|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Départ A|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Col fermé dès (m) · A|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Vitesse sous neige · A|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Trajet B|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Départ B|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Col fermé dès (m) · B|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Vitesse sous neige · B|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stMultiSelect|Couches cartographiques|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Vue d'ensemble des 19 réseaux (solveurs)",
+   "etat": "onglet",
+   "actif": [
+    "Vue d'ensemble des 19 réseaux (solveurs)"
+   ]
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "etat": "onglet",
+   "actif": [
+    "Réseau expérimental (solutions calculées)"
+   ]
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "lecture": [
+    "Solution optimale. Étiquetage (programmation dynamique) : la solution de durée minimale est optimale ; le front (arrivée, jours sa",
+    "PLNE : Solution optimale. La méthode a trouvé une solution et démontré qu'aucune n'est meilleure. PLNE : jour 10, 2 j sans eau en "
+   ],
+   "secondes": 2.5
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSelectbox|réseau (lu dans Neo4j)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSlider|mois de départ|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSlider|facteur de neige s|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stCheckbox|contraintes SUBJECT_TO transmises|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 2.48
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stCheckbox|attente permise aux étapes|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 1.96
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|trajectoires affichées|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSlider|point du front de Pareto|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|critères comparés (critères des modèles du projet)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Comparer deux scénarios",
+   "etat": "onglet",
+   "actif": [
+    "Comparer deux scénarios"
+   ]
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Comparer deux scénarios",
+   "widget": "stSlider|scénario 2 : mois de départ|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Comparer deux scénarios",
+   "widget": "stCheckbox|scénario 2 : transmettre les contraintes SUBJECT_TO|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 1.97
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Avant / après une modification dans Neo4j",
+   "etat": "onglet",
+   "actif": [
+    "Avant / après une modification dans Neo4j"
+   ]
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Requêtes Cypher et provenance",
+   "etat": "onglet",
+   "actif": [
+    "Requêtes Cypher et provenance"
+   ]
+  },
+  {
+   "page": "accueil",
+   "etat": "mode",
+   "mode": "Exploration",
+   "clic": true,
+   "exceptions": 0
+  },
+  {
+   "page": "accueil",
+   "etat": "mode",
+   "mode": "Présentation",
+   "clic": true,
+   "exceptions": 0
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stSlider|Années (av. J.-C.)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stMultiSelect|Type d'événement|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stMultiSelect|Livre de l'Anabase d'Arrien|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stSelectbox|Événement|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "atlas",
+   "onglet": "",
+   "widget": "stSlider|Année (av. J.-C., chronologie conventionnelle)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "modele",
+   "onglet": "M1 — itinéraire (plus court chemin sous ressources)",
+   "etat": "onglet",
+   "actif": [
+    "M1 — itinéraire (plus court chemin sous ressources)"
+   ]
+  },
+  {
+   "page": "modele",
+   "onglet": "Front multicritère",
+   "etat": "onglet",
+   "actif": [
+    "Front multicritère"
+   ]
+  },
+  {
+   "page": "modele",
+   "onglet": "M2 — PL des dépôts et dualité",
+   "etat": "onglet",
+   "actif": [
+    "M2 — PL des dépôts et dualité"
+   ]
+  },
+  {
+   "page": "modele",
+   "onglet": "M3 — PLNE à grand M",
+   "etat": "onglet",
+   "actif": [
+    "M3 — PLNE à grand M"
+   ]
+  },
+  {
+   "page": "modele",
+   "onglet": "Modèle complémentaire (P/D/C)",
+   "etat": "onglet",
+   "actif": [
+    "Modèle complémentaire (P/D/C)"
+   ]
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stRadio|Strate|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 2.47
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stSlider|w_P|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stSlider|w_D|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stSlider|w_C|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "incertitude",
+   "onglet": "",
+   "widget": "stSlider|Incertitude relative ε (chaque valeur est connue à ±ε près)|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "incertitude",
+   "onglet": "",
+   "widget": "stMultiSelect|Paramètres incertains|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "etat": "onglet",
+   "actif": [
+    "Observations"
+   ]
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "widget": "stMultiSelect|Auteurs|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "widget": "stMultiSelect|Conditions|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "widget": "stSelectbox|Condition|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Concordances et contradictions",
+   "etat": "onglet",
+   "actif": [
+    "Concordances et contradictions"
+   ]
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Manques (Neo4j)",
+   "etat": "onglet",
+   "actif": [
+    "Manques (Neo4j)"
+   ]
+  },
+  {
+   "page": "armee",
+   "onglet": "",
+   "widget": "stSelectbox|catégorie|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "episodes",
+   "onglet": "",
+   "widget": "stSelectbox|Épisode|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  },
+  {
+   "page": "logistique",
+   "onglet": "",
+   "widget": "stRadio|Cas d'étude|0",
+   "etat": "action envoyée",
+   "erreurs": [],
+   "exceptions": 0,
+   "secondes": 2.07
+  },
+  {
+   "page": "logistique",
+   "onglet": "",
+   "widget": "stSlider|Mois|0",
+   "etat": "cible absente",
+   "secondes": 0.0
+  }
+ ]
+}

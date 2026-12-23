@@ -1,0 +1,79 @@
+{
+  "lecture_seule": true,
+  "version": "5.26.35",
+  "temoins": 87,
+  "concordance_profils_jours_climat": true,
+  "ecarts_bruts": {
+    "S1": {
+      "etapes": 212,
+      "ecarts": {
+        "heures": 212
+      },
+      "maxima": {},
+      "exemples": {
+        "heures": [
+          "g00565",
+          "16.36",
+          "None"
+        ]
+      }
+    },
+    "S3": {
+      "etapes": 2,
+      "ecarts": {
+        "heures": 2
+      },
+      "maxima": {},
+      "exemples": {
+        "heures": [
+          "g06943",
+          "7.07",
+          "None"
+        ]
+      }
+    },
+    "X1": {
+      "etapes": 23,
+      "ecarts": {
+        "heures": 23
+      },
+      "maxima": {},
+      "exemples": {
+        "heures": [
+          "g00005",
+          "8.07",
+          "None"
+        ]
+      }
+    }
+  },
+  "variantes": [
+    {
+      "code": "S3",
+      "mois": 1,
+      "col": 2200,
+      "facteur": 0.5,
+      "statut": "optimal",
+      "etapes": 2,
+      "arrivee": 5
+    },
+    {
+      "code": "S2",
+      "mois": 7,
+      "col": 2200,
+      "facteur": 0.5,
+      "statut": "infaisable",
+      "etapes": 0,
+      "arrivee": null
+    },
+    {
+      "code": "X1",
+      "mois": 7,
+      "col": 1800,
+      "facteur": 0.3,
+      "statut": "optimal",
+      "etapes": 7,
+      "arrivee": 49
+    }
+  ]
+}

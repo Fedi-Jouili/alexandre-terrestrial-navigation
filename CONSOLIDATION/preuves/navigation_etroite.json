@@ -1,0 +1,50 @@
+[
+ {
+  "largeur": 420,
+  "route": "/testabilite",
+  "texte": 17034,
+  "debord": 0,
+  "erreurs": 0,
+  "introuvable": false
+ },
+ {
+  "largeur": 420,
+  "route": "/logistique",
+  "texte": 3280,
+  "debord": 0,
+  "erreurs": 0,
+  "introuvable": false
+ },
+ {
+  "largeur": 420,
+  "route": "/decision",
+  "texte": 4883,
+  "debord": 0,
+  "erreurs": 0,
+  "introuvable": false
+ },
+ {
+  "largeur": 320,
+  "route": "/testabilite",
+  "texte": 17011,
+  "debord": 0,
+  "erreurs": 0,
+  "introuvable": false
+ },
+ {
+  "largeur": 320,
+  "route": "/logistique",
+  "texte": 3392,
+  "debord": 0,
+  "erreurs": 0,
+  "introuvable": false
+ },
+ {
+  "largeur": 320,
+  "route": "/decision",
+  "texte": 4883,
+  "debord": 0,
+  "erreurs": 0,
+  "introuvable": false
+ }
+]

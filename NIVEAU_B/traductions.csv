@@ -1,0 +1,5 @@
+﻿obs_id,auteur,citation,statut,source,empreinte
+GA30,Strabon (Ératosthène),Strab. 15.3.1 (d'après Ératosthène),traduction seule,Data/raw/historical_texts/strabo_15C_jones_thayer.html,01dce71b27c05c8e6fb1e025244601204921d076593cd0cb86c23d1cd1af8795
+GA31,Strabon (Ératosthène),Strab. 11.8.9 (d'après Ératosthène),traduction seule,Data/raw/historical_texts/strabo_11H_jones_thayer.html,a3ef74921e5bf1ee20f07699964ec6b36a0266c3a3df43e9f78f6dd43c6e08e2
+GA20,Isidore de Charax,Isid. Char. 1,traduction seule,Data/raw/historical_texts/isidore_parthian_stations_schoff1914_ignca_djvu.txt,77fa3cdea196177454405faa1a8a3fe8c2af4083dd4c182a2a58310fa22a3b30
+GA21,Isidore de Charax,Isid. Char. 1 (résumé),traduction seule,Data/raw/historical_texts/isidore_parthian_stations_schoff1914_ignca_djvu.txt,77fa3cdea196177454405faa1a8a3fe8c2af4083dd4c182a2a58310fa22a3b30

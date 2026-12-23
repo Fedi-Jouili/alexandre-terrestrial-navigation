@@ -1,0 +1,44 @@
+{
+  "S1": {
+    "etapes": 212,
+    "ecarts": {
+      "heures": 212
+    },
+    "maxima": {},
+    "exemples": {
+      "heures": [
+        "g00565",
+        "16.36",
+        "None"
+      ]
+    }
+  },
+  "S3": {
+    "etapes": 2,
+    "ecarts": {
+      "heures": 2
+    },
+    "maxima": {},
+    "exemples": {
+      "heures": [
+        "g06943",
+        "7.07",
+        "None"
+      ]
+    }
+  },
+  "X1": {
+    "etapes": 23,
+    "ecarts": {
+      "heures": 23
+    },
+    "maxima": {},
+    "exemples": {
+      "heures": [
+        "g00005",
+        "8.07",
+        "None"
+      ]
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "mailles": {
+  "S2": {
+   "etapes": 626,
+   "imputees": 6,
+   "changees": 0,
+   "distance_max_km": 222.39,
+   "distance_entre_stations_max_km": 295.435,
+   "fermetures_modifiees": 0,
+   "fermetures_moins400": 0,
+   "fermetures_plus400": 0
+  },
+  "X1": {
+   "etapes": 276,
+   "imputees": 0,
+   "changees": 0,
+   "distance_max_km": 0.0,
+   "distance_entre_stations_max_km": 0.0,
+   "fermetures_modifiees": 0,
+   "fermetures_moins400": 16,
+   "fermetures_plus400": 16
+  },
+  "S3": {
+   "etapes": 31306,
+   "imputees": 0,
+   "changees": 0,
+   "distance_max_km": 0.0,
+   "distance_entre_stations_max_km": 0.0,
+   "fermetures_modifiees": 0,
+   "fermetures_moins400": 0,
+   "fermetures_plus400": 0
+  },
+  "S1": {
+   "etapes": 117050,
+   "imputees": 30645,
+   "changees": 9651,
+   "distance_max_km": 222.39,
+   "distance_entre_stations_max_km": 292.893,
+   "fermetures_modifiees": 8,
+   "fermetures_moins400": 418,
+   "fermetures_plus400": 3606
+  }
+ },
+ "occurrences": 1712,
+ "passages": 135,
+ "nouvelles_fermetures": 0,
+ "neige_modifiee": 0,
+ "exposition_modifiee": 90,
+ "ex_aequo_sur_87": 87,
+ "reference_sans_borne_depart": {
+  "cas": 112,
+  "communs": 77,
+  "absents": 34,
+  "pertes": 0,
+  "gains": 1,
+  "ameliores": 1,
+  "degrades": 0,
+  "egaux": 76,
+  "traces_distincts": 1,
+  "ex_aequo_alt": 77,
+  "delta_T_min": 0,
+  "delta_T_max": 0
+ },
+ "contrastes": {
+  "trace": {
+   "cas": 896,
+   "communs": 580,
+   "absents": 290,
+   "gains": 26,
+   "ameliores": 20,
+   "egaux": 560
+  },
+  "depart": {
+   "cas": 896,
+   "communs": 591,
+   "absents": 301,
+   "gains": 4,
+   "ameliores": 1,
+   "egaux": 590
+  },
+  "pauses": {
+   "cas": 896,
+   "communs": 586,
+   "absents": 296,
+   "gains": 14,
+   "ameliores": 2,
+   "egaux": 584
+  },
+  "horizon": {
+   "cas": 896,
+   "communs": 586,
+   "absents": 296,
+   "gains": 14,
+   "ameliores": 0,
+   "egaux": 586
+  }
+ }
+}

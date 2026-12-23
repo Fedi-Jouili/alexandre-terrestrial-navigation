@@ -1,0 +1,45 @@
+{
+ "controles_C": "controles_C.log",
+ "comparaisons": 448000,
+ "par_budget": "d3c7992389768eae1357f74d9c2c27594bcdd45af8ea924c17d83c0fce9cbc26",
+ "python_hote": "3.14.2",
+ "python_conteneur": "Python 3.14.2",
+ "reseau_conteneur": false,
+ "C4": "9bdf8677af797101357fa7183c10537c3e660d62aa7fc8a01d6917a2df3019f0",
+ "resultat": {
+  "31": {
+   "front": [
+    [
+     4,
+     300
+    ]
+   ],
+   "solution": null
+  },
+  "35": {
+   "front": [
+    [
+     4,
+     300
+    ],
+    [
+     32,
+     150
+    ]
+   ],
+   "solution": {
+    "E": 150,
+    "T": 32,
+    "arcs": [
+     "SA",
+     "AT"
+    ],
+    "departs": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "intervenant_externe": false
+}

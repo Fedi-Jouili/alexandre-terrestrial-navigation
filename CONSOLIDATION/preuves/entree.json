@@ -1,0 +1,14 @@
+{
+ "compte": 2785,
+ "ecarts": [],
+ "docs": {
+  "README.md": "d7a290578c6ac08012128816b890b97699c6239fd5f489f143a561d02654d9e0",
+  ".gitignore": "c07f39712206ebc2c580fceb8d23c25e72f58816e8bf88031f78d7a93ae69e91",
+  ".dockerignore": "24bf592c9a04fcfd74ca0afe663566e3e00d9fc06e49a152bb26814abe9ae3e9",
+  "documentation/REPRODUCTIBILITE.md": "f68762b98ecfde0fb037e112d19758e88fac863bcc3c2e414164465aba08ed66",
+  "documentation/NEO4J_DOCKER_GUIDE.md": "f110e77fafc6ec0e2d6d6e320763c44705149f0f417058ccb716ed3db9e6a138",
+  "documentation/DASHBOARD_GUIDE.md": "b3f0eec78460e93834fa43e5c9d4ddf934b1f3d22de05f727a0ca4de6685ac48"
+ },
+ "fin_D": "4e6f91dd63c072876bff69748b460735e836fe7ba8166591ccb0837ec276347b",
+ "archive": "081b4817d7d7ace72a5e2d014b89f934afd010260ae96b95b7009cfd60215bbd"
+}

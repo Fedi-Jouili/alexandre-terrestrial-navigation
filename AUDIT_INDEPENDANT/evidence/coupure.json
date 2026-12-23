@@ -1,0 +1,19 @@
+{
+ "avant": {
+  "n": 78,
+  "paires": 255,
+  "coupures": 12,
+  "sur_isoles": 12,
+  "relient_deux_grandes": 0
+ },
+ "sans_isoles_pour_selection_seule": {
+  "n": 76,
+  "paires": 248,
+  "coupures": 2,
+  "sur_isoles": 0,
+  "relient_deux_grandes": 2
+ },
+ "essai_brut_sans_alignement": "could not broadcast input array from shape (368,1277) into shape (368,1276)",
+ "meme_composante_raster_terre": true,
+ "isoles_hors_composante_origine": 2
+}

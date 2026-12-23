@@ -1,0 +1,431 @@
+{
+ "url": "http://127.0.0.1:49331",
+ "mode": "Streamlit local hors connexion Neo4j, après interruption",
+ "navigateur": "Edge sans interface, émulation CDP",
+ "pages": [
+  {
+   "page": "decision",
+   "essai": 1,
+   "clic": true,
+   "exceptions": 1,
+   "incidents": [],
+   "controle": [
+    "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:49330 : ServiceUnavailable) : le couplage ne peut pas",
+    "Mode hors connexion · réseaux JSON locaux. Les solutions restent calculées, le couplage est inactif."
+   ]
+  },
+  {
+   "page": "decision",
+   "essai": 2,
+   "clic": true,
+   "exceptions": 1,
+   "incidents": [],
+   "controle": [
+    "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:49330 : ServiceUnavailable) : le couplage ne peut pas",
+    "Mode hors connexion · réseaux JSON locaux. Les solutions restent calculées, le couplage est inactif."
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSelectbox|Réseau expérimental (lu dans Neo4j)|0",
+   "libelle_effectif": "stSelectbox|Réseau expérimental (fichier)|0",
+   "avant": [
+    "Réseau expérimental (fichier)",
+    [
+     [
+      "text",
+      "NET-SAISON — Col saisonnier contre plaine",
+      false
+     ]
+    ],
+    1
+   ],
+   "apres": [
+    "Réseau expérimental (fichier)",
+    [
+     [
+      "text",
+      "NET-SAISON — Col saisonnier contre plaine",
+      false
+     ]
+    ],
+    1
+   ],
+   "exceptions": 0,
+   "erreurs": [
+    "Neo4j indisponible (Neo4j injoignable à bolt://127.0.0.1:49330 : ServiceUnavailable) : le couplage ne peut pas être démontré. Démarrer la base : docker compose up -d neo4j."
+   ],
+   "variation": false
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stMultiSelect|type d'épisode|0",
+   "avant": [
+    "type d'épisode\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège\nséjour",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    9
+   ],
+   "apres": [
+    "type d'épisode\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    8
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+   "avant": [
+    "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)\n\nK-FERM\nK-NEIGE",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    4
+   ],
+   "apres": [
+    "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)\n\nK-FERM",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    3
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|trajectoires affichées|0",
+   "avant": [
+    "trajectoires affichées\n\ndurée minimale (rouge)\ndéficit minimal (vert)\npoint choisi du front (orange)",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    5
+   ],
+   "apres": [
+    "trajectoires affichées\n\ndurée minimale (rouge)\ndéficit minimal (vert)",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    4
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSlider|point du front de Pareto|0",
+   "avant": [
+    "point du front de Pareto\n\n1 : jour 10, 2 j sans eau\n\n1 : jour 10, 2 j sans eau\n\n2 : jour 64, 0 j sans eau",
+    [
+     [
+      "range",
+      "0",
+      false
+     ]
+    ],
+    0
+   ],
+   "apres": [
+    "point du front de Pareto\n\n2 : jour 64, 0 j sans eau\n\n1 : jour 10, 2 j sans eau\n\n2 : jour 64, 0 j sans eau",
+    [
+     [
+      "range",
+      "1",
+      false
+     ]
+    ],
+    0
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stCheckbox|Appliquer aussi les budgets à la somme pondérée|0",
+   "avant": [
+    "Appliquer aussi les budgets à la somme pondérée",
+    [
+     [
+      "checkbox",
+      "on",
+      false
+     ]
+    ],
+    0
+   ],
+   "apres": [
+    "Appliquer aussi les budgets à la somme pondérée",
+    [
+     [
+      "checkbox",
+      "on",
+      true
+     ]
+    ],
+    0
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stMultiSelect|Types de nœuds affichés|0",
+   "avant": null,
+   "absent": true
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stMultiSelect|Type d'événement|0",
+   "avant": [
+    "Type d'événement\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège\nséjour",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    9
+   ],
+   "apres": [
+    "Type d'événement\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    8
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stMultiSelect|Livre de l'Anabase d'Arrien|0",
+   "avant": [
+    "Livre de l'Anabase d'Arrien\n\n1\n2\n3\n4\n5\n6\n7",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    9
+   ],
+   "apres": [
+    "Livre de l'Anabase d'Arrien\n\n1\n2\n3\n4\n5\n6",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    8
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stMultiSelect|ρ|0",
+   "avant": [
+    "ρ\n\n0.0\n0.5\n0.9",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    5
+   ],
+   "apres": [
+    "ρ\n\n0.0\n0.5",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    4
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stMultiSelect|β|0",
+   "avant": [
+    "β\n\n0.5\n1.0",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    4
+   ],
+   "apres": [
+    "β\n\n0.5",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    3
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stMultiSelect|Blocs|0",
+   "avant": [
+    "Blocs\n\ncouches\nprincipal\nrobustesse",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    5
+   ],
+   "apres": [
+    "Blocs\n\ncouches\nprincipal",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    4
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "incertitude",
+   "onglet": "",
+   "widget": "stMultiSelect|Paramètres incertains|0",
+   "avant": [
+    "Paramètres incertains\n\nP\nD\nC",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    5
+   ],
+   "apres": [
+    "Paramètres incertains\n\nP\nD",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    4
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "widget": "stMultiSelect|Auteurs|0",
+   "avant": [
+    "Auteurs\n\nArrien\nDiodore de Sicile\nHérodote\nJustin\nPline l'Ancien\nPlutarque\nQuinte-Curce\nStrabon\nXénophon",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    11
+   ],
+   "apres": [
+    "Auteurs\n\nArrien\nDiodore de Sicile\nHérodote\nJustin\nPline l'Ancien\nPlutarque\nQuinte-Curce\nStrabon",
+    [
+     [
+      "text",
+      "",
+      false
+     ]
+    ],
+    10
+   ],
+   "exceptions": 0,
+   "erreurs": [],
+   "variation": true
+  }
+ ]
+}

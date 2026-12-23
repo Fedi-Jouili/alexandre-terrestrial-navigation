@@ -1,0 +1,13 @@
+﻿lecture,milles,km_par_mille,km,ecart_absolu_relatif,depasse_15_pourcent
+deux grandes distances,40,1.47,58.8,0.11372484882165615,False
+deux grandes distances,40,1.48,59.2,0.11971319443772613,False
+deux grandes distances,40,1.49,59.6,0.12562115957572795,False
+avec les deux indications locales,42,1.47,61.74,0.1559284274491964,True
+avec les deux indications locales,42,1.48,62.16,0.16163161375021526,True
+avec les deux indications locales,42,1.49,62.58,0.16725824721497895,True
+reste du cumul de la première transcription,45,1.47,66.15,0.21219986561925003,True
+reste du cumul de la première transcription,45,1.48,66.6,0.2175228395002009,True
+reste du cumul de la première transcription,45,1.49,67.05,0.22277436406731368,True
+reste du cumul de la seconde extraction,56,1.47,82.32,0.36694632058689725,True
+reste du cumul de la seconde extraction,56,1.48,82.88,0.37122371031266144,True
+reste du cumul de la seconde extraction,56,1.49,83.44,0.3754436854112342,True

@@ -1,0 +1,112 @@
+[
+ {
+  "etape": "direct",
+  "total_pilote": 1,
+  "exc": [],
+  "dialogues": [
+   {
+    "vu": true,
+    "page_absente": true
+   }
+  ],
+  "url": "/decision",
+  "titre": "Aide à la décision et comparaison des scénarios",
+  "plne_terminee": false,
+  "tableaux": 6
+ },
+ {
+  "etape": "direct_exploration",
+  "total_pilote": 1,
+  "exc": [],
+  "dialogues": [
+   {
+    "vu": true,
+    "page_absente": true
+   }
+  ],
+  "url": "/decision",
+  "titre": "Aide à la décision et comparaison des scénarios",
+  "plne_terminee": false,
+  "tableaux": 6
+ },
+ {
+  "etape": "direct_plne",
+  "total_pilote": 1,
+  "exc": [],
+  "dialogues": [
+   {
+    "vu": true,
+    "page_absente": true
+   }
+  ],
+  "url": "/decision",
+  "titre": "Aide à la décision et comparaison des scénarios",
+  "plne_terminee": true,
+  "tableaux": 7
+ },
+ {
+  "etape": "direct_stabilise",
+  "total_pilote": 1,
+  "exc": [],
+  "dialogues": [
+   {
+    "vu": true,
+    "page_absente": true
+   }
+  ],
+  "url": "/decision",
+  "titre": "Aide à la décision et comparaison des scénarios",
+  "plne_terminee": true,
+  "tableaux": 7
+ },
+ {
+  "etape": "via_accueil",
+  "total_pilote": 0,
+  "exc": [],
+  "dialogues": [],
+  "url": "/",
+  "titre": "Aide à la navigation terrestre par la recherche opérationnelle",
+  "plne_terminee": false,
+  "tableaux": 0
+ },
+ {
+  "etape": "via_accueil_decision",
+  "total_pilote": 0,
+  "exc": [],
+  "dialogues": [],
+  "url": "/decision",
+  "titre": "Aide à la décision et comparaison des scénarios",
+  "plne_terminee": false,
+  "tableaux": 6
+ },
+ {
+  "etape": "via_accueil_exploration",
+  "total_pilote": 0,
+  "exc": [],
+  "dialogues": [],
+  "url": "/decision",
+  "titre": "Aide à la décision et comparaison des scénarios",
+  "plne_terminee": false,
+  "tableaux": 6
+ },
+ {
+  "etape": "via_accueil_plne",
+  "total_pilote": 0,
+  "exc": [],
+  "dialogues": [],
+  "url": "/decision",
+  "titre": "Aide à la décision et comparaison des scénarios",
+  "plne_terminee": true,
+  "tableaux": 7
+ },
+ {
+  "etape": "via_accueil_stabilise",
+  "total_pilote": 0,
+  "exc": [],
+  "dialogues": [],
+  "url": "/decision",
+  "titre": "Aide à la décision et comparaison des scénarios",
+  "plne_terminee": true,
+  "tableaux": 7
+ }
+]

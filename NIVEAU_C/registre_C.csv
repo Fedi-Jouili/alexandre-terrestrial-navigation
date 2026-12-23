@@ -1,0 +1,5 @@
+action,statut_local,statut_externe,preuve,limite,prochaine_action
+C1,non concluant,fiche indépendante absente,02_Temoin_externe.md,segment ambigu,obtenir le dépouillement aveugle sans remplacer le témoin
+C2,expérience réalisée,sans objet,03_Connectivite.md,dépendance à un corridor hypothétique,maintenir la variante hors des résultats gelés
+C3,expérience interne réalisée,portée limitée par C1,04_Stabilite.md,options et calendriers fixes,présenter les taux par scénario et budget
+C4,auto-vérification réussie,réplication indépendante absente,05_Replication.md,cas synthétique isolé sous Windows,obtenir le retour documenté d’un tiers

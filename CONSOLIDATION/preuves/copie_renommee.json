@@ -1,0 +1,10 @@
+{
+ "nom": "projet renomme",
+ "carnets": 17,
+ "executions": [
+  "14_RO_Methods_Toy_Example.ipynb",
+  "17_Optimisation_geographique_civile.ipynb"
+ ],
+ "triangle": true,
+ "sorties_originales_modifiees": false
+}

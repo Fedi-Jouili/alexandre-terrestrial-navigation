@@ -1,0 +1,63 @@
+{
+ "avant": {
+  "version": "5.26.35",
+  "edition": "community",
+  "nodes": 88663,
+  "relationships": 270628,
+  "etapes": [
+   {
+    "s": "GEO-S1",
+    "n": 117050,
+    "h": 117050
+   },
+   {
+    "s": "GEO-S2",
+    "n": 626,
+    "h": 626
+   },
+   {
+    "s": "GEO-S3",
+    "n": 31306,
+    "h": 31306
+   },
+   {
+    "s": "GEO-X1",
+    "n": 276,
+    "h": 276
+   }
+  ]
+ },
+ "apres": {
+  "version": "5.26.35",
+  "edition": "community",
+  "nodes": 88663,
+  "relationships": 270628,
+  "etapes": [
+   {
+    "s": "GEO-S1",
+    "n": 117050,
+    "h": 117050
+   },
+   {
+    "s": "GEO-S2",
+    "n": 626,
+    "h": 626
+   },
+   {
+    "s": "GEO-S3",
+    "n": 31306,
+    "h": 31306
+   },
+   {
+    "s": "GEO-X1",
+    "n": 276,
+    "h": 276
+   }
+  ]
+ },
+ "restauration": true,
+ "contraintes_avant": "56419d38b47e626b42a619f81508eda913eac55099a6215c7b024faea76b5505",
+ "contraintes_apres": "56419d38b47e626b42a619f81508eda913eac55099a6215c7b024faea76b5505",
+ "pytest": 0,
+ "alerte_native": false
+}

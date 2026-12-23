@@ -1,0 +1,17 @@
+{
+ "bruts": {
+  "awmc": 6,
+  "historical_texts": 39,
+  "logistics": 197,
+  "natural_earth": 7,
+  "other_sources": 1,
+  "pleiades": 2
+ },
+ "geo": [],
+ "licence_racine": [],
+ "manquants_gel": [
+  "experiments/PROTOCOL_geo_SHA256.txt",
+  "tools/neo4j_civil.py",
+  "results/geo/confirmatoire/comparaison.csv"
+ ]
+}

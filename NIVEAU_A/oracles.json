@@ -1,0 +1,12 @@
+{
+ "m1": {
+  "cas": 100,
+  "sans_chemin": 60,
+  "ecarts_pd": 0,
+  "ecarts_plne": 0
+ },
+ "depots": {
+  "cas": 324,
+  "ecarts": 0
+ }
+}

@@ -1,0 +1,132 @@
+{
+  "inventaire": 2501,
+  "modifications": 25,
+  "ecarts_proteges": [],
+  "registre": {
+    "P0": {
+      "corrigé et vérifié": 4
+    },
+    "P1": {
+      "corrigé et vérifié": 9,
+      "limitation assumée": 8,
+      "partiellement corrigé": 6,
+      "non résolu": 1
+    },
+    "P2": {
+      "corrigé et vérifié": 4,
+      "limitation assumée": 4,
+      "non résolu": 8,
+      "partiellement corrigé": 1
+    },
+    "P3": {
+      "non résolu": 1
+    }
+  },
+  "niveau_A": {
+    "corrigé et vérifié": 17,
+    "limitation assumée": 6,
+    "partiellement corrigé": 7
+  },
+  "m1": 100,
+  "depots": 324,
+  "cellules_v1": 1785,
+  "references_v1": 240,
+  "fronts_revises": 2,
+  "scenarios_mois": 16,
+  "temoins_civils": 87,
+  "neo4j": {
+    "version": "5.26.35",
+    "edition": "community",
+    "nodes": 88663,
+    "relationships": 270628
+  },
+  "mesures_navigateur": 30,
+  "pages": 18,
+  "tests": 439,
+  "couverture_avant": [
+    9707,
+    20874,
+    46.5
+  ],
+  "couverture_apres": [
+    10700,
+    21184,
+    50.51
+  ],
+  "points_avant_apres_max": [
+    "15.80",
+    "17.10",
+    "20"
+  ],
+  "liens_locaux": 117,
+  "empreintes_pieces": {
+    "app_ro.py": "30954af2f1525158a05d19a2ace6756b1a521461bfa139b6a2d56a4f8e7d5bf9",
+    "dashboard/horaires_reference.json": "920c3373e59ee952533fec8d9d3e2d1e94428664c068db8738d47c6fc96367cb",
+    "NIVEAU_A/00_Ordre.md": "b5798da36d47024a90c02450e4cc9b405a84a8890e0d444e6e3c5f658cf33d43",
+    "NIVEAU_A/01_Bilan_Niveau_A.md": "63a1bd732dd33b627dd4f8dd77af3efe98d7172b92a0634b8b6805540087f85d",
+    "NIVEAU_A/02_Corrections_et_resultats.md": "17ed8c891a8e13e79f14212b624dbadc813c4028ff48b6fbb160f793b8a38002",
+    "NIVEAU_A/03_Provenance_et_reproduction.md": "41f558820f44aaafbeea4a97dc6813b38ab7c2f350cdf10680084c122276182a",
+    "NIVEAU_A/04_Registre_Problemes.csv": "81b6e76df002ed1bec81201bf4c72c08fd66d62eb24732e7884848cab7d1685b",
+    "NIVEAU_A/05_Evaluation_Academique.md": "050a54ab520f4c7f3212fde426cf38720e43248d39ac40f5c65bf62700528e13",
+    "NIVEAU_A/apres_p0.log": "352720b5230bccfd9d2cf8fe82e83ff4c4e15818dd52736b236f7213db2a4763",
+    "NIVEAU_A/apres_p0_strict.log": "d98723ffeb66c4406995483c79471235adcc0eabc5bd4eb938fb56e848994f89",
+    "NIVEAU_A/avant_p0.log": "cc2d06b08d4c7d872535f5e7fe1d7b0fced2f38d1a88556e029b4fe0770aacee",
+    "NIVEAU_A/base_niveau.py": "4a6488a2b1f8cbe2ff6814bfbde2e9cbc3354d5b74181236501b018d54bf09b9",
+    "NIVEAU_A/cas_limites.log": "45c8b71419a6e4ceb448a1dce317438a166bbae56449e5b57058c53b1aca7aed",
+    "NIVEAU_A/cas_limites_final.log": "a394e7e521a6363a4d5790776f50c8479a2bc3ed9b2d51fd33ed324c8753e2ea",
+    "NIVEAU_A/cas_limites_hors_bac.log": "5d49ef3a6706b0681653f3d1aeb4cc08eb60429ca1f18948721b1ba5095ac41f",
+    "NIVEAU_A/cellules_v1.csv": "e1bb19f5094d1bda8251c30e38cdbdb1f42987f928e12b7f8665fe55402f4f43",
+    "NIVEAU_A/chaine.json": "b2fb8e3590fc73db77a8e1b49105666ad47ebb215231e5953496b26b7d0fad11",
+    "NIVEAU_A/chaine.py": "1e5fcffab45ad2d3a8079df2a3ca26ba88a01f0532df9f34c401eea07480a0ea",
+    "NIVEAU_A/civils.json": "1a421fe4b0d8b40e12f6ba0d298225aeb9d7e6ab41199eecfa1567ad652dfa5f",
+    "NIVEAU_A/comparaison.json": "4eabc450ec50c360ec3c70a34641d14952fed568fa34afcafa37088a23c618b1",
+    "NIVEAU_A/construction_import.log": "3ef0344d68655c06021e2476a476a04837ea5af997916837c4cf9120ef9df73d",
+    "NIVEAU_A/controle_final.py": "b8a2ea66ea2c8367087d26f4619748be78915c7b8045820b1a32bd8366748b18",
+    "NIVEAU_A/couverture.csv": "52cb9b6ad2dabc1160e0cd70097d16834d19d7f7157302e0b48e9588888feeb6",
+    "NIVEAU_A/creation.json": "57481935e8bf1cb14b941e4e9386ec4c4db498310fbf206434573e2fe3fa14d1",
+    "NIVEAU_A/demonstration_interne.log": "a9072949b08f07cdffb05c496066a911a09d507f8c0bf7f5949e43f78df85a1e",
+    "NIVEAU_A/demonstration_interne.zip": "03701668ad87ae139117e4775d891fbcca547c8f705543815a7bedee80fc544d",
+    "NIVEAU_A/dependances_demo.txt": "07402b359f045faed14427528926389d03ddbb233d077569ac63beb84a0bd740",
+    "NIVEAU_A/depots.csv": "758b0b8fc807a891369a4d3ba9e3f4aadb8552ccba2747af0281a649ba3356da",
+    "NIVEAU_A/distribution.py": "a6621e77bc94437bc9d25d8874f4bc7dfa8114318dbd4f28c30df8f2881a847e",
+    "NIVEAU_A/dump.log": "aa5b6c3616c479a67fd005a09ba3441cd678844a003c2e59df3e3c4459a2ba37",
+    "NIVEAU_A/environnement.json": "e2249bfa54329110644f07f63074c2c3f7346e93766f30e33deabd4c7c89dc39",
+    "NIVEAU_A/etat.py": "2aafbdfd9425f8f08b934fd4028931965e29467ace3300748eba5084408fcfaf",
+    "NIVEAU_A/exemple.py": "3fcd239a3c52a66360e179454d5b568a8c111561a15941cf5f1c77771f7ed344",
+    "NIVEAU_A/exemple_autonome.log": "08414268cb928bf42a99970760b691e7bf3c40e4a75c180aedc51dc1744726e8",
+    "NIVEAU_A/exemple_autonome.zip": "70fe7f78c4046172e87e4ccbe494d290ada24942db27cecf25a894da921d22f4",
+    "NIVEAU_A/filiation.py": "696afee9477796bb6ba352252dd68de67a735ad19668f0663cdcc00623db97e8",
+    "NIVEAU_A/filiation_v2.json": "aff29cb73598a8f90ab82218269262b7c5204891294b6a3dd14729354ecd65a3",
+    "NIVEAU_A/front_points_v1_A.csv": "eba05d84b9c6bc093fdfab66030ad2c47c392736d244fec8bf76b82d6cc8fd68",
+    "NIVEAU_A/front_quality_v1_A.csv": "72ad63f1a37028faa3ecee35cc542a171734716f3466a822fb86c89e882d3dd0",
+    "NIVEAU_A/fronts_v1.csv": "911a2eb7e4b02de6035e55b21ebca75134a353b339eddade66373755d85f68fc",
+    "NIVEAU_A/impact_v1.py": "e6b1dd51cd2c3826a097987ab5e70d8941ff33a11ed2d962703c5053540c35c2",
+    "NIVEAU_A/indicateurs_revises.csv": "bffb86595c275f38372cf3424c8a414835a2acfd7a89c13371ad21180eee11cc",
+    "NIVEAU_A/initial.json": "1e119c29ba32651857450403908b562b7b170982a76be353afeacb12ca4fc0a1",
+    "NIVEAU_A/interface.py": "23abd3cf2bf6049e4ab27d8cd5fd502490d51f6fcaa929f9f47f42d22179cabd",
+    "NIVEAU_A/load.log": "eb748571358db53f972dfed2d943ed37d8f473bc71985babb964591737a7c58b",
+    "NIVEAU_A/lots.json": "454cb0fe36303650e90fea29b11415dddba92b6db64af01340fc3eb45979f2e0",
+    "NIVEAU_A/m1.csv": "86d02dcc90219d650d334ffcd702b5d6e3ac589ca6b671652811245f50650135",
+    "NIVEAU_A/m1_depots.log": "999c6f255361bafee4126e7ae22703c31e1f82c45abc5e6c5688bf9df6c9dd4a",
+    "NIVEAU_A/navigation.json": "f6edc98456858a7f808cda713c346300ce584049edfc595c59993c1c2fbe6ddd",
+    "NIVEAU_A/oracles.json": "cad72cfa060d0aae6eaeb23d169a6ebab60ac1a4fb4f367b5ddd92e7a72927b1",
+    "NIVEAU_A/orbis.json": "ca2ca73bc88be72e51fb98adc9394698db44572ec385d35a3d4d30ac59cb5a6f",
+    "NIVEAU_A/orbis_aretes_isolees.csv": "c0715dca79ae43fc3e9dbaeb5d0cecb0baa2473ba48adc055950fe506924b5dd",
+    "NIVEAU_A/orbis_controle.gpkg": "cd6b2fad37602dbc75a2afce151668186e970c29723efc0d7dfb62108e2f2646",
+    "NIVEAU_A/pytest.log": "11c7b458960a85fcba79602dc4d37461f766dbc747bfe2dd0b5ae13ee4f5b3f7",
+    "NIVEAU_A/pytest_complet.log": "29627cf4658c971b32d029b27523d07a52627ad83c978beec3e47aad22406d94",
+    "NIVEAU_A/references_v1.csv": "799f162bd6079523697dcf06d330803fb95bf1a6516a0601cd10a4bc5796e56c",
+    "NIVEAU_A/sources_avant.zip": "0540d68d47ad122942b8f651ec4bdbe96fc843d7d1559fba6ee661161a28bd3a",
+    "NIVEAU_A/sources_hors_journal.json": "5f5f11c40facc46084baaa3eaa1cb749ba4235fbed9b42734ba48218bc3cb829",
+    "NIVEAU_A/suite.py": "89cdbdd73629ecd9f79c26b359ce55337aef91defbc6af4b95b4704095b19680",
+    "NIVEAU_A/temoin_dump.json": "f58e85024b650f2dba13e15cbdefdf84330d92c33788947ff1766faa8a8d3644",
+    "NIVEAU_A/transition.py": "e1afa759f9c11cc8c58f44a0a59db1d2344c6f1130bcc7859d01e30755f3b0ab",
+    "NIVEAU_A/transition_geo.json": "31798ddb6fe4c27649306a4b7ee91e0e40c1a166da4ce3071c0795a0dc7f5e77",
+    "NIVEAU_A/validation_tests.json": "160751057f5ecda745c88521bd6329a0115da7ebf41dbf1421df4421462b6579",
+    "NIVEAU_A/verification_v1.py": "61c60dbc0b2270f0efa42466e36e109107d4ef46e3aa1e86fec4fcf2d7479400",
+    "NIVEAU_A/verifications.py": "f610b9989eb57e0edca545018112a503dbdf4545f6e91d5389fad88b910e9cab",
+    "src/graphs/temps_civil.py": "ee1092899911fd9866827d4cce5882da596f655e7fc9c8147cf6541966d744c3",
+    "tests/test_niveau_a.py": "ca45f275869b4c27fd57b99c40f084f267c223e1d44d481db4931f9f74a6d0cb",
+    "tools/reference_geo.py": "99dbca51282c98af3357148474b7f7b9e48099974a99f9ebe5185e2ea9ac80fd"
+  }
+}

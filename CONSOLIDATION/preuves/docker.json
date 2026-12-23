@@ -1,0 +1,38 @@
+{
+ "version": "29.10.2",
+ "compose": "5.8.1",
+ "ro-alexandre-neo4j": {
+  "etat": "healthy",
+  "image": "neo4j:5.26.35-community",
+  "id": "sha256:11840c0d05d796e092205eea604aec64d447e3f259fb7bde105d0adc14c8dd4f"
+ },
+ "ro-alexandre-dashboard": {
+  "etat": "healthy",
+  "image": "ro-alexandre-dashboard:1.1",
+  "id": "sha256:d0e8b38184c6c3f272839c7a286422cdd5eb34fc30b1fd1c72a59fcaca4da8e1"
+ },
+ "montages_dashboard": {
+  "/app/.streamlit": false,
+  "/app/Data": false,
+  "/app/README.md": false,
+  "/app/app_ro.py": false,
+  "/app/dashboard": false,
+  "/app/documentation": false,
+  "/app/experiments": false,
+  "/app/results": false,
+  "/app/src": false,
+  "/app/visualisations": false,
+  "/app/neo4j/validation": false
+ },
+ "dependances": "No broken requirements found.",
+ "dependances_hote": "No broken requirements found.",
+ "etat_http": "ok",
+ "empreintes": {
+  "dashboard/components/civil.py": "c7de1656e575539634f0b05a2d73a42699e9fb3977c66104849f33a546a3a9e4",
+  "dashboard/services/provenance_civile.py": "3fbdf277e921fbb10864ecad43b0322d8fcb0dac5a65e9380bb72939792b5880",
+  "dashboard/etapes_reference.json": "8f7454df137411f122dea0f5d20fa587a4614094d11c19c26ae9ee76b94f8f03",
+  "src/graphs/civil.py": "e80841709a2349c5ec01e7afc5a09c603dd328082a2b734dad007980ef1ae739",
+  "src/geonet/modele.py": "a09c1c5bde3efe013455e9d023d84c01820e6d816ac17ff09da267be63ce9cf4",
+  "src/geonet/bicritere.py": "84022369f5716500b25c68664ec9e67bfa3d79f2eaa73a011292a8672adb744d"
+ }
+}

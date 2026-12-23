@@ -1,0 +1,780 @@
+{
+  "code": "S2",
+  "lieux": 78,
+  "sans_terre": 0,
+  "composantes_terrestres": 3,
+  "initial": 255,
+  "nouveau": 248,
+  "inter_avant": 12,
+  "inter_apres": 0,
+  "retirees": 12,
+  "proposees": 5,
+  "conflit_documentaire": 0,
+  "hypothese_retiree": 0,
+  "hypothese_ajoutee": 5,
+  "sans_corridor": 0,
+  "avant": {
+    "composantes": [
+      93,
+      55,
+      1,
+      1
+    ],
+    "isoles": 2,
+    "passage": false,
+    "directions": 636
+  },
+  "apres": {
+    "composantes": [
+      148,
+      1,
+      1
+    ],
+    "isoles": 2,
+    "passage": true,
+    "directions": 646
+  },
+  "etapes": {
+    "jadj": 20.0,
+    "horizon": 90,
+    "avant_climat": 632,
+    "etapes": 632,
+    "detail": {
+      "g00023": {
+        "de": "pleiades:912829",
+        "vers": "pleiades:912834",
+        "jours": 2,
+        "km": 38.7,
+        "ajouts": []
+      },
+      "g00025": {
+        "de": "pleiades:912829",
+        "vers": "pleiades:912894",
+        "jours": 1,
+        "km": 18.6,
+        "ajouts": []
+      },
+      "g00035": {
+        "de": "pleiades:912834",
+        "vers": "pleiades:912906",
+        "jours": 2,
+        "km": 47.6,
+        "ajouts": []
+      },
+      "g00059": {
+        "de": "pleiades:912870",
+        "vers": "pleiades:912963",
+        "jours": 1,
+        "km": 17.6,
+        "ajouts": []
+      },
+      "g00121": {
+        "de": "pleiades:912936",
+        "vers": "pleiades:912829",
+        "jours": 1,
+        "km": 30.7,
+        "ajouts": []
+      },
+      "g00125": {
+        "de": "pleiades:912936",
+        "vers": "pleiades:912894",
+        "jours": 2,
+        "km": 43.9,
+        "ajouts": []
+      },
+      "g00126": {
+        "de": "pleiades:912936",
+        "vers": "pleiades:379400932",
+        "jours": 1,
+        "km": 16.5,
+        "ajouts": []
+      },
+      "g00127": {
+        "de": "pleiades:427908132",
+        "vers": "pleiades:912870",
+        "jours": 2,
+        "km": 41.8,
+        "ajouts": []
+      },
+      "g00128": {
+        "de": "pleiades:427908132",
+        "vers": "pleiades:912963",
+        "jours": 3,
+        "km": 58.4,
+        "ajouts": []
+      },
+      "g00250": {
+        "de": "pleiades:922622",
+        "vers": "pleiades:922695",
+        "jours": 2,
+        "km": 51.0,
+        "ajouts": []
+      },
+      "g00271": {
+        "de": "pleiades:922665",
+        "vers": "pleiades:922622",
+        "jours": 1,
+        "km": 18.6,
+        "ajouts": []
+      },
+      "g00272": {
+        "de": "pleiades:922665",
+        "vers": "pleiades:922677",
+        "jours": 2,
+        "km": 46.5,
+        "ajouts": []
+      },
+      "g00281": {
+        "de": "pleiades:922677",
+        "vers": "pleiades:922695",
+        "jours": 1,
+        "km": 26.2,
+        "ajouts": []
+      },
+      "g00412": {
+        "de": "pleiades:912830",
+        "vers": "pleiades:912963",
+        "jours": 6,
+        "km": 124.7,
+        "ajouts": []
+      },
+      "g00414": {
+        "de": "pleiades:912834",
+        "vers": "pleiades:912830",
+        "jours": 5,
+        "km": 97.5,
+        "ajouts": []
+      },
+      "g00431": {
+        "de": "pleiades:912865",
+        "vers": "pleiades:912963",
+        "jours": 5,
+        "km": 100.1,
+        "ajouts": []
+      },
+      "g00446": {
+        "de": "pleiades:912894",
+        "vers": "pleiades:912906",
+        "jours": 3,
+        "km": 70.5,
+        "ajouts": []
+      },
+      "g00452": {
+        "de": "pleiades:912906",
+        "vers": "pleiades:427908132",
+        "jours": 3,
+        "km": 70.9,
+        "ajouts": []
+      },
+      "g00469": {
+        "de": "pleiades:379400932",
+        "vers": "pleiades:912865",
+        "jours": 5,
+        "km": 98.0,
+        "ajouts": []
+      },
+      "g00489": {
+        "de": "pleiades:912963",
+        "vers": "pleiades:922734",
+        "jours": 11,
+        "km": 228.5,
+        "ajouts": [
+          [
+            "pleiades:912963",
+            "pleiades:922734"
+          ]
+        ]
+      },
+      "g00569": {
+        "de": "pleiades:922734",
+        "vers": "pleiades:922622",
+        "jours": 5,
+        "km": 102.8,
+        "ajouts": []
+      },
+      "g00572": {
+        "de": "pleiades:922734",
+        "vers": "pleiades:922665",
+        "jours": 4,
+        "km": 83.2,
+        "ajouts": []
+      }
+    },
+    "atteignable": true,
+    "mois": {
+      "1": {
+        "nombre": 1,
+        "arrivee": 29,
+        "points": [
+          {
+            "T": 29,
+            "E": 0,
+            "arcs": [
+              "g00126",
+              "g00469",
+              "g00431",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              1,
+              6,
+              11,
+              22,
+              27
+            ],
+            "attente": 0
+          }
+        ]
+      },
+      "4": {
+        "nombre": 1,
+        "arrivee": 29,
+        "points": [
+          {
+            "T": 29,
+            "E": 2900,
+            "arcs": [
+              "g00126",
+              "g00469",
+              "g00431",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              1,
+              6,
+              11,
+              22,
+              27
+            ],
+            "attente": 0
+          }
+        ]
+      },
+      "7": {
+        "nombre": 1,
+        "arrivee": 29,
+        "points": [
+          {
+            "T": 29,
+            "E": 2900,
+            "arcs": [
+              "g00126",
+              "g00469",
+              "g00431",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              1,
+              6,
+              11,
+              22,
+              27
+            ],
+            "attente": 0
+          }
+        ]
+      },
+      "10": {
+        "nombre": 16,
+        "arrivee": 29,
+        "points": [
+          {
+            "T": 29,
+            "E": 2900,
+            "arcs": [
+              "g00126",
+              "g00469",
+              "g00431",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              1,
+              6,
+              11,
+              22,
+              27
+            ],
+            "attente": 0
+          },
+          {
+            "T": 37,
+            "E": 2822,
+            "arcs": [
+              "g00126",
+              "g00469",
+              "g00431",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              1,
+              6,
+              11,
+              30,
+              35
+            ],
+            "attente": 8
+          },
+          {
+            "T": 48,
+            "E": 2377,
+            "arcs": [
+              "g00126",
+              "g00469",
+              "g00431",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              1,
+              6,
+              30,
+              41,
+              46
+            ],
+            "attente": 19
+          },
+          {
+            "T": 54,
+            "E": 2150,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              2,
+              30,
+              33,
+              36,
+              47,
+              52
+            ],
+            "attente": 25
+          },
+          {
+            "T": 56,
+            "E": 1950,
+            "arcs": [
+              "g00121",
+              "g00023",
+              "g00035",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              1,
+              30,
+              32,
+              35,
+              38,
+              49,
+              54
+            ],
+            "attente": 27
+          },
+          {
+            "T": 57,
+            "E": 1850,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              30,
+              33,
+              36,
+              39,
+              50,
+              55
+            ],
+            "attente": 28
+          },
+          {
+            "T": 58,
+            "E": 1750,
+            "arcs": [
+              "g00121",
+              "g00025",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              0,
+              30,
+              31,
+              34,
+              37,
+              40,
+              51,
+              56
+            ],
+            "attente": 29
+          },
+          {
+            "T": 59,
+            "E": 1650,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              30,
+              32,
+              35,
+              38,
+              41,
+              52,
+              57
+            ],
+            "attente": 30
+          },
+          {
+            "T": 61,
+            "E": 1551,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00572",
+              "g00272",
+              "g00281"
+            ],
+            "departs": [
+              30,
+              32,
+              35,
+              38,
+              41,
+              52,
+              56,
+              60
+            ],
+            "attente": 32
+          },
+          {
+            "T": 62,
+            "E": 1450,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              30,
+              32,
+              35,
+              38,
+              41,
+              52,
+              60
+            ],
+            "attente": 33
+          },
+          {
+            "T": 63,
+            "E": 1351,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00572",
+              "g00271",
+              "g00250"
+            ],
+            "departs": [
+              30,
+              32,
+              35,
+              38,
+              41,
+              52,
+              60,
+              61
+            ],
+            "attente": 34
+          },
+          {
+            "T": 67,
+            "E": 1028,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              30,
+              32,
+              35,
+              38,
+              41,
+              60,
+              65
+            ],
+            "attente": 38
+          },
+          {
+            "T": 78,
+            "E": 373,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              30,
+              32,
+              35,
+              38,
+              60,
+              71,
+              76
+            ],
+            "attente": 49
+          },
+          {
+            "T": 79,
+            "E": 273,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00127",
+              "g00059",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              30,
+              32,
+              35,
+              38,
+              60,
+              61,
+              72,
+              77
+            ],
+            "attente": 50
+          },
+          {
+            "T": 81,
+            "E": 73,
+            "arcs": [
+              "g00125",
+              "g00446",
+              "g00452",
+              "g00128",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              30,
+              32,
+              35,
+              60,
+              63,
+              74,
+              79
+            ],
+            "attente": 52
+          },
+          {
+            "T": 84,
+            "E": 0,
+            "arcs": [
+              "g00121",
+              "g00023",
+              "g00414",
+              "g00412",
+              "g00489",
+              "g00569",
+              "g00250"
+            ],
+            "departs": [
+              30,
+              31,
+              33,
+              60,
+              66,
+              77,
+              82
+            ],
+            "attente": 52
+          }
+        ]
+      }
+    }
+  },
+  "ablation": [
+    {
+      "a": "pleiades:912807",
+      "b": "pleiades:932430",
+      "seule": true,
+      "sans": true
+    },
+    {
+      "a": "pleiades:912963",
+      "b": "pleiades:922734",
+      "seule": true,
+      "sans": true
+    },
+    {
+      "a": "pleiades:922626",
+      "b": "pleiades:922706",
+      "seule": false,
+      "sans": true
+    },
+    {
+      "a": "pleiades:922627",
+      "b": "pleiades:922706",
+      "seule": false,
+      "sans": true
+    },
+    {
+      "a": "pleiades:922714",
+      "b": "pleiades:932430",
+      "seule": false,
+      "sans": true
+    }
+  ],
+  "liaisons_experimentales": [
+    {
+      "de": "pleiades:912807",
+      "vers": "pleiades:932430",
+      "km": 443.1078978018941,
+      "h_pied": 88.02692758502323,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:932430",
+      "vers": "pleiades:912807",
+      "km": 443.1078978018941,
+      "h_pied": 87.93396176978871,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:912963",
+      "vers": "pleiades:922734",
+      "km": 228.45809028004774,
+      "h_pied": 46.19439164618067,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:922734",
+      "vers": "pleiades:912963",
+      "km": 228.45809028004774,
+      "h_pied": 45.01030421307318,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:922626",
+      "vers": "pleiades:922706",
+      "km": 152.08813962064582,
+      "h_pied": 32.2046439003162,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:922706",
+      "vers": "pleiades:922626",
+      "km": 152.08813962064582,
+      "h_pied": 30.95211245954913,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:922627",
+      "vers": "pleiades:922706",
+      "km": 203.66163685349196,
+      "h_pied": 42.44991662680347,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:922706",
+      "vers": "pleiades:922627",
+      "km": 203.66163685349196,
+      "h_pied": 40.7929689408121,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:922714",
+      "vers": "pleiades:932430",
+      "km": 879.6500348699598,
+      "h_pied": 173.80553411447784,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    },
+    {
+      "de": "pleiades:932430",
+      "vers": "pleiades:922714",
+      "km": 879.6500348699598,
+      "h_pied": 177.14733374355572,
+      "gue_h": 0.0,
+      "statut_liaison": "hypothétique"
+    }
+  ]
+}

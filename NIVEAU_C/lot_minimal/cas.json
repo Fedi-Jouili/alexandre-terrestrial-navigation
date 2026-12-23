@@ -1,0 +1,12 @@
+{
+  "origine": "S",
+  "destination": "T",
+  "horizons": [35, 31],
+  "budget": 150,
+  "arcs": [
+    {"id":"SA","de":"S","vers":"A","jours":2,"sec_pct":50,"ouvert_des":0},
+    {"id":"AT","de":"A","vers":"T","jours":2,"sec_pct":25,"ouvert_des":30},
+    {"id":"SB","de":"S","vers":"B","jours":1,"sec_pct":0,"ouvert_des":0},
+    {"id":"BT","de":"B","vers":"T","jours":3,"sec_pct":100,"ouvert_des":0}
+  ]
+}

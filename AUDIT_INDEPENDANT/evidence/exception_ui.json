@@ -1,0 +1,27 @@
+[
+ {
+  "page": "decision",
+  "mode": "Présentation",
+  "exceptions": []
+ },
+ {
+  "page": "decision",
+  "mode": "Exploration",
+  "exceptions": []
+ },
+ {
+  "page": "decision",
+  "mode": "PLNE",
+  "exceptions": []
+ },
+ {
+  "page": "cartographie",
+  "mode": "Exploration",
+  "exceptions": []
+ },
+ {
+  "page": "laboratoire",
+  "mode": "Exploration",
+  "exceptions": []
+ }
+]

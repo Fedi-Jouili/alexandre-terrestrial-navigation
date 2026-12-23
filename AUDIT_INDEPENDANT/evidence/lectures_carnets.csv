@@ -1,0 +1,123 @@
+﻿carnet,cellule,titre,mentions,nombres
+01,1,# Alexandre le Grand — Le conquérant optimal ?,conclusion interpr,01  334 323 
+01,2,# Partie 1 — Introduction,hypoth limite,1  1.1  334  323  1.2  1.3  1 2 3 4 5 1.4  1.5  334 323  2.3 1.6  12 
+01,3,# Partie 2 — Configuration de l'environnement,,2  2.1 
+01,8,## 2.3 Paramètres du projet,,2.3  334  334 
+01,12,# Partie 3 — Recherche et inventaire des sources,biais,3  4 
+01,16,### 3.2 Recherche documentaire complémentaire (APIs officielles),,3.2 
+01,18,**Interprétation (à rédiger après exécution)** : pistes pertinentes (d,interpr,
+01,24,## 4.3 Textes Perseus (GitHub) et jeu de données Harvard Dataverse (po,,4.3 
+01,28,**Interprétation (à rédiger après exécution)** : quelles sources sont ,interpr,4.5 
+01,30,# Partie 5 — Exploration initiale des datasets,,5  8 9 5.1 
+01,34,"**Documentation officielle.** Pour chaque jeu exploré, consigner ci-de",interpr,
+01,35,# Partie 6 — EDA des villes antiques (Pleiades),,6  334 323  334 323
+01,46,**Interprétation (à rédiger après exécution)** : volume de lieux compa,interpr,
+01,47,"# Partie 7 — EDA des données économiques, monétaires, commerciales et ",,7 
+01,51,## 7.2 Biais et validité d'un futur indice $P_i$ (discussion),biais conclusion estimat interpr,7.2  1  12
+01,52,# Partie 8 — EDA des sources historiques (textes et chronologie),incerti synth,8  8.1 
+01,54,## 8.2 Chargement du corpus et métadonnées textuelles,,8.2 
+01,56,## 8.3 Mentions de lieux — extraction **exploratoire** (non validée),incerti limite,8.3  1  2 
+01,58,## 8.4 Conséquences historiques rapportées — repérage rétrospectif par,,8.4 
+01,62,**Interprétation (à rédiger après exécution)** : volume et couverture ,interpr,
+01,63,# Partie 9 — EDA géographique et cartographique,limite,9 
+01,68,**Interprétation (à rédiger après exécution)** : CRS et emprises obten,interpr,
+01,69,# Partie 10 — Compatibilité entre jeux de données (rapprochements expl,,10 
+01,73,**Interprétation (à rédiger après exécution)** : quels jeux portent de,interpr,
+01,74,# Partie 11 — Analyse globale de la qualité des données,biais,11 
+01,76,## 11.1 Matrice de disponibilité des variables par source,,11.1 
+01,78,## 11.2 Classement des données par statut d'exploitabilité,,11.2 
+01,79,"## 11.3 Génération des fichiers de métadonnées (`data_dictionary.md`, ",,11.3 
+01,81,# Partie 12 — Faisabilité scientifique du projet,biais hypoth incerti limite synth,12  4  11 01 03 17  683  24  25  9  50 2  7  25  25 25  12.1  1 2 3 4 12.2  1 15  9  1  2 3 09 4
+01,82,# Partie 13 — Préparation des prochaines phases,incerti synth,13 
+01,83,# Partie 14 — Conclusion générale,conclusion,14  02 03
+01,85,## Ce que nous possédons,biais conclusion limite synth,10  34 256  42  545  3  170  17  683  14  446  334 323  27 % 09
+02,1,# Alexandre le Grand — Le conquérant optimal ?,,02 
+02,7,**Limite visible** : la normalisation d'un nom en alphabet grec renvoi,limite,3 25  46976 205  1988
+02,9,## 4. Observations textuelles vérifiées,erreur,4 24 46 48
+02,13,## 6. Indicateurs indirects et géographie,biais erreur,6 10  2014 1 10 3857  1 %
+02,19,**Interprétation**,interpr limite,68 % 24  25  15  9  25 
+03,1,# Alexandre le Grand — Le conquérant optimal ?,estimat hypoth,03 
+03,3,**Remarque méthodologique** : certains événements sont rattachés à un ,interpr,1
+03,5,## 2. Dimension économique et politique : ce que montrent les données,,2
+03,7,**Interprétation** : la présence d'un port antique distingue les sites,biais interpr,334 323 3
+03,12,## 5. Biais documentaires mesurables,biais,5
+03,14,"**Lecture** : la couverture s'effondre vers l'est (Iran, Asie centrale",biais conclusion hypoth incerti insuff,"6 05 08 1,10 100 07 09 7 2  7  09"
+04,2,## 1. Modèle conceptuel,incerti,1 3 15 04
+04,12,**Interprétation et limites**,biais interpr limite,
+04,14,## 6. Requêtes scientifiques documentées,limite,6
+04,18,## 8. Graphe expérimental abstrait (séparé),incerti synth,8 0 1
+05,1,# Alexandre le Grand — Le conquérant optimal ?,synth,05 
+05,12,## 5. Les contraintes excluent-elles bien les solutions artificielles ,synth,5 5
+05,14,"**Interprétation.** Sans MTZ, le solveur « triche » dans une majorité ",hypoth incerti interpr limite,6 09 7 1  5 
+06,1,# Alexandre le Grand — Le conquérant optimal ?,synth,06  05
+06,3,## 1. Plus courts chemins,hypoth,"1 0,0 1 0 1 3 0  0 20 "
+06,5,**Lecture** : les pentes reflètent les complexités théoriques (Floyd-W,limite,"08  2 05  2018 0,1 0  1 20  10 "
+06,7,## 3. Heuristiques,,3 0  1983 20  10  0 100 0 % 100 %
+06,9,## 4. Interprétation et limites,interpr limite,4 60 5  2  08
+07,1,# Alexandre le Grand — Le conquérant optimal ?,corrélat synth,"07  35 0,5"
+07,9,**Pourquoi la somme pondérée trouve-t-elle si peu de points ?** Deux r,,"04 1 15  25,7 % 2 61,8 % 2005 10 10 4"
+07,11,*Attention à la lecture des projections* : un point qui semble dominé ,,2 3 3
+07,15,## 6. Matrice de compromis,corrélat,6
+07,17,## 7. Hypervolume,,7 10 %
+07,19,## 8. Interprétation et lien avec la problématique,interpr,8 1 03
+08,1,# Alexandre le Grand — Le conquérant optimal ?,synth,08  120  15 
+08,3,## 1. Protocole,corrélat limite,"1 10,15 20,30 40,60 0 15  0 3 0  0 7 5  120  2 10 9 30 "
+08,9,## 4. Effet de la densité et de la corrélation (facteurs du plan),corrélat,4
+08,15,## 7. Interprétation,interpr limite,"7 1 60  2 100 % 60 0,7 4 3"
+09,1,# Alexandre le Grand — Le conquérant optimal ?,hypoth interpr synth,09 
+09,5,## 2. 🟫/🟦 Contradictions et incertitudes des sources,incerti interpr,2 7  24  46 2  48 331  3.8 6.11
+09,6,## 3. 🟦 Sensibilité des indicateurs historiques aux choix de rapproche,,3
+09,8,**Lecture** : on lit la médiane et l'étendue des variations (ligne ci-,erreur hypoth incerti synth,17 4 10  12 1 1 30  1 
+09,10,"**Lecture (🟩 résultat expérimental, conditionnel)** : **si** les param",conclusion incerti synth,04 12 5 4  6 03 334 323  1 2 3 4
+10,1,# Alexandre le Grand — Le conquérant optimal ?,synth,10  01 09  1 2 3
+10,9,## 4. Synthèse des résultats (valeurs lues dans `key_numbers.json`),synth,4
+11,1,# Alexandre le Grand — Le conquérant optimal ?,corrélat synth,11  0  2026 12 11 1 60  6  2  3  2  10  720  120 
+11,5,## 2. Taux d'optimum par méthode,,2 10  95 %
+11,12,### 4 bis. Analyse exploratoire non pré-spécifiée : contrôle placebo s,,4  1
+11,14,## 5. Corrélation visée et corrélation obtenue,corrélat,"5 0,38  10  0"
+11,22,## 9. Validation indépendante,,"9 48  20.9  0,37  0,39  2,6  2,7 "
+11,24,## 10. Limites,limite,"10 20.9  2,6  2,7  9 6"
+12,1,# Alexandre le Grand — Le conquérant optimal ?,erreur synth,12  0  2026 12 11 19 
+12,3,## 1. Exemple jouet : pourquoi la Pareto-efficacité discrimine peu,hypoth,"1 10 5 100 6 2 80 5 6 120 2 3  0,67 1 1 0,67  1,5  1,5 "
+12,6,## 3. Famille confirmatoire E2-A,erreur,3 4  4
+12,8,"## 4. Rapports de vraisemblance (I0) et hypothèses H2c, H2d",hypoth,4 3 5 % 3  20  150 
+12,12,## 6. Incertitude et données manquantes,incerti,6 1 
+12,14,**Attention à la lecture de C-C.** Quand P et D sont entièrement incon,,1 1 4  1  0 0 4
+12,15,## 7. Décisions multiples,,7 10 %
+12,17,"## 8. Analyses secondaires : écart d'optimalité δ_W, T-WS sous incerti",incerti,8
+12,19,## 9. Amendement A7 : chemins « jumeaux »,,"9 0,01  0,1  1 8.3 38  1  440 "
+12,21,## 10. Validation indépendante,,10 39  6  38 
+13,1,# Alexandre le Grand — Le conquérant optimal ?,,13  1 2 3
+13,13,## 5. Limites,limite,5 2 
+14,13,**Lien avec E2.** Une grande région signifie que le choix reste optima,,"57,6 % 11 4.5 0 2 3 4  5 0 1 0 0"
+14,21,**Lecture.**,hypoth interpr limite synth,"10,6  23 3 5 23 1 10 0 2 3 4 23 0 8,5  10  0 2 3 4 5 0 1 2 4  0 1 2 3 4 5 38,3 % 7 05 06 7  5  0 1 2 3 4  0 2 3 4  3  0 2 3 4  05"
+15,1,# Aide à la navigation terrestre par la recherche opérationnelle,approx synth,15  334 323  2 2001 2025 1 
+15,3,## Partie 2 — Données et contraintes,,2  16  19 15 22
+15,5,**Lecture.** Les jeux historiques n'alimentent aucune optimisation : i,,30  4  30  3  256
+15,8,## Partie 4 — Modèle M1 : plus court chemin sous contraintes de ressou,,"4  1 12 0,1 0 2"
+15,12,"**Lecture économique.** 51 jours de besoin, 30 emportés : 21 jours à l",erreur,"51  30  21  10  300  11  750  11  250  300 750 750  300  450 6  0,1"
+15,16,## Partie 8 — Sensibilité et incertitude,hypoth incerti pruden,8  1  1 
+15,21,**Interprétation.** Neo4j n'est pas un solveur et ne change pas l'opti,interpr,120  10 10 
+15,23,**Lecture.** Aucune méthode ne contredit l'étiquetage. Le temps médian,limite,10  1  000  000  600 
+15,29,## Partie 12 — Conclusion,conclusion limite,12 
+16,1,# Navigation terrestre dans l'espace d'Alexandre le Grand,approx biais conclusion hypoth incerti,16  334 323  2 1 2 3 4 5 6 7 8 9 10 11 12
+16,3,## 1. Inventaire des données,,1 256 
+16,8,**Interprétation.** Les lieux attestés à l'époque d'Alexandre (vert) s,interpr,
+16,11,**Interprétation.** La période d'attestation est connue pour 95 % des ,interpr,"95 % 4,9 % 3,6 % 17,4 % 37,4 % 27,5 % 35,8 % 4  667 690  257  11 7"
+16,14,**Interprétation.** Le contraste est le résultat central de l'explorat,interpr,"61  026  1  848  1  373  25  363  34  271  30,0  2015 5"
+16,18,"**Interprétation.** Le centre (Zagros, plateau iranien) et l'est (Hind",erreur interpr,"10,1 % 15,5 % 2  000  0,7 % 95 8,4 10,4 6,5 0,5 1 1  14  30 30 12  307  124  90 461 "
+16,21,"**Interprétation.** Contrairement aux données historiques, l'hydrograp",biais interpr,
+16,22,"## 7. Climat (moderne, approximation déclarée)",approx,7 2001 2025 2 2.1  1970 2000 10
+16,25,**Interprétation.** Les deux climatologies modernes concordent forteme,interpr synth,2001 2025  1970 2000 334 323  2011
+16,28,**Interprétation.** Les ordres de grandeur se recoupent : 27 à 40 km p,hypoth interpr,27  40  177  200  20  30  26  5.53  150  1.72  157 192  1890
+16,29,## 9. Cohérence entre sources,,9
+16,31,"**Interprétation.** Même à l'ouest, seul un tiers des lieux compatible",hypoth interpr,"33,5 % 5  16  3,5 % 225  1  544  77 % 2 "
+16,32,## 10. Cartes de disponibilité des données,,10 2 2
+16,34,"**Interprétation.** La disponibilité est maximale en mer Égée, en Anat",interpr,
+16,35,## 11. Biais et incertitudes,biais incerti,11 1  7 
+16,37,**Biais identifiés.** (1) **Biais de documentation ouest–est** : lieux,biais,1 2 3 4 334 323
+16,38,## 12. Conclusion sur l'exploitabilité,conclusion hypoth insuff,12 10
+17,1,# 17 · Quelle durée accepter pour réduire l’exposition au climat sec ?,hypoth,17  2 52 54 5 2 91 3 1 15 2
+17,3,## De la pente au graphe espace-temps,hypoth,2 100 30 
+17,6,## Comparaisons préspécifiées,limite,
+17,9,## Ce qui résiste aux tests,conclusion hypoth interpr limite,50  1970 2000  2001 2025  16 

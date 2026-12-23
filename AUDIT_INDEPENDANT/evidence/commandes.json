@@ -1,0 +1,3992 @@
+{
+ "pages": [
+  {
+   "page": "decision",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stSelectbox|Réseau expérimental (lu dans Neo4j)|0",
+      "stSelectbox",
+      "Réseau expérimental (lu dans Neo4j)",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stRadio|information transmise au solveur|0",
+      "stRadio",
+      "information transmise au solveur",
+      true,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|budget ε de jours sans eau (−1 = sans limite)|0",
+      "stNumberInput",
+      "budget ε de jours sans eau (−1 = sans limite)",
+      true,
+      true
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|1",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stRadio|information transmise au solveur|1",
+      "stRadio",
+      "information transmise au solveur",
+      true,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|1",
+      "stSlider",
+      "facteur de neige s",
+      true,
+      false
+     ],
+     [
+      "stNumberInput|budget ε de jours sans eau (−1 = sans limite)|1",
+      "stNumberInput",
+      "budget ε de jours sans eau (−1 = sans limite)",
+      true,
+      true
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|1",
+      "stCheckbox",
+      "attente permise aux étapes",
+      true,
+      false
+     ],
+     [
+      "stButton|Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)|0",
+      "stButton",
+      "Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)",
+      true,
+      false
+     ],
+     [
+      "stButton|Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j|0",
+      "stButton",
+      "Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 13,
+    "sansNom": 0,
+    "graphiques": 3,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "cartographie",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stMultiSelect|couches affichées|0",
+      "stMultiSelect",
+      "couches affichées",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|fond de carte|0",
+      "stSelectbox",
+      "fond de carte",
+      true,
+      false
+     ],
+     [
+      "stSlider|chronologie : épisodes jusqu'à|0",
+      "stSlider",
+      "chronologie : épisodes jusqu'à",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois (climat moderne)|0",
+      "stSlider",
+      "mois (climat moderne)",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|cadrage automatique|0",
+      "stCheckbox",
+      "cadrage automatique",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|grande carte|0",
+      "stCheckbox",
+      "grande carte",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|noms des épisodes|0",
+      "stCheckbox",
+      "noms des épisodes",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|type d'épisodebatailledécisiondéplacementmortredditionsiègeséjour|0",
+      "stMultiSelect",
+      "type d'épisodebatailledécisiondéplacementmortredditionsiègeséjour",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|région (étiquette AWMC la plus proche)|0",
+      "stMultiSelect",
+      "région (étiquette AWMC la plus proche)",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)|0",
+      "stSelectbox",
+      "fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Trajet A|0",
+      "stSelectbox",
+      "Trajet A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Départ A|0",
+      "stSelectbox",
+      "Départ A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · A|0",
+      "stSelectbox",
+      "Col fermé dès (m) · A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · A|0",
+      "stSelectbox",
+      "Vitesse sous neige · A",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · A|0",
+      "stNumberInput",
+      "Plafond sec (j) · A",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Trajet B|0",
+      "stSelectbox",
+      "Trajet B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Départ B|0",
+      "stSelectbox",
+      "Départ B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Col fermé dès (m) · B|0",
+      "stSelectbox",
+      "Col fermé dès (m) · B",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|Vitesse sous neige · B|0",
+      "stSelectbox",
+      "Vitesse sous neige · B",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|Plafond sec (j) · B|0",
+      "stNumberInput",
+      "Plafond sec (j) · B",
+      false,
+      false
+     ],
+     [
+      "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+      "stFormSubmitButton",
+      "Calculer A et B depuis Neo4j",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|Couches cartographiques|0",
+      "stMultiSelect",
+      "Couches cartographiques",
+      false,
+      false
+     ],
+     [
+      "stSelectbox|réseau (lu dans Neo4j)|0",
+      "stSelectbox",
+      "réseau (lu dans Neo4j)",
+      false,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      false,
+      false
+     ],
+     [
+      "stSlider|facteur de neige s|0",
+      "stSlider",
+      "facteur de neige s",
+      false,
+      false
+     ],
+     [
+      "stNumberInput|budget ε (j sans eau ; −1 = aucun)|0",
+      "stNumberInput",
+      "budget ε (j sans eau ; −1 = aucun)",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|contraintes SUBJECT_TO transmises|0",
+      "stCheckbox",
+      "contraintes SUBJECT_TO transmises",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|attente permise aux étapes|0",
+      "stCheckbox",
+      "attente permise aux étapes",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+      "stMultiSelect",
+      "contraintes actives (désactiver = scénario modifié, recalcul en mémoire)",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|trajectoires affichées|0",
+      "stMultiSelect",
+      "trajectoires affichées",
+      false,
+      false
+     ],
+     [
+      "stSlider|point du front de Pareto|0",
+      "stSlider",
+      "point du front de Pareto",
+      false,
+      false
+     ],
+     [
+      "stMultiSelect|critères comparés (critères des modèles du projet)|0",
+      "stMultiSelect",
+      "critères comparés (critères des modèles du projet)",
+      false,
+      false
+     ],
+     [
+      "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+      "stButton",
+      "Contrôler ce scénario par la PLNE (limite interactive 30 s)",
+      false,
+      false
+     ],
+     [
+      "stSlider|scénario 2 : mois de départ|0",
+      "stSlider",
+      "scénario 2 : mois de départ",
+      false,
+      false
+     ],
+     [
+      "stCheckbox|scénario 2 : transmettre les contraintes SUBJECT_TO|0",
+      "stCheckbox",
+      "scénario 2 : transmettre les contraintes SUBJECT_TO",
+      false,
+      false
+     ],
+     [
+      "stButton|Fermer d1 toute l'année dans Neo4j (NET-DYN)|0",
+      "stButton",
+      "Fermer d1 toute l'année dans Neo4j (NET-DYN)",
+      false,
+      false
+     ],
+     [
+      "stButton|Restaurer NET-DYN|0",
+      "stButton",
+      "Restaurer NET-DYN",
+      false,
+      false
+     ]
+    ],
+    "tabs": [
+     "Carte historique (descriptive)",
+     "Transport civil",
+     "Vue d'ensemble des 19 réseaux (solveurs)",
+     "Réseau expérimental (solutions calculées)",
+     "Comparer deux scénarios",
+     "Avant / après une modification dans Neo4j",
+     "Requêtes Cypher et provenance"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 33,
+    "sansNom": 0,
+    "graphiques": 10,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "laboratoire",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stSelectbox|Instance abstraite|0",
+      "stSelectbox",
+      "Instance abstraite",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids de la valeur P|0",
+      "stSlider",
+      "Poids de la valeur P",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids de la difficulté D|0",
+      "stSlider",
+      "Poids de la difficulté D",
+      true,
+      false
+     ],
+     [
+      "stSlider|Poids du coût C|0",
+      "stSlider",
+      "Poids du coût C",
+      true,
+      false
+     ],
+     [
+      "stRadio|Règle de décision|0",
+      "stRadio",
+      "Règle de décision",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Appliquer aussi les budgets à la somme pondérée|0",
+      "stCheckbox",
+      "Appliquer aussi les budgets à la somme pondérée",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Décision observée (chemin efficace)|0",
+      "stSelectbox",
+      "Décision observée (chemin efficace)",
+      true,
+      false
+     ],
+     [
+      "stRadio|D'où vient le chemin « observé » ?|0",
+      "stRadio",
+      "D'où vient le chemin « observé » ?",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 11,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "neo4j",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stSelectbox|réseau|0",
+      "stSelectbox",
+      "réseau",
+      true,
+      false
+     ],
+     [
+      "stRadio|type de nœud|0",
+      "stRadio",
+      "type de nœud",
+      true,
+      false
+     ],
+     [
+      "stSlider|mois de départ|0",
+      "stSlider",
+      "mois de départ",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Type d'entité|0",
+      "stSelectbox",
+      "Type d'entité",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Entité|0",
+      "stSelectbox",
+      "Entité",
+      true,
+      false
+     ],
+     [
+      "stRadio|Profondeur|0",
+      "stRadio",
+      "Profondeur",
+      true,
+      false
+     ],
+     [
+      "stSlider|Chemins max.|0",
+      "stSlider",
+      "Chemins max.",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Types de nœuds affichés|0",
+      "stMultiSelect",
+      "Types de nœuds affichés",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Requête|0",
+      "stSelectbox",
+      "Requête",
+      true,
+      false
+     ],
+     [
+      "stDownloadButton|Exporter le résultat (CSV)|0",
+      "stDownloadButton",
+      "Exporter le résultat (CSV)",
+      true,
+      false
+     ]
+    ],
+    "tabs": [
+     "Propriétés",
+     "Relations et contraintes",
+     "Provenance",
+     "Requêtes Cypher"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 14,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Base Neo4j 5.26.35 (community) en service : 88 664 nœuds, 270 631 relations. Les résultats ci-dessous sont calculés à la volée."
+    ]
+   }
+  },
+  {
+   "page": "contexte",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stSlider|Années (av. J.-C.)|0",
+      "stSlider",
+      "Années (av. J.-C.)",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Type d'événement|0",
+      "stMultiSelect",
+      "Type d'événement",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Livre de l'Anabase d'Arrien|0",
+      "stMultiSelect",
+      "Livre de l'Anabase d'Arrien",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Afficher aussi les lieux antiques candidats de Pleiades (contexte, non datés finement)|0",
+      "stCheckbox",
+      "Afficher aussi les lieux antiques candidats de Pleiades (contexte, non datés finement)",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Événement|0",
+      "stSelectbox",
+      "Événement",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 6,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "atlas",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stCheckbox|Empire perse|0",
+      "stCheckbox",
+      "Empire perse",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Empire d'Alexandre|0",
+      "stCheckbox",
+      "Empire d'Alexandre",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Noms de régions|0",
+      "stCheckbox",
+      "Noms de régions",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Noms de peuples|0",
+      "stCheckbox",
+      "Noms de peuples",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Noms attestés seulement après 330|0",
+      "stCheckbox",
+      "Noms attestés seulement après 330",
+      true,
+      false
+     ],
+     [
+      "stSlider|Année (av. J.-C., chronologie conventionnelle)|0",
+      "stSlider",
+      "Année (av. J.-C., chronologie conventionnelle)",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 6,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "e1",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stRadio|Strate|0",
+      "stRadio",
+      "Strate",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Problème|0",
+      "stSelectbox",
+      "Problème",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|ρ|0",
+      "stMultiSelect",
+      "ρ",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|β|0",
+      "stMultiSelect",
+      "β",
+      true,
+      false
+     ],
+     [
+      "stCheckbox|Non triviales seulement|0",
+      "stCheckbox",
+      "Non triviales seulement",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 7,
+    "sansNom": 0,
+    "graphiques": 7,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "e2",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stMultiSelect|Blocs|0",
+      "stMultiSelect",
+      "Blocs",
+      true,
+      false
+     ],
+     [
+      "stSlider|w_P|0",
+      "stSlider",
+      "w_P",
+      true,
+      false
+     ],
+     [
+      "stSlider|w_D|0",
+      "stSlider",
+      "w_D",
+      true,
+      false
+     ],
+     [
+      "stSlider|w_C|0",
+      "stSlider",
+      "w_C",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 4,
+    "sansNom": 0,
+    "graphiques": 7,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "H2c — LR optimisateur contre myope (T-PE)\n\n1,29",
+     "H2d — choix d'O-EPS rejetés par T-WS\n\n38,3 %"
+    ]
+   }
+  },
+  {
+   "page": "incertitude",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stSlider|Incertitude relative ε (chaque valeur est connue à ±ε près)|0",
+      "stSlider",
+      "Incertitude relative ε (chaque valeur est connue à ±ε près)",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Paramètres incertains|0",
+      "stMultiSelect",
+      "Paramètres incertains",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 2,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "testabilite",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stMultiSelect|Auteurs|0",
+      "stMultiSelect",
+      "Auteurs",
+      true,
+      false
+     ],
+     [
+      "stMultiSelect|Conditions|0",
+      "stMultiSelect",
+      "Conditions",
+      true,
+      false
+     ],
+     [
+      "stSelectbox|Condition|0",
+      "stSelectbox",
+      "Condition",
+      true,
+      false
+     ]
+    ],
+    "tabs": [
+     "Observations",
+     "Concordances et contradictions",
+     "Manques (Neo4j)"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 3,
+    "sansNom": 0,
+    "graphiques": 5,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "armee",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stSelectbox|catégorie|0",
+      "stSelectbox",
+      "catégorie",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 1,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "episodes",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stSelectbox|Épisode|0",
+      "stSelectbox",
+      "Épisode",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 1,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "logistique",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stRadio|Cas d'étude|0",
+      "stRadio",
+      "Cas d'étude",
+      true,
+      false
+     ],
+     [
+      "stSlider|Mois|0",
+      "stSlider",
+      "Mois",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 4,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "donnees",
+   "exploration": true,
+   "vue": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 4,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": [
+     "Lieux dans l’emprise\n\n15 722",
+     "Cellules POWER\n\n241",
+     "Dalles de contrôle altimétrique\n\n16"
+    ]
+   }
+  },
+  {
+   "page": "modele",
+   "exploration": true,
+   "vue": {
+    "widgets": [],
+    "tabs": [
+     "M1 — itinéraire (plus court chemin sous ressources)",
+     "Front multicritère",
+     "M2 — PL des dépôts et dualité",
+     "M3 — PLNE à grand M",
+     "Modèle complémentaire (P/D/C)"
+    ],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 1,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "couplage",
+   "exploration": true,
+   "vue": {
+    "widgets": [
+     [
+      "stButton|Ajouter la fermeture de d1 dans Neo4j|0",
+      "stButton",
+      "Ajouter la fermeture de d1 dans Neo4j",
+      true,
+      false
+     ],
+     [
+      "stButton|Restaurer NET-DYN|0",
+      "stButton",
+      "Restaurer NET-DYN",
+      true,
+      false
+     ]
+    ],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 2,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "conclusions",
+   "exploration": true,
+   "vue": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 0,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  },
+  {
+   "page": "accueil",
+   "exploration": true,
+   "vue": {
+    "widgets": [],
+    "tabs": [],
+    "largeur": 1140,
+    "debord": 0,
+    "champs": 0,
+    "sansNom": 0,
+    "graphiques": 0,
+    "graphiquesNommes": 0,
+    "h1": 1,
+    "boutonsSansNom": 0,
+    "textes": []
+   }
+  }
+ ],
+ "actions": [
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stButton|Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)|0",
+   "avant": [
+    "Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)"
+   ],
+   "etat": "envoyée",
+   "exceptions": 1,
+   "erreurs": [],
+   "apres": [
+    "Contrôler les deux scénarios par la PLNE (limite interactive 30 s chacun)"
+   ],
+   "variation": false,
+   "messages": [],
+   "dynamique": [],
+   "secondes": 2.54
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stButton|Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j|0",
+   "avant": [
+    "Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j"
+   ],
+   "etat": "envoyée",
+   "exceptions": 1,
+   "erreurs": [],
+   "apres": [
+    "Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j"
+   ],
+   "variation": false,
+   "messages": [
+    "Route NET-SAISON:DASH:20261219T223814 enregistrée (NetRoute -HAS_LEG-> NetLeg) ; requête Q35 de la page Neo4j."
+   ],
+   "dynamique": [],
+   "secondes": 2.55
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSelectbox|Réseau expérimental (lu dans Neo4j)|0",
+   "avant": [
+    "Réseau expérimental (lu dans Neo4j)",
+    [
+     "text",
+     "NET-SAISON — Col saisonnier contre plaine",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Réseau expérimental (lu dans Neo4j)",
+    [
+     "text",
+     "NET-SAISON — Col saisonnier contre plaine",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.86
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSlider|mois de départ|0",
+   "avant": [
+    "mois de départ\n\njanvier\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "0",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "mois de départ\n\nfévrier\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "1",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.04
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stRadio|information transmise au solveur|0",
+   "avant": [
+    "information transmise au solveur\n\ncomplète (graphe)\n\nincomplète (sans SUBJECT_TO saisonnier)",
+    [
+     "radio",
+     "0",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "information transmise au solveur\n\ncomplète (graphe)\n\nincomplète (sans SUBJECT_TO saisonnier)",
+    [
+     "radio",
+     "0",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.05
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSlider|facteur de neige s|0",
+   "avant": [
+    "facteur de neige s\n\n0.50\n\n0.20\n\n1.00",
+    [
+     "range",
+     "0.5",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "facteur de neige s\n\n0.60\n\n0.20\n\n1.00",
+    [
+     "range",
+     "0.6",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.56
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stNumberInput|budget ε de jours sans eau (−1 = sans limite)|0",
+   "avant": [
+    "budget ε de jours sans eau (−1 = sans limite)",
+    [
+     "number",
+     "-1",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "budget ε de jours sans eau (−1 = sans limite)",
+    [
+     "number",
+     "0",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.07
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stCheckbox|attente permise aux étapes|0",
+   "avant": [
+    "attente permise aux étapes",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun front : le scénario 1 n'a pas de solution admissible."
+   ],
+   "apres": [
+    "attente permise aux étapes",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.55
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSlider|mois de départ|1",
+   "avant": [
+    "mois de départ\n\njuillet\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "6",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun front : le scénario 1 n'a pas de solution admissible."
+   ],
+   "apres": [
+    "mois de départ\n\naoût\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "7",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.59
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stRadio|information transmise au solveur|1",
+   "avant": [
+    "information transmise au solveur\n\ncomplète (graphe)\n\nincomplète (sans SUBJECT_TO saisonnier)",
+    [
+     "radio",
+     "0",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun front : le scénario 1 n'a pas de solution admissible."
+   ],
+   "apres": [
+    "information transmise au solveur\n\ncomplète (graphe)\n\nincomplète (sans SUBJECT_TO saisonnier)",
+    [
+     "radio",
+     "0",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.56
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stSlider|facteur de neige s|1",
+   "avant": [
+    "facteur de neige s\n\n0.50\n\n0.20\n\n1.00",
+    [
+     "range",
+     "0.5",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun front : le scénario 1 n'a pas de solution admissible."
+   ],
+   "apres": [
+    "facteur de neige s\n\n0.60\n\n0.20\n\n1.00",
+    [
+     "range",
+     "0.6",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.54
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stNumberInput|budget ε de jours sans eau (−1 = sans limite)|1",
+   "avant": [
+    "budget ε de jours sans eau (−1 = sans limite)",
+    [
+     "number",
+     "-1",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun front : le scénario 1 n'a pas de solution admissible."
+   ],
+   "apres": [
+    "budget ε de jours sans eau (−1 = sans limite)",
+    [
+     "number",
+     "0",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.52
+  },
+  {
+   "page": "decision",
+   "onglet": "",
+   "widget": "stCheckbox|attente permise aux étapes|1",
+   "avant": [
+    "attente permise aux étapes",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun front : le scénario 1 n'a pas de solution admissible."
+   ],
+   "apres": [
+    "attente permise aux étapes",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.06
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stMultiSelect|couches affichées|0",
+   "avant": [
+    " (Neo4j)\nordre chronologique\nnoms (régions antiques, mers, fleuves, reliefs)\nincertitudes géographiques\nfleuves et lacs (Natural Earth)",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "régions antiques, mers, fleuves, reliefs)\nincertitudes géographiques\nfleuves et lacs (Natural Earth)\neaux intérieures détaillées (AWMC)",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 7.83
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stSelectbox|fond de carte|0",
+   "avant": [
+    "fond de carte",
+    [
+     "text",
+     "relief ombré (hors ligne)",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "fond de carte",
+    [
+     "text",
+     "sans relief (hors ligne)",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.49
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stSlider|chronologie : épisodes jusqu'à|0",
+   "avant": [
+    "chronologie : épisodes jusqu'à\n\n323 av. J.-C.\n\n334 av. J.-C.\n\n323 av. J.-C.",
+    [
+     "range",
+     "11",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "chronologie : épisodes jusqu'à\n\n324 av. J.-C.\n\n334 av. J.-C.\n\n323 av. J.-C.",
+    [
+     "range",
+     "10",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 4.69
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stSlider|mois (climat moderne)|0",
+   "avant": [
+    "mois (climat moderne)\n\njuillet\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "6",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "mois (climat moderne)\n\naoût\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "7",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.06
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stCheckbox|cadrage automatique|0",
+   "avant": [
+    "cadrage automatique",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "cadrage automatique",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.67
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stCheckbox|grande carte|0",
+   "avant": [
+    "grande carte",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "grande carte",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.63
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stCheckbox|noms des épisodes|0",
+   "avant": [
+    "noms des épisodes",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "noms des épisodes",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.1
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stMultiSelect|type d'épisode|0",
+   "avant": [
+    "type d'épisode\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège\nséjour",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "type d'épisode\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège\nséjour",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.88
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stMultiSelect|région (étiquette AWMC la plus proche)|0",
+   "avant": [
+    "région (étiquette AWMC la plus proche)",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "région (étiquette AWMC la plus proche)\n\n(As)Syria",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.94
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Carte historique (descriptive)",
+   "widget": "stSelectbox|fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)|0",
+   "avant": [
+    "fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)",
+    [
+     "text",
+     "n° 1 · 334 av. J.-C. — Passage de l'Hellespont et visite d'Ilion",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "fiche d'un épisode (ou cliquer sur la carte, ou sur une ligne de la chronologie)",
+    [
+     "text",
+     "n° 3 · 334 av. J.-C. — Reddition de Sardes",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.42
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stFormSubmitButton|Calculer A et B depuis Neo4j|0",
+   "avant": [
+    "Calculer A et B depuis Neo4j"
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Calculer A et B depuis Neo4j"
+   ],
+   "variation": false,
+   "messages": [
+    "Dernier calcul direct · Neo4j → Cypher → programmation dynamique et Dijkstra",
+    "Durée optimale\n\n5 j",
+    "Exposition\n\n0.00 j",
+    "Durée optimale\n\n5 j",
+    "Exposition\n\n5.00 j"
+   ],
+   "dynamique": [
+    "Aucune modification en cours : référence jour 6 par d1 → d2 ; état actuel jour 6 par d1 → d2. La version compte les écritures dans le graphe (elle augmente aussi à la restauration)."
+   ],
+   "secondes": 5.16
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Trajet A|0",
+   "avant": [
+    "Trajet A",
+    [
+     "text",
+     "S3 · Éphèse → Sardes",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Trajet A",
+    [
+     "text",
+     "X1 · Hécatompylos ? → Alexandrie d’Arie · exploratoire",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.87
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Départ A|0",
+   "avant": [
+    "Départ A",
+    [
+     "text",
+     "janvier",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Départ A",
+    [
+     "text",
+     "juillet",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.87
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Col fermé dès (m) · A|0",
+   "avant": [
+    "Col fermé dès (m) · A",
+    [
+     "text",
+     "2200",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Col fermé dès (m) · A",
+    [
+     "text",
+     "2600",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.88
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Vitesse sous neige · A|0",
+   "avant": [
+    "Vitesse sous neige · A",
+    [
+     "text",
+     "0.5",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Vitesse sous neige · A",
+    [
+     "text",
+     "0.7",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.86
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stNumberInput|Plafond sec (j) · A|0",
+   "avant": [
+    "Plafond sec (j) · A",
+    [
+     "number",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Plafond sec (j) · A\n\nPress Enter to submit form",
+    [
+     "number",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.6
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Trajet B|0",
+   "avant": [
+    "Trajet B",
+    [
+     "text",
+     "S3 · Éphèse → Sardes",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Trajet B",
+    [
+     "text",
+     "X1 · Hécatompylos ? → Alexandrie d’Arie · exploratoire",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.89
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Départ B|0",
+   "avant": [
+    "Départ B",
+    [
+     "text",
+     "juillet",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Départ B",
+    [
+     "text",
+     "octobre",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.86
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Col fermé dès (m) · B|0",
+   "avant": [
+    "Col fermé dès (m) · B",
+    [
+     "text",
+     "2200",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Col fermé dès (m) · B",
+    [
+     "text",
+     "2600",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.86
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stSelectbox|Vitesse sous neige · B|0",
+   "avant": [
+    "Vitesse sous neige · B",
+    [
+     "text",
+     "0.5",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Vitesse sous neige · B",
+    [
+     "text",
+     "0.7",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.85
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stNumberInput|Plafond sec (j) · B|0",
+   "avant": [
+    "Plafond sec (j) · B",
+    [
+     "number",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Plafond sec (j) · B\n\nPress Enter to submit form",
+    [
+     "number",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.1
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Transport civil",
+   "widget": "stMultiSelect|Couches cartographiques|0",
+   "avant": [
+    "Couches cartographiques\n\nRelief\nLieux Pleiades\nParcours A\nParcours B",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Couches cartographiques\n\nRelief\nLieux Pleiades\nParcours A\nParcours B\nÉpisodes d’Alexandre",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.92
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stButton|Contrôler ce scénario par la PLNE (limite interactive 30 s)|0",
+   "avant": [
+    "Contrôler ce scénario par la PLNE (limite interactive 30 s)"
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Contrôler ce scénario par la PLNE (limite interactive 30 s)"
+   ],
+   "variation": false,
+   "messages": [
+    "Solution optimale. Étiquetage (programmation dynamique) : la solution de durée minimale est optimale ; le front (arrivée, jours sa",
+    "PLNE : Solution optimale. La méthode a trouvé une solution et démontré qu'aucune n'est meilleure. PLNE : jour 10, 2 j sans eau en "
+   ],
+   "dynamique": [
+    "Aucune modification en cours : référence jour 6 par d1 → d2 ; état actuel jour 6 par d1 → d2. La version compte les écritures dans le graphe (elle augmente aussi à la restauration)."
+   ],
+   "secondes": 2.08
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSelectbox|réseau (lu dans Neo4j)|0",
+   "avant": [
+    "réseau (lu dans Neo4j)",
+    [
+     "text",
+     "NET-SAISON — Col saisonnier contre plaine",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "réseau (lu dans Neo4j)",
+    [
+     "text",
+     "NET-SIMPLE — Réseau simple à trois itinéraires",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.92
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSlider|mois de départ|0",
+   "avant": [
+    "mois de départ\n\njanvier\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "0",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "mois de départ\n\nfévrier\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "1",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.07
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSlider|facteur de neige s|0",
+   "avant": [
+    "facteur de neige s\n\n0.50\n\n0.20\n\n1.00",
+    [
+     "range",
+     "0.5",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "facteur de neige s\n\n0.60\n\n0.20\n\n1.00",
+    [
+     "range",
+     "0.6",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.57
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stNumberInput|budget ε (j sans eau ; −1 = aucun)|0",
+   "avant": [
+    "budget ε (j sans eau ; −1 = aucun)",
+    [
+     "number",
+     "-1",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    "budget ε (j sans eau ; −1 = aucun)",
+    [
+     "number",
+     "0",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.56
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stCheckbox|contraintes SUBJECT_TO transmises|0",
+   "avant": [
+    "contraintes SUBJECT_TO transmises",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    "contraintes SUBJECT_TO transmises",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.56
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stCheckbox|attente permise aux étapes|0",
+   "avant": [
+    "attente permise aux étapes",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    "attente permise aux étapes",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.05
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|contraintes actives (désactiver = scénario modifié, recalcul en mémoire)|0",
+   "avant": null,
+   "etat": "hors vue",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|trajectoires affichées|0",
+   "avant": [
+    "trajectoires affichées\n\ndurée minimale (rouge)\ndéficit minimal (vert)\npoint choisi du front (orange)",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    "trajectoires affichées\n\ndurée minimale (rouge)\ndéficit minimal (vert)\npoint choisi du front (orange)",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.85
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stSlider|point du front de Pareto|0",
+   "avant": null,
+   "etat": "hors vue",
+   "secondes": 0.0
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Réseau expérimental (solutions calculées)",
+   "widget": "stMultiSelect|critères comparés (critères des modèles du projet)|0",
+   "avant": [
+    " des modèles du projet)\n\ndurée (jour d'arrivée)\njours sans eau (déficit)\nattente (j)\nressources, 1 000 hommes (t)\nstatut de la solution",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    " (jour d'arrivée)\njours sans eau (déficit)\nattente (j)\nressources, 1 000 hommes (t)\nstatut de la solution\nressources, 1 000 animaux (t)",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.92
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Comparer deux scénarios",
+   "widget": "stSlider|scénario 2 : mois de départ|0",
+   "avant": [
+    "scénario 2 : mois de départ\n\njuillet\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "6",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    "scénario 2 : mois de départ\n\naoût\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "7",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.07
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Comparer deux scénarios",
+   "widget": "stCheckbox|scénario 2 : transmettre les contraintes SUBJECT_TO|0",
+   "avant": [
+    "scénario 2 : transmettre les contraintes SUBJECT_TO",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    "scénario 2 : transmettre les contraintes SUBJECT_TO",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.05
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Avant / après une modification dans Neo4j",
+   "widget": "stButton|Fermer d1 toute l'année dans Neo4j (NET-DYN)|0",
+   "avant": [
+    "Fermer d1 toute l'année dans Neo4j (NET-DYN)"
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    "Fermer d1 toute l'année dans Neo4j (NET-DYN)"
+   ],
+   "variation": false,
+   "messages": [],
+   "dynamique": [
+    "Une fermeture K-DYN-FERMETURE est enregistrée dans Neo4j : référence jour 6 par d1 → d2 ; état actuel jour 10 par d3 → d4. La version compte les écritures dans le graphe (elle augmente aussi à la restauration)."
+   ],
+   "secondes": 3.6
+  },
+  {
+   "page": "cartographie",
+   "onglet": "Avant / après une modification dans Neo4j",
+   "widget": "stButton|Restaurer NET-DYN|0",
+   "avant": [
+    "Restaurer NET-DYN"
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [
+    "Infaisabilité démontrée. Aucun itinéraire ne respecte les contraintes sur l'horizon (étiquetage, méthode exacte). Causes par itinéraire : S → A → T : 2 jour(s) sans eau > budget ε = 0 ; S → B → T : 1 jour(s) sans eau > budget ε = 0 ; S → T : 4 jour(s) sans eau > budget ε = 0"
+   ],
+   "apres": [
+    "Restaurer NET-DYN"
+   ],
+   "variation": false,
+   "messages": [],
+   "dynamique": [
+    "Aucune modification en cours : référence jour 6 par d1 → d2 ; état actuel jour 6 par d1 → d2. La version compte les écritures dans le graphe (elle augmente aussi à la restauration)."
+   ],
+   "secondes": 3.59
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSelectbox|Instance abstraite|0",
+   "avant": [
+    "Instance abstraite",
+    [
+     "text",
+     "Graphe jouet (notebook 05) — 5 sommets",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Instance abstraite",
+    [
+     "text",
+     "Graphe abstrait B — 9 sommets, densité 0,35",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.37
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Poids de la valeur P|0",
+   "avant": [
+    "Poids de la valeur P\n\n34\n\n0\n\n100",
+    [
+     "range",
+     "34",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Poids de la valeur P\n\n35\n\n0\n\n100",
+    [
+     "range",
+     "35",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.08
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Poids de la difficulté D|0",
+   "avant": [
+    "Poids de la difficulté D\n\n33\n\n0\n\n100",
+    [
+     "range",
+     "33",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Poids de la difficulté D\n\n34\n\n0\n\n100",
+    [
+     "range",
+     "34",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.55
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Poids du coût C|0",
+   "avant": [
+    "Poids du coût C\n\n33\n\n0\n\n100",
+    [
+     "range",
+     "33",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Poids du coût C\n\n34\n\n0\n\n100",
+    [
+     "range",
+     "34",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.06
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stRadio|Règle de décision|0",
+   "avant": [
+    "Règle de décision\n\nSomme pondérée (O-WS)\n\nBudgets : max P sous D et C bornés (O-EPS)",
+    [
+     "radio",
+     "0",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Règle de décision\n\nSomme pondérée (O-WS)\n\nBudgets : max P sous D et C bornés (O-EPS)",
+    [
+     "radio",
+     "0",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.55
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stCheckbox|Appliquer aussi les budgets à la somme pondérée|0",
+   "avant": null,
+   "etat": "hors vue",
+   "secondes": 0.0
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSelectbox|Décision observée (chemin efficace)|0",
+   "avant": [
+    "Décision observée (chemin efficace)",
+    [
+     "text",
+     "0-3-8",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Décision observée (chemin efficace)",
+    [
+     "text",
+     "0-2-3-8",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.85
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stRadio|D'où vient le chemin « observé » ?|0",
+   "avant": [
+    "ent le chemin « observé » ?\n\nDécideur myope (meilleur gain immédiat, mêmes poids)\n\nTirage au hasard parmi les chemins\n\nChoisi à la main",
+    [
+     "radio",
+     "0",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "2",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "ent le chemin « observé » ?\n\nDécideur myope (meilleur gain immédiat, mêmes poids)\n\nTirage au hasard parmi les chemins\n\nChoisi à la main",
+    [
+     "radio",
+     "0",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "2",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.55
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Budget de difficulté b_D|0",
+   "avant": [
+    "Budget de difficulté b_D\n\n37.29\n\n5.97\n\n37.29",
+    [
+     "range",
+     "37.29",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Budget de difficulté b_D\n\n37.28\n\n5.97\n\n37.29",
+    [
+     "range",
+     "37.28",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 4.14
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stSlider|Budget de coût b_C|0",
+   "avant": [
+    "Budget de coût b_C\n\n609.20\n\n82.30\n\n609.20",
+    [
+     "range",
+     "609.19",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Budget de coût b_C\n\n609.19\n\n82.30\n\n609.20",
+    [
+     "range",
+     "609.19",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.58
+  },
+  {
+   "page": "laboratoire",
+   "onglet": "",
+   "widget": "stNumberInput|Graine du tirage|0",
+   "avant": [
+    "Graine du tirage",
+    [
+     "number",
+     "7",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Graine du tirage",
+    [
+     "number",
+     "8",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.62
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stDownloadButton|Exporter le résultat (CSV)|0",
+   "avant": [
+    "Exporter le résultat (CSV)"
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Exporter le résultat (CSV)"
+   ],
+   "variation": false,
+   "messages": [
+    "Base Neo4j 5.26.35 (community) en service : 88 664 nœuds, 270 631 relations. Les résultats ci-dessous sont calculés à la volée."
+   ],
+   "dynamique": [],
+   "secondes": 1.52
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSelectbox|réseau|0",
+   "avant": [
+    "réseau",
+    [
+     "text",
+     "NET-SAISON",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "réseau",
+    [
+     "text",
+     "NET-INCOMPATIBLE",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.86
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stRadio|type de nœud|0",
+   "avant": [
+    "type de nœud\n\nNetNode\n\nNetLeg\n\nNetZone\n\nNetConstraint\n\nNetVehicle",
+    [
+     "radio",
+     "0",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "2",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "3",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "4",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "type de nœud\n\nNetNode\n\nNetLeg\n\nNetZone\n\nNetConstraint\n\nNetVehicle",
+    [
+     "radio",
+     "0",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "2",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "3",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "4",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.05
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSlider|mois de départ|0",
+   "avant": [
+    "mois de départ\n\njanvier\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "0",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "mois de départ\n\nfévrier\n\njanvier\n\ndécembre",
+    [
+     "range",
+     "1",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.05
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSelectbox|Type d'entité|0",
+   "avant": [
+    "Type d'entité",
+    [
+     "text",
+     "Événement",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Type d'entité",
+    [
+     "text",
+     "Auteur antique",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.39
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSelectbox|Entité|0",
+   "avant": [
+    "Entité",
+    [
+     "text",
+     "Arrien",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Entité",
+    [
+     "text",
+     "Hérodote",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.88
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stRadio|Profondeur|0",
+   "avant": [
+    "Profondeur\n\n1\n\n2",
+    [
+     "radio",
+     "0",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Profondeur\n\n1\n\n2",
+    [
+     "radio",
+     "0",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.03
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSlider|Chemins max.|0",
+   "avant": [
+    "Chemins max.\n\n50\n\n10\n\n120",
+    [
+     "range",
+     "50",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Chemins max.\n\n60\n\n10\n\n120",
+    [
+     "range",
+     "60",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 1.56
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stMultiSelect|Types de nœuds affichés|0",
+   "avant": [
+    "Types de nœuds affichés\n\nAuthor\nParameter\nPassage\nSource\nTravelObservation",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Types de nœuds affichés\n\nAuthor\nParameter\nPassage\nSource\nTravelObservation",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.9
+  },
+  {
+   "page": "neo4j",
+   "onglet": "Propriétés",
+   "widget": "stSelectbox|Requête|0",
+   "avant": [
+    "Requête",
+    [
+     "text",
+     "Q31 — Réseaux expérimentaux disponibles",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Requête",
+    [
+     "text",
+     "Q33 — Contraintes appliquées au véhicule sur chaque arc",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.46
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stSlider|Années (av. J.-C.)|0",
+   "avant": [
+    "Années (av. J.-C.)\n\n323\n\n334\n\n323\n\n334",
+    [
+     "range",
+     "323",
+     false,
+     null
+    ],
+    [
+     "range",
+     "334",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Années (av. J.-C.)\n\n324\n\n334\n\n323\n\n334",
+    [
+     "range",
+     "324",
+     false,
+     null
+    ],
+    [
+     "range",
+     "334",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.09
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stMultiSelect|Type d'événement|0",
+   "avant": [
+    "Type d'événement\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège\nséjour",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Type d'événement\n\nbataille\ndécision\ndéplacement\nmort\nreddition\nsiège\nséjour",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.89
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stMultiSelect|Livre de l'Anabase d'Arrien|0",
+   "avant": [
+    "Livre de l'Anabase d'Arrien\n\n1\n2\n3\n4\n5\n6\n7",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Livre de l'Anabase d'Arrien\n\n1\n2\n3\n4\n5\n6\n7",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.87
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stCheckbox|Afficher aussi les lieux antiques candidats de Pleiades (contexte, non datés finement)|0",
+   "avant": [
+    "Afficher aussi les lieux antiques candidats de Pleiades (contexte, non datés finement)",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Afficher aussi les lieux antiques candidats de Pleiades (contexte, non datés finement)",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.0
+  },
+  {
+   "page": "contexte",
+   "onglet": "",
+   "widget": "stSelectbox|Événement|0",
+   "avant": [
+    "Événement",
+    [
+     "text",
+     "E01 — Passage de l'Hellespont et visite d'Ilion",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Événement",
+    [
+     "text",
+     "E02 — Bataille du Granique",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.62
+  },
+  {
+   "page": "atlas",
+   "onglet": "",
+   "widget": "stCheckbox|Empire perse|0",
+   "avant": [
+    "Empire perse",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Empire perse",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.56
+  },
+  {
+   "page": "atlas",
+   "onglet": "",
+   "widget": "stCheckbox|Empire d'Alexandre|0",
+   "avant": [
+    "Empire d'Alexandre",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Empire d'Alexandre",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.58
+  },
+  {
+   "page": "atlas",
+   "onglet": "",
+   "widget": "stCheckbox|Noms de régions|0",
+   "avant": [
+    "Noms de régions",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Noms de régions",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.07
+  },
+  {
+   "page": "atlas",
+   "onglet": "",
+   "widget": "stCheckbox|Noms de peuples|0",
+   "avant": [
+    "Noms de peuples",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Noms de peuples",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.55
+  },
+  {
+   "page": "atlas",
+   "onglet": "",
+   "widget": "stCheckbox|Noms attestés seulement après 330|0",
+   "avant": [
+    "Noms attestés seulement après 330",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Noms attestés seulement après 330",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.55
+  },
+  {
+   "page": "atlas",
+   "onglet": "",
+   "widget": "stSlider|Année (av. J.-C., chronologie conventionnelle)|0",
+   "avant": [
+    "Année (av. J.-C., chronologie conventionnelle)\n\n334\n\n334\n\n323",
+    [
+     "range",
+     "0",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Année (av. J.-C., chronologie conventionnelle)\n\n333\n\n334\n\n323",
+    [
+     "range",
+     "1",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.55
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stRadio|Strate|0",
+   "avant": [
+    "Strate\n\ntoutes les instances\n\ninstances non triviales\n\ninstances triviales",
+    [
+     "radio",
+     "0",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "2",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Strate\n\ntoutes les instances\n\ninstances non triviales\n\ninstances triviales",
+    [
+     "radio",
+     "0",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "2",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.56
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stSelectbox|Problème|0",
+   "avant": [
+    "Problème",
+    [
+     "text",
+     "OP-C",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Problème",
+    [
+     "text",
+     "OP-CD",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.89
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stMultiSelect|ρ|0",
+   "avant": [
+    "ρ\n\n0.0\n0.5\n0.9",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "ρ\n\n0.0\n0.5\n0.9",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.89
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stMultiSelect|β|0",
+   "avant": [
+    "β\n\n0.5\n1.0",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "β\n\n0.5\n1.0",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.85
+  },
+  {
+   "page": "e1",
+   "onglet": "",
+   "widget": "stCheckbox|Non triviales seulement|0",
+   "avant": [
+    "Non triviales seulement",
+    [
+     "checkbox",
+     "on",
+     true,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Non triviales seulement",
+    [
+     "checkbox",
+     "on",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 2.54
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stMultiSelect|Blocs|0",
+   "avant": [
+    "Blocs\n\ncouches\nprincipal\nrobustesse",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Blocs\n\ncouches\nprincipal\nrobustesse",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 1.9
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stSlider|w_P|0",
+   "avant": [
+    "w_P\n\n50\n\n0\n\n100",
+    [
+     "range",
+     "50",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "w_P\n\n51\n\n0\n\n100",
+    [
+     "range",
+     "51",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.14
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stSlider|w_D|0",
+   "avant": [
+    "w_D\n\n20\n\n0\n\n100",
+    [
+     "range",
+     "20",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "w_D\n\n21\n\n0\n\n100",
+    [
+     "range",
+     "21",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 3.12
+  },
+  {
+   "page": "e2",
+   "onglet": "",
+   "widget": "stSlider|w_C|0",
+   "avant": [
+    "w_C\n\n30\n\n0\n\n100",
+    [
+     "range",
+     "30",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "w_C\n\n31\n\n0\n\n100",
+    [
+     "range",
+     "31",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 20.21
+  },
+  {
+   "page": "incertitude",
+   "onglet": "",
+   "widget": "stSlider|Incertitude relative ε (chaque valeur est connue à ±ε près)|0",
+   "avant": [
+    "Incertitude relative ε (chaque valeur est connue à ±ε près)\n\n0.15\n\n0.00\n\n0.60",
+    [
+     "range",
+     "0.15",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Incertitude relative ε (chaque valeur est connue à ±ε près)\n\n0.16\n\n0.00\n\n0.60",
+    [
+     "range",
+     "0.16",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 17.5
+  },
+  {
+   "page": "incertitude",
+   "onglet": "",
+   "widget": "stMultiSelect|Paramètres incertains|0",
+   "avant": [
+    "Paramètres incertains\n\nP\nD\nC",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Paramètres incertains\n\nP\nD\nC",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 2.22
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "widget": "stMultiSelect|Auteurs|0",
+   "avant": [
+    "Auteurs\n\nArrien\nDiodore de Sicile\nHérodote\nJustin\nPline l'Ancien\nPlutarque\nQuinte-Curce\nStrabon\nXénophon",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Auteurs\n\nArrien\nDiodore de Sicile\nHérodote\nJustin\nPline l'Ancien\nPlutarque\nQuinte-Curce\nStrabon\nXénophon",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": false,
+   "secondes": 2.26
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "widget": "stMultiSelect|Conditions|0",
+   "avant": [
+    "Conditions\n\nG\nC-seg\nC-alt\nC-unit\nD\nP\nB\nX\nH1",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Conditions\n\nG\nC-seg\nC-alt\nC-unit\nD\nP\nB\nX\nH1\nK",
+    [
+     "text",
+     "",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 23.42
+  },
+  {
+   "page": "testabilite",
+   "onglet": "Observations",
+   "widget": "stSelectbox|Condition|0",
+   "avant": [
+    "Condition",
+    [
+     "text",
+     "D — Difficulté de chaque lieu ou épisode",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Condition",
+    [
+     "text",
+     "B — Bornes d'incertitude des valeurs",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 23.41
+  },
+  {
+   "page": "armee",
+   "onglet": "",
+   "widget": "stSelectbox|catégorie|0",
+   "avant": [
+    "catégorie",
+    [
+     "text",
+     "armes et armures",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "catégorie",
+    [
+     "text",
+     "bagages",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 18.5
+  },
+  {
+   "page": "episodes",
+   "onglet": "",
+   "widget": "stSelectbox|Épisode|0",
+   "avant": [
+    "Épisode",
+    [
+     "text",
+     "Siège de Tyr (332)",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Épisode",
+    [
+     "text",
+     "Bataille de Gaugamèles (331)",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 21.87
+  },
+  {
+   "page": "logistique",
+   "onglet": "",
+   "widget": "stRadio|Cas d'étude|0",
+   "avant": [
+    "Cas d'étude\n\nHindou Kouch (329)\n\nGédrosie (325)\n\nPortes persiques (330)",
+    [
+     "radio",
+     "0",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "2",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Cas d'étude\n\nHindou Kouch (329)\n\nGédrosie (325)\n\nPortes persiques (330)",
+    [
+     "radio",
+     "0",
+     false,
+     null
+    ],
+    [
+     "radio",
+     "1",
+     true,
+     null
+    ],
+    [
+     "radio",
+     "2",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 22.73
+  },
+  {
+   "page": "logistique",
+   "onglet": "",
+   "widget": "stSlider|Mois|0",
+   "avant": [
+    "Mois\n\noct.\n\njanv.\n\ndéc.",
+    [
+     "range",
+     "9",
+     false,
+     null
+    ]
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Mois\n\nnov.\n\njanv.\n\ndéc.",
+    [
+     "range",
+     "10",
+     false,
+     null
+    ]
+   ],
+   "variation": true,
+   "secondes": 41.64
+  },
+  {
+   "page": "couplage",
+   "onglet": "",
+   "widget": "stButton|Ajouter la fermeture de d1 dans Neo4j|0",
+   "avant": [
+    "Ajouter la fermeture de d1 dans Neo4j"
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Ajouter la fermeture de d1 dans Neo4j"
+   ],
+   "variation": false,
+   "messages": [
+    "Fermeture ajoutée ; version du réseau : 6. Ouvrir la page « Aide à la décision », réseau NET-DYN : l'itinéraire change."
+   ],
+   "dynamique": [],
+   "secondes": 15.45
+  },
+  {
+   "page": "couplage",
+   "onglet": "",
+   "widget": "stButton|Restaurer NET-DYN|0",
+   "avant": [
+    "Restaurer NET-DYN"
+   ],
+   "etat": "envoyée",
+   "exceptions": 0,
+   "erreurs": [],
+   "apres": [
+    "Restaurer NET-DYN"
+   ],
+   "variation": false,
+   "messages": [
+    "Restauré ; version : 7."
+   ],
+   "dynamique": [],
+   "secondes": 14.88
+  }
+ ]
+}

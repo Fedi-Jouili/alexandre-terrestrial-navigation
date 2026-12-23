@@ -1,0 +1,391 @@
+{
+ "fichiers": {
+  "n": 713,
+  "verification": {
+   "table": 111,
+   "empreinte": 71,
+   "JSON": 482,
+   "Pillow": 27,
+   "sqlite & couches": 5,
+   "CRC": 14,
+   "gzip CRC": 3
+  },
+  "journal": {
+   "hors brut": 152,
+   "absent": 3,
+   "dernier SHA": 558
+  },
+  "hors_log": [
+   "Data/raw/pleiades_gis_data.zip",
+   "Data/raw/logistics/climate/points.csv",
+   "Data/raw/other_sources/search_results_documentary.csv"
+  ],
+  "limites": [],
+  "entrees_journal": 793,
+  "sans_fichier": []
+ },
+ "climat": {
+  "PRECSNOLAND": {
+   "count": 2652.0,
+   "mean": 0.11463800904977375,
+   "std": 0.2713059580160952,
+   "min": 0.0,
+   "25%": 0.0,
+   "50%": 0.0,
+   "75%": 0.05,
+   "max": 2.0
+  },
+  "PRECTOTCORR": {
+   "count": 2892.0,
+   "mean": 0.7890836791147995,
+   "std": 0.8941828746982056,
+   "min": 0.0,
+   "25%": 0.1,
+   "50%": 0.46,
+   "75%": 1.22,
+   "max": 6.57
+  },
+  "T2M": {
+   "count": 2892.0,
+   "mean": 17.457582987551866,
+   "std": 10.487213558441903,
+   "min": -18.38,
+   "25%": 10.04,
+   "50%": 17.9,
+   "75%": 25.55,
+   "max": 39.4
+  },
+  "prec": {
+   "count": 2640.0,
+   "mean": 26.86139037261689,
+   "std": 31.386332418917554,
+   "min": 0.0,
+   "25%": 3.0,
+   "50%": 16.46875,
+   "75%": 40.828125,
+   "max": 213.0625
+  },
+  "tmax": {
+   "count": 2640.0,
+   "mean": 22.82789584521317,
+   "std": 11.418187577591945,
+   "min": -12.869172096252441,
+   "25%": 14.752289295196533,
+   "50%": 23.537031173706055,
+   "75%": 32.015183448791504,
+   "max": 45.243263244628906
+  },
+  "tmin": {
+   "count": 2640.0,
+   "mean": 10.129532457794994,
+   "std": 9.7758617513907,
+   "min": -24.934078216552734,
+   "25%": 3.3656328320503235,
+   "50%": 10.319961071014404,
+   "75%": 17.803428649902344,
+   "max": 29.59420394897461
+  }
+ },
+ "temp": {
+  "n": 2640,
+  "pearson": 0.9898890517628104,
+  "biais": 0.6914676666777356,
+  "mae": 1.284185415155847,
+  "rmse": 1.6836468956848027,
+  "q05": -1.6450108723640438,
+  "q95": 3.408878522396087,
+  "n_cellules": 220,
+  "quantiles_biais_cellules": {
+   "0.05": -1.2575565089533727,
+   "0.5": 0.7067999521891275,
+   "0.95": 2.7295527664994177
+  }
+ },
+ "prec": {
+  "n": 2640,
+  "pearson": 0.885323555694517,
+  "biais": -3.631557039283554,
+  "mae": 8.444421466728842,
+  "rmse": 15.058335794474901,
+  "q05": -27.513125000000002,
+  "q95": 12.95124999999999,
+  "n_cellules": 220,
+  "quantiles_biais_cellules": {
+   "0.05": -20.491749999999996,
+   "0.5": -1.82375,
+   "0.95": 7.849942302701372
+  }
+ },
+ "relief": "          rmse_m                              biais_m           max3s_moins_gmted1min_p90_m            \n             min        max    median count       min       max                         min         max\nregion                                                                                                 \ncentre  1.658461  13.967183  5.150726     4 -1.898699  1.141085                    5.328702  460.815125\nest     1.009223  12.111308  5.066455     9 -1.587874  1.821124                    3.617778  378.856354\nouest   2.476666   8.232301  6.390365     3 -1.879712  1.862528                   42.965206  322.516998",
+ "sources": "lot                                                     decision                                                                                     \naudit 2026-12-19 (collecte antérieure non inventoriée)  Intégré lors d'une mission antérieure (inventaire complété par l'audit du 2026-12-19)            16\nextension géographique 2026-12                          Intégré                                                                                           3\n                                                        Intégré (10′ ; tavg non téléchargé : moyenne de tmin et tmax)                                     1\n                                                        Intégré (grille étendue à toute la zone d'étude)                                                  1\n                                                        Intégré (pilote) : MNT de référence de l'extension                                                1\n                                                        Intégré (échantillon) : validation du MNT                                                         1\n                                                        Intégré : régions eu et as (l'Afrique non téléchargée : le Nil est couvert par Natural Earth)     1\n                                                        Intégré : totaux par section (les étapes détaillées demandent une relecture de l'OCR)             1\n                                                        Intégré indirectement                                                                             1\n                                                        Intégré pour comparaison seulement                                                                2\n                                                        Non collecté : authentification nécessaire                                                        1\n                                                        Non collecté : à envisager seulement pour une analyse de sensibilité « anomalie 2300 BP »         1\n                                                        Rejeté : hors objet (géographie moderne des lieux habités)                                        1\n                                                        Rejeté : redondant avec GMTED2010 (même source) et Copernicus ; compte requis                     1\n                                                        Rejeté : redondant et volumineux                                                                  1\n                                                        Rejeté : redondant à l'échelle des étapes (Natural Earth) ; réservoirs modernes hors sujet        1\n                                                        Référence méthodologique                                                                          2\n                                                        Référence méthodologique ; aucune donnée extraite                                                 1\nnotebook 01 (2026-12-10)                                Méthodologie ; les tables du réseau sont collectées sous orbis_v2                                 1\n                                                        Rejeté pour la collecte : routes romaines, comparaison assurée par Itiner-e                       1\n                                                        NaN                                                                                              29",
+ "observations": [
+  {
+   "obs_id": "GA01",
+   "auteur": "Hérodote",
+   "citation": "Hdt. 2.6.3",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": true
+  },
+  {
+   "obs_id": "GA02",
+   "auteur": "Hérodote",
+   "citation": "Hdt. 4.101",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": true
+  },
+  {
+   "obs_id": "GA03",
+   "auteur": "Hérodote",
+   "citation": "Hdt. 1.72.3",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": true
+  },
+  {
+   "obs_id": "GA04",
+   "auteur": "Hérodote",
+   "citation": "Hdt. 5.52",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": true
+  },
+  {
+   "obs_id": "GA05",
+   "auteur": "Hérodote",
+   "citation": "Hdt. 5.53",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": true
+  },
+  {
+   "obs_id": "GA06",
+   "auteur": "Hérodote",
+   "citation": "Hdt. 5.54",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": true
+  },
+  {
+   "obs_id": "GA07",
+   "auteur": "Hérodote",
+   "citation": "Hdt. 8.98",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": true
+  },
+  {
+   "obs_id": "GA08",
+   "auteur": "Xénophon",
+   "citation": "Xen. Cyr. 8.6.17–18",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": true
+  },
+  {
+   "obs_id": "GA30",
+   "auteur": "Strabon (Ératosthène)",
+   "citation": "Strab. 15.3.1 (d'après Ératosthène)",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": null
+  },
+  {
+   "obs_id": "GA31",
+   "auteur": "Strabon (Ératosthène)",
+   "citation": "Strab. 11.8.9 (d'après Ératosthène)",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": null
+  },
+  {
+   "obs_id": "GA20",
+   "auteur": "Isidore de Charax",
+   "citation": "Isid. Char. 1",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": null
+  },
+  {
+   "obs_id": "GA21",
+   "auteur": "Isidore de Charax",
+   "citation": "Isid. Char. 1 (résumé)",
+   "extrait_verifie": true,
+   "extrait_grc_verifie": null
+  }
+ ],
+ "verif_empreintes_textes": {
+  "original": [
+   [
+    "GA01",
+    true
+   ],
+   [
+    "GA02",
+    true
+   ],
+   [
+    "GA03",
+    true
+   ],
+   [
+    "GA04",
+    true
+   ],
+   [
+    "GA05",
+    true
+   ],
+   [
+    "GA06",
+    true
+   ],
+   [
+    "GA07",
+    true
+   ],
+   [
+    "GA08",
+    true
+   ],
+   [
+    "GA30",
+    null
+   ],
+   [
+    "GA31",
+    null
+   ],
+   [
+    "GA20",
+    null
+   ],
+   [
+    "GA21",
+    null
+   ]
+  ],
+  "traduction": [
+   [
+    "GA01",
+    true
+   ],
+   [
+    "GA02",
+    true
+   ],
+   [
+    "GA03",
+    true
+   ],
+   [
+    "GA04",
+    true
+   ],
+   [
+    "GA05",
+    true
+   ],
+   [
+    "GA06",
+    true
+   ],
+   [
+    "GA07",
+    true
+   ],
+   [
+    "GA08",
+    true
+   ],
+   [
+    "GA30",
+    true
+   ],
+   [
+    "GA31",
+    true
+   ],
+   [
+    "GA20",
+    true
+   ],
+   [
+    "GA21",
+    true
+   ]
+  ]
+ },
+ "metrologie": [
+  {
+   "id": "M01",
+   "grandeur": "pied attique",
+   "valeur": 0.2957,
+   "unite": "m",
+   "fichier": "Data/raw/logistics/metrology/smith_mensura.html",
+   "verifiee": true
+  },
+  {
+   "id": "M02",
+   "grandeur": "pied olympique",
+   "valeur": 0.3205,
+   "unite": "m",
+   "fichier": "Data/raw/logistics/metrology/smith_mensura.html",
+   "verifiee": true
+  },
+  {
+   "id": "M03",
+   "grandeur": "pied éginétique",
+   "valeur": 0.333,
+   "unite": "m",
+   "fichier": "Data/raw/logistics/metrology/smith_mensura.html",
+   "verifiee": true
+  },
+  {
+   "id": "M04",
+   "grandeur": "pied phrygien",
+   "valeur": 0.2775,
+   "unite": "m",
+   "fichier": "Data/raw/logistics/metrology/smith_mensura.html",
+   "verifiee": true
+  },
+  {
+   "id": "M05",
+   "grandeur": "pied romain",
+   "valeur": 0.296,
+   "unite": "m",
+   "fichier": "Data/raw/logistics/metrology/smith_mensura.html",
+   "verifiee": true
+  },
+  {
+   "id": "M06",
+   "grandeur": "stade",
+   "valeur": 600,
+   "unite": "pieds",
+   "fichier": "Data/raw/logistics/metrology/smith_mensura.html",
+   "verifiee": true
+  },
+  {
+   "id": "M07",
+   "grandeur": "stade d'Olympie (mesuré)",
+   "valeur": 192.27,
+   "unite": "m",
+   "fichier": "Data/raw/logistics/metrology/smith_stadium.html",
+   "verifiee": true
+  },
+  {
+   "id": "M08",
+   "grandeur": "stades par mille romain",
+   "valeur": 8,
+   "unite": "stades",
+   "fichier": "Data/raw/logistics/metrology/smith_stadium.html",
+   "verifiee": true
+  },
+  {
+   "id": "M09",
+   "grandeur": "parasange",
+   "valeur": 30,
+   "unite": "stades",
+   "fichier": "Data/raw/logistics/metrology/smith_mensura.html",
+   "verifiee": true
+  },
+  {
+   "id": "M10",
+   "grandeur": "schène (Égypte ptolémaïque)",
+   "valeur": 32,
+   "unite": "stades",
+   "fichier": "Data/raw/logistics/metrology/smith_mensura.html",
+   "verifiee": true
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+  "integrite": {
+    "avant": 2746,
+    "inchanges": 2745,
+    "integration": [
+      "dashboard/components/civil.py"
+    ],
+    "original_sauvegarde": true,
+    "actifs": {
+      "dashboard/components/civil.py": "c7de1656e575539634f0b05a2d73a42699e9fb3977c66104849f33a546a3a9e4",
+      "dashboard/etapes_reference.json": "8f7454df137411f122dea0f5d20fa587a4614094d11c19c26ae9ee76b94f8f03",
+      "dashboard/components/preuve_civile.py": "2482e5546e60acc26b0656fcb33d0102da5532a88c95dfa2cf221af4db0c469e",
+      "dashboard/services/provenance_civile.py": "3fbdf277e921fbb10864ecad43b0322d8fcb0dac5a65e9380bb72939792b5880",
+      "dashboard/tests/test_provenance_civile.py": "c93a33e8bc82e7e82ea687ba35d4807913a96784ba584ca156aef5306e501091"
+    }
+  },
+  "D1": {
+    "pieces": 1032,
+    "liens": 1117,
+    "R05": {
+      "divergence de contenu": 6,
+      "identique": 80
+    },
+    "groupes": 118
+  },
+  "D2": {
+    "temoins": 87,
+    "etapes": 1712,
+    "segments": 44459,
+    "neo4j": "5.26.35",
+    "vues": 6,
+    "proprietes_base": {
+      "etapes": 149258,
+      "heures": 0,
+      "jours": 149258,
+      "mailles": 149258,
+      "listes": 149258
+    }
+  },
+  "D3": {
+    "haltes": 172,
+    "occurrences": 1625,
+    "decision": "maintien séparé"
+  },
+  "tests": 168,
+  "liens_md": 69,
+  "pieces": {
+    "NIVEAU_D/00_Perimetre.md": "b4d242e13a30d6a54257d7a5df8a8e3819279befea4c51f1c982e9aaec0dd873",
+    "NIVEAU_D/01_Bilan_Niveau_D.md": "6f171fed3191702bb7887acb258f77d89d4cab1bcf89d61b5416836bb01cdba4",
+    "NIVEAU_D/02_Archives.md": "03b3e6483ad379f613da0b3ce2e67e3e9c47e9e6b50d4478c34b98a7cb1f43cb",
+    "NIVEAU_D/03_Provenance.md": "97f53c8903ab2a91e5d495c169fb6d8f824df7758ddf54e888a7e0016531092f",
+    "NIVEAU_D/04_Decision_ressources.md": "ceed98fb9805acfbddd41ad54f4aca6286fc1c0decfac1d8037269678db6ae00",
+    "NIVEAU_D/archives.py": "8458ba69b23aa6d419e0b6b948a31b38407a1d14beea69e2c195e14286ebe3f5",
+    "NIVEAU_D/catalogue.png": "d09e7c7c62b681573d4d772a1d672fbc6dea9645affc25b104a3051418340700",
+    "NIVEAU_D/civil_avant_D.zip": "580a826e00124f6a5d7ae982fc8381c5598f95a69c9881b4c8c3271a3139f90c",
+    "NIVEAU_D/comparaison_base.json": "9292f7a0b5162e2741f02ce97c1f81d10be750a4213db57a7141dd95ff3b64a2",
+    "NIVEAU_D/comparer_base.py": "723efca3cf7671a095b40240d23c4a355f577a05465c9d93080e1eccc4093428",
+    "NIVEAU_D/comptage_heures.py": "7aff38349bf3f68bfeb0788ff3f2a4e2cbc206d63c58a3af0d94e7a8fa13b8b0",
+    "NIVEAU_D/controle_final.py": "33d4cd6d8873976cdc0269d4b5862ad9ec4ffd05899e225d1a95e9493a653d0e",
+    "NIVEAU_D/controle_parcours.csv": "425039f7d43a5fa3ff973062feebe9b973fa475ecec90144ddcef99ee8e5cb58",
+    "NIVEAU_D/cypher.json": "a4a3bfaccf98d52f80c7fdb52f65661ee0081cf5418dfd7bc11acc828ecd4b13",
+    "NIVEAU_D/etat_d.py": "45d3ed189f22351e52301002bcecbb587b3d31a8a27f4f45fe0aeff182bc924a",
+    "NIVEAU_D/extraire_etapes.py": "38746f20b789a93e37e9c44cdd1354e8e6ca5abddf602da8c0f37688672d5877",
+    "NIVEAU_D/groupes_R05.csv": "7ae6616fa965103d612b0d031ab40cefb75d8217a64f9fa72e6cfaf0a8c774e9",
+    "NIVEAU_D/haltes.csv": "2ed6898dd6bc02b39a7d3bd5a9247c5853fac5b29486375e47205ea94c11c59f",
+    "NIVEAU_D/haltes.py": "4c816c8e12b29e93f1bacbbd1d5a1f410e825257a570303951932ae281055b66",
+    "NIVEAU_D/index_archives.csv": "da9c68e4896cc673ba3c99a172e70bd0e0fbe9ef4ddb3917a4696b61dd3ec9da",
+    "NIVEAU_D/index_archives.html": "4df292c3f232272be6c56e890b611d9128e3503e2289329100911d853f1222ff",
+    "NIVEAU_D/index_etapes.json": "42be41373d99aae110efb7caf62362273a41cdb3887500301e1329744a23c213",
+    "NIVEAU_D/initial.json": "2a83e80b378f27c60170326a37b4a208c1493f7e17f6f7228a29d6d2bc3987e1",
+    "NIVEAU_D/inventaire.json": "38722bfa8783b1525d2cea245ce484d5db74cea12dfe67942e9275b9ea57f7f9",
+    "NIVEAU_D/navigation.json": "a67543f3128685fec6a163662e20db0c10cdc9e1f5ab911db349a1d4a8e8cb5d",
+    "NIVEAU_D/navigation.py": "f63739004ea2ae9139325230b0df37fc8520e1171b390f49ea4e24968233540f",
+    "NIVEAU_D/navigation_index.json": "f3cef7732cd96a33df5f416aba5c5c7b04061f591c000328b5fe1a8a53168c49",
+    "NIVEAU_D/navigation_index.py": "85b74c6ea5ac7718d77b8dcb5a1ebaa9383f5599ccfd2f32bd07030933b2eef3",
+    "NIVEAU_D/parcours.py": "a63022909d6cff30d75596d7a4bb67fbdc1df1d88572a28cb9e31070a1f4ba44",
+    "NIVEAU_D/preuve_archive.png": "ceaf24140378c609588a0a9e96833140c4f1570caeaf9d654ce59b8a11f81b5b",
+    "NIVEAU_D/preuve_choix.png": "500f8c7551cc2ec309943855dd67bbc0df32f0d172b448f8136e022fc754e48e",
+    "NIVEAU_D/preuve_directe.png": "4dd75e6295376f108ee0a4f9017164b08608da99771373d3cc8ec965fee3ac5e",
+    "NIVEAU_D/preuve_mobile_320.png": "cb19bbc62fcde277d8b5cf606ab44632e4536c4030fdb0e1ad4fa13358d83e69",
+    "NIVEAU_D/preuve_mobile_420.png": "b291212a39abd37a02578ce3f7684aa47acc26bdc67f97a9bf87993d8f91423a",
+    "NIVEAU_D/proprietes_base.json": "203ad28ea74c6ad36acd3e8bcb03cf76a9728e93ed54e0344c0c3b5fe86b018a",
+    "NIVEAU_D/pytest.log": "82c8bfbe74f574d27f73a28532b20e37b212a5cc3ba0213d46d69a0894b92eda",
+    "NIVEAU_D/pytest_premier_essai.log": "97a96ee460ea6012b2a6e9f1a06b8d035009c4eebfc800a043eaf5e42210622b",
+    "NIVEAU_D/ressources.json": "235dd1f8d8bc54c0bcc4e720106d554e09dc2b913fc84016f03ebe34f7fcb6dc",
+    "NIVEAU_D/tests.py": "98a1e97dc31664c2ff691e589132b9dc26448bc1274719c8465c3cf35a43f088"
+  }
+}

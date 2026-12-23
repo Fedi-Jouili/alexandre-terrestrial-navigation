@@ -1,0 +1,150 @@
+{
+  "S2": {
+    "avant": {
+      "composantes": 4,
+      "sans_lieu": 0,
+      "lieux_isoles": 2,
+      "lieux_atteints": 55,
+      "passage": false
+    },
+    "apres": {
+      "composantes": 3,
+      "sans_lieu": 0,
+      "lieux_isoles": 2,
+      "lieux_atteints": 76,
+      "passage": true
+    },
+    "causes": {
+      "separes": 12,
+      "même maille": 1
+    },
+    "seuil_heures": 140.0,
+    "coupure": [
+      {
+        "a": "pleiades:912807",
+        "b": "pleiades:932430",
+        "seule": true,
+        "sans": true,
+        "km": 443.1078978018941,
+        "heures_aller": 146.71154597503872,
+        "heures_retour": 146.55660294964784,
+        "passe_seuil_aller": false,
+        "passe_seuil_retour": false
+      },
+      {
+        "a": "pleiades:912963",
+        "b": "pleiades:922734",
+        "seule": true,
+        "sans": true,
+        "km": 228.45809028004774,
+        "heures_aller": 76.99065274363444,
+        "heures_retour": 75.01717368845529,
+        "passe_seuil_aller": true,
+        "passe_seuil_retour": true
+      },
+      {
+        "a": "pleiades:922626",
+        "b": "pleiades:922706",
+        "seule": false,
+        "sans": true,
+        "km": 152.08813962064582,
+        "heures_aller": 53.674406500527,
+        "heures_retour": 51.58685409924855,
+        "passe_seuil_aller": true,
+        "passe_seuil_retour": true
+      },
+      {
+        "a": "pleiades:922627",
+        "b": "pleiades:922706",
+        "seule": false,
+        "sans": true,
+        "km": 203.66163685349196,
+        "heures_aller": 70.74986104467246,
+        "heures_retour": 67.98828156802017,
+        "passe_seuil_aller": true,
+        "passe_seuil_retour": true
+      },
+      {
+        "a": "pleiades:922714",
+        "b": "pleiades:932430",
+        "seule": false,
+        "sans": true,
+        "km": 879.6500348699598,
+        "heures_aller": 289.6758901907964,
+        "heures_retour": 295.2455562392595,
+        "passe_seuil_aller": false,
+        "passe_seuil_retour": false
+      }
+    ],
+    "passage_sans_les_deux": false,
+    "noms": {
+      "pleiades:912807": "Apologos/[al-Ubulla]",
+      "pleiades:932430": "al-Hinna",
+      "pleiades:912963": "Tell Tendy",
+      "pleiades:922734": "Tepe Suruvan",
+      "pleiades:922626": "Borazjan/Taoke?/[Tawwaj]?",
+      "pleiades:922706": "Qasr-i Abu Nasr/Seraz/Tirazzish?/Shiraz(zish)?",
+      "pleiades:922627": "[Bushahr]/Antiocheia in Persis",
+      "pleiades:922714": "Saifabad"
+    }
+  },
+  "X1": {
+    "avant": {
+      "composantes": 1,
+      "sans_lieu": 0,
+      "lieux_isoles": 0,
+      "lieux_atteints": 39,
+      "passage": true
+    },
+    "apres": {
+      "composantes": 1,
+      "sans_lieu": 0,
+      "lieux_isoles": 0,
+      "lieux_atteints": 39,
+      "passage": true
+    },
+    "causes": {}
+  },
+  "S3": {
+    "avant": {
+      "composantes": 71,
+      "sans_lieu": 26,
+      "lieux_isoles": 21,
+      "lieux_atteints": 486,
+      "passage": true
+    },
+    "apres": {
+      "composantes": 71,
+      "sans_lieu": 26,
+      "lieux_isoles": 21,
+      "lieux_atteints": 486,
+      "passage": true
+    },
+    "causes": {
+      "separes": 361,
+      "même maille": 14,
+      "sans_terre": 7
+    }
+  },
+  "S1": {
+    "avant": {
+      "composantes": 364,
+      "sans_lieu": 326,
+      "lieux_isoles": 19,
+      "lieux_atteints": 1322,
+      "passage": true
+    },
+    "apres": {
+      "composantes": 364,
+      "sans_lieu": 326,
+      "lieux_isoles": 19,
+      "lieux_atteints": 1322,
+      "passage": true
+    },
+    "causes": {
+      "separes": 317,
+      "même maille": 23,
+      "sans_terre": 13
+    }
+  }
+}

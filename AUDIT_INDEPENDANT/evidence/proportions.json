@@ -1,0 +1,408 @@
+{
+ "S2": {
+  "n": 0,
+  "arcs": 624,
+  "apres_simple": 624,
+  "comparaisons": 0,
+  "accords": 0,
+  "validation": {
+   "faisable": false
+  },
+  "mois": {
+   "1": {
+    "n": 0,
+    "hors_horizon": 0,
+    "paires_distinctes": 0,
+    "ratios": 0,
+    "plage_ratio": null,
+    "T": [],
+    "publie": {
+     "n": 0
+    }
+   },
+   "4": {
+    "n": 0,
+    "hors_horizon": 0,
+    "paires_distinctes": 0,
+    "ratios": 0,
+    "plage_ratio": null,
+    "T": [],
+    "publie": {
+     "n": 0
+    }
+   },
+   "7": {
+    "n": 0,
+    "hors_horizon": 0,
+    "paires_distinctes": 0,
+    "ratios": 0,
+    "plage_ratio": null,
+    "T": [],
+    "publie": {
+     "n": 0
+    }
+   },
+   "10": {
+    "n": 0,
+    "hors_horizon": 0,
+    "paires_distinctes": 0,
+    "ratios": 0,
+    "plage_ratio": null,
+    "T": [],
+    "publie": {
+     "n": 0
+    }
+   }
+  }
+ },
+ "S3": {
+  "n": 50,
+  "arcs": 53249,
+  "apres_simple": 53249,
+  "comparaisons": 2,
+  "accords": 2,
+  "validation": {
+   "longueur_modele_km": [
+    104.8,
+    112.2
+   ],
+   "ref": "Hdt. 5.54 (540 stades)",
+   "principal": {
+    "intervalle_km": [
+     95.8,
+     107.9
+    ],
+    "recouvrement": true
+   },
+   "etendu": {
+    "intervalle_km": [
+     89.9,
+     107.9
+    ],
+    "recouvrement": true
+   },
+   "ponctuel": {
+    "parasange = 4 milles romains (Smith) → stade de 197,3 m": 106.6
+   },
+   "duree": {
+    "ref": "Hdt. 5.54 : la route est allongée de 3 jours",
+    "jours_antiques": 3,
+    "jours_modele": [
+     4,
+     5
+    ]
+   }
+  },
+  "mois": {
+   "1": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 2,
+    "ratios": 1,
+    "plage_ratio": [
+     0.0,
+     0.0
+    ],
+    "T": [
+     5,
+     6
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": null,
+     "cv_ratio": null,
+     "proportionnels": true
+    }
+   },
+   "4": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 2,
+    "ratios": 1,
+    "plage_ratio": [
+     0.0,
+     0.0
+    ],
+    "T": [
+     5,
+     6
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": null,
+     "cv_ratio": null,
+     "proportionnels": true
+    }
+   },
+   "7": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 2,
+    "ratios": 1,
+    "plage_ratio": [
+     1.0,
+     1.0
+    ],
+    "T": [
+     5,
+     6
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": 1.0,
+     "cv_ratio": 0.0,
+     "proportionnels": true
+    }
+   },
+   "10": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 2,
+    "ratios": 1,
+    "plage_ratio": [
+     0.0,
+     0.0
+    ],
+    "T": [
+     5,
+     6
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": null,
+     "cv_ratio": null,
+     "proportionnels": true
+    }
+   }
+  }
+ },
+ "X1": {
+  "n": 50,
+  "arcs": 276,
+  "apres_simple": 276,
+  "comparaisons": 10,
+  "accords": 10,
+  "validation": {
+   "longueur_modele_km": [
+    1016.0,
+    1332.5
+   ],
+   "ref": "Strab. 11.8.9 (4 530 stades)",
+   "principal": {
+    "intervalle_km": [
+     803.7,
+     905.1
+    ],
+    "recouvrement": false
+   },
+   "etendu": {
+    "intervalle_km": [
+     754.2,
+     905.1
+    ],
+    "recouvrement": false
+   },
+   "ponctuel": {}
+  },
+  "mois": {
+   "1": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 2,
+    "ratios": 1,
+    "plage_ratio": [
+     0.0,
+     0.0
+    ],
+    "T": [
+     49,
+     50
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": null,
+     "cv_ratio": null,
+     "proportionnels": true
+    }
+   },
+   "4": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 10,
+    "ratios": 10,
+    "plage_ratio": [
+     0.4516,
+     0.4906
+    ],
+    "T": [
+     49,
+     50
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": 0.5898635629901334,
+     "cv_ratio": 0.02102761797854968,
+     "proportionnels": false
+    }
+   },
+   "7": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 2,
+    "ratios": 1,
+    "plage_ratio": [
+     1.0,
+     1.0
+    ],
+    "T": [
+     49,
+     50
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": 1.0,
+     "cv_ratio": 0.0,
+     "proportionnels": true
+    }
+   },
+   "10": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 21,
+    "ratios": 21,
+    "plage_ratio": [
+     0.856938775510204,
+     0.9036
+    ],
+    "T": [
+     49,
+     50
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": 0.7865175950259998,
+     "cv_ratio": 0.015571954101868261,
+     "proportionnels": false
+    }
+   }
+  }
+ },
+ "S1": {
+  "n": 50,
+  "arcs": 118417,
+  "apres_simple": 118417,
+  "comparaisons": 47,
+  "accords": 47,
+  "validation": {
+   "longueur_modele_km": [
+    2288.0,
+    2526.8
+   ],
+   "ref": "Hdt. 5.53 (450 parasanges = 13 500 stades)",
+   "principal": {
+    "intervalle_km": [
+     2395.2,
+     2697.3
+    ],
+    "recouvrement": true
+   },
+   "etendu": {
+    "intervalle_km": [
+     2247.8,
+     2697.3
+    ],
+    "recouvrement": true
+   },
+   "ponctuel": {
+    "parasange = 4 milles romains (Smith) → stade de 197,3 m": 2664.0
+   },
+   "duree": {
+    "ref": "Hdt. 5.53 : 90 jours, calculés par l'auteur à 150 stades par jour",
+    "jours_antiques": 90,
+    "jours_modele": [
+     82,
+     126
+    ]
+   }
+  },
+  "mois": {
+   "1": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 6,
+    "ratios": 6,
+    "plage_ratio": [
+     0.2625438596491228,
+     0.304375
+    ],
+    "T": [
+     112,
+     114
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": 0.05279842599459383,
+     "cv_ratio": 0.04117475951823136,
+     "proportionnels": false
+    }
+   },
+   "4": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 7,
+    "ratios": 7,
+    "plage_ratio": [
+     0.5780612244897959,
+     0.6441836734693878
+    ],
+    "T": [
+     98
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": null,
+     "cv_ratio": 0.038457999196894056,
+     "proportionnels": false
+    }
+   },
+   "7": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 1,
+    "ratios": 1,
+    "plage_ratio": [
+     1.0,
+     1.0
+    ],
+    "T": [
+     98
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": null,
+     "cv_ratio": 0.0,
+     "proportionnels": true
+    }
+   },
+   "10": {
+    "n": 50,
+    "hors_horizon": 0,
+    "paires_distinctes": 8,
+    "ratios": 8,
+    "plage_ratio": [
+     0.0963265306122449,
+     0.12571428571428572
+    ],
+    "T": [
+     98
+    ],
+    "publie": {
+     "n": 50,
+     "pearson": null,
+     "cv_ratio": 0.0929648302092,
+     "proportionnels": false
+    }
+   }
+  }
+ }
+}

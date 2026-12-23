@@ -1,0 +1,22 @@
+{
+ "zero_zero": 23,
+ "affectes": 102,
+ "distance_inferieure_99pct_hors_zero": 134,
+ "n_v1": 120,
+ "cycles": 120,
+ "coupures": 0,
+ "doublons_histo": 19,
+ "champs": [
+  "from_place",
+  "to_place",
+  "relation",
+  "from_event",
+  "to_event",
+  "great_circle_km",
+  "validity",
+  "source_id",
+  "uncertainty"
+ ],
+ "lieux": "compat_alexandre  antérieure et postérieure (continuité non attestée)  antérieure seulement  compatible  postérieure seulement  période inconnue\nregion                                                                                                                                          \ncentre                                                            307                   180         764                   1168                90\nest                                                                19                    17         289                    268               125\nouest                                                             401                   334        5498                   5652               610",
+ "awmc_barrington": "compat_alexandre  antérieure seulement  compatible  postérieure seulement  période inconnue\nregion                                                                                     \ncentre                               0           0                      0                14\nouest                                1          27                    371               651"
+}
