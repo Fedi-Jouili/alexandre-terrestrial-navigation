@@ -1,6 +1,25 @@
 # 13. Textes prêts à intégrer
 
-**1. Problématique.** Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il d'intégrer les contraintes de navigation terrestre et de comparer des scénarios abstraits de déplacement afin d'éclairer la prise de décision ?
+**Alexandre le Grand a-t-il choisi le bon trajet ?** (exploratoire, sous les hypothèses du modèle)
+- Pella → Sestos : 20 j documentés, 17 j pour l'optimum ; la route par les étapes
+  d'Arrien diffère de l'optimum de -0.1 % en longueur : l'écart tient au rythme, pas au trajet.
+- Hindou Kouch 329 : 16–17 j documentés, 18 j pour l'optimum ;
+  rythme de base équivalent 36 km/j **sur route plate**, soit 13.0 km/j **au sol**.
+- **La neige ralentit, elle ne ferme pas** : la fermeture stricte des cols donne 39 j en avril
+  et aucun trajet de janvier à mars, contre 16–17 j rapportés : règle réfutée.
+- **Le plafond ε bat la somme pondérée** : Babylone → Suse, 9 compromis exacts, une somme pondérée
+  n'en atteint que 4 ; avec 0,5 jour sec, 47 j et une autre route de
+  432 km.
+- Correspondance du sujet : Ship → Army / GeoParameters / NetVehicle ; Port → Place / NetNode ; Route/Leg → Route,
+  Leg, GEO_STEP, GeoSegment / NetLeg ; WeatherZone → WeatherZone, ClimateCell / NetZone ; Regulation → Constraint,
+  règle de neige / NetConstraint.
+
+**Transport de l'armée : la charge compte.** Durée minimale à 30, 20 et 12 km/j (mois documenté) : A1
+17, 26, 47 j ; A2 16, 24, 41 j ;
+A3 (329) 18, 28, 46 j ; A3 (327) 9, 14,
+23 j ; A4 12, 18, 30 j.
+
+**1. Problématique.** Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il d'intégrer les contraintes de navigation terrestre et de comparer des scénarios de déplacement (réseaux abstraits, puis tronçons reconstitués de la campagne d'Alexandre) afin d'éclairer la prise de décision ?
 
 **2. Données et contraintes.**
 - Sources antiques vérifiées : 220 observations, chacune avec son extrait.
@@ -9,10 +28,10 @@
 - Contraintes physiques : neige, fermetures saisonnières, 4 jours d'eau, 30 jours de vivres.
 
 **3. Neo4j et Cypher.**
-- 10974 nœuds et 38299 relations.
+- 116840 nœuds et 398555 relations.
 - Relations du sujet : DEPARTS_FROM, ARRIVES_AT, CROSSES, SUBJECT_TO, APPLIES_TO.
 - 19 réseaux expérimentaux, séparés du volet historique.
-- 15/15 contrôles.
+- 18/18 contrôles.
 
 **4. Modèles.**
 - RCSPP : programmation dynamique et PLNE sur réseau espace-temps.
@@ -32,10 +51,10 @@ réécrite dans le graphe. Une modification dans le graphe change le résultat (
 
 **7. Validation.**
 - Calculs manuels, énumération, formulation indépendante, dual explicite.
-- 336 tests réussis.
+- 525 tests réussis.
 
 **8. Conclusion.** Le graphe n'est pas un solveur ; il rend les contraintes explicites, traçables et à jour, et
 c'est cette information qui fiabilise la décision.
 
 **9. Limites.** Réseaux abstraits ; climat moderne ; ordres de grandeur déclarés ; confrontation historique
-descriptive.
+descriptive ; comparaison des tronçons exploratoire, conditionnelle au rythme de référence et au réseau reconstitué.

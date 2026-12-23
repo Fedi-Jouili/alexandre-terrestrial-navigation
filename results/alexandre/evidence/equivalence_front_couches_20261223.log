@@ -1,0 +1,175 @@
+﻿python.exe : 2026-12-23 00:35:11.662 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using 
+MemoryCacheStorageManager
+Au caractère Ligne:1 : 625
++ ... Desktop\RO; & .\.venv\Scripts\python.exe -X utf8 "C:\Users\MSI\AppDat ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-23 00:3...eStorageManager:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-23 00:35:11.663 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using 
+MemoryCacheStorageManager
+2026-12-23 00:35:11.664 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using 
+MemoryCacheStorageManager
+2026-12-23 00:35:11.664 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using 
+MemoryCacheStorageManager
+2026-12-23 00:35:11.665 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using 
+MemoryCacheStorageManager
+2026-12-23 00:35:11.666 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using 
+MemoryCacheStorageManager
+2026-12-23 00:35:11.666 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using 
+MemoryCacheStorageManager
+2026-12-23 00:35:11.885 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing 
+ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-23 00:35:11.886 WARNING streamlit.runtime.state.session_state_proxy: Session state does not function when 
+running a script without `streamlit run`
+2026-12-23 00:35:14.146 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing 
+ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-23 00:35:14.146 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing 
+ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-23 00:35:14.146 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing 
+ScriptRunContext! This warning can be ignored when running in bare mode.
+A1 1 neige a OK ref 1.5s vec 0.28s
+A1 1 neige b OK ref 5.2s vec 0.36s
+A1 2 neige a OK ref 1.3s vec 0.26s
+A1 2 neige b OK ref 5.5s vec 0.44s
+A1 3 neige a OK ref 1.4s vec 0.28s
+A1 3 neige b OK ref 5.1s vec 0.39s
+A1 4 neige a OK ref 1.3s vec 0.26s
+A1 4 neige b OK ref 5.7s vec 0.40s
+A1 5 neige a OK ref 2.5s vec 0.27s
+A1 5 neige b OK ref 10.7s vec 0.57s
+A1 6 neige a OK ref 4.4s vec 0.34s
+A1 6 neige b OK ref 37.5s vec 1.27s
+A1 7 neige a OK ref 3.4s vec 0.34s
+A1 7 neige b OK ref 19.4s vec 0.71s
+A1 8 neige a OK ref 8.2s vec 0.43s
+A1 8 neige b OK ref 34.5s vec 1.25s
+A1 9 neige a OK ref 10.7s vec 0.42s
+A1 9 neige b OK ref 45.2s vec 0.99s
+A1 10 neige a OK ref 1.0s vec 0.17s
+A1 10 neige b OK ref 3.4s vec 0.31s
+A1 11 neige a OK ref 0.9s vec 0.18s
+A1 11 neige b OK ref 3.0s vec 0.25s
+A1 12 neige a OK ref 0.8s vec 0.16s
+A1 12 neige b OK ref 3.2s vec 0.27s
+A1 1 ferm a OK ref 0.9s vec 0.17s
+A1 1 ferm b OK ref 3.4s vec 0.30s
+A1 2 ferm a OK ref 0.9s vec 0.18s
+A1 2 ferm b OK ref 3.6s vec 0.28s
+A1 3 ferm a OK ref 1.0s vec 0.19s
+A1 3 ferm b OK ref 3.4s vec 0.27s
+A1 4 ferm a OK ref 0.9s vec 0.19s
+A1 4 ferm b OK ref 3.8s vec 0.34s
+A1 5 ferm a OK ref 1.8s vec 0.26s
+A1 5 ferm b OK ref 5.8s vec 0.34s
+A1 6 ferm a OK ref 2.8s vec 0.21s
+A1 6 ferm b OK ref 21.1s vec 0.82s
+A1 7 ferm a OK ref 1.8s vec 0.19s
+A1 7 ferm b OK ref 10.5s vec 0.45s
+A1 8 ferm a OK ref 5.1s vec 0.25s
+A1 8 ferm b OK ref 19.4s vec 0.75s
+A1 9 ferm a OK ref 6.4s vec 0.29s
+A1 9 ferm b OK ref 43.8s vec 1.41s
+A1 10 ferm a OK ref 1.4s vec 0.32s
+A1 10 ferm b OK ref 5.6s vec 0.40s
+A1 11 ferm a OK ref 1.5s vec 0.32s
+A1 11 ferm b OK ref 5.8s vec 0.39s
+A1 12 ferm a OK ref 1.4s vec 0.26s
+A1 12 ferm b OK ref 5.3s vec 0.37s
+A2 1 neige a OK ref 0.0s vec 0.01s
+A2 2 neige a OK ref 0.0s vec 0.01s
+A2 3 neige a OK ref 0.0s vec 0.01s
+A2 4 neige a OK ref 0.0s vec 0.01s
+A2 5 neige a OK ref 0.0s vec 0.01s
+A2 6 neige a OK ref 0.0s vec 0.01s
+A2 7 neige a OK ref 0.0s vec 0.01s
+A2 8 neige a OK ref 0.0s vec 0.01s
+A2 9 neige a OK ref 0.0s vec 0.01s
+A2 10 neige a OK ref 0.0s vec 0.01s
+A2 11 neige a OK ref 0.1s vec 0.01s
+A2 12 neige a OK ref 0.0s vec 0.01s
+A2 1 ferm a OK ref 0.0s vec 0.01s
+A2 2 ferm a OK ref 0.0s vec 0.01s
+A2 3 ferm a OK ref 0.0s vec 0.01s
+A2 4 ferm a OK ref 0.0s vec 0.01s
+A2 5 ferm a OK ref 0.0s vec 0.01s
+A2 6 ferm a OK ref 0.0s vec 0.01s
+A2 7 ferm a OK ref 0.0s vec 0.01s
+A2 8 ferm a OK ref 0.0s vec 0.01s
+A2 9 ferm a OK ref 0.0s vec 0.01s
+A2 10 ferm a OK ref 0.0s vec 0.01s
+A2 11 ferm a OK ref 0.1s vec 0.01s
+A2 12 ferm a OK ref 0.0s vec 0.01s
+A3P 1 neige a OK ref 0.0s vec 0.00s
+A3P 2 neige a OK ref 0.0s vec 0.00s
+A3P 3 neige a OK ref 0.0s vec 0.00s
+A3P 4 neige a OK ref 0.0s vec 0.00s
+A3P 5 neige a OK ref 0.0s vec 0.00s
+A3P 6 neige a OK ref 0.0s vec 0.01s
+A3P 7 neige a OK ref 0.0s vec 0.01s
+A3P 8 neige a OK ref 0.0s vec 0.00s
+A3P 9 neige a OK ref 0.0s vec 0.01s
+A3P 10 neige a OK ref 0.0s vec 0.01s
+A3P 11 neige a OK ref 0.0s vec 0.01s
+A3P 12 neige a OK ref 0.0s vec 0.00s
+A3P 1 ferm a OK ref 0.0s vec 0.00s
+A3P 2 ferm a OK ref 0.0s vec 0.00s
+A3P 3 ferm a OK ref 0.0s vec 0.00s
+A3P 4 ferm a OK ref 0.0s vec 0.00s
+A3P 5 ferm a OK ref 0.0s vec 0.00s
+A3P 6 ferm a OK ref 0.0s vec 0.00s
+A3P 7 ferm a OK ref 0.0s vec 0.01s
+A3P 8 ferm a OK ref 0.0s vec 0.00s
+A3P 9 ferm a OK ref 0.0s vec 0.01s
+A3P 10 ferm a OK ref 0.0s vec 0.01s
+A3P 11 ferm a OK ref 0.0s vec 0.01s
+A3P 12 ferm a OK ref 0.0s vec 0.00s
+A3E 1 neige a OK ref 0.0s vec 0.00s
+A3E 2 neige a OK ref 0.0s vec 0.00s
+A3E 3 neige a OK ref 0.0s vec 0.00s
+A3E 4 neige a OK ref 0.0s vec 0.00s
+A3E 5 neige a OK ref 0.0s vec 0.00s
+A3E 6 neige a OK ref 0.0s vec 0.00s
+A3E 7 neige a OK ref 0.0s vec 0.00s
+A3E 8 neige a OK ref 0.0s vec 0.00s
+A3E 9 neige a OK ref 0.0s vec 0.00s
+A3E 10 neige a OK ref 0.0s vec 0.01s
+A3E 11 neige a OK ref 0.0s vec 0.01s
+A3E 12 neige a OK ref 0.0s vec 0.00s
+A3E 1 ferm a OK ref 0.0s vec 0.00s
+A3E 2 ferm a OK ref 0.0s vec 0.00s
+A3E 3 ferm a OK ref 0.0s vec 0.00s
+A3E 4 ferm a OK ref 0.0s vec 0.00s
+A3E 5 ferm a OK ref 0.0s vec 0.00s
+A3E 6 ferm a OK ref 0.0s vec 0.00s
+A3E 7 ferm a OK ref 0.0s vec 0.00s
+A3E 8 ferm a OK ref 0.0s vec 0.00s
+A3E 9 ferm a OK ref 0.0s vec 0.00s
+A3E 10 ferm a OK ref 0.0s vec 0.01s
+A3E 11 ferm a OK ref 0.0s vec 0.01s
+A3E 12 ferm a OK ref 0.0s vec 0.00s
+A4 1 neige a OK ref 0.0s vec 0.00s
+A4 2 neige a OK ref 0.0s vec 0.00s
+A4 3 neige a OK ref 0.0s vec 0.01s
+A4 4 neige a OK ref 0.0s vec 0.00s
+A4 5 neige a OK ref 0.0s vec 0.01s
+A4 6 neige a OK ref 0.0s vec 0.01s
+A4 7 neige a OK ref 0.0s vec 0.00s
+A4 8 neige a OK ref 0.0s vec 0.00s
+A4 9 neige a OK ref 0.0s vec 0.00s
+A4 10 neige a OK ref 0.0s vec 0.00s
+A4 11 neige a OK ref 0.0s vec 0.00s
+A4 12 neige a OK ref 0.0s vec 0.00s
+A4 1 ferm a OK ref 0.0s vec 0.00s
+A4 2 ferm a OK ref 0.0s vec 0.00s
+A4 3 ferm a OK ref 0.0s vec 0.00s
+A4 4 ferm a OK ref 0.0s vec 0.00s
+A4 5 ferm a OK ref 0.0s vec 0.01s
+A4 6 ferm a OK ref 0.0s vec 0.01s
+A4 7 ferm a OK ref 0.0s vec 0.00s
+A4 8 ferm a OK ref 0.0s vec 0.00s
+A4 9 ferm a OK ref 0.0s vec 0.00s
+A4 10 ferm a OK ref 0.0s vec 0.00s
+A4 11 ferm a OK ref 0.0s vec 0.00s
+A4 12 ferm a OK ref 0.0s vec 0.00s
+{"cas": 144, "identiques": 144, "differents": [], "t_ref": 374.59601990005467, "t_vec": 20.105531900102505}

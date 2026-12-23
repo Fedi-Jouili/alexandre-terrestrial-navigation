@@ -15,7 +15,7 @@ from __future__ import annotations
 # Types de relations qui affirment un fait tiré d'une source : chacune doit porter `source_id`.
 DOCUMENTARY = ["WRITTEN_BY", "DOCUMENTED_BY", "BELONGS_TO_PERIOD", "OCCURRED_AT", "HAS_OBSERVATION", "MENTIONED_IN",
                "FOLLOWED_BY", "GEOGRAPHIC_CONNECTION", "IN_SOURCE", "EXTRACTED_FROM", "DOCUMENTS", "EVIDENCED_BY",
-               "HAS_RESOURCE", "FROM_SOURCE"]
+               "HAS_RESOURCE", "FROM_SOURCE", "IN_PERIOD"]
 # Relations d'analyse, établies par la lecture du projet (DM2) et non par une source : pas de `source_id`.
 ANALYTIC = ["DUPLICATE_OF", "FROM_EVENT", "TO_EVENT", "INFORMS", "DIVERGES_FROM", "NOT_COMPARABLE_WITH", "AGREES_WITH",
             # révision de la matrice (2026-12-12) : rattachements et classements établis par le projet
@@ -24,7 +24,10 @@ ANALYTIC = ["DUPLICATE_OF", "FROM_EVENT", "TO_EVENT", "INFORMS", "DIVERGES_FROM"
             "DEPARTS_FROM", "ARRIVES_AT", "CROSSES", "SUBJECT_TO", "APPLIES_TO", "HAS_LEG", "FOR_ARMY", "MEASURES",
             "ASSESSES", "LOCATED_AT",
             # réseaux expérimentaux abstraits (couplage graphe – solveurs) : appartenance au réseau
-            "IN_NETWORK"]
+            "IN_NETWORK", "IN_REGION", "HAS_STATUS", "ASSUMES", "HAS_SOLUTION", "VALIDATES",
+            "USES_PARAMETERS", "USES_SOURCE", "USES_SEGMENT", "GEO_STEP",
+            # comparaison rétrospective des tronçons d'Alexandre : étapes documentées imposées, dans l'ordre
+            "VIA"]
 
 QUERIES = [
     dict(id="Q01", titre="Inventaire des nœuds",

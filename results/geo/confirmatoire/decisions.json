@@ -1,0 +1,105 @@
+{
+ "S1": {
+  "type": "confirmatoire",
+  "H1_exactitude": true,
+  "H2_non_redondance": {
+   "mois_avec_front_a_plusieurs_points": [
+    "1",
+    "4",
+    "7",
+    "10"
+   ],
+   "proportionnels": [
+    "7"
+   ],
+   "n_valides": {
+    "1": 50,
+    "4": 50,
+    "7": 50,
+    "10": 50
+   },
+   "accepte": false
+  },
+  "H3_longueurs": {
+   "principal": true,
+   "etendu": true
+  },
+  "H4_saisonnalite": true,
+  "H5_statut_liaisons": {
+   "mois_ou_N3_plus_long": [
+    "1",
+    "4",
+    "7",
+    "10"
+   ],
+   "accepte": true
+  }
+ },
+ "S2": {
+  "type": "confirmatoire",
+  "H1_exactitude": false,
+  "H2_non_redondance": null,
+  "H3_longueurs": null,
+  "H4_saisonnalite": null,
+  "H5_statut_liaisons": null
+ },
+ "S3": {
+  "type": "confirmatoire",
+  "H1_exactitude": true,
+  "H2_non_redondance": {
+   "mois_avec_front_a_plusieurs_points": [],
+   "proportionnels": [
+    "1",
+    "4",
+    "7",
+    "10"
+   ],
+   "n_valides": {
+    "1": 50,
+    "4": 50,
+    "7": 50,
+    "10": 50
+   },
+   "accepte": false
+  },
+  "H3_longueurs": {
+   "principal": true,
+   "etendu": true
+  },
+  "H4_saisonnalite": false,
+  "H5_statut_liaisons": {
+   "mois_ou_N3_plus_long": [],
+   "accepte": false
+  }
+ },
+ "X1": {
+  "type": "exploratoire",
+  "H1_exactitude": true,
+  "H2_non_redondance": {
+   "mois_avec_front_a_plusieurs_points": [
+    "7",
+    "10"
+   ],
+   "proportionnels": [
+    "1",
+    "7"
+   ],
+   "n_valides": {
+    "1": 50,
+    "4": 50,
+    "7": 50,
+    "10": 50
+   },
+   "accepte": false
+  },
+  "H3_longueurs": {
+   "principal": false,
+   "etendu": false
+  },
+  "H4_saisonnalite": false,
+  "H5_statut_liaisons": {
+   "mois_ou_N3_plus_long": [],
+   "accepte": false
+  }
+ }
+}

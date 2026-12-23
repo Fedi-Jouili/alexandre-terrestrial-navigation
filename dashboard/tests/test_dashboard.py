@@ -56,8 +56,9 @@ def texts(at: AppTest) -> str:
 
 
 # ------------------------------------------------------------------------------------------ pages
-def test_les_dix_huit_pages_existent():
-    assert len(PAGES) == 18
+def test_les_vingt_et_une_pages_existent():
+    # p19 : tronçons d'Alexandre ; p20 : validation civile du solveur ; p21 : ordre des conquêtes (2026-12-23)
+    assert len(PAGES) == 21
 
 
 def _scattergeo_modes(at: AppTest) -> list[str]:
@@ -111,8 +112,10 @@ def test_application_navigation_et_barre_laterale():
     assert list(radio.options) == list(MODES) and radio.value == "Présentation"
     side = " ".join(c.value for c in at.sidebar.caption)
     assert ("en service" in side) == NEO4J
-    assert "Aucun lieu réel n'est classé" in side
-    assert "aucun itinéraire n'est optimisé sur une géographie réelle" in side
+    # Portée annoncée (révisée le 2026-12-23, analyse rétrospective autorisée) : réseaux abstraits sans lieu réel ;
+    # trajets géographiques optimisés sous hypothèses énoncées.
+    assert "ne classent aucun lieu réel" in side
+    assert "sous des hypothèses énoncées" in side
 
 
 def test_mode_exploration_affiche_plus_de_controles():
@@ -302,7 +305,7 @@ def test_atlas_segments_v2_sans_trace():
 def test_pages_navigation_terrestre_dans_la_navigation():
     app = (ROOT / "dashboard" / "app.py").read_text(encoding="utf-8")
     for f in ("p13_fiche_armee.py", "p14_resistance.py", "p15_logistique_climat.py", "p16_scenarios.py",
-              "p17_validation_couplage.py"):
+              "p17_validation_couplage.py", "p19_alexandre.py"):
         assert f in app
 
 
@@ -378,7 +381,7 @@ def test_cartographie_segments_schematiques_et_espaces_separes():
     at = run_page(page("p18"))
     assert not at.exception
     figs = _cartes(at)
-    carte = next(f for f in figs if any(t.get("type") == "scattermap" for t in f["data"]))
+    carte = _spec(at, "carte_hist")[0]               # carte historique (la page porte aussi les trajets optimaux)
     # aucun trait entre lieux tracé comme une trace : les segments sont des couches en tirets (schématiques)
     assert not any("lines" in t.get("mode", "") for t in carte["data"] if t.get("type") == "scattermap")
     lignes = [l for l in carte["layout"]["map"]["layers"] if l.get("type") == "line" and "dash" in l.get("line", {})]
@@ -420,3 +423,49 @@ def test_cartographie_sans_neo4j_utilise_l_instantane(monkeypatch):
     assert not at.exception
     assert any("instantané" in w.value for w in at.warning)
     assert any("Neo4j est indisponible" in w.value for w in at.warning)
+
+
+# ------------------------------------------------------------------------------------------ révisions du 2026-12-23
+def _spec(at, cle):
+    import json
+    return [json.loads(e.proto.spec) for e in at.get("plotly_chart") if e.proto.id.endswith(f"-{cle}")]
+
+
+@needs_neo4j
+def test_choix_d_alexandre_verdict_et_simulation():
+    """Solutions (a), (b), (c) lues dans Neo4j au chargement ; un scénario prêt à l'emploi relance le solveur et trace
+    le trajet « Et si ? » à côté de la référence."""
+    at = run_page(page("p19"))
+    assert not at.exception, [e.value for e in at.exception]
+    corps = texts(at)
+    assert "Sous les hypothèses du modèle" in corps and "Verdict, conditionnel au modèle" in corps
+    assert [d["name"] for d in _spec(at, "alx_carte")[0]["data"]][:2] == ["(a) optimum physique",
+                                                                          "(b) par les étapes documentées"]
+    at.button(key="alx_p_neige").click().run()
+    assert not at.exception and at.session_state["alx_code"] == "A3P"
+    etsi = _spec(at, "alx_carte_etsi")
+    assert len(etsi) == 1 and "Et si ?" in [d["name"] for d in etsi[0]["data"]]
+
+
+def test_logistique_le_mois_change_la_carte():
+    """Le curseur du mois agit sur la carte : couleur (neige, chaleur, aucune alerte) et température affichée."""
+    import json
+    at = run_page(page("p15"))
+    at.radio[0].set_value("GD").run()
+
+    def carte():
+        return [(d["name"], tuple(d.get("text", []))) for d in json.loads(at.get("plotly_chart")[0].proto.spec)["data"]]
+    at.select_slider[0].set_value(1).run()
+    hiver = carte()
+    at.select_slider[0].set_value(7).run()
+    assert not at.exception and carte() != hiver
+
+
+def test_fiche_armee_effectifs_echelle_lineaire_une_ligne_par_passage():
+    import json
+    at = run_page(page("p13"))
+    spec = json.loads(at.get("plotly_chart")[0].proto.spec)
+    axes = [v for k, v in spec["layout"].items() if k.startswith(("xaxis", "yaxis"))]
+    assert axes and all(a.get("type") != "log" for a in axes)
+    lignes = spec["layout"]["yaxis"]["categoryarray"]
+    assert len(lignes) == len(set(lignes)) and lignes[-1].startswith("334")      # 334 en haut

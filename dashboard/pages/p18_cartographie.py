@@ -19,8 +19,8 @@ from src.logistics import networks as nw, resolution, statuts  # noqa: E402
 from src.maps import carte_historique as CH, carto  # noqa: E402
 
 L.page_header("Cartographie et comparaison des trajectoires",
-              "Ce que documentent les sources (carte historique, descriptive) et ce que calculent les solveurs (réseaux "
-              "expérimentaux abstraits) : deux espaces volontairement séparés.",
+              "Le transport de l'armée d'Alexandre tronçon par tronçon, les lieux historiques et les réseaux "
+              "expérimentaux.",
               natures=("historique", "demonstration"), question="carte des routes et des étapes")
 qp = st.query_params
 
@@ -61,16 +61,124 @@ L.kpi(c[2], f"{ctl['zones_climat']}", "points de climat moderne (NASA POWER)")
 L.kpi(c[3], f"{len(reseaux)}", "réseaux expérimentaux abstraits")
 L.kpi(c[4], "oui" if ctl["chronologie_croissante"] and ctl["coordonnees_valides"] else "NON",
       "chronologie et coordonnées cohérentes")
-with st.expander("Pourquoi deux espaces séparés ?", expanded=False):
-    st.markdown("Les sources racontent le chemin **suivi** ; elles ne donnent ni les itinéraires possibles ni leurs coûts "
-                "(1 segment sur 24 a un coût complet, aucun itinéraire non suivi n'est chiffré). Optimiser sur la carte "
-                "réelle obligerait à inventer ces données. Les méthodes de recherche opérationnelle sont donc démontrées "
-                "sur des **réseaux abstraits** dont toutes les données sont connues, lues dans Neo4j. Aucune solution "
-                "calculée n'est projetée sur un lieu réel.")
+L.reading("Le premier onglet montre **le transport de l'armée d'Alexandre** : pour chaque tronçon documenté, le trajet "
+          "le plus rapide calculé par le modèle, puis un planificateur qui recalcule la marche selon le mois, la charge "
+          "de l'armée et la neige, avec le plan de marche jour par jour. L'onglet « Carte historique » situe les épisodes "
+          "rapportés par les sources, sans calcul. Les onglets suivants montrent les réseaux expérimentaux abstraits et "
+          "leurs solveurs.", title="Comment lire cette page")
 
-onglets = st.tabs(["Carte historique (descriptive)", "Vue d'ensemble des 19 réseaux (solveurs)",
-                   "Réseau expérimental (solutions calculées)", "Comparer deux scénarios",
-                   "Avant / après une modification dans Neo4j", "Requêtes Cypher et provenance"])
+onglets = st.tabs(["Transport de l'armée d'Alexandre", "Carte historique (descriptive)",
+                   "Vue d'ensemble des 19 réseaux (solveurs)", "Réseau expérimental (solutions calculées)",
+                   "Comparer deux scénarios", "Avant / après une modification dans Neo4j",
+                   "Cypher et provenance"])
+alx_tab, onglets = onglets[0], onglets[1:]
+
+ARMEE = {"Troupe en marche (30 km/j)": 30.0, "Armée chargée (20 km/j)": 20.0, "Convoi lourd (12 km/j)": 12.0}
+MOIS_ALX = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
+            "novembre", "décembre"]
+TITRES_ALX = {"A1": "A1 · Pella → Sestos (334)", "A2": "A2 · Babylone → Suse (331)",
+              "A3P": "A3 · Hindou Kouch, aller (329)", "A3E": "A3 · Hindou Kouch, retour (327)",
+              "A4": "A4 · Gédrosie (325)"}
+
+
+def _plan_alx(AX, t, sol, cle, CA, carte_alx, lieux_documentes, reference=None):
+    """Carte zoomée sur le tronçon, plan de marche jour par jour et indicateurs d'une solution de l'armée."""
+    jal = AX.itineraire(t["reseau"], tuple(sol["legs"]), tuple(sol["departs"]), sol["T"])
+    traces = []
+    if reference:
+        traces.append(("trajet optimal de référence (30 km/j, mois documenté)", reference, CA["a"], 7))
+    traces.append(("marche calculée de l'armée", sol["coords"], CA["w"] if reference else CA["a"], 4))
+    st.plotly_chart(carte_alx(traces, lieux_documentes(t), hauteur=520,
+                              jalons=[(j["lieu"], j["lon"], j["lat"], j["jour"]) for j in jal]),
+                    width="stretch", key=cle)
+    k = st.columns(5)
+    L.kpi(k[0], f"{sol['T']} j", f"durée de la marche (documentée : {t['jours']} j)")
+    L.kpi(k[1], f"{L.fr(sol['km'], 0)} km", "distance parcourue")
+    L.kpi(k[2], f"{L.fr(sol['secs'], 1)} j", "jours de marche en mois sec")
+    L.kpi(k[3], f"{sol['attente']} j", "attente avant de repartir")
+    L.kpi(k[4], f"{L.fr(sol['km'] / sol['T'], 1)} km/j" if sol["T"] else "—", "vitesse moyenne du trajet calculé")
+    st.markdown("**Plan de marche** (lieux nommés traversés ; jour de départ de chacun)")
+    L.md_table([{"jour": j["jour"], "lieu": j["lieu"], "action": j["etape"]} for j in jal])
+
+
+with alx_tab:
+    from dashboard.components.alexandre import COUL as CA, carte as carte_alx, lieux_documentes
+    from dashboard.services import alexandre as AX
+    try:
+        sc_alx = AX.scenarios()
+    except RuntimeError as e:
+        L.unavailable("Transport de l'armée d'Alexandre", e)
+    else:
+        st.markdown("#### 1. Le trajet le plus rapide de l'armée, tronçon par tronçon")
+        st.caption("Chaque carte est cadrée sur son tronçon : trajet le plus rapide selon le modèle (bleu, 30 km/j, mois "
+                   "documenté), passage par les étapes qu'Arrien nomme (ocre, A1), lieux nommés par la source (rouge).")
+        for ligne_codes in (("A1", "A2"), ("A3P", "A4")):
+            for col, code in zip(st.columns(2), ligne_codes):
+                t = sc_alx[code]
+                a, b = AX.reference(code, "a", t["mois"]), AX.reference(code, "b", t["mois"])
+                with col:
+                    titre = TITRES_ALX[code] if code != "A3P" else "A3 · Hindou Kouch (329 et 327)"
+                    detail = (f"documenté {t['jours']} j · optimum {a['jours']} j, {L.fr(a['km'], 0)} km" if a
+                              else "aucun trajet")
+                    if code == "A3P":
+                        e3 = sc_alx["A3E"]
+                        a3 = AX.reference("A3E", "a", e3["mois"])
+                        detail += f" (avril 329) · retour 327 : documenté {e3['jours']} j, optimum {a3['jours']} j (juin)"
+                    st.markdown(f"**{titre}**  \n{detail}")
+                    traces = [("trajet optimal (a)", AX.geometrie(t["reseau"], tuple(a["legs"])), CA["a"], 5)] if a else []
+                    if b:
+                        traces.append(("par les étapes d'Arrien (b)", AX.geometrie(t["reseau"], tuple(b["legs"])),
+                                       CA["b"], 3))
+                    st.plotly_chart(carte_alx(traces, lieux_documentes(t), hauteur=340, largeur_min=1.2, marge=0.2,
+                                              zoom=-0.2, largeur_px=560),                 # demi-largeur de page
+                                    width="stretch", key=f"alx_grille_{code}")
+        st.caption(AX.LEGENDE)
+
+        st.markdown("#### 2. Planifier la marche de l'armée")
+        st.markdown("Choisissez un tronçon, puis le mois de départ, la charge de l'armée et la règle de neige. Sans "
+                    "calcul, la carte montre la solution de référence enregistrée dans Neo4j ; **Calculer la marche** "
+                    "relit le tronçon par Cypher et relance le solveur exact.")
+        code = st.radio("Tronçon", list(sc_alx), format_func=lambda c: TITRES_ALX.get(c, c), horizontal=True,
+                        key="carto_alx_code")
+        t = sc_alx[code]
+        with st.form("carto_alx_form"):
+            f1, f2, f3 = st.columns(3)
+            mois_m = f1.select_slider("Mois de départ", options=list(range(1, 13)), value=t["mois"],
+                                      format_func=lambda m: MOIS_ALX[m - 1])
+            armee = f2.radio("Charge de l'armée (références ORBIS)", list(ARMEE))
+            neige = f3.radio("Neige", ["la neige ralentit la marche", "les cols enneigés sont fermés"])
+            etapes_m = st.toggle("Passer par les étapes documentées", value=bool(t["etapes"]), disabled=not t["etapes"])
+            lancer = st.form_submit_button("Calculer la marche", type="primary")
+        ref = AX.reference(code, "a", t["mois"])
+        ref_xy = AX.geometrie(t["reseau"], tuple(ref["legs"])) if ref else []
+        if lancer:
+            st.session_state["carto_alx_run"] = dict(code=code, mois=mois_m, rythme=ARMEE[armee],
+                                                     fermetures=neige.startswith("les cols"), etapes=etapes_m,
+                                                     plafond=None, seuil=1.0, col=2200.0, s=0.5)
+        run = st.session_state.get("carto_alx_run")
+        if run and run["code"] == code:
+            with st.spinner("Lecture du tronçon dans Neo4j et calcul de la marche…"):
+                r = AX.et_si(**run)
+            x = r["b"] if (run["etapes"] and r["b"]) else r["a"]
+            ch = x["choix"] if x else None
+            st.markdown(f"**Marche calculée** : départ en {MOIS_ALX[run['mois'] - 1]}, {run['rythme']:.0f} km/j, "
+                        f"{'cols enneigés fermés' if run['fermetures'] else 'la neige ralentit'}.")
+            if ch is None:
+                st.warning("Aucun trajet possible dans l'horizon du tronçon avec ces réglages (par exemple des cols "
+                           "fermés par la neige pendant tout l'horizon).")
+            else:
+                _plan_alx(AX, t, dict(legs=ch["arcs"], departs=ch["departs"], T=ch["T"], km=ch["km"],
+                                      secs=ch["E"] / 100, attente=ch["attente"], coords=ch["coords"]),
+                          "carto_alx_calcul", CA, carte_alx, lieux_documentes, reference=ref_xy)
+        elif ref:
+            st.markdown(f"**Solution de référence** : départ en {MOIS_ALX[t['mois'] - 1]}, 30 km/j, la neige ralentit "
+                        "(lue dans Neo4j).")
+            _plan_alx(AX, t, dict(legs=ref["legs"], departs=ref["departs"], T=ref["jours"], km=ref["km"],
+                                  secs=ref["secs"], attente=ref["attente"], coords=ref_xy),
+                      "carto_alx_reference", CA, carte_alx, lieux_documentes)
+        L.source("tronçons, étapes et solutions lus dans Neo4j (GeoScenario, GEO_STEP, GeoSegment, GeoSolution) ; "
+                 "lieux Pleiades. Simulations du modèle, pas des routes attestées. Analyse complète et verdicts : page "
+                 "« Les choix d'Alexandre ».")
 
 
 # ================================================================================================ 1. carte historique
@@ -93,8 +201,8 @@ def _climat(place_id, lat, lon, mois):
     if z is None:
         return "Climat moderne : **non disponible**."
     ou = "au même point" if dist == 0 else f"au point « {z['nom']} », à {dist:.0f} km"
-    return (f"Climat moderne {ou} ({C.MOIS[mois - 1]}, NASA POWER 2001–2025) : Tmax moyenne {z['tmax'][mois - 1]:.1f} °C, "
-            f"pluie {z['pluie'][mois - 1]:.2f} mm/j, neige {z['neige'][mois - 1]:.2f} mm/j ; altitude {z['altitude_m']:.0f} m. "
+    return (f"Climat moderne {ou} ({C.MOIS[mois - 1]}, NASA POWER 2001–2025) : Tmax moyenne {L.fr(z['tmax'][mois - 1], 1)} °C, "
+            f"pluie {L.fr(z['pluie'][mois - 1], 2)} mm/j, neige {L.fr(z['neige'][mois - 1], 2)} mm/j ; altitude {z['altitude_m']:.0f} m. "
             "*Pas le climat antique.*")
 
 
@@ -117,7 +225,11 @@ def fiche_episode(e, mois):
     cls = CH.incertitude(e, carto.etendu(e["types_lieu"]))
     st.markdown(f"**Lieu** : [{e['lieu']}]({e['uri']}) · {e['lat']:.4f}° N, {e['lon']:.4f}° E · **localisation** : "
                 f"{cls[0]} — {cls[1]}")
-    st.markdown(f"**Description** : {e['notes'] or '*aucune description dans la base*'}")
+    notes = (e["notes"] or "").strip()
+    if notes.lower().startswith("date:"):           # note de datation (E01) : affichée comme datation
+        st.markdown(f"**Datation** : {notes[5:].strip()}")
+    else:
+        st.markdown(f"**Description** : {notes or '*aucune description dans la base*'}")
     st.markdown(f"**Sources** : {', '.join(e['sources']) or '*aucune source rattachée*'}")
     autres = CH.meme_lieu(H, e["event_id"])
     if autres:
@@ -188,8 +300,8 @@ def fiche_zone(zid, mois):
     m = mois - 1
     st.markdown(f"##### Point climatique : {z['nom']}")
     st.markdown(f"{z['lat']:.3f}° N, {z['lon']:.3f}° E · altitude {z['altitude_m']:.0f} m · {C.MOIS[m]} (NASA POWER "
-                f"2001–2025) : Tmax moyenne {z['tmax'][m]:.1f} °C, Tmin {z['tmin'][m]:.1f} °C, pluie {z['pluie'][m]:.2f} mm/j, "
-                f"neige {z['neige'][m]:.2f} mm/j. *Climat moderne, pas une reconstitution du climat antique.*")
+                f"2001–2025) : Tmax moyenne {L.fr(z['tmax'][m], 1)} °C, Tmin {L.fr(z['tmin'][m], 1)} °C, "
+                f"pluie {L.fr(z['pluie'][m], 2)} mm/j, neige {L.fr(z['neige'][m], 2)} mm/j. *Climat moderne, pas une reconstitution du climat antique.*")
 
 
 def _vers_liste():
@@ -411,7 +523,7 @@ with onglets[2]:
     complet = q1.toggle("contraintes SUBJECT_TO transmises", True, key="complet_x",
                         help="Désactivé : configuration A, le solveur ignore les contraintes saisonnières du graphe.")
     attente = q2.toggle("attente permise aux étapes", True, key="att_x")
-    cons = [x["c_id"] for x in d["contraintes"]]
+    cons = sorted(x["c_id"] for x in d["contraintes"])
     # Correctif D-02 : l'état du sélecteur est PROPRE À CHAQUE RÉSEAU (clé dépendant du réseau) ; par défaut, toutes les
     # contraintes du scénario de référence sont actives ; rien n'est hérité d'un autre réseau.
     actives_c = q3.multiselect("contraintes actives (désactiver = scénario modifié, recalcul en mémoire)", cons, cons,
@@ -538,7 +650,7 @@ with onglets[2]:
     if net_id == "NET-RESSOURCES" and not T["duree_min"].get("faisable"):
         rv = S.ravitaillement(djson, pt)
         res = rv["resultat"]
-        if res and res["pl"]["faisable"]:
+        if res and res["pl"]["statut"] == "optimal":
             st.info(f"Modèle M2 (dépôts) applicable à {' → '.join(rv['arcs'])} : des livraisons optimales de coût "
                     f"{L.fr(res['pl']['cout'], 0)} jour·km rendent la chaîne faisable (PL résolu par le simplexe, dual "
                     "vérifié). Détail : page Aide à la décision.")
@@ -639,5 +751,6 @@ with onglets[5]:
                 "© OpenStreetMap) et OpenTopoMap (CC-BY-SA).")
 L.limits("Carte historique : descriptive. Les segments sont des droites schématiques entre lieux attestés, jamais un "
          "tracé reconstitué ; le fond est la géographie physique actuelle ; le climat est moderne ; la proximité d'un cours "
-         "d'eau n'est pas une preuve d'eau disponible. Réseaux expérimentaux : abstraits ; aucune solution n'est transposée "
-         "sur des lieux réels et aucun itinéraire militaire n'est optimisé.")
+         "d'eau n'est pas une preuve d'eau disponible. Réseaux expérimentaux : abstraits ; aucune de leurs solutions n'est "
+         "transposée sur des lieux réels. Transport de l'armée : simulations du modèle, conditionnelles à ses hypothèses.")
+

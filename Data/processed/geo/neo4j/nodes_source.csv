@@ -1,0 +1,10 @@
+source_id,name,license
+pleiades,Pleiades — Gazetteer of Ancient Places,« Sharing and remixing permitted under terms of the Creative Commons Attribution 3.0 License (cc-by) »
+awmc,AWMC geodata,ODbL 1.0 (README du dépôt) ; données dérivées du Barrington Atlas et d'OpenStreetMap
+strabo_thayer,"Strabon, Géographie (trad. H. L. Jones), LacusCurtius",à vérifier
+gmted2010,"GMTED2010 — Global Multi-resolution Terrain Elevation Data 2010 (moyenne, 30″)",Domaine public (données de l'USGS)
+worldclim_21,WorldClim 2.1 — normales mensuelles 1970–2000 (10′),« The data are freely available for academic use and other non-commercial use. Redistribution or commercial use is not allowed without prior permission. »
+nasa_power_grille,NASA POWER — climatologie mensuelle (grille de 2°),"Sans restriction d'usage, citation demandée (CC BY 4.0 selon le registre AWS Open Data)"
+herodotus_perseus,"Hérodote, Histoires (TEI Perseus : grec et trad. Godley 1920)",CC BY-SA 4.0 (dépôt canonical-greekLit)
+xenophon_perseus,"Xénophon, Cyropédie (TEI Perseus : grec et trad. Miller 1914)",CC BY-SA 4.0 (dépôt canonical-greekLit)
+isidore_schoff_1914,"Isidore de Charax, Étapes parthes (éd. et trad. W. H. Schoff, 1914)",Hors droits (publication de 1914 ; « NOT_IN_COPYRIGHT » pour l'exemplaire Google)

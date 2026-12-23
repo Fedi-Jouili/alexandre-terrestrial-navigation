@@ -9,6 +9,7 @@ import hashlib  # noqa: E402
 import json  # noqa: E402
 import math  # noqa: E402
 import time  # noqa: E402
+from uuid import uuid4  # noqa: E402
 
 import pandas as pd  # noqa: E402
 import plotly.graph_objects as go  # noqa: E402
@@ -21,6 +22,11 @@ from src.logistics import model as lm, networks as nw, resolution, statuts  # no
 L.page_header("Aide à la décision et comparaison des scénarios",
               "Neo4j → Cypher → modèle M1 → solveur → scénarios comparés : quel itinéraire, quelle date de départ, à quel "
               "prix en jours et en eau ?", natures=("demonstration",), question="scénarios comparables")
+L.reading("La page déroule la chaîne complète sur un petit réseau : lecture dans Neo4j, calcul de l'itinéraire optimal, "
+          "puis comparaison de deux scénarios (par exemple deux mois de départ). Le tableau des étapes montre que chaque "
+          "maillon a fonctionné ; la synthèse en bas de page donne le plan conseillé, ses compromis et, s'il y a lieu, "
+          "la cause d'une infaisabilité. Pour les trajets réels d'Alexandre, voir la page « Les choix d'Alexandre ».",
+          title="Comment lire cette page")
 L.limits("Les réseaux de cette page sont **expérimentaux et abstraits** (nœuds S, A, B, N07…) : aucun ne correspond à "
          "un lieu réel. Ils démontrent le couplage graphe de connaissances – recherche opérationnelle ; ils ne décrivent "
          "pas l'armée d'Alexandre et ne recommandent aucun itinéraire réel.", title="Nature")
@@ -35,15 +41,14 @@ try:
 except S.SolverUnavailable as err:
     st.error(f"Neo4j indisponible ({err}) : le couplage ne peut pas être démontré. Démarrer la base : "
              "`docker compose up -d neo4j`.")
-    if not st.toggle("Utiliser les fichiers JSON (mode hors connexion, ne démontre pas le couplage)", value=False):
-        st.stop()
+    st.info("Mode hors connexion · réseaux JSON locaux. Les solutions restent calculées, le couplage est inactif.")
     mode = "fichiers"
     reseaux = S.liste_reseaux("fichiers")
     etapes.append(("1. Connexion Neo4j", "ÉCHEC", "mode hors connexion choisi : fichiers JSON", 0.0))
 
 ids = [r["net_id"] for r in reseaux]
 lib = {r["net_id"]: f"{r['net_id']} — {r.get('nom') or r.get('role') or ''}" for r in reseaux}
-net_id = st.selectbox("Réseau expérimental (lu dans Neo4j)", ids, index=ids.index("NET-SAISON") if "NET-SAISON" in ids else 0,
+net_id = st.selectbox("Réseau expérimental (lu dans Neo4j)" if mode == "neo4j" else "Réseau expérimental (fichier)", ids, index=ids.index("NET-SAISON") if "NET-SAISON" in ids else 0,
                       format_func=lib.get)
 try:
     d, mes = S.charger(net_id, mode)
@@ -59,7 +64,7 @@ djson = json.dumps(d, sort_keys=True, ensure_ascii=False)
 
 v = d["vehicule"]
 c = st.columns(4)
-L.kpi(c[0], f"{v['vitesse_km_j']:g} km/j", f"vitesse du véhicule ({v['nom']})")
+L.kpi(c[0], f"{v['vitesse_km_j']:g} km/j", f"vitesse du véhicule : {v['nom']}")
 L.kpi(c[1], f"{v['autonomie_eau_j']} j", "eau emportée (autonomie, propriété du véhicule)")
 L.kpi(c[2], f"{v['autonomie_vivres_j']} j", "vivres emportés (autonomie, contrainte dure)")
 L.kpi(c[3], f"{d['horizon']} j", "horizon de planification")
@@ -101,7 +106,8 @@ def reglages(col, k, defaut_mois):
                         key=f"i{k}", horizontal=True)
         a, b = st.columns(2)
         s = a.slider("facteur de neige s", 0.2, 1.0, 0.5, 0.1, key=f"s{k}")
-        eps = b.number_input("budget ε de jours sans eau (−1 = sans limite)", -1, 30, -1, key=f"e{k}")
+        eps = b.number_input("jours sans eau tolérés au plus (ε) ; −1 : aucun plafond", -1, 30, -1, key=f"e{k}",
+                             help="Laisser −1 pour ne fixer aucun plafond ; 0 à 30 : nombre maximal de jours sans eau.")
         att = st.checkbox("attente permise aux étapes", True, key=f"a{k}")
     return K.params_tuple(mois, s, att, math.inf if eps < 0 else float(eps)), info.startswith("complète"), mois
 
@@ -301,24 +307,28 @@ if not T1["duree_min"].get("faisable") and statuts.infaisabilite_prouvee(T1.get(
         L.statut(statuts.INDETERMINE, "Aucun itinéraire ne relève du modèle des dépôts : il suppose un itinéraire fixé que "
                  "seule l'autonomie en vivres rend infaisable. Résultat : **non applicable** (aucun coût n'est calculé).",
                  titre="Modèle des dépôts non applicable")
-    elif not res["pl"]["faisable"]:
-        st.warning("PL des dépôts infaisable sur " + " → ".join(rv["arcs"]) + " : arc(s) plus long(s) que la capacité : "
-                   + ", ".join(res["pl"]["arcs_trop_longs"]) + ".")
+    elif res["pl"]["statut"] != "optimal":
+        pl = res["pl"]
+        L.statut(pl["statut"], f"Modèle de stock · {pl.get('raison', pl.get('code_natif'))}")
     else:
         pl = res["pl"]
-        st.markdown(f"Itinéraire fixé : **{' → '.join(rv['arcs'])}**. Livraisons optimales (M2, simplexe GLOP) : "
-                    + ", ".join(f"**{L.fr(x, 0)} j** en {n}" for n, x in pl["livraisons"].items())
-                    + f" ; coût minimal **{L.fr(pl['cout'], 0)} jour·km** (jours livrés × distance du dépôt à la base).")
+        st.markdown(f"**Trajet fixé sans attente · {' → '.join(rv['arcs'])}**")
+        st.write(f"Coût minimal de livraison · {L.fr(pl['cout'], 0)} jour·km. "
+                 "Le plafond de M3 compte les visites avec livraison hors origine.")
+        L.md_table([dict(visite=v["index"]+1, lieu=v["noeud"], départ=v["depart"], arrivée=v["arrivee"],
+                         livraison=L.fr(v["livraison"], 2), stock=L.fr(v["stock"], 2),
+                         coût=L.fr(v["cout"], 2)) for v in pl["visites"]])
         L.md_table([dict(arc=a, **{"coût marginal d'un jour de besoin en plus (jour·km)": L.fr(x, 0)}) for a, x in pl["duaux_besoin"].items()])
         st.caption("Valeurs duales : de combien augmente le coût minimal si l'arc demande un jour de vivres de plus "
                    "(confirmé par différences finies). Elles disent où un jour de marche coûte le plus cher en ravitaillement.")
         L.md_table([dict(**{"dépôts autorisés (M3, grand M)": x["max_depots"]},
-                         **{"coût minimal (jour·km)": L.fr(x["cout"], 0) if x["faisable"] else "infaisable"}) for x in res["front"]])
+                         **{"coût minimal (jour·km)": L.fr(x["cout"], 0) if x["statut"] == "optimal" else x["statut"]}) for x in res["front"]])
 
 # ------------------------------------------------------------------------------------------ 6. enregistrer la route
 if mode == "neo4j" and T1["duree_min"].get("faisable") and L.exploring():
+    st.caption("La sauvegarde crée une nouvelle route dans la base connectée. Le scénario précédent reste disponible.")
     if st.button("Enregistrer l'itinéraire du scénario 1 comme NetRoute dans Neo4j"):
-        uid = f"{net_id}:DASH:{time.strftime('%Y%m%dT%H%M%S')}"
+        uid = f"{net_id}:DASH:{uuid4().hex}"
         sol = S.resoudre(djson, p1, "étiquetage", c1)
         S.enregistrer(net_id, uid, sol, {k: (str(v_) if isinstance(v_, float) and math.isinf(v_) else v_) for k, v_ in p1})
         st.success(f"Route {uid} enregistrée (NetRoute -HAS_LEG-> NetLeg) ; requête Q35 de la page Neo4j.")

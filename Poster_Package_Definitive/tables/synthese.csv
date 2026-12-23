@@ -1,0 +1,6 @@
+troncon,nom,mois,jours_documentes,a_jours,a_km,a_secs,b_jours,b_km,vitesse_sol_kmj,rythme_base_equivalent_kmj,T_strict,front,front_supportes,T_Force légère (30 km/j),T_Armée chargée (20 km/j),T_Convoi lourd (12 km/j)
+A1,Pella → Sestos (334 av. J.-C.),3,20,17,541.9,0.0,18.0,541.3,27.1,26.0,17,1,1,17,26,47
+A2,Babylone → Suse (331 av. J.-C.),11,20,16,395.8,13.47,,,19.8,25.0,16,9,4,16,24,41
+A3P,"Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329)",4,16,18,208.3,0.0,,,13.0,36.0,39,1,1,18,28,46
+A3E,"Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327)",6,10,9,208.3,9.0,,,20.8,29.0,9,1,1,9,14,23
+A4,"Gédrosie, Ora (≈ Rhambakia) → Pura (325)",10,60,12,280.8,12.0,,,,,12,1,1,12,18,30

@@ -62,3 +62,44 @@
 ## Limites
 
 Les jugements qualitatifs (fiabilité, représentativité, biais) sont consignés dans le notebook (partie 11) par l'analyste.
+
+<!-- extension-geo:debut -->
+## Extension géographique (2026-12-19)
+
+Mesures calculées par `tools/build_geo_metadata.py` (détail : `results/geo/chiffres_donnees_geo.json`).
+
+| Contrôle | Résultat |
+|---|---|
+| Lieux Pleiades de la zone | 15722 ; par région : ouest : 12495 ; centre : 2509 ; est : 718 |
+| Précision de localisation | precise : 13184 ; rough : 1991 ; related : 547 |
+| Compatibilité chronologique (334–323) | postérieure seulement : 7088 ; compatible : 6551 ; période inconnue : 825 ; antérieure et postérieure (continuité non attestée) : 727 ; antérieure seulement : 531 |
+| Lieux compatibles et précis par région | ouest : 4667 ; centre : 690 ; est : 257 |
+| Routes AWMC (km) par région | centre : 1848.0 ; ouest : 61025.8 |
+| Routes AWMC (km) par région et compatibilité | centre|période inconnue : 1848.0 ; ouest|antérieure seulement : 18.0 ; ouest|compatible : 1373.3 ; ouest|postérieure seulement : 25363.2 ; ouest|période inconnue : 34271.3 |
+| Routes AWMC : tracé connu | 35.8 % des tronçons |
+| Routes AWMC : géométries invalides | 0 |
+| Itiner-e (km) par région | centre : 261.3 ; ouest : 111642.7 |
+| ORBIS : arêtes touchant la zone ; vitesse routière médiane ; sinuosité médiane | 906 ; 30.0 km/j ; 1.075 |
+| ORBIS : nœuds sans coordonnées (arêtes exclues) ; longitude maximale | 55 ; 42.22° E |
+| MNT : dalles de contrôle ; biais médian ; RMSE médiane (max) ; corrélation minimale | 16 ; -0.4 m ; 5.6 m (14.0 m) ; 0.9852 |
+| MNT : sommet de dalle sous-estimé par GMTED 30″ (médiane) | 124.0 m |
+| Climat POWER : points ; valeurs manquantes | 241 ; 2.77 % (PRECSNOLAND : 8.3 ; PRECTOTCORR : 0.0 ; T2M : 0.0) |
+| Climat WorldClim : valeurs manquantes aux points POWER | 8.71 % |
+| Température POWER (2001–2025) − WorldClim (1970–2000) | n : 2640 ; biais : 0.69 ; correlation : 0.99 |
+| Précipitations POWER − WorldClim (mm/mois) | n : 2640 ; biais_mm_mois : -3.6 ; correlation : 0.885 |
+| HydroRIVERS (≥ 1 m³/s) : tronçons ; km par région | 74511 ; centre : 91302.0 ; est : 148890.0 ; ouest : 85233.0 |
+| Observations antiques : extraits vérifiés | 12 / 12 |
+| Préparation Neo4j : erreurs d'intégrité ; lieux nouveaux / déjà dans le graphe | 0 ; 0 / 3252 |
+
+### Limites
+
+- Les routes AWMC superposent plusieurs périodes : seul le code de période les date ; la majorité n'en a pas.
+- Aucune route numérisée (AWMC, Itiner-e) à l'est de 55° E ; entre 40 et 55° E, 1848 km (AWMC, sans période) contre 61026 km à l'ouest.
+- Neige POWER : valeur absente (−999) aux points dont la maille MERRA-2 est maritime ; WorldClim : aucune maille de terre dans la fenêtre de certains points côtiers.
+- ORBIS : 55 nœuds sans coordonnées dans la table source (arêtes correspondantes exclues).
+- Contrôle du MNT : 16 dalles dont 4 ciblées au centre. Les maxima locaux restent lissés.
+- GMTED2010 (moyenne 30″) lisse les crêtes : les cols sont sous-estimés ; Copernicus est un modèle de surface.
+- Climat moderne (POWER 2001–2025, WorldClim 1970–2000) : approximation déclarée du climat antique.
+- HydroRIVERS : hydrographie moderne et débits modélisés ; la proximité d'un fleuve ne garantit pas l'eau potable ni l'accès.
+- Isidore de Charax : OCR imparfait ; seuls des totaux de section, vérifiés dans le texte, sont extraits.
+<!-- extension-geo:fin -->

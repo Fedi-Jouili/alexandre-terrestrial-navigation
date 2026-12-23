@@ -22,4 +22,4 @@ WORKDIR /app
 EXPOSE 8501
 
 # 0.0.0.0 à l'intérieur du conteneur ; compose.yaml ne publie le port que sur 127.0.0.1 de la machine hôte.
-CMD ["streamlit", "run", "dashboard/app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+CMD ["streamlit", "run", "app_ro.py", "--server.address=0.0.0.0", "--server.port=8501"]

@@ -1,0 +1,1000 @@
+{
+ "date": "2026-12-23T01:20:16",
+ "reseaux": {},
+ "neo4j": {
+  "GeoScenario": 5,
+  "GeoParameters": 4,
+  "GeoSegment": 28073,
+  "GeoSolution": 89,
+  "TravelObservation": 6,
+  "Place": 0,
+  "GEO_STEP": 99711,
+  "USES_SEGMENT": 28073,
+  "USES_SOURCE": 24,
+  "USES_PARAMETERS": 5,
+  "DEPARTS_FROM": 5,
+  "ARRIVES_AT": 5,
+  "VIA": 3,
+  "HAS_SOLUTION": 89,
+  "FROM_SOURCE": 6,
+  "DOCUMENTS": 6
+ },
+ "synthese": {
+  "A1": {
+   "nom": "Pella → Sestos (334 av. J.-C.)",
+   "mois": 3,
+   "jours_documentes": 20,
+   "jours_variante": null,
+   "vitesse_sol_kmj": 27.1,
+   "mois_par_mois_strict": {
+    "1": {
+     "T": 17,
+     "km": 535.1,
+     "attente": 0
+    },
+    "2": {
+     "T": 17,
+     "km": 535.1,
+     "attente": 0
+    },
+    "3": {
+     "T": 17,
+     "km": 541.9,
+     "attente": 0
+    },
+    "4": {
+     "T": 17,
+     "km": 541.9,
+     "attente": 0
+    },
+    "5": {
+     "T": 17,
+     "km": 541.9,
+     "attente": 0
+    },
+    "6": {
+     "T": 17,
+     "km": 538.3,
+     "attente": 0
+    },
+    "7": {
+     "T": 17,
+     "km": 541.9,
+     "attente": 0
+    },
+    "8": {
+     "T": 17,
+     "km": 541.9,
+     "attente": 0
+    },
+    "9": {
+     "T": 17,
+     "km": 541.9,
+     "attente": 0
+    },
+    "10": {
+     "T": 17,
+     "km": 541.9,
+     "attente": 0
+    },
+    "11": {
+     "T": 17,
+     "km": 541.9,
+     "attente": 0
+    },
+    "12": {
+     "T": 17,
+     "km": 535.1,
+     "attente": 0
+    }
+   },
+   "front_a_points": [
+    {
+     "T": 17,
+     "E_jours": 0.0,
+     "km": 541.9,
+     "attente": 0,
+     "supporte": true
+    }
+   ],
+   "etapes": [
+    "Amphipolis",
+    "Abdère",
+    "Maronée"
+   ],
+   "citation": "Arr. Anab. 1.11.3–5",
+   "reserve": "point de départ supposé : Pella (« from home ») ; l'Hèbre et le Mélas, fleuves cités, ne sont pas des lieux",
+   "a": {
+    "T": 17,
+    "E_jours": 0.0,
+    "km": 541.9,
+    "attente": 0,
+    "km_statut": {
+     "attestée à l'époque": 0.0,
+     "attestée non datée": 50.7,
+     "attestée à une autre époque": 366.6,
+     "hypothétique": 124.6
+    }
+   },
+   "b": {
+    "T": 18,
+    "E_jours": 0.0,
+    "km": 541.3,
+    "attente": 0,
+    "km_statut": {
+     "attestée à l'époque": 0.0,
+     "attestée non datée": 50.7,
+     "attestée à une autre époque": 247.3,
+     "hypothétique": 243.4
+    }
+   },
+   "front_a": 1,
+   "exposition_min_a": 0.0,
+   "presets": {
+    "Force légère (30 km/j)": {
+     "rythme": 30.0,
+     "a": 17,
+     "b": 18
+    },
+    "Armée chargée (20 km/j)": {
+     "rythme": 20.0,
+     "a": 26,
+     "b": 28
+    },
+    "Convoi lourd (12 km/j)": {
+     "rythme": 12.0,
+     "a": 47,
+     "b": 49
+    }
+   },
+   "rythme_explicatif": 26.0,
+   "verdict": {
+    "jours_documentes": 20,
+    "T_optimum": 17,
+    "ecart_duree_pct": 17.6,
+    "ecart_trace_km": -0.6,
+    "ecart_trace_pct": -0.1,
+    "ecart_exposition_j": 0.0,
+    "rythme_qui_explique_la_duree_kmj": 26.0
+   },
+   "mois_par_mois": {
+    "1": {
+     "a": 17,
+     "E_a": 0.0,
+     "b": 18
+    },
+    "2": {
+     "a": 17,
+     "E_a": 0.0,
+     "b": 18
+    },
+    "3": {
+     "a": 17,
+     "E_a": 0.0,
+     "b": 18
+    },
+    "4": {
+     "a": 17,
+     "E_a": 0.0,
+     "b": 18
+    },
+    "5": {
+     "a": 17,
+     "E_a": 0.0,
+     "b": 18
+    },
+    "6": {
+     "a": 17,
+     "E_a": 15.66,
+     "b": 18
+    },
+    "7": {
+     "a": 17,
+     "E_a": 17.0,
+     "b": 18
+    },
+    "8": {
+     "a": 17,
+     "E_a": 17.0,
+     "b": 18
+    },
+    "9": {
+     "a": 17,
+     "E_a": 17.0,
+     "b": 18
+    },
+    "10": {
+     "a": 17,
+     "E_a": 0.0,
+     "b": 18
+    },
+    "11": {
+     "a": 17,
+     "E_a": 0.0,
+     "b": 18
+    },
+    "12": {
+     "a": 17,
+     "E_a": 0.0,
+     "b": 18
+    }
+   },
+   "arcs": 97309,
+   "lecture_s": 0.29,
+   "calcul_s": 1.73
+  },
+  "A2": {
+   "nom": "Babylone → Suse (331 av. J.-C.)",
+   "mois": 11,
+   "jours_documentes": 20,
+   "jours_variante": null,
+   "vitesse_sol_kmj": 19.8,
+   "mois_par_mois_strict": {
+    "1": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "2": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "3": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "4": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "5": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "6": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "7": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "8": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "9": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "10": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "11": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    },
+    "12": {
+     "T": 16,
+     "km": 395.8,
+     "attente": 0
+    }
+   },
+   "front_a_points": [
+    {
+     "T": 16,
+     "E_jours": 13.47,
+     "km": 395.8,
+     "attente": 0,
+     "supporte": true
+    },
+    {
+     "T": 38,
+     "E_jours": 8.0,
+     "km": 395.8,
+     "attente": 22,
+     "supporte": false
+    },
+    {
+     "T": 41,
+     "E_jours": 5.0,
+     "km": 395.8,
+     "attente": 25,
+     "supporte": false
+    },
+    {
+     "T": 42,
+     "E_jours": 4.0,
+     "km": 404.0,
+     "attente": 26,
+     "supporte": false
+    },
+    {
+     "T": 43,
+     "E_jours": 3.0,
+     "km": 395.8,
+     "attente": 27,
+     "supporte": false
+    },
+    {
+     "T": 44,
+     "E_jours": 2.0,
+     "km": 395.8,
+     "attente": 28,
+     "supporte": false
+    },
+    {
+     "T": 45,
+     "E_jours": 1.0,
+     "km": 395.8,
+     "attente": 29,
+     "supporte": true
+    },
+    {
+     "T": 46,
+     "E_jours": 0.71,
+     "km": 395.8,
+     "attente": 30,
+     "supporte": true
+    },
+    {
+     "T": 47,
+     "E_jours": 0.47,
+     "km": 432.4,
+     "attente": 30,
+     "supporte": true
+    }
+   ],
+   "etapes": [],
+   "citation": "Arr. Anab. 3.16.7",
+   "reserve": "tracé non documenté : seul l'écart de durée est mesurable",
+   "a": {
+    "T": 16,
+    "E_jours": 13.47,
+    "km": 395.8,
+    "attente": 0,
+    "km_statut": {
+     "attestée à l'époque": 0.0,
+     "attestée non datée": 0.0,
+     "attestée à une autre époque": 0.0,
+     "hypothétique": 395.8
+    }
+   },
+   "b": null,
+   "front_a": 9,
+   "exposition_min_a": 0.47,
+   "presets": {
+    "Force légère (30 km/j)": {
+     "rythme": 30.0,
+     "a": 16,
+     "b": null
+    },
+    "Armée chargée (20 km/j)": {
+     "rythme": 20.0,
+     "a": 24,
+     "b": null
+    },
+    "Convoi lourd (12 km/j)": {
+     "rythme": 12.0,
+     "a": 41,
+     "b": null
+    }
+   },
+   "rythme_explicatif": 25.0,
+   "verdict": {
+    "jours_documentes": 20,
+    "T_optimum": 16,
+    "ecart_duree_pct": 25.0,
+    "rythme_qui_explique_la_duree_kmj": 25.0
+   },
+   "mois_par_mois": {
+    "1": {
+     "a": 16,
+     "E_a": 0.0,
+     "b": null
+    },
+    "2": {
+     "a": 16,
+     "E_a": 2.48,
+     "b": null
+    },
+    "3": {
+     "a": 16,
+     "E_a": 11.5,
+     "b": null
+    },
+    "4": {
+     "a": 16,
+     "E_a": 16.0,
+     "b": null
+    },
+    "5": {
+     "a": 16,
+     "E_a": 16.0,
+     "b": null
+    },
+    "6": {
+     "a": 16,
+     "E_a": 16.0,
+     "b": null
+    },
+    "7": {
+     "a": 16,
+     "E_a": 16.0,
+     "b": null
+    },
+    "8": {
+     "a": 16,
+     "E_a": 16.0,
+     "b": null
+    },
+    "9": {
+     "a": 16,
+     "E_a": 16.0,
+     "b": null
+    },
+    "10": {
+     "a": 16,
+     "E_a": 16.0,
+     "b": null
+    },
+    "11": {
+     "a": 16,
+     "E_a": 13.47,
+     "b": null
+    },
+    "12": {
+     "a": 16,
+     "E_a": 0.71,
+     "b": null
+    }
+   },
+   "arcs": 1774,
+   "lecture_s": 0.0,
+   "calcul_s": 0.01
+  },
+  "A3P": {
+   "nom": "Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329)",
+   "mois": 4,
+   "jours_documentes": 16,
+   "jours_variante": 17,
+   "vitesse_sol_kmj": 13.0,
+   "mois_par_mois_strict": {
+    "1": null,
+    "2": null,
+    "3": null,
+    "4": {
+     "T": 39,
+     "km": 601.0,
+     "attente": 13
+    },
+    "5": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "6": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "7": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "8": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "9": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "10": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "11": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "12": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    }
+   },
+   "front_a_points": [
+    {
+     "T": 18,
+     "E_jours": 0.0,
+     "km": 208.3,
+     "attente": 0,
+     "supporte": true
+    }
+   ],
+   "etapes": [],
+   "citation": "Diod. 17.83.1 ; Curt. 7.3.22",
+   "reserve": "comparaison seulement : ces durées ont servi à caler un facteur de neige dans l'ancien protocole logistique (v3) ; elles ne calent rien ici",
+   "a": {
+    "T": 18,
+    "E_jours": 0.0,
+    "km": 208.3,
+    "attente": 0,
+    "km_statut": {
+     "attestée à l'époque": 0.0,
+     "attestée non datée": 0.0,
+     "attestée à une autre époque": 0.0,
+     "hypothétique": 208.3
+    }
+   },
+   "b": null,
+   "front_a": 1,
+   "exposition_min_a": 0.0,
+   "presets": {
+    "Force légère (30 km/j)": {
+     "rythme": 30.0,
+     "a": 18,
+     "b": null
+    },
+    "Armée chargée (20 km/j)": {
+     "rythme": 20.0,
+     "a": 28,
+     "b": null
+    },
+    "Convoi lourd (12 km/j)": {
+     "rythme": 12.0,
+     "a": 46,
+     "b": null
+    }
+   },
+   "rythme_explicatif": 36.0,
+   "verdict": {
+    "jours_documentes": 16,
+    "T_optimum": 18,
+    "ecart_duree_pct": -11.1,
+    "rythme_qui_explique_la_duree_kmj": 36.0
+   },
+   "mois_par_mois": {
+    "1": {
+     "a": 18,
+     "E_a": 0.0,
+     "b": null
+    },
+    "2": {
+     "a": 18,
+     "E_a": 0.0,
+     "b": null
+    },
+    "3": {
+     "a": 18,
+     "E_a": 0.0,
+     "b": null
+    },
+    "4": {
+     "a": 18,
+     "E_a": 0.0,
+     "b": null
+    },
+    "5": {
+     "a": 9,
+     "E_a": 4.58,
+     "b": null
+    },
+    "6": {
+     "a": 9,
+     "E_a": 9.0,
+     "b": null
+    },
+    "7": {
+     "a": 9,
+     "E_a": 9.0,
+     "b": null
+    },
+    "8": {
+     "a": 9,
+     "E_a": 9.0,
+     "b": null
+    },
+    "9": {
+     "a": 9,
+     "E_a": 9.0,
+     "b": null
+    },
+    "10": {
+     "a": 9,
+     "E_a": 7.84,
+     "b": null
+    },
+    "11": {
+     "a": 9,
+     "E_a": 2.09,
+     "b": null
+    },
+    "12": {
+     "a": 9,
+     "E_a": 0.0,
+     "b": null
+    }
+   },
+   "arcs": 580,
+   "lecture_s": 0.0,
+   "calcul_s": 0.01
+  },
+  "A3E": {
+   "nom": "Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327)",
+   "mois": 6,
+   "jours_documentes": 10,
+   "jours_variante": null,
+   "vitesse_sol_kmj": 20.8,
+   "mois_par_mois_strict": {
+    "1": null,
+    "2": null,
+    "3": null,
+    "4": {
+     "T": 38,
+     "km": 332.7,
+     "attente": 19
+    },
+    "5": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "6": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "7": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "8": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "9": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "10": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "11": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    },
+    "12": {
+     "T": 9,
+     "km": 208.3,
+     "attente": 0
+    }
+   },
+   "front_a_points": [
+    {
+     "T": 9,
+     "E_jours": 9.0,
+     "km": 208.3,
+     "attente": 0,
+     "supporte": true
+    }
+   ],
+   "etapes": [],
+   "citation": "Arr. Anab. 4.22.3–4",
+   "reserve": "les dix jours portent sur la traversée de la chaîne : départ au pied nord (Drapsaka, même couloir qu'en 329, en sens inverse). Variante déclarée : depuis Bactres (Arrien part de Bactres), environ 190 km de plaine en plus. Tracé et cols non documentés",
+   "a": {
+    "T": 9,
+    "E_jours": 9.0,
+    "km": 208.3,
+    "attente": 0,
+    "km_statut": {
+     "attestée à l'époque": 0.0,
+     "attestée non datée": 0.0,
+     "attestée à une autre époque": 0.0,
+     "hypothétique": 208.3
+    }
+   },
+   "b": null,
+   "front_a": 1,
+   "exposition_min_a": 9.0,
+   "presets": {
+    "Force légère (30 km/j)": {
+     "rythme": 30.0,
+     "a": 9,
+     "b": null
+    },
+    "Armée chargée (20 km/j)": {
+     "rythme": 20.0,
+     "a": 14,
+     "b": null
+    },
+    "Convoi lourd (12 km/j)": {
+     "rythme": 12.0,
+     "a": 23,
+     "b": null
+    }
+   },
+   "rythme_explicatif": 29.0,
+   "verdict": {
+    "jours_documentes": 10,
+    "T_optimum": 9,
+    "ecart_duree_pct": 11.1,
+    "rythme_qui_explique_la_duree_kmj": 29.0
+   },
+   "mois_par_mois": {
+    "1": {
+     "a": 18,
+     "E_a": 0.0,
+     "b": null
+    },
+    "2": {
+     "a": 18,
+     "E_a": 0.0,
+     "b": null
+    },
+    "3": {
+     "a": 18,
+     "E_a": 0.0,
+     "b": null
+    },
+    "4": {
+     "a": 18,
+     "E_a": 0.0,
+     "b": null
+    },
+    "5": {
+     "a": 9,
+     "E_a": 4.58,
+     "b": null
+    },
+    "6": {
+     "a": 9,
+     "E_a": 9.0,
+     "b": null
+    },
+    "7": {
+     "a": 9,
+     "E_a": 9.0,
+     "b": null
+    },
+    "8": {
+     "a": 9,
+     "E_a": 9.0,
+     "b": null
+    },
+    "9": {
+     "a": 9,
+     "E_a": 9.0,
+     "b": null
+    },
+    "10": {
+     "a": 9,
+     "E_a": 7.84,
+     "b": null
+    },
+    "11": {
+     "a": 9,
+     "E_a": 2.09,
+     "b": null
+    },
+    "12": {
+     "a": 9,
+     "E_a": 0.0,
+     "b": null
+    }
+   },
+   "arcs": 580,
+   "lecture_s": 0.0,
+   "calcul_s": 0.01
+  },
+  "A4": {
+   "nom": "Gédrosie, Ora (≈ Rhambakia) → Pura (325)",
+   "mois": 10,
+   "jours_documentes": 60,
+   "jours_variante": null,
+   "vitesse_sol_kmj": null,
+   "mois_par_mois_strict": {
+    "1": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "2": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "3": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "4": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "5": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "6": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "7": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "8": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "9": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "10": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "11": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    },
+    "12": {
+     "T": 12,
+     "km": 280.8,
+     "attente": 0
+    }
+   },
+   "front_a_points": [
+    {
+     "T": 12,
+     "E_jours": 12.0,
+     "km": 280.8,
+     "attente": 0,
+     "supporte": true
+    }
+   ],
+   "etapes": [],
+   "citation": "Arr. Anab. 6.24.1",
+   "reserve": "Pura n'est pas localisée : point de région de la Gédrosie ; Ora ≈ Rhambakia est une identification. Verdict sur la durée et l'exposition sèche, pas sur la distance",
+   "a": {
+    "T": 12,
+    "E_jours": 12.0,
+    "km": 280.8,
+    "attente": 0,
+    "km_statut": {
+     "attestée à l'époque": 0.0,
+     "attestée non datée": 0.0,
+     "attestée à une autre époque": 0.0,
+     "hypothétique": 280.8
+    }
+   },
+   "b": null,
+   "front_a": 1,
+   "exposition_min_a": 12.0,
+   "presets": {
+    "Force légère (30 km/j)": {
+     "rythme": 30.0,
+     "a": 12,
+     "b": null
+    },
+    "Armée chargée (20 km/j)": {
+     "rythme": 20.0,
+     "a": 18,
+     "b": null
+    },
+    "Convoi lourd (12 km/j)": {
+     "rythme": 12.0,
+     "a": 30,
+     "b": null
+    }
+   },
+   "rythme_explicatif": null,
+   "verdict": {
+    "jours_documentes": 60,
+    "T_optimum": 12,
+    "ecart_duree_pct": 400.0,
+    "rythme_qui_explique_la_duree_kmj": null
+   },
+   "mois_par_mois": {
+    "1": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "2": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "3": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "4": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "5": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "6": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "7": {
+     "a": 12,
+     "E_a": 7.57,
+     "b": null
+    },
+    "8": {
+     "a": 12,
+     "E_a": 11.15,
+     "b": null
+    },
+    "9": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "10": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "11": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    },
+    "12": {
+     "a": 12,
+     "E_a": 12.0,
+     "b": null
+    }
+   },
+   "arcs": 48,
+   "lecture_s": 0.0,
+   "calcul_s": 0.0
+  }
+ },
+ "solutions_ecrites": 89
+}

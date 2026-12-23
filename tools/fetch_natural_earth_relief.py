@@ -33,11 +33,12 @@ FICHIERS = {
 }
 
 
-def journal(url: str, local: Path, statut: str, http: str = "", data: bytes = b"", ctype: str = "", msg: str = "ok"):
+def journal(url: str, local: Path, statut: str, http: str = "", data: bytes = b"", ctype: str = "", msg: str = "ok",
+            source: str = "natural_earth"):
     with LOG.open("a", encoding="utf-8", newline="") as f:
         csv.DictWriter(f, fieldnames=["timestamp", "source_id", "url", "local_path", "status", "http_status", "size_bytes",
                                       "sha256", "content_type", "message"]).writerow(dict(
-            timestamp=time.strftime("%Y-%m-%dT%H:%M:%S"), source_id="natural_earth", url=url,
+            timestamp=time.strftime("%Y-%m-%dT%H:%M:%S"), source_id=source, url=url,
             local_path=str(local.relative_to(ROOT)).replace("/", "\\"), status=statut, http_status=http,
             size_bytes=len(data) if data else "", sha256=hashlib.sha256(data).hexdigest() if data else "",
             content_type=ctype, message=msg))

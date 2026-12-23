@@ -1,7 +1,6 @@
 # 3. Données et sources
 
-- **Données brutes** : 278 fichiers de 29 sources, avec empreintes SHA-256
-  journalisées.
+- **Données brutes** : 561 fichiers, dont 558 empreintes conformes au journal de 37 sources. Trois empreintes locales seules.
 - **Observations historiques** : 220 (214 retenues), chacune avec un
   extrait vérifié dans le chapitre cité. Auteurs : Arrien, Diodore, Plutarque, Quinte-Curce, Justin. Lieux :
   Pleiades.

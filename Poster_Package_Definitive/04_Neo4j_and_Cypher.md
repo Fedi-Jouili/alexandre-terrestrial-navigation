@@ -1,10 +1,13 @@
 # 4. Neo4j et Cypher
 
-- **Base** : Neo4j 5.26 (Docker, 127.0.0.1), 10974 nœuds et 38299 relations, dont
+- **Base** : Neo4j 5.26 (Docker, 127.0.0.1), 116840 nœuds et 398555 relations, dont
   701 nœuds expérimentaux. Les espaces historique et expérimental sont **séparés** : aucune
   relation ne les relie, ce que contrôle la validation.
-- **Validation** : 15/15 contrôles. Les comptes égalent les fichiers ; ni
-  doublon ni relation documentaire sans source ; réimport idempotent ; persistance après redémarrage.
+- **Tronçons d'Alexandre** : 28177 nœuds (dont 89 solutions réécrites) et
+  99711 étapes GEO_STEP ; relations VIA (étape documentée) et HAS_SOLUTION.
+- **Validation** : 18/18 contrôles. Les comptes égalent les fichiers ; ni
+  doublon ni relation documentaire sans source ; inventaire des tronçons relu dans la base ; réimport idempotent ;
+  persistance après redémarrage.
 - **Requêtes** : 35 requêtes documentées, dont Q31–Q35 pour les réseaux expérimentaux.
 - **Figures** : `figures/neo4j/schema_experimental.png` et `figures/neo4j/v3_neo4j_schema.png`.
 

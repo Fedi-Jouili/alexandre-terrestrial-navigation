@@ -39,6 +39,19 @@ CSS = f"""
   .ro-question {{ border: 1px solid #D9CDB4; background: white; padding: 0.7rem 0.9rem; height: 100%; }}
   .ro-question b {{ color: {BRIQUE}; }}
   div[data-testid="stMetricValue"] {{ color: {NUIT}; }}
+@media (max-width: 700px) {{
+  [data-testid="stMainBlockContainer"] {{ padding-inline: 1rem; min-width: 0; }}
+  [data-testid="stMain"] :is([data-testid="stVerticalBlock"], [data-testid="stColumn"],
+      [data-testid="stElementContainer"], [data-testid="stMarkdownContainer"]) {{
+    min-width: 0; max-width: 100%; overflow-wrap: anywhere;
+  }}
+  [data-testid="stMain"] :is(.katex-display, [data-testid="stTable"], [data-testid="stMarkdownContainer"],
+      [data-testid="stLatex"], [data-testid="stPlotlyChart"], [role="tablist"]) {{
+    max-width: 100%; overflow-x: auto;
+  }}
+  [data-testid="stMain"] :is(pre, table) {{ display: block; max-width: 100%; overflow-x: auto; }}
+  [data-testid="stMain"] :is(p, li, td, th) {{ overflow-wrap: anywhere; }}
+}}
 </style>
 """
 

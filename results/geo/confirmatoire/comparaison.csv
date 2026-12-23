@@ -1,0 +1,257 @@
+code,trajet,type,mois,parametre,valeur,statut,points,T,E_j,km,attente,dernier_T,min_E_j,Dijkstra,part_hyp,sans_climat
+S1,Sardes → Suse,confirmatoire,1,base,,optimal,5,99.0,34.29,2361.9,0.0,103.0,12.19,99.0,0.6308,0
+S1,Sardes → Suse,confirmatoire,4,base,,optimal,5,98.0,56.64,2345.5,0.0,106.0,44.0,98.0,0.4834,0
+S1,Sardes → Suse,confirmatoire,7,base,,optimal,42,98.0,98.0,2339.5,0.0,180.0,11.41,98.0,0.4757,0
+S1,Sardes → Suse,confirmatoire,10,base,,optimal,3,98.0,9.44,2342.9,0.0,100.0,0.0,98.0,0.4764,0
+S1,Sardes → Suse,confirmatoire,1,kappa,0.6,optimal,5,126.0,46.15,2440.3,0.0,135.0,16.78,126.0,0.4845,0
+S1,Sardes → Suse,confirmatoire,4,kappa,0.6,optimal,6,123.0,76.03,2302.8,0.0,150.0,58.89,123.0,0.5404,0
+S1,Sardes → Suse,confirmatoire,7,kappa,0.6,optimal,27,123.0,123.0,2342.8,0.0,180.0,24.56,123.0,0.4764,0
+S1,Sardes → Suse,confirmatoire,10,kappa,0.6,optimal,1,123.0,0.0,2299.4,0.0,123.0,0.0,123.0,0.5364,0
+S1,Sardes → Suse,confirmatoire,1,kappa,0.9,optimal,3,85.0,15.17,2500.6,0.0,91.0,5.49,85.0,0.5038,0
+S1,Sardes → Suse,confirmatoire,4,kappa,0.9,optimal,4,82.0,48.0,2373.0,0.0,96.0,34.0,82.0,0.5001,0
+S1,Sardes → Suse,confirmatoire,7,kappa,0.9,optimal,58,82.0,82.0,2373.0,0.0,174.0,0.0,82.0,0.5001,0
+S1,Sardes → Suse,confirmatoire,10,kappa,0.9,optimal,3,82.0,1.82,2376.9,0.0,84.0,0.0,82.0,0.5032,0
+S1,Sardes → Suse,confirmatoire,1,h_jour,6.0,optimal,5,118.0,32.83,2393.9,0.0,128.0,16.78,118.0,0.5463,0
+S1,Sardes → Suse,confirmatoire,4,h_jour,6.0,optimal,7,114.0,71.71,2288.0,0.0,141.0,54.64,114.0,0.5341,0
+S1,Sardes → Suse,confirmatoire,7,h_jour,6.0,optimal,32,114.0,114.0,2288.0,0.0,177.0,22.46,114.0,0.5341,0
+S1,Sardes → Suse,confirmatoire,10,h_jour,6.0,optimal,1,114.0,0.0,2288.0,0.0,114.0,0.0,114.0,0.5341,0
+S1,Sardes → Suse,confirmatoire,1,h_jour,8.0,optimal,5,87.0,23.53,2373.2,0.0,96.0,5.49,87.0,0.6352,0
+S1,Sardes → Suse,confirmatoire,4,h_jour,8.0,optimal,5,84.0,49.0,2297.9,0.0,101.0,35.0,84.0,0.5361,0
+S1,Sardes → Suse,confirmatoire,7,h_jour,8.0,optimal,53,84.0,84.0,2352.3,0.0,177.0,0.0,84.0,0.4958,0
+S1,Sardes → Suse,confirmatoire,10,h_jour,8.0,optimal,4,84.0,11.95,2298.4,0.0,87.0,0.0,84.0,0.5362,0
+S1,Sardes → Suse,confirmatoire,1,phi_hors_route,0.6,optimal,7,120.0,40.56,2464.2,0.0,131.0,18.31,120.0,0.4375,0
+S1,Sardes → Suse,confirmatoire,4,phi_hors_route,0.6,optimal,6,116.0,77.53,2335.2,0.0,147.0,61.9,116.0,0.4736,0
+S1,Sardes → Suse,confirmatoire,7,phi_hors_route,0.6,optimal,31,116.0,116.0,2335.4,0.0,179.0,31.95,116.0,0.4737,0
+S1,Sardes → Suse,confirmatoire,10,phi_hors_route,0.6,optimal,3,116.0,0.61,2376.1,0.0,118.0,0.0,116.0,0.4343,0
+S1,Sardes → Suse,confirmatoire,1,phi_hors_route,1.0,optimal,4,83.0,19.77,2365.3,0.0,90.0,4.81,83.0,0.8772,0
+S1,Sardes → Suse,confirmatoire,4,phi_hors_route,1.0,optimal,6,82.0,48.0,2357.6,0.0,87.0,31.5,82.0,0.8439,0
+S1,Sardes → Suse,confirmatoire,7,phi_hors_route,1.0,optimal,60,82.0,82.0,2357.6,0.0,175.0,0.0,82.0,0.8439,0
+S1,Sardes → Suse,confirmatoire,10,phi_hors_route,1.0,optimal,4,82.0,21.74,2354.9,0.0,85.0,0.0,82.0,0.8799,0
+S1,Sardes → Suse,confirmatoire,1,alt_col,1800.0,optimal,5,99.0,34.29,2361.9,0.0,103.0,12.19,99.0,0.6308,0
+S1,Sardes → Suse,confirmatoire,4,alt_col,1800.0,optimal,5,98.0,56.64,2345.5,0.0,106.0,44.0,98.0,0.4834,0
+S1,Sardes → Suse,confirmatoire,7,alt_col,1800.0,optimal,42,98.0,98.0,2339.5,0.0,180.0,11.41,98.0,0.4757,0
+S1,Sardes → Suse,confirmatoire,10,alt_col,1800.0,optimal,3,98.0,9.44,2342.9,0.0,100.0,0.0,98.0,0.4764,0
+S1,Sardes → Suse,confirmatoire,1,alt_col,2600.0,optimal,5,99.0,34.29,2361.9,0.0,103.0,12.19,99.0,0.6308,0
+S1,Sardes → Suse,confirmatoire,4,alt_col,2600.0,optimal,5,98.0,56.64,2345.5,0.0,106.0,44.0,98.0,0.4834,0
+S1,Sardes → Suse,confirmatoire,7,alt_col,2600.0,optimal,42,98.0,98.0,2339.5,0.0,180.0,11.41,98.0,0.4757,0
+S1,Sardes → Suse,confirmatoire,10,alt_col,2600.0,optimal,3,98.0,9.44,2342.9,0.0,100.0,0.0,98.0,0.4764,0
+S1,Sardes → Suse,confirmatoire,1,seuil_neige,0.5,optimal,9,112.0,36.45,2526.8,0.0,124.0,13.73,112.0,0.7099,0
+S1,Sardes → Suse,confirmatoire,4,seuil_neige,0.5,optimal,5,98.0,56.64,2345.5,0.0,106.0,44.0,98.0,0.4834,0
+S1,Sardes → Suse,confirmatoire,7,seuil_neige,0.5,optimal,40,98.0,98.0,2339.5,0.0,180.0,11.41,98.0,0.4757,0
+S1,Sardes → Suse,confirmatoire,10,seuil_neige,0.5,optimal,3,98.0,9.44,2342.9,0.0,100.0,0.0,98.0,0.4764,0
+S1,Sardes → Suse,confirmatoire,1,seuil_neige,2.0,optimal,4,98.0,24.87,2340.0,0.0,106.0,11.24,98.0,0.4758,0
+S1,Sardes → Suse,confirmatoire,4,seuil_neige,2.0,optimal,5,98.0,56.64,2345.5,0.0,106.0,44.0,98.0,0.4834,0
+S1,Sardes → Suse,confirmatoire,7,seuil_neige,2.0,optimal,42,98.0,98.0,2339.5,0.0,180.0,11.41,98.0,0.4757,0
+S1,Sardes → Suse,confirmatoire,10,seuil_neige,2.0,optimal,3,98.0,9.44,2342.9,0.0,100.0,0.0,98.0,0.4764,0
+S1,Sardes → Suse,confirmatoire,1,s,0.3,optimal,5,99.0,34.29,2361.9,0.0,103.0,12.19,99.0,0.6308,0
+S1,Sardes → Suse,confirmatoire,4,s,0.3,optimal,5,98.0,56.64,2345.5,0.0,106.0,44.0,98.0,0.4834,0
+S1,Sardes → Suse,confirmatoire,7,s,0.3,optimal,42,98.0,98.0,2339.5,0.0,180.0,11.41,98.0,0.4757,0
+S1,Sardes → Suse,confirmatoire,10,s,0.3,optimal,3,98.0,9.44,2342.9,0.0,100.0,0.0,98.0,0.4764,0
+S1,Sardes → Suse,confirmatoire,1,s,0.7,optimal,5,99.0,34.29,2361.9,0.0,103.0,12.19,99.0,0.6308,0
+S1,Sardes → Suse,confirmatoire,4,s,0.7,optimal,5,98.0,56.64,2345.5,0.0,106.0,44.0,98.0,0.4834,0
+S1,Sardes → Suse,confirmatoire,7,s,0.7,optimal,42,98.0,98.0,2339.5,0.0,180.0,11.41,98.0,0.4757,0
+S1,Sardes → Suse,confirmatoire,10,s,0.7,optimal,3,98.0,9.44,2342.9,0.0,100.0,0.0,98.0,0.4764,0
+S1,Sardes → Suse,confirmatoire,1,reseau,N2,optimal,6,102.0,36.45,2350.1,0.0,112.0,13.73,102.0,0.6995,0
+S1,Sardes → Suse,confirmatoire,4,reseau,N2,optimal,4,102.0,56.0,2343.0,0.0,109.0,44.0,102.0,0.5433,0
+S1,Sardes → Suse,confirmatoire,7,reseau,N2,optimal,47,102.0,102.0,2348.5,0.0,179.0,13.86,102.0,0.6087,0
+S1,Sardes → Suse,confirmatoire,10,reseau,N2,optimal,2,102.0,0.87,2321.5,0.0,103.0,0.0,102.0,0.6172,0
+S1,Sardes → Suse,confirmatoire,1,reseau,N3,optimal,6,104.0,36.45,2322.3,0.0,116.0,13.73,104.0,0.9061,0
+S1,Sardes → Suse,confirmatoire,4,reseau,N3,optimal,6,104.0,61.63,2296.3,0.0,130.0,45.9,104.0,0.7871,0
+S1,Sardes → Suse,confirmatoire,7,reseau,N3,optimal,42,104.0,104.0,2322.3,0.0,180.0,13.86,104.0,0.9061,0
+S1,Sardes → Suse,confirmatoire,10,reseau,N3,optimal,2,104.0,18.15,2297.6,0.0,105.0,0.0,104.0,0.7797,0
+S1,Sardes → Suse,confirmatoire,1,source,power,optimal,6,99.0,37.58,2353.0,0.0,104.0,13.17,99.0,0.6294,0
+S1,Sardes → Suse,confirmatoire,4,source,power,optimal,5,98.0,66.84,2359.9,0.0,102.0,41.72,98.0,0.4725,0
+S1,Sardes → Suse,confirmatoire,7,source,power,optimal,44,98.0,98.0,2339.5,0.0,180.0,14.58,98.0,0.4757,0
+S1,Sardes → Suse,confirmatoire,10,source,power,optimal,7,98.0,30.95,2339.6,0.0,104.0,0.0,98.0,0.4757,0
+S2,Suse → Persépolis,confirmatoire,1,base,,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,base,,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,base,,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,base,,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,kappa,0.6,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,kappa,0.6,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,kappa,0.6,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,kappa,0.6,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,kappa,0.9,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,kappa,0.9,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,kappa,0.9,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,kappa,0.9,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,h_jour,6.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,h_jour,6.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,h_jour,6.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,h_jour,6.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,h_jour,8.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,h_jour,8.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,h_jour,8.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,h_jour,8.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,phi_hors_route,0.6,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,phi_hors_route,0.6,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,phi_hors_route,0.6,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,phi_hors_route,0.6,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,phi_hors_route,1.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,phi_hors_route,1.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,phi_hors_route,1.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,phi_hors_route,1.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,alt_col,1800.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,alt_col,1800.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,alt_col,1800.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,alt_col,1800.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,alt_col,2600.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,alt_col,2600.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,alt_col,2600.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,alt_col,2600.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,seuil_neige,0.5,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,seuil_neige,0.5,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,seuil_neige,0.5,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,seuil_neige,0.5,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,seuil_neige,2.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,seuil_neige,2.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,seuil_neige,2.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,seuil_neige,2.0,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,s,0.3,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,s,0.3,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,s,0.3,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,s,0.3,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,s,0.7,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,s,0.7,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,s,0.7,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,s,0.7,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,reseau,N2,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,reseau,N2,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,reseau,N2,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,reseau,N2,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,reseau,N3,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,reseau,N3,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,reseau,N3,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,reseau,N3,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,1,source,power,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,4,source,power,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,7,source,power,infaisable,0,,,,,,,,,0
+S2,Suse → Persépolis,confirmatoire,10,source,power,infaisable,0,,,,,,,,,0
+S3,Éphèse → Sardes,confirmatoire,1,base,,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,base,,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,base,,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,base,,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,kappa,0.6,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,kappa,0.6,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,kappa,0.6,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,kappa,0.6,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,kappa,0.9,optimal,1,4.0,0.0,112.2,0.0,4.0,0.0,4.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,kappa,0.9,optimal,1,4.0,0.0,112.2,0.0,4.0,0.0,4.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,kappa,0.9,optimal,1,4.0,4.0,112.2,0.0,4.0,4.0,4.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,kappa,0.9,optimal,1,4.0,0.0,112.2,0.0,4.0,0.0,4.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,h_jour,6.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,h_jour,6.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,h_jour,6.0,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,h_jour,6.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,h_jour,8.0,optimal,1,4.0,0.0,112.2,0.0,4.0,0.0,4.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,h_jour,8.0,optimal,1,4.0,0.0,112.2,0.0,4.0,0.0,4.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,h_jour,8.0,optimal,1,4.0,4.0,112.2,0.0,4.0,4.0,4.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,h_jour,8.0,optimal,1,4.0,0.0,112.2,0.0,4.0,0.0,4.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,phi_hors_route,0.6,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,phi_hors_route,0.6,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,phi_hors_route,0.6,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,phi_hors_route,0.6,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,phi_hors_route,1.0,optimal,1,4.0,0.0,104.8,0.0,4.0,0.0,4.0,1.0,0
+S3,Éphèse → Sardes,confirmatoire,4,phi_hors_route,1.0,optimal,1,4.0,0.0,104.8,0.0,4.0,0.0,4.0,1.0,0
+S3,Éphèse → Sardes,confirmatoire,7,phi_hors_route,1.0,optimal,1,4.0,4.0,104.8,0.0,4.0,4.0,4.0,1.0,0
+S3,Éphèse → Sardes,confirmatoire,10,phi_hors_route,1.0,optimal,1,4.0,0.0,104.8,0.0,4.0,0.0,4.0,1.0,0
+S3,Éphèse → Sardes,confirmatoire,1,alt_col,1800.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,alt_col,1800.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,alt_col,1800.0,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,alt_col,1800.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,alt_col,2600.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,alt_col,2600.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,alt_col,2600.0,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,alt_col,2600.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,seuil_neige,0.5,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,seuil_neige,0.5,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,seuil_neige,0.5,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,seuil_neige,0.5,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,seuil_neige,2.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,seuil_neige,2.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,seuil_neige,2.0,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,seuil_neige,2.0,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,s,0.3,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,s,0.3,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,s,0.3,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,s,0.3,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,s,0.7,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,s,0.7,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,s,0.7,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,s,0.7,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,reseau,N2,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,reseau,N2,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,reseau,N2,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,reseau,N2,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,1,reseau,N3,optimal,1,5.0,0.0,112.1,0.0,5.0,0.0,5.0,0.2286,0
+S3,Éphèse → Sardes,confirmatoire,4,reseau,N3,optimal,1,5.0,0.0,112.1,0.0,5.0,0.0,5.0,0.2286,0
+S3,Éphèse → Sardes,confirmatoire,7,reseau,N3,optimal,1,5.0,5.0,112.1,0.0,5.0,5.0,5.0,0.2286,0
+S3,Éphèse → Sardes,confirmatoire,10,reseau,N3,optimal,1,5.0,0.0,112.1,0.0,5.0,0.0,5.0,0.2286,0
+S3,Éphèse → Sardes,confirmatoire,1,source,power,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,4,source,power,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,7,source,power,optimal,1,5.0,5.0,112.2,0.0,5.0,5.0,5.0,0.2168,0
+S3,Éphèse → Sardes,confirmatoire,10,source,power,optimal,1,5.0,0.0,112.2,0.0,5.0,0.0,5.0,0.2168,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,base,,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,base,,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,base,,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,base,,optimal,17,49.0,41.99,1039.3,0.0,109.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,kappa,0.6,optimal,1,79.0,0.0,1332.5,0.0,79.0,0.0,79.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,kappa,0.6,optimal,2,79.0,49.52,1332.5,0.0,80.0,49.04,79.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,kappa,0.6,optimal,4,79.0,79.0,1332.5,0.0,141.0,71.45,79.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,kappa,0.6,optimal,25,79.0,69.38,1332.5,0.0,139.0,0.0,79.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,kappa,0.9,optimal,1,41.0,0.0,1034.3,0.0,41.0,0.0,41.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,kappa,0.9,optimal,1,41.0,6.46,1034.3,0.0,41.0,6.46,41.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,kappa,0.9,optimal,12,41.0,41.0,1034.3,0.0,145.0,27.52,41.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,kappa,0.9,optimal,20,41.0,39.19,1039.3,0.0,101.0,0.0,41.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,h_jour,6.0,optimal,1,56.0,0.0,1016.0,0.0,56.0,0.0,56.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,h_jour,6.0,optimal,2,56.0,26.49,1016.0,0.0,57.0,25.77,56.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,h_jour,6.0,optimal,7,56.0,56.0,1016.0,0.0,150.0,41.92,56.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,h_jour,6.0,optimal,24,56.0,50.08,1016.0,0.0,116.0,0.0,56.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,h_jour,8.0,optimal,1,43.0,0.0,1016.0,0.0,43.0,0.0,43.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,h_jour,8.0,optimal,2,43.0,7.95,1016.0,0.0,44.0,7.17,43.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,h_jour,8.0,optimal,9,43.0,43.0,1016.0,0.0,147.0,29.39,43.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,h_jour,8.0,optimal,22,43.0,43.0,1016.0,0.0,103.0,0.0,43.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,phi_hors_route,0.6,infaisable,0,,,,,,,,,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,phi_hors_route,0.6,infaisable,0,,,,,,,,,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,phi_hors_route,0.6,infaisable,0,,,,,,,,,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,phi_hors_route,0.6,infaisable,0,,,,,,,,,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,phi_hors_route,1.0,optimal,1,38.0,0.0,1041.2,0.0,38.0,0.0,38.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,phi_hors_route,1.0,optimal,2,38.0,6.22,1041.2,0.0,42.0,5.76,38.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,phi_hors_route,1.0,optimal,12,38.0,38.0,1041.2,0.0,150.0,25.81,38.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,phi_hors_route,1.0,optimal,22,38.0,36.46,1046.2,0.0,98.0,0.0,38.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,alt_col,1800.0,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,alt_col,1800.0,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,alt_col,1800.0,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,alt_col,1800.0,optimal,17,49.0,41.99,1039.3,0.0,109.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,alt_col,2600.0,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,alt_col,2600.0,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,alt_col,2600.0,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,alt_col,2600.0,optimal,17,49.0,41.99,1039.3,0.0,109.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,seuil_neige,0.5,optimal,1,83.0,0.0,1286.2,3.0,83.0,0.0,83.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,seuil_neige,0.5,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,seuil_neige,0.5,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,seuil_neige,0.5,optimal,17,49.0,41.99,1039.3,0.0,129.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,seuil_neige,2.0,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,seuil_neige,2.0,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,seuil_neige,2.0,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,seuil_neige,2.0,optimal,17,49.0,41.99,1039.3,0.0,109.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,s,0.3,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,s,0.3,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,s,0.3,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,s,0.3,optimal,17,49.0,41.99,1039.3,0.0,109.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,s,0.7,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,s,0.7,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,s,0.7,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,s,0.7,optimal,17,49.0,41.99,1039.3,0.0,109.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,reseau,N2,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,reseau,N2,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,reseau,N2,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,reseau,N2,optimal,17,49.0,41.99,1039.3,0.0,109.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,reseau,N3,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,reseau,N3,optimal,1,49.0,22.58,1034.3,0.0,49.0,22.58,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,reseau,N3,optimal,9,49.0,49.0,1034.3,0.0,150.0,33.68,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,reseau,N3,optimal,17,49.0,41.99,1039.3,0.0,109.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,1,source,power,optimal,1,49.0,0.0,1034.3,0.0,49.0,0.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,4,source,power,optimal,1,49.0,33.69,1016.0,0.0,49.0,33.69,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,7,source,power,optimal,4,49.0,49.0,1034.3,0.0,146.0,23.0,49.0,1.0,0
+X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,10,source,power,optimal,12,49.0,32.0,1034.3,0.0,99.0,0.0,49.0,1.0,0

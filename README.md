@@ -1,187 +1,92 @@
-# Aide à la navigation terrestre par la recherche opérationnelle
+# Alexandre le Grand a-t-il choisi le bon trajet ?
 
-*Alexandre le Grand (334–323 av. J.-C.) : graphe de connaissances Neo4j, climat et optimisation sous contraintes.*
+**Aide à la navigation terrestre par la recherche opérationnelle**
 
-**Auteur** : Fedi Jouili — 2ᵉ année, groupe A — École Supérieure de la Statistique et de l'Analyse de l'Information
-(ESSAI), Université de Carthage. Projet du cours de recherche opérationnelle.
+Fedi Jouili · 2e année, groupe A · ESSAI, Université de Carthage
 
-## 1. Problématique
+[Les choix d’Alexandre](http://127.0.0.1:8501/alexandre) · [Transport de l’armée](http://127.0.0.1:8501/cartographie) · [Bilan final](CONSOLIDATION/BILAN_FINAL.md) · [46 constats de l’audit](CONSOLIDATION/REGISTRE.csv) · [Reproduire les contrôles](documentation/REPRODUCTIBILITE.md)
 
-> **Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il
-> d'intégrer les contraintes de navigation terrestre et de comparer des scénarios abstraits de déplacement afin
-> d'éclairer la prise de décision ?**
+Le projet couple un graphe de connaissances Neo4j et des modèles de recherche opérationnelle pour la navigation terrestre de l’armée d’Alexandre. Pour quatre tronçons documentés de la campagne, il calcule le trajet le plus rapide selon le relief, les fleuves, la neige et les mois secs. Il le compare à la durée rapportée par les sources et planifie la marche selon le mois et la charge de l’armée. Aucune solution calculée ne constitue une trajectoire attestée, et chaque verdict vaut sous les hypothèses déclarées du modèle (analyse **exploratoire**).
 
-## 2. Objectifs
+Le solveur géographique a d’abord été validé sur des trajets civils fictifs, selon un protocole gelé. Cette validation est présentée en annexe (voir plus bas) ; ce n’est pas un résultat sur Alexandre.
 
-- Représenter dans Neo4j le système qui se déplace, les étapes, les itinéraires, les segments, les zones climatiques
-  et les contraintes (fermetures saisonnières, neige, autonomie en eau et en vivres).
-- Extraire ces données par Cypher et les transmettre à des solveurs : itinéraire de durée minimale, compromis durée /
-  jours sans eau, dépôts de ravitaillement.
-- Mesurer ce qu'apporte l'information du graphe à la décision (plans calculés avec ou sans les contraintes).
-- Présenter le tout dans un tableau de bord interactif et reproductible.
+## Lancer la démonstration locale
 
-Deux volets sont strictement séparés : un volet **historique**, descriptif (sources antiques, lieux, climat moderne),
-et un volet **expérimental** sur 19 réseaux **abstraits**. Toutes les optimisations portent sur les réseaux abstraits :
-aucun lieu réel n'est optimisé et aucune recommandation opérationnelle n'est formulée.
-
-## 3. Données et sources
-
-29 sources, 278 fichiers bruts journalisés avec leur URL et leur empreinte SHA-256
-(`Data/metadata/download_log.csv`) ; licences dans `Data/metadata/licenses.md`.
-
-| Données | Sources principales | Licence |
-|---|---|---|
-| Lieux antiques | Pleiades | CC BY |
-| Textes anciens | Arrien, Diodore, Plutarque, Quinte-Curce (Gutenberg, Perseus, LacusCurtius) | domaine public / CC BY-SA |
-| Géographie | Natural Earth (relief, côtes, fleuves) ; AWMC (régions antiques, eaux, empires) | domaine public ; ODbL |
-| Climat moderne | NASA POWER 2001–2025, ERA5 (Open-Meteo) | ouvertes, avec attribution |
-| Besoins de l'armée | FAO, OMS, métrologie antique | références citées ; PDF non redistribués |
-
-Le climat utilisé est **moderne** : ce n'est pas une reconstitution du climat antique.
-
-## 4. Architecture technique
-
-```text
-Neo4j 5.26 (Docker)  →  Cypher (src/graphs, networks.Q)  →  Python (src/logistics)  →  solveurs (OR-Tools, SciPy)
-                                                                                        →  tableau de bord Streamlit
-```
-
-- **Graphe** : 10 974 nœuds et 38 299 relations, dont 701 nœuds pour les réseaux expérimentaux ; 15 contrôles de
-  validation sur 15 réussis après réimport.
-- **Tableau de bord** : 18 pages, conteneur Docker, mode dégradé lisible si Neo4j est arrêté.
-
-## 5. Modèles de recherche opérationnelle
-
-| Modèle | Problème | Méthodes |
-|---|---|---|
-| M1 | plus court chemin sous contraintes de ressources (eau, vivres, saisons, attente) | étiquetage exact (programmation dynamique), PLNE espace-temps (SCIP) ; front de Pareto par ε-contrainte |
-| M2 | livraisons optimales aux dépôts | programmation linéaire (GLOP), dualité |
-| M3 | ouverture des dépôts | PLNE à grand M |
-
-Formulations complètes : `Poster_Package_Definitive/formulations/formulations.pdf` et chapitre 5 du rapport.
-
-## 6. Principaux résultats vérifiés
-
-Valeurs lues dans `results/final/key_numbers_final.json` (recalculées à chaque construction du rapport).
-
-- **Couplage** : sur 76 cas (19 réseaux × 4 mois), les solutions calculées depuis Neo4j sont identiques à celles
-  calculées depuis les fichiers (76/76).
-- **Valeur de l'information** : sur 72 plans annoncés faisables sans les contraintes du graphe, 11 sont irréalisables
-  une fois rejoués sous les vraies contraintes.
-- **Exactitude** : l'étiquetage et la PLNE concordent sur tous les cas conclus (58/58 dans l'expérience A/B/C, 83/83
-  sur le banc d'essai ; 0 désaccord) ; les 19 cas non conclus en 120 s sont confirmés hors protocole.
-- **Dépôts** : grand M = énumération (32/32) ; dualité forte vérifiée (32/32).
-- **Mise à jour dynamique** : une modification écrite dans Neo4j change la solution suivante (7/7 contrôles).
-- **Tests** : 336 réussis, 0 échec, 0 ignoré (`results/final/evidence/pytest_final.log`).
-
-## 7. Structure du dépôt
-
-```text
-RO/
-├── README.md, requirements.txt, compose.yaml, .env.example, pytest.ini
-├── Data/                    raw/ (sources), processed/, experimental/ (19 réseaux), metadata/ (journal, licences)
-├── src/                     graphs/ (Neo4j, Cypher), logistics/ (modèles, réseaux, couplage), optimization/,
-│                            maps/ (cartographie), evaluation/ (chiffres clés), preprocessing/, decision/
-├── neo4j/                   queries/ (Cypher), schema/, validation/
-├── dashboard/               Streamlit : pages/, components/, services/, tests/, screenshots/, Dockerfile
-├── notebooks/               01 à 15, exécutés
-├── experiments/             protocoles gelés et leurs empreintes SHA-256, scripts E1 et E2
-├── results/                 v2/ (gelés), v3/, final/ (expériences, figures, preuves)
-├── Poster_Package_Definitive/   dossier documentaire du poster (textes, figures, tableaux)
-├── documentation/           guides : tableau de bord, Neo4j et Docker, soutenance, explications
-├── references/              bibliographie (BibTeX)
-├── suivi/                   plan, état du projet, audits, évaluations et révisions, avec leurs preuves
-├── tests/                   tests scientifiques, couplage, documents
-└── tools/                   construction des données, du graphe, des figures, du rapport et du poster
-```
-
-Non versionnés (voir `.gitignore`) : `.env`, environnement virtuel, base et sauvegardes Neo4j, quelques données
-brutes lourdes ou à redistribution non établie (retéléchargeables, URL et empreintes dans le journal), et les dossiers
-`reports/` (rapport) et `poster/` (poster initial), conservés par l'auteur hors du dépôt.
-
-## 8. Installation
-
-Prérequis : Python 3.14, Docker Desktop ; pour le rapport, une distribution TeX avec XeLaTeX et Biber.
+Une fois le fichier local d’environnement configuré et le volume initialisé, lancer les services depuis la racine de la copie de recherche.
 
 ```powershell
-python -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
-copy .env.example .env          # puis choisir un mot de passe Neo4j (le fichier .env n'est jamais versionné)
+docker compose up -d
+docker compose ps
 ```
 
-## 9. Démarrage avec Docker
+Hors Docker, démarrer depuis la racine avec `streamlit run app_ro.py`. Ce point d’entrée évite la détection automatique de pages concurrente avec le routage de l’application.
 
-```powershell
-docker compose up -d            # Neo4j, puis le tableau de bord
-.venv\Scripts\python tools\neo4j_import.py              # premier démarrage : graphe historique et réseaux (idempotent)
-.venv\Scripts\python tools\neo4j_validate.py --reimport # contrôles (comptes, idempotence, séparation)
-```
+Ouvrir [le tableau de bord](http://127.0.0.1:8501/alexandre), page **Les choix d’Alexandre** : solutions lues dans Neo4j, verdict et simulateur « Et si ? ». La page [Cartographie](http://127.0.0.1:8501/cartographie), onglet **Transport de l’armée d’Alexandre**, montre une carte par tronçon et planifie la marche jour par jour (mois, charge de l’armée, règle de neige). Le [guide de reproduction](documentation/REPRODUCTIBILITE.md) traite l’installation, la sauvegarde, l’import sur une base vierge et le recalcul.
 
-Ports publiés sur 127.0.0.1 seulement : tableau de bord http://localhost:8501, Neo4j Browser http://localhost:7474,
-Bolt 7687. Si le port 8501 est occupé : `$env:RO_DASHBOARD_PORT = 8502; docker compose up -d dashboard`.
+## Trois usages du graphe
 
-## 10. Tableau de bord
+- Le contexte historique est descriptif. Les 25 épisodes du récit restent distincts des solutions civiles. L’optimalité absolue des décisions historiques est non testable avec ces observations ; la comparaison des tronçons mesure seulement un écart à un optimum calculé.
+- Dix-neuf réseaux abstraits servent aux expériences contrôlées. M1 traite les parcours sous contraintes, M2 la programmation linéaire et la dualité, M3 les décisions binaires et le grand M. Dans A/B/C, 11 des 72 plans annoncés par A échouent au rejeu. B et C fournissent les mêmes résultats dans les 76 cas. Les 18 limites de temps de la PLNE initiale restent comptées séparément.
+- Les scénarios civils partagent les identifiants des lieux. Cypher fournit les étapes dirigées, les fractions sèches et les fermetures. Python calcule les fronts durée–exposition et lit les coordonnées des segments choisis. Les hypothèses sur les liaisons, les franchissements et les ressources restent explicites.
 
-Avec Docker : http://localhost:8501. Sans Docker :
+## Les choix d’Alexandre face au modèle (exploratoire)
 
-```powershell
-.venv\Scripts\python -m streamlit run dashboard\app.py --server.address 127.0.0.1 --server.port 8501
-```
+Chaîne : Neo4j (`GeoScenario`, `VIA`, `GEO_STEP`, `ClimateCell`, `GeoParameters`) → Cypher → solveur exact → Neo4j (`GeoSolution`) → page [Les choix d’Alexandre](http://127.0.0.1:8501/alexandre), avec un simulateur « Et si ? ». Rythme de référence : 30 km/j (ORBIS). Par défaut, la neige ralentit la marche sans fermer les cols.
 
-La barre latérale indique l'état de Neo4j, l'instance servie et la version. Guide : `documentation/DASHBOARD_GUIDE.md`.
+| Tronçon | Documenté | Optimum (a) | Vitesse au sol | Rythme de base équivalent (route plate) |
+|---|---:|---:|---:|---:|
+| A1 Pella → Sestos, mars 334 | 20 j | 17 j, 542 km | 27,1 km/j | 26 km/j |
+| A2 Babylone → Suse, nov. 331 | 20 j | 16 j, 396 km | 19,8 km/j | 25 km/j |
+| A3 Hindou Kouch, avril 329 | 16–17 j | 18 j, 208 km | **13,0 km/j** | 36 km/j |
+| A3 Hindou Kouch, juin 327 | 10 j | 9 j, 208 km | 20,8 km/j | 29 km/j |
+| A4 Gédrosie, oct. 325 | 60 j | 12 j, 281 km | non comparable | aucun |
 
-## 11. Tests
+- **Rythme de base :** distance couverte en 7 h sur route plate. La pente, les gués et la neige ralentissent la marche réelle.
+- **Vitesse au sol :** longueur du tracé optimal divisée par la durée documentée.
 
-```powershell
-.venv\Scripts\python -m pytest -q       # tests/ et dashboard/tests/ ; les tests Neo4j sont ignorés si la base est arrêtée
-```
+**Lecture, sous les hypothèses du modèle :**
 
-## 12. Reproduire les résultats
+- À Pella → Sestos, la route par les étapes d’Arrien est proche de l’optimum (−0,1 % de longueur). L’écart de durée tient au rythme.
+- **La fermeture stricte des cols est réfutée.** Elle donne 39 jours en avril (601 km, 13 jours d’attente) et aucun trajet de janvier à mars, alors que les sources rapportent 16 à 17 jours sous la neige.
+- **L’ε-contrainte atteint des compromis que la somme pondérée manque.** Sur Babylone → Suse en novembre, seuls 4 des 9 compromis exacts sont supportés.
 
-```powershell
-.venv\Scripts\python -c "from src.logistics import networks as n; n.ecrire_fichiers()"   # 19 réseaux (JSON + SHA-256)
-.venv\Scripts\python tools\neo4j_import.py                   # graphe
-.venv\Scripts\python tools\run_v3_results.py                 # exemples, bancs abstraits, confrontation rétrospective
-.venv\Scripts\python tools\run_final_experiments.py          # expérience A/B/C (protocole gelé), mise à jour dynamique, banc
-.venv\Scripts\python tools\verif_complementaire.py           # reprise hors protocole des cas non conclus par la PLNE
-.venv\Scripts\python tools\build_cartographie.py             # couches de la carte
-.venv\Scripts\python tools\build_fond_carte.py               # fond en relief et toponymes (après fetch_natural_earth_relief.py)
-.venv\Scripts\python tools\export_carte_poster.py            # figures cartographiques du poster
-.venv\Scripts\python tools\run_notebooks.py 15               # notebook 15 en noyau neuf
-.venv\Scripts\python tools\build_final_report.py             # rapport final (XeLaTeX, Biber ; nécessite le dossier reports/, hors dépôt)
-```
+Détails : [note exploratoire](experiments/NOTE_alexandre_exploratoire.md), [synthèse](results/alexandre/synthese.csv), `src/retro/`, `src/graphs/alexandre.py`, `tools/build_alexandre.py`, `tools/verifier_alexandre.py` (solveur vectorisé identique à la référence dans 144 cas sur 144).
 
-Les protocoles gelés (`experiments/PROTOCOL_v2.md`, `PROTOCOL_v3_logistique_resistance.md`,
-`PROTOCOL_couplage_ABC.md`) sont accompagnés de leurs empreintes SHA-256. Les données brutes absentes d'un clone se
-retéléchargent avec les scripts `tools/fetch_*.py` ; leurs empreintes permettent de vérifier qu'elles sont identiques.
+### Étude complémentaire : l'ordre des conquêtes et le prix du détour côtier
 
-## 13. Limites scientifiques
+Le modèle ne dit pas si Alexandre a choisi les « bonnes » villes : leur valeur n'est pas documentée (condition « non identifiable » de l'étude de testabilité). Il mesure ce que les choix documentés ont coûté en jours de marche, sur les réseaux GEO-S1 et GEO-S2 lus dans Neo4j : plus courts chemins exacts, puis ordres exacts (énumération, Held et Karp).
 
-- Les réseaux optimisés sont **abstraits** ; les sources ne décrivent ni les itinéraires possibles ni leurs coûts,
-  et aucune solution n'est transposée sur la carte réelle.
-- La carte historique est **descriptive** : segments en droites schématiques entre lieux attestés, fond de géographie
-  physique actuelle, climat moderne.
-- La PLNE ne conclut pas toujours dans la limite de temps ; une limite atteinte n'est jamais présentée comme une
-  infaisabilité.
-- Les « contraintes » sont physiques et saisonnières, pas des règles juridiques.
+- **Ordre des villes prises.** L'ordre suivi est à moins de 1 % du meilleur ordre dans chaque phase. Pour l'Asie Mineure : 63,6 jours contre 63,2, alors que le pire ordre en demanderait 97,4. Sur l'ensemble 334–330, l'ordre optimal des dix villes ne ferait gagner qu'un demi-jour sur 270.
+- **Détour côtier.** La campagne par Tyr, Gaza et l'Égypte a ajouté ≈ 71 jours de marche (2 751 km contre 750) et 9 mois de sièges documentés à une marche directe d'Issos à Gaugamèles. Alexandre en donne la raison lui-même (Arrien 2.17), et Arrien en rapporte le gain : les flottes phénicienne et chypriote (2.20). Le modèle chiffre le prix, pas la valeur.
 
-## 14. Livrables
+Page d'annexe [Ordre des conquêtes et détour côtier](http://127.0.0.1:8501/ordre-conquetes) ; code : `src/retro/conquetes.py`, `src/graphs/conquetes.py`.
 
-| Livrable | Emplacement |
+## Annexe : validation du solveur sur des trajets civils
+
+Simulations de caravanes civiles, protocole confirmatoire gelé (page d’annexe « Validation du solveur » du tableau de bord). Entre Sardes et Suse en juillet, l’arrivée la plus rapide du modèle est à 98 jours nominaux. Un plafond de 50 jours secs la porte à 153 jours, dont 22 jours d’attente.
+
+
+| Simulation | Première arrivée en juillet | Exposition | Distance | Part hypothétique | Points du front |
+|---|---:|---:|---:|---:|---:|
+| S1 Sardes → Suse | 98 j | 98 j | 2 339,5 km | 47,57 % | 42 |
+| S2 Suse → Persépolis | Réseau déconnecté | — | — | — | 0 |
+| S3 Éphèse → Sardes | 5 j | 5 j | 112,2 km | 21,68 % | 1 |
+| X1 Hécatompylos ? → Alexandrie d’Arie, exploratoire | 49 j | 49 j | 1 034,3 km | 100 % | 9 |
+
+La campagne porte sur 256 cas, dont 188 faisables et 68 infaisables. Les quatre cas supplémentaires sans chemin concernent X1 avec un facteur hors route de 0,6. Dijkstra vérifie la première arrivée dans chaque cas. Les 59 confrontations à SCIP portent sur des instances réduites en janvier et juillet. Les 87 points des fronts de base sont retrouvés depuis Neo4j. Les volumes horaires des 149 258 relations civiles ont été contrôlés puis synchronisés sans changer les solutions. Le critère de non-redondance échoue sur S1 et S3. Les enveloppes de distances recoupent les intervalles antiques. Les premières arrivées de juillet prises isolément en sortent. La compatibilité des longueurs ne prouve aucun tracé.
+
+Ces résultats sont détaillés dans [les comparaisons](results/geo/confirmatoire/comparaison.csv), [les décisions](results/geo/confirmatoire/decisions.json), [le protocole](experiments/PROTOCOL_geo.md) et [son addendum préalable](experiments/PROTOCOL_geo_deviations.md).
+
+## État vérifié et organisation
+
+Le [relevé pytest du 23 décembre 2026](results/final/evidence/pytest_final.log) (`python -m pytest tests dashboard/tests`) compte **525 tests, tous réussis**, sans désélection : les contrôles du poster et de son dossier sont inclus (le rapport final, non demandé, a été retiré et archivé). La validation Neo4j avec réimport réussit 18 contrôles sur 18, et la persistance après redémarrage est vérifiée (116 840 nœuds, 398 555 relations). La [couverture de lignes](CONSOLIDATION/preuves/couverture.csv), mesurée le 21 décembre, était de 49,32 %. Les contrôles complémentaires sont détaillés séparément dans le bilan.
+
+| Besoin | Référence |
 |---|---|
-| Rapport final (27 pages) | non publié dans ce dépôt (disponible auprès de l'auteur) |
-| Poster | non publié dans ce dépôt ; le dossier documentaire `Poster_Package_Definitive/` (textes, figures, tableaux, formulations) en contient les éléments, sans poster graphique |
-| Notebooks | `notebooks/01_…` à `15_Navigation_Optimization_and_Neo4j_Integration.ipynb` |
-| Tableau de bord | `dashboard/` (18 pages) |
-| Graphe Neo4j | `tools/neo4j_import.py`, requêtes `neo4j/queries/queries.cypher` |
-| Résultats | `results/final/` (chiffres clés, figures, preuves) |
-| Bibliographie | `references/references.bib` |
-| Guides | `documentation/` : tableau de bord, Neo4j et Docker, soutenance (`ORAL_PRESENTATION.md`, `DASHBOARD_PRESENTATION_GUIDE.md`) |
-| Suivi du projet | `suivi/PROJECT_STATUS.md`, audits et évaluations |
+| Lire l’application et le graphe | [Dashboard](documentation/DASHBOARD_GUIDE.md) · [Neo4j et Docker](documentation/NEO4J_DOCKER_GUIDE.md) |
+| Examiner les sources et restrictions | [Licences](Data/metadata/licenses.md) · [Contrôles des données](CONSOLIDATION/preuves/donnees.json) |
+| Examiner le calcul | `src/geodata/`, `src/geonet/`, `src/graphs/`, `src/logistics/`, `dashboard/` |
+| Distinguer références et révisions | `experiments/` et `results/` conservent les gels. Les [deux révisions V1](NIVEAU_A/indicateurs_revises.csv) restent dans A. Les analyses de B et C ont leurs propres sorties. |
+| Retrouver une preuve | [Registre courant](CONSOLIDATION/REGISTRE.csv) · [Catalogue local des archives au niveau D](NIVEAU_D/index_archives.html) |
 
-## 15. Environnement testé
-
-Windows 11, Python 3.14.2 (versions figées dans `requirements.txt`), OR-Tools 9.15, Streamlit 1.68.0,
-Neo4j 5.26.35 Community, Docker Desktop, TinyTeX (XeLaTeX, Biber).
-
-Licence du code : non encore choisie par l'auteur.
+La copie complète reste destinée à l’usage local. L’archive de code ne suffit pas pour reconstruire la base. La diffusion du dépôt entier sur GitHub reste déconseillée compte tenu des droits par source, des fichiers déjà suivis et des chemins personnels présents dans l’historique. Voir le [contrôle de diffusion](CONSOLIDATION/preuves/diffusion.json).

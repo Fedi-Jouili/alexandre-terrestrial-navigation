@@ -7,7 +7,7 @@ titre affiché, chaque graphique Plotly dessiné, hauteur stable), agrandit la f
 puis capture la page entière. Une capture prise avant la fin du rendu (squelette gris) est refusée : l'outil
 signale l'échec au lieu d'écrire une image trompeuse.
 
-    python tools/dashboard_screenshots.py                       (les 11 pages, mode Présentation)
+    python tools/dashboard_screenshots.py                       (les 19 pages, mode Présentation)
     python tools/dashboard_screenshots.py --pages laboratoire,e2 --mode Exploration
     python tools/dashboard_screenshots.py --url http://127.0.0.1:8501 --largeur 1440
     python tools/dashboard_screenshots.py --pages cartographie --query reseau=NET-DYN --onglet "Avant / après" --suffixe _neo4j_avant
@@ -36,7 +36,8 @@ OUT = ROOT / "dashboard" / "screenshots"
 
 PAGES = [("01", "accueil"), ("02", "contexte"), ("02b", "atlas"), ("03", "donnees"), ("04", "neo4j"), ("05", "modele"),
          ("06", "laboratoire"), ("07", "e1"), ("08", "e2"), ("09", "incertitude"), ("10", "testabilite"),
-         ("11", "conclusions"), ("13", "armee"), ("14", "episodes"), ("15", "logistique"), ("16", "decision"), ("17", "couplage"), ("18", "cartographie")]
+         ("11", "conclusions"), ("13", "armee"), ("14", "episodes"), ("15", "logistique"), ("16", "decision"), ("17", "couplage"), ("18", "cartographie"),
+         ("19", "alexandre"), ("20", "validation-civile"), ("21", "ordre-conquetes")]
 
 BROWSERS = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
             r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
@@ -62,8 +63,8 @@ STATE_JS = """(() => {
     skeleton: document.querySelectorAll('[data-testid="stSkeleton"]').length,
     title: h1 ? h1.innerText.trim() : null,
     plots: plots, drawn: drawn,
-    exceptions: document.querySelectorAll('[data-testid="stException"]').length
-                + [...document.querySelectorAll('[role="dialog"]')].filter(d => d.innerText.includes('Page not found')).length,
+    exceptions: document.querySelectorAll('[data-testid="stException"]').length,
+    page_absente: [...document.querySelectorAll('[role="dialog"]')].filter(d => d.innerText.includes('Page not found')).length,
     errors: [...document.querySelectorAll('[data-testid="stAlertContentError"]')].map(e => e.innerText.trim()),
     height: height});
 })()"""
@@ -230,7 +231,8 @@ async def main_async(args) -> int:
                 info = await capture(cdp, f"{args.url.rstrip('/')}/{path}" + (f"?{args.query}" if args.query else ""),
                                      out, args.largeur, args.mode,
                                      args.delai, args.hauteur_max, onglet=args.onglet)
-                flag = "ERREUR AFFICHÉE" if info["exceptions"] or info["errors"] else "ok"
+                flag = "ERREUR AFFICHÉE" if info["exceptions"] or info["page_absente"] or info["errors"] else "ok"
+                failures += int(flag != "ok")
                 print(f"{slug:12s} {flag:16s} {info['hauteur_capture']:6d} px  graphiques {info['drawn']}/"
                       f"{info['plots']}  « {info['title']} »")
                 report.append(info)

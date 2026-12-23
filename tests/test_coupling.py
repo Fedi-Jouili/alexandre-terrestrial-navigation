@@ -161,3 +161,27 @@ def test_route_calculee_enregistree_puis_retiree():
     legs = G.df("MATCH (r:NetRoute {uid: 'TEST-ROUTE'})-[h:HAS_LEG]->(l:NetLeg) RETURN l.leg_id AS arc ORDER BY h.ordre").arc.tolist()
     G.run("MATCH (r:NetRoute {uid: 'TEST-ROUTE'}) DETACH DELETE r")
     assert legs == ["a1", "a2"]
+
+
+@needs_neo4j
+def test_enregistrement_atomique_sans_ecrasement():
+    from uuid import uuid4
+    from neo4j.exceptions import ConstraintError
+
+    ident = "NIVEAU-A-" + uuid4().hex
+    net, b, d, _ = cp.charger("NET-SIMPLE", "C", G.driver)
+    sol = cp.solution_dict(lm.etiquetage(net, nw.scenario_defaut(d), b))
+    def nb(uid):
+        return G.scalar("MATCH (r:NetRoute {uid:$uid}) RETURN count(r)", uid=uid)
+    assert nb(ident)==nb(ident+'x')==0
+    try:
+        nw.enregistrer_route(G.driver,"NET-SIMPLE",ident,sol,dict(mois=1))
+        with pytest.raises(ConstraintError):
+            nw.enregistrer_route(G.driver,"NET-SIMPLE",ident,sol,dict(mois=2))
+        assert nb(ident)==1
+        invalide = dict(sol, etapes=sol['etapes']+[('marche','ABSENT',10,12)])
+        with pytest.raises(ValueError, match="annulée"):
+            nw.enregistrer_route(G.driver,"NET-SIMPLE",ident+'x',invalide,dict(mois=1))
+        assert nb(ident+'x')==0
+    finally:
+        G.run("MATCH (r:NetRoute) WHERE r.uid IN $ids DETACH DELETE r",ids=[ident,ident+'x'])

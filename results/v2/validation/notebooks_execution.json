@@ -1,23 +1,54 @@
 {
- "date": "2026-12-17T11:42:43",
+ "date": "2026-12-19T19:50:18",
  "python": "3.14.2",
  "notebooks": [
   {
-   "notebook": "15_Navigation_Optimization_and_Neo4j_Integration.ipynb",
+   "notebook": "10_Final_Results_and_Visualizations.ipynb",
    "statut": "ok",
-   "secondes": 131.4,
-   "cellules_code": 16,
+   "secondes": 8.3,
+   "cellules_code": 5,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "16_Geographical_Data_Collection_and_Exploration.ipynb",
+   "statut": "ok",
+   "secondes": 58.9,
+   "cellules_code": 14,
+   "cellules_en_erreur": 0,
+   "message": ""
+  },
+  {
+   "notebook": "17_Optimisation_geographique_civile.ipynb",
+   "statut": "ok",
+   "secondes": 16.6,
+   "cellules_code": 5,
    "cellules_en_erreur": 0,
    "message": ""
   }
  ],
  "fichiers_modifies": [
-  "results/final/evidence/notebook15_execution.log"
+  "Data/figures/figure_catalog.csv"
  ],
- "pdf_date_de_creation_seulement": [],
+ "pdf_date_de_creation_seulement": [
+  "Data/figures/10_final/abstract_weighted_graph.pdf",
+  "Data/figures/10_final/methodology_diagram.pdf",
+  "Data/figures/16_geo/01_zone_lieux_compatibilite.pdf",
+  "Data/figures/16_geo/02_lieux_region_types.pdf",
+  "Data/figures/16_geo/03_routes_periode_region.pdf",
+  "Data/figures/16_geo/04_relief_altitudes.pdf",
+  "Data/figures/16_geo/05_mnt_controle_copernicus.pdf",
+  "Data/figures/16_geo/06_hydrographie_debits.pdf",
+  "Data/figures/16_geo/07_climat_power_janvier_juillet.pdf",
+  "Data/figures/16_geo/08_climat_cycles_regionaux.pdf",
+  "Data/figures/16_geo/09_climat_power_vs_worldclim.pdf",
+  "Data/figures/16_geo/10_journee_de_marche.pdf",
+  "Data/figures/16_geo/11_coherence_sources.pdf",
+  "Data/figures/16_geo/12_cartes_disponibilite.pdf"
+ ],
  "fichiers_crees": [],
  "fichiers_supprimes": [],
- "anciennes_versions_archivees": "results/archive_runs/20261217T114028/",
+ "anciennes_versions_archivees": "results/archive_runs/20261219T194850/",
  "data_raw_modifie": false,
- "fichiers_surveilles": 1170
+ "fichiers_surveilles": 1574
 }

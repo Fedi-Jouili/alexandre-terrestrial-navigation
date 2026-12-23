@@ -1,0 +1,1065 @@
+road_id,barrington_map,period_code,periods,period_uncertain,compat_alexander,link_status,known_course,major,km,region,uncertainty_status,source_id
+awmc:1922:0,BAtlas80,,,False,période inconnue,attestée non datée,False,False,10.711,ouest,2,awmc
+awmc:1921:1,BAtlas80,,,False,période inconnue,attestée non datée,False,False,28.952,ouest,2,awmc
+awmc:2011:2,BAtlas80,,,False,période inconnue,attestée non datée,False,True,55.505,ouest,2,awmc
+awmc:1919:3,BAtlas80,,,False,période inconnue,attestée non datée,True,False,9.209,ouest,2,awmc
+awmc:1920:4,BAtlas80,,,False,période inconnue,attestée non datée,False,False,8.45,ouest,2,awmc
+awmc:2010:5,BAtlas80,,,False,période inconnue,attestée non datée,True,True,53.15,ouest,2,awmc
+awmc:1923:6,BAtlas80,,,False,période inconnue,attestée non datée,False,False,31.085,ouest,2,awmc
+awmc:2009:7,BAtlas80,,,False,période inconnue,attestée non datée,True,True,98.052,ouest,2,awmc
+awmc:2006:8,BAtlas80,,,False,période inconnue,attestée non datée,False,True,32.598,ouest,2,awmc
+awmc:2008:9,BAtlas80,,,False,période inconnue,attestée non datée,True,True,34.888,ouest,2,awmc
+awmc:1988:10,BAtlas80,,,False,période inconnue,attestée non datée,True,True,323.91,ouest,2,awmc
+awmc:2007:11,BAtlas80,,,False,période inconnue,attestée non datée,True,True,20.007,ouest,2,awmc
+awmc:1998:12,BAtlas80,,,False,période inconnue,attestée non datée,True,True,1.98,ouest,2,awmc
+awmc:1997:13,BAtlas80,,,False,période inconnue,attestée non datée,False,True,64.845,ouest,2,awmc
+awmc:1996:14,BAtlas80,,,False,période inconnue,attestée non datée,True,True,7.537,ouest,2,awmc
+awmc:1987:15,BAtlas80,,,False,période inconnue,attestée non datée,False,True,10.674,ouest,2,awmc
+awmc:1995:16,BAtlas80,,,False,période inconnue,attestée non datée,False,True,28.89,ouest,2,awmc
+awmc:1991:17,BAtlas80,,,False,période inconnue,attestée non datée,True,True,135.074,ouest,2,awmc
+awmc:1992:18,BAtlas80,,,False,période inconnue,attestée non datée,True,True,7.584,ouest,2,awmc
+awmc:1994:19,BAtlas80,,,False,période inconnue,attestée non datée,True,True,5.272,ouest,2,awmc
+awmc:1807:20,BAtlas78,,,False,période inconnue,attestée non datée,False,True,48.758,ouest,2,awmc
+awmc:1993:21,BAtlas80,,,False,période inconnue,attestée non datée,False,True,6.771,ouest,2,awmc
+awmc:2045:22,BAtlas78,,,False,période inconnue,attestée non datée,False,False,24.654,ouest,2,awmc
+awmc:2046:23,BAtlas78,,,False,période inconnue,attestée non datée,False,False,34.275,ouest,2,awmc
+awmc:1695:24,BAtlas78,,,False,période inconnue,attestée non datée,False,True,18.582,ouest,2,awmc
+awmc:2049:25,BAtlas78,,,False,période inconnue,attestée non datée,True,False,47.035,ouest,2,awmc
+awmc:1826:26,BAtlas78,,,False,période inconnue,attestée non datée,True,False,14.439,ouest,2,awmc
+awmc:1824:27,BAtlas78,,,False,période inconnue,attestée non datée,True,False,27.861,ouest,2,awmc
+awmc:2048:28,BAtlas78,,,False,période inconnue,attestée non datée,False,False,3.881,ouest,2,awmc
+awmc:2050:29,BAtlas78,,,False,période inconnue,attestée non datée,True,True,26.724,ouest,2,awmc
+awmc:1990:30,BAtlas80,,,False,période inconnue,attestée non datée,True,True,34.391,ouest,2,awmc
+awmc:2004:31,BAtlas80,,,False,période inconnue,attestée non datée,True,True,15.364,ouest,2,awmc
+awmc:1989:32,BAtlas80,,,False,période inconnue,attestée non datée,False,True,10.866,ouest,2,awmc
+awmc:2003:33,BAtlas80,,,False,période inconnue,attestée non datée,False,True,14.28,ouest,2,awmc
+awmc:2002:34,BAtlas80,,,False,période inconnue,attestée non datée,True,True,2.854,ouest,2,awmc
+awmc:2001:35,BAtlas80,,,False,période inconnue,attestée non datée,False,True,79.338,ouest,2,awmc
+awmc:2000:36,BAtlas80,,,False,période inconnue,attestée non datée,True,True,11.32,ouest,2,awmc
+awmc:2005:37,BAtlas80,,,False,période inconnue,attestée non datée,True,True,36.321,ouest,2,awmc
+awmc:1999:38,BAtlas80,,,False,période inconnue,attestée non datée,False,True,37.143,ouest,2,awmc
+awmc:1770:39,BAtlas76,,,False,période inconnue,attestée non datée,False,False,120.681,ouest,2,awmc
+awmc:2051:40,BAtlas78,,,False,période inconnue,attestée non datée,False,True,4.505,ouest,2,awmc
+awmc:1694:41,BAtlas78,,,False,période inconnue,attestée non datée,True,True,8.305,ouest,2,awmc
+awmc:2047:42,BAtlas78,,,False,période inconnue,attestée non datée,True,False,47.546,ouest,2,awmc
+awmc:1823:43,BAtlas78,,,False,période inconnue,attestée non datée,False,False,19.343,ouest,2,awmc
+awmc:1825:44,BAtlas78,,,False,période inconnue,attestée non datée,False,False,35.169,ouest,2,awmc
+awmc:1693:45,BAtlas78,,,False,période inconnue,attestée non datée,False,True,23.784,ouest,2,awmc
+awmc:1822:46,BAtlas78,,,False,période inconnue,attestée non datée,False,False,51.774,ouest,2,awmc
+awmc:2043:47,BAtlas78,,,False,période inconnue,attestée non datée,False,False,31.548,ouest,2,awmc
+awmc:2044:48,BAtlas78,,,False,période inconnue,attestée non datée,False,False,5.151,ouest,2,awmc
+awmc:2052:49,BAtlas78,,,False,période inconnue,attestée non datée,True,True,64.209,ouest,2,awmc
+awmc:1692:50,BAtlas78,,,False,période inconnue,attestée non datée,True,True,8.609,ouest,2,awmc
+awmc:2056:51,BAtlas78,,,False,période inconnue,attestée non datée,False,False,38.326,ouest,2,awmc
+awmc:1691:52,BAtlas78,,,False,période inconnue,attestée non datée,False,True,13.766,ouest,2,awmc
+awmc:2053:53,BAtlas78,,,False,période inconnue,attestée non datée,False,False,32.251,ouest,2,awmc
+awmc:1820:54,BAtlas78,,,False,période inconnue,attestée non datée,True,False,24.93,ouest,2,awmc
+awmc:1808:55,BAtlas78,,,False,période inconnue,attestée non datée,True,True,124.693,ouest,2,awmc
+awmc:2054:56,BAtlas78,,,False,période inconnue,attestée non datée,True,False,12.025,ouest,2,awmc
+awmc:1821:57,BAtlas78,,,False,période inconnue,attestée non datée,False,False,11.052,ouest,2,awmc
+awmc:2055:58,BAtlas78,,,False,période inconnue,attestée non datée,False,False,6.884,ouest,2,awmc
+awmc:1818:59,BAtlas78,,,False,période inconnue,attestée non datée,True,False,27.189,ouest,2,awmc
+awmc:1817:60,BAtlas78,,,False,période inconnue,attestée non datée,False,False,40.395,ouest,2,awmc
+awmc:1815:61,BAtlas78,,,False,période inconnue,attestée non datée,True,False,28.015,ouest,2,awmc
+awmc:1816:62,BAtlas78,,,False,période inconnue,attestée non datée,False,False,11.702,ouest,2,awmc
+awmc:1819:63,BAtlas78,,,False,période inconnue,attestée non datée,False,False,13.487,ouest,2,awmc
+awmc:1814:64,BAtlas78,,,False,période inconnue,attestée non datée,True,False,7.16,ouest,2,awmc
+awmc:1690:65,BaAtlas78,,,False,période inconnue,attestée non datée,True,True,86.594,ouest,2,awmc
+awmc:1813:66,BAtlas78,,,False,période inconnue,attestée non datée,True,False,11.948,ouest,2,awmc
+awmc:1810:67,BAtlas78,,,False,période inconnue,attestée non datée,False,False,4.145,ouest,2,awmc
+awmc:1809:68,BAtlas78,,,False,période inconnue,attestée non datée,True,False,1.46,ouest,2,awmc
+awmc:1809:69,BAtlas78,,,False,période inconnue,attestée non datée,True,False,25.455,ouest,2,awmc
+awmc:1809:70,BAtlas78,,,False,période inconnue,attestée non datée,True,False,0.131,ouest,2,awmc
+awmc:1811:71,BAtlas78,,,False,période inconnue,attestée non datée,True,False,21.491,ouest,2,awmc
+awmc:1812:72,BAtlas78,,,False,période inconnue,attestée non datée,False,False,14.647,ouest,2,awmc
+awmc:1689:73,BAtlas78,,,False,période inconnue,attestée non datée,False,True,12.716,ouest,2,awmc
+awmc:1800:74,BAtlas76,,,False,période inconnue,attestée non datée,True,False,134.811,ouest,2,awmc
+awmc:1806:75,BAtlas76,,,False,période inconnue,attestée non datée,True,False,67.275,ouest,2,awmc
+awmc:1805:76,BAtlas76,,,False,période inconnue,attestée non datée,False,False,42.543,ouest,2,awmc
+awmc:1799:77,BAtlas76,,,False,période inconnue,attestée non datée,False,False,104.339,ouest,2,awmc
+awmc:1768:78,BAtlas76,,,False,période inconnue,attestée non datée,False,False,298.376,ouest,2,awmc
+awmc:1804:79,BAtlas76,,,False,période inconnue,attestée non datée,True,False,121.178,ouest,2,awmc
+awmc:1803:80,BAtlas76,,,False,période inconnue,attestée non datée,False,False,24.628,ouest,2,awmc
+awmc:1767:81,,,,False,période inconnue,attestée non datée,,,81.662,ouest,2,awmc
+awmc:1771:82,BAtlas76,,,False,période inconnue,attestée non datée,False,False,30.086,ouest,2,awmc
+awmc:1769:83,BAtlas76,,,False,période inconnue,attestée non datée,True,False,57.94,ouest,2,awmc
+awmc:1772:84,BAtlas76,,,False,période inconnue,attestée non datée,True,False,10.172,ouest,2,awmc
+awmc:1773:85,BAtlas76,,,False,période inconnue,attestée non datée,False,False,39.249,ouest,2,awmc
+awmc:1801:86,BAtlas76,,,False,période inconnue,attestée non datée,True,True,103.392,ouest,2,awmc
+awmc:1797:87,Batlas76,,,False,période inconnue,attestée non datée,False,False,40.312,ouest,2,awmc
+awmc:1774:88,BAtlas76,,,False,période inconnue,attestée non datée,True,False,12.127,ouest,2,awmc
+awmc:1802:89,BAtlas76,,,False,période inconnue,attestée non datée,True,True,23.181,ouest,2,awmc
+awmc:1950:90,BAtlas71,,,False,période inconnue,attestée non datée,False,False,85.495,ouest,2,awmc
+awmc:1946:91,BAtlas71,,,False,période inconnue,attestée non datée,True,True,18.122,ouest,2,awmc
+awmc:1945:92,BAtlas71,,,False,période inconnue,attestée non datée,True,True,49.439,ouest,2,awmc
+awmc:1949:93,BAtlas71,,,False,période inconnue,attestée non datée,True,False,52.304,ouest,2,awmc
+awmc:2283:94,,,,False,période inconnue,attestée non datée,False,False,42.863,ouest,2,awmc
+awmc:1775:95,BAtlas76,,,False,période inconnue,attestée non datée,False,False,109.4,ouest,2,awmc
+awmc:1924:96,BAtlas71,,,False,période inconnue,attestée non datée,True,True,101.85,ouest,2,awmc
+awmc:1947:97,Batlas71,,,False,période inconnue,attestée non datée,False,False,88.226,ouest,2,awmc
+awmc:1944:98,BAtlas71,,,False,période inconnue,attestée non datée,True,False,34.628,ouest,2,awmc
+awmc:2285:99,,,,False,période inconnue,attestée non datée,False,True,35.59,ouest,2,awmc
+awmc:2284:100,,,,False,période inconnue,attestée non datée,True,True,95.459,ouest,2,awmc
+awmc:2016:101,BAtlas71,,,False,période inconnue,attestée non datée,False,False,45.683,ouest,2,awmc
+awmc:1798:102,BAtlas76,,,False,période inconnue,attestée non datée,False,False,108.301,ouest,2,awmc
+awmc:2281:103,,,,False,période inconnue,attestée non datée,False,False,12.665,ouest,2,awmc
+awmc:2280:104,,,,False,période inconnue,attestée non datée,False,False,67.727,ouest,2,awmc
+awmc:2279:105,,,,False,période inconnue,attestée non datée,False,False,120.044,ouest,2,awmc
+awmc:2295:106,,,,False,période inconnue,attestée non datée,False,False,48.831,ouest,2,awmc
+awmc:2294:107,,,,False,période inconnue,attestée non datée,False,False,254.296,ouest,2,awmc
+awmc:2277:108,,,,False,période inconnue,attestée non datée,False,True,212.933,ouest,2,awmc
+awmc:2278:109,,,,False,période inconnue,attestée non datée,False,True,52.594,ouest,2,awmc
+awmc:2275:110,,,,False,période inconnue,attestée non datée,False,True,29.43,ouest,2,awmc
+awmc:2273:111,,,,False,période inconnue,attestée non datée,False,True,23.025,ouest,2,awmc
+awmc:1948:112,BAtlas71,,,False,période inconnue,attestée non datée,True,False,6.102,ouest,2,awmc
+awmc:2286:113,,,,False,période inconnue,attestée non datée,True,True,16.579,ouest,2,awmc
+awmc:2282:114,BAtlas71,,,False,période inconnue,attestée non datée,False,False,16.877,ouest,2,awmc
+awmc:2287:115,,,,False,période inconnue,attestée non datée,True,False,16.037,ouest,2,awmc
+awmc:1943:116,BAtlas71,,,False,période inconnue,attestée non datée,False,False,30.146,ouest,2,awmc
+awmc:2288:117,,,,False,période inconnue,attestée non datée,False,False,12.962,ouest,2,awmc
+awmc:2015:118,BAtlas71,,,False,période inconnue,attestée non datée,True,False,6.05,ouest,2,awmc
+awmc:1925:119,BAtlas71,,,False,période inconnue,attestée non datée,False,True,19.378,ouest,2,awmc
+awmc:2012:120,BAtlas71,,,False,période inconnue,attestée non datée,False,False,7.493,ouest,2,awmc
+awmc:2014:121,BAtlas71,,,False,période inconnue,attestée non datée,False,False,12.666,ouest,2,awmc
+awmc:2289:122,,,,False,période inconnue,attestée non datée,False,True,25.535,ouest,2,awmc
+awmc:2013:123,BAtlas71,,,False,période inconnue,attestée non datée,True,False,14.416,ouest,2,awmc
+awmc:1942:124,BAtlas71,,,False,période inconnue,attestée non datée,False,False,13.174,ouest,2,awmc
+awmc:2293:125,,,,False,période inconnue,attestée non datée,False,False,10.891,ouest,2,awmc
+awmc:2017:126,BAtlas71,,,False,période inconnue,attestée non datée,False,False,93.812,ouest,2,awmc
+awmc:1941:127,BAtlas71,,,False,période inconnue,attestée non datée,False,False,49.989,ouest,2,awmc
+awmc:2290:128,,,,False,période inconnue,attestée non datée,False,False,101.594,ouest,2,awmc
+awmc:2291:129,,,,False,période inconnue,attestée non datée,True,False,24.829,ouest,2,awmc
+awmc:2292:130,,,,False,période inconnue,attestée non datée,,False,43.216,ouest,2,awmc
+awmc:1926:131,BAtlas71,,,False,période inconnue,attestée non datée,True,True,73.66,ouest,2,awmc
+awmc:2219:132,BAtlas_94,,,False,période inconnue,attestée non datée,False,True,28.419,centre,2,awmc
+awmc:2217:133,BAtlas_94,,,False,période inconnue,attestée non datée,True,True,13.46,centre,2,awmc
+awmc:2218:134,BAtlas_94,,,False,période inconnue,attestée non datée,False,True,32.472,centre,2,awmc
+awmc:2018:135,BAtlas71,,,False,période inconnue,attestée non datée,True,True,133.657,ouest,2,awmc
+awmc:2019:136,BAtlas71,,,False,période inconnue,attestée non datée,True,False,62.633,ouest,2,awmc
+awmc:1854:137,BAtlas69,,,False,période inconnue,attestée non datée,False,False,29.962,ouest,2,awmc
+awmc:1927:138,BAtlas71,,,False,période inconnue,attestée non datée,True,True,188.254,ouest,2,awmc
+awmc:1974:139,BAtlas69,,,False,période inconnue,attestée non datée,False,False,36.815,ouest,2,awmc
+awmc:1979:140,BAtlas69,,,False,période inconnue,attestée non datée,False,False,26.817,ouest,2,awmc
+awmc:1981:141,BAtlas69,,,False,période inconnue,attestée non datée,True,True,10.186,ouest,2,awmc
+awmc:2268:142,,,,False,période inconnue,attestée non datée,True,False,7.281,ouest,2,awmc
+awmc:1940:143,BAtlas71,,,False,période inconnue,attestée non datée,True,False,12.091,ouest,2,awmc
+awmc:2276:144,,,,False,période inconnue,attestée non datée,True,True,5.054,ouest,2,awmc
+awmc:1939:145,BAtlas71,,,False,période inconnue,attestée non datée,True,False,15.899,ouest,2,awmc
+awmc:2269:146,,,,False,période inconnue,attestée non datée,True,True,76.551,ouest,2,awmc
+awmc:2270:147,,,,False,période inconnue,attestée non datée,True,True,8.935,ouest,2,awmc
+awmc:2272:148,,,,False,période inconnue,attestée non datée,False,True,20.161,ouest,2,awmc
+awmc:2271:149,,,,False,période inconnue,attestée non datée,True,True,3.251,ouest,2,awmc
+awmc:2267:150,,,,False,période inconnue,attestée non datée,False,False,13.053,ouest,2,awmc
+awmc:1937:151,BAtlas71,,,False,période inconnue,attestée non datée,False,False,15.393,ouest,2,awmc
+awmc:2265:152,,,,False,période inconnue,attestée non datée,True,True,43.739,ouest,2,awmc
+awmc:2266:153,,,,False,période inconnue,attestée non datée,True,True,7.057,ouest,2,awmc
+awmc:1938:154,BAtlas71,,,False,période inconnue,attestée non datée,False,False,31.922,ouest,2,awmc
+awmc:1936:155,BAtlas71,,,False,période inconnue,attestée non datée,True,True,17.464,ouest,2,awmc
+awmc:2263:156,,,,False,période inconnue,attestée non datée,True,True,27.602,ouest,2,awmc
+awmc:1932:157,BAtlas71,,,False,période inconnue,attestée non datée,False,True,18.241,ouest,2,awmc
+awmc:2264:158,,,,False,période inconnue,attestée non datée,False,True,24.618,ouest,2,awmc
+awmc:2259:159,,,,False,période inconnue,attestée non datée,False,True,13.712,ouest,2,awmc
+awmc:2260:160,,,,False,période inconnue,attestée non datée,True,True,58.064,ouest,2,awmc
+awmc:1933:161,BAtlas71,,,False,période inconnue,attestée non datée,True,False,30.376,ouest,2,awmc
+awmc:2261:162,,,,False,période inconnue,attestée non datée,True,False,49.627,ouest,2,awmc
+awmc:1931:163,BAtlas71,,,False,période inconnue,attestée non datée,True,True,82.094,ouest,2,awmc
+awmc:2262:164,,,,False,période inconnue,attestée non datée,,True,10.433,ouest,2,awmc
+awmc:2258:165,BAtlas69,,,False,période inconnue,attestée non datée,True,False,12.821,ouest,2,awmc
+awmc:1930:166,BAtlas71,,,False,période inconnue,attestée non datée,True,False,21.298,ouest,2,awmc
+awmc:2031:167,BAtlas69,,,False,période inconnue,attestée non datée,True,False,16.152,ouest,2,awmc
+awmc:2022:168,BAtlas69,,,False,période inconnue,attestée non datée,True,True,94.863,ouest,2,awmc
+awmc:1935:169,BAtlas69,,,False,période inconnue,attestée non datée,True,True,77.515,ouest,2,awmc
+awmc:1855:170,BAtlas69,,,False,période inconnue,attestée non datée,False,False,15.829,ouest,2,awmc
+awmc:1928:171,BAtlas71,,,False,période inconnue,attestée non datée,True,True,64.235,ouest,2,awmc
+awmc:2233:172,BAmap69,,,False,période inconnue,attestée non datée,False,True,73.395,ouest,2,awmc
+awmc:2030:173,BAtlas69,,,False,période inconnue,attestée non datée,True,False,77.064,ouest,2,awmc
+awmc:2020:174,BAtrlas71,,,False,période inconnue,attestée non datée,True,False,68.775,ouest,2,awmc
+awmc:2033:175,BAtlas69,,,False,période inconnue,attestée non datée,True,False,2.886,ouest,2,awmc
+awmc:2023:176,BAtlas71,,,False,période inconnue,attestée non datée,True,True,67.484,ouest,2,awmc
+awmc:1853:177,BAtlas69,,,False,période inconnue,attestée non datée,False,False,53.4,ouest,2,awmc
+awmc:2029:178,BAtlas69,,,False,période inconnue,attestée non datée,True,False,46.522,ouest,2,awmc
+awmc:2032:179,BAtlas69,,,False,période inconnue,attestée non datée,False,False,42.31,ouest,2,awmc
+awmc:2026:180,BAtlas71,,,False,période inconnue,attestée non datée,False,True,15.501,ouest,2,awmc
+awmc:1934:181,BAtlas69,,,False,période inconnue,attestée non datée,True,True,136.817,ouest,2,awmc
+awmc:1929:182,BAtlas71,,,False,période inconnue,attestée non datée,False,True,39.466,ouest,2,awmc
+awmc:2025:183,BAtlas69,,,False,période inconnue,attestée non datée,True,True,28.129,ouest,2,awmc
+awmc:2021:184,BAtlas71,,,False,période inconnue,attestée non datée,False,False,20.754,ouest,2,awmc
+awmc:2024:185,BAtlas69,,,False,période inconnue,attestée non datée,True,True,67.656,ouest,2,awmc
+awmc:2036:186,BAtlas69,,,False,période inconnue,attestée non datée,True,True,19.829,ouest,2,awmc
+awmc:2027:187,BAtlas69,,,False,période inconnue,attestée non datée,False,True,55.846,ouest,2,awmc
+awmc:1851:188,BAtlas69,,,False,période inconnue,attestée non datée,True,False,5.18,ouest,2,awmc
+awmc:1852:189,BAtlas69,,,False,période inconnue,attestée non datée,True,False,3.02,ouest,2,awmc
+awmc:2028:190,BAtlas69,,,False,période inconnue,attestée non datée,True,True,12.64,ouest,2,awmc
+awmc:2034:191,BAtlas69,,,False,période inconnue,attestée non datée,True,False,26.662,ouest,2,awmc
+awmc:2038:192,BAtlas69,,,False,période inconnue,attestée non datée,True,False,33.305,ouest,2,awmc
+awmc:2039:193,BAtlas69,,,False,période inconnue,attestée non datée,False,False,11.367,ouest,2,awmc
+awmc:2037:194,BAtlas69,,,False,période inconnue,attestée non datée,False,True,39.533,ouest,2,awmc
+awmc:2040:195,BAtlas69,,,False,période inconnue,attestée non datée,True,False,17.041,ouest,2,awmc
+awmc:2035:196,BAtlas69,,,False,période inconnue,attestée non datée,False,False,13.504,ouest,2,awmc
+awmc:1952:197,BAtlas69,,,False,période inconnue,attestée non datée,True,False,45.748,ouest,2,awmc
+awmc:1953:198,BAtlas69,,,False,période inconnue,attestée non datée,True,False,39.273,ouest,2,awmc
+awmc:1969:199,BAtlas69,,,False,période inconnue,attestée non datée,True,False,5.599,ouest,2,awmc
+awmc:2041:200,BAtlas69,,,False,période inconnue,attestée non datée,False,False,7.151,ouest,2,awmc
+awmc:2042:201,BAtlas69,,,False,période inconnue,attestée non datée,True,False,4.333,ouest,2,awmc
+awmc:1111:202,BAtlas_37,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,19.376,ouest,2,awmc
+awmc:1605:203,BAtlas37,HRL,"hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,False,True,150.306,ouest,1,awmc
+awmc:1700:204,BAtlas77,,,False,période inconnue,attestée non datée,False,False,149.337,ouest,2,awmc
+awmc:1699:205,BAtlas77,,,False,période inconnue,attestée non datée,False,False,180.768,ouest,2,awmc
+awmc:1696:206,BAtlas77,,,False,période inconnue,attestée non datée,True,True,28.826,ouest,2,awmc
+awmc:1688:207,BAtlas77,,,False,période inconnue,attestée non datée,True,True,331.131,ouest,2,awmc
+awmc:1698:208,BAtlas77,,,False,période inconnue,attestée non datée,True,False,11.074,ouest,2,awmc
+awmc:1697:209,BAtlas77,,,False,période inconnue,attestée non datée,False,True,5.663,ouest,2,awmc
+awmc:1651:210,BAtlas73,,,False,période inconnue,attestée non datée,False,False,50.194,ouest,2,awmc
+awmc:1687:211,BAtlas75,,,False,période inconnue,attestée non datée,False,False,251.195,ouest,2,awmc
+awmc:1646:212,BAtlas73,,,False,période inconnue,attestée non datée,False,False,223.406,ouest,2,awmc
+awmc:1644:213,BAtlas73,,,False,période inconnue,attestée non datée,False,False,57.861,ouest,2,awmc
+awmc:1652:214,BAtlas73,,,False,période inconnue,attestée non datée,False,False,34.643,ouest,2,awmc
+awmc:1650:215,BAtlas73,,,False,période inconnue,attestée non datée,False,False,408.289,ouest,2,awmc
+awmc:1648:216,BAtlas73,,,False,période inconnue,attestée non datée,False,False,63.833,ouest,2,awmc
+awmc:1649:217,BAtlas73,,,False,période inconnue,attestée non datée,False,False,413.355,ouest,2,awmc
+awmc:1647:218,BAtlas73,,,False,période inconnue,attestée non datée,False,True,329.998,ouest,2,awmc
+awmc:1645:219,BAtlas73,,,False,période inconnue,attestée non datée,False,False,211.707,ouest,2,awmc
+awmc:1638:220,BAtlas73,,,False,période inconnue,attestée non datée,False,False,290.14,ouest,2,awmc
+awmc:1637:221,BAtlas73,,,False,période inconnue,attestée non datée,False,False,191.906,ouest,2,awmc
+awmc:1641:222,BAtlas40,,,False,période inconnue,attestée non datée,True,True,6.042,ouest,2,awmc
+awmc:1639:223,BAtlas73,,,False,période inconnue,attestée non datée,False,True,165.994,ouest,2,awmc
+awmc:2800:224,BAtlas37,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,26.105,ouest,2,awmc
+awmc:2799:225,BAtlas37,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,74.661,ouest,2,awmc
+awmc:2811:226,BAtlas_38,ACHRL,"archaic,classical,hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,False,False,162.559,ouest,1,awmc
+awmc:1614:227,BAtlas38,,,False,période inconnue,attestée non datée,False,False,51.528,ouest,2,awmc
+awmc:2805:228,BAtlas38,,,False,période inconnue,attestée non datée,False,False,205.809,ouest,2,awmc
+awmc:1112:229,BAtlas37,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,121.004,ouest,2,awmc
+awmc:1613:230,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,214.667,ouest,2,awmc
+awmc:1611:231,BAtlas37,,,False,période inconnue,attestée non datée,False,True,120.837,ouest,2,awmc
+awmc:2802:232,BAtlas38,ACHRL,"archaic,classical,hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,True,True,174.019,ouest,1,awmc
+awmc:1618:233,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,154.776,ouest,2,awmc
+awmc:1615:234,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,79.324,ouest,2,awmc
+awmc:1615:235,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,270.602,ouest,2,awmc
+awmc:2807:236,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,82.993,ouest,2,awmc
+awmc:2803:237,BAtlas_38,,,False,période inconnue,attestée non datée,,True,13.425,ouest,2,awmc
+awmc:1616:238,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,93.209,ouest,2,awmc
+awmc:2801:239,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,104.108,ouest,2,awmc
+awmc:2804:240,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,25.907,ouest,2,awmc
+awmc:1617:241,Batlas38,ACHRL,"archaic,classical,hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,False,False,119.857,ouest,1,awmc
+awmc:1619:242,BAtlas38,ACHRL,"archaic,classical,hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,True,True,108.372,ouest,1,awmc
+awmc:2806:243,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,80.875,ouest,2,awmc
+awmc:2809:244,BAtlas38,,,False,période inconnue,attestée non datée,False,True,45.138,ouest,2,awmc
+awmc:1620:245,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,119.808,ouest,2,awmc
+awmc:1621:246,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,50.425,ouest,2,awmc
+awmc:1622:247,BAtlas38,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,100.517,ouest,2,awmc
+awmc:1630:248,BAtlas38,,,False,période inconnue,attestée non datée,True,True,19.373,ouest,2,awmc
+awmc:1627:249,BAtlas38,,,False,période inconnue,attestée non datée,False,False,16.304,ouest,2,awmc
+awmc:1626:250,BAtlas38,,,False,période inconnue,attestée non datée,False,False,11.603,ouest,2,awmc
+awmc:1623:251,BAtlas38,,,False,période inconnue,attestée non datée,True,True,74.857,ouest,2,awmc
+awmc:1625:252,BAtlas38,CHRL,"classical,hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,False,False,13.862,ouest,1,awmc
+awmc:2810:253,BAtlas38,CHRL,"classical,hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,False,False,12.445,ouest,1,awmc
+awmc:1640:254,BAtlas73,,,False,période inconnue,attestée non datée,False,True,120.251,ouest,2,awmc
+awmc:1636:255,BAtlas73,,,False,période inconnue,attestée non datée,True,True,6.7,ouest,2,awmc
+awmc:1634:256,BAtlas73,,,False,période inconnue,attestée non datée,False,True,136.559,ouest,2,awmc
+awmc:1635:257,BAtlas73,,,False,période inconnue,attestée non datée,False,True,139.715,ouest,2,awmc
+awmc:1633:258,BAtlas73,,,False,période inconnue,attestée non datée,True,True,5.106,ouest,2,awmc
+awmc:1632:259,BAtlas73,,,False,période inconnue,attestée non datée,False,True,59.256,ouest,2,awmc
+awmc:1631:260,BAtlas38,,,False,période inconnue,attestée non datée,True,True,4.522,ouest,2,awmc
+awmc:1629:261,BAtlas38,RL?,"late-antique,roman",True,postérieure seulement,attestée à une autre époque,False,True,59.681,ouest,2,awmc
+awmc:1628:262,BAtlas38,ACHRL,"archaic,classical,hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,False,True,69.913,ouest,1,awmc
+awmc:2214:263,BAtlas_60,HR,"hellenistic-republican,roman",False,compatible,attestée à l'époque,True,True,5.517,ouest,1,awmc
+awmc:1643:264,BAtlas73,,,False,période inconnue,attestée non datée,False,True,127.91,ouest,2,awmc
+awmc:2296:265,,,,False,période inconnue,attestée non datée,False,False,463.775,ouest,2,awmc
+awmc:1642:266,BAtlas73,,,False,période inconnue,attestée non datée,False,True,335.033,ouest,2,awmc
+awmc:268:267,BAmap65,,,False,période inconnue,attestée non datée,True,False,5.719,ouest,2,awmc
+awmc:269:268,BAmap65,,,False,période inconnue,attestée non datée,False,False,4.53,ouest,2,awmc
+awmc:267:269,BAmap65,,,False,période inconnue,attestée non datée,True,False,92.346,ouest,2,awmc
+awmc:2699:270,BAtlas_65,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,13.616,ouest,2,awmc
+awmc:266:271,BAmap65,,,False,période inconnue,attestée non datée,True,False,13.872,ouest,2,awmc
+awmc:273:272,,,,False,période inconnue,attestée non datée,True,False,11.41,ouest,2,awmc
+awmc:2700:273,BAtlas_65,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,11.257,ouest,2,awmc
+awmc:1624:274,BAtlas38,,,False,période inconnue,attestée non datée,False,False,20.853,ouest,2,awmc
+awmc:2808:275,BAtlas38,ACHRL,"archaic,classical,hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,True,True,12.767,ouest,1,awmc
+awmc:2213:276,BAtlas_54,H,hellenistic-republican,False,compatible,attestée à l'époque,False,True,15.343,ouest,1,awmc
+awmc:566:277,BAtlas_54,H,hellenistic-republican,False,compatible,attestée à l'époque,False,False,2.514,ouest,1,awmc
+awmc:566:278,BAtlas_54,H,hellenistic-republican,False,compatible,attestée à l'époque,False,False,17.742,ouest,1,awmc
+awmc:566:279,BAtlas_54,H,hellenistic-republican,False,compatible,attestée à l'époque,False,False,1.855,ouest,1,awmc
+awmc:561:280,BAtlas_54,,,False,période inconnue,attestée non datée,False,False,3.292,ouest,2,awmc
+awmc:2678:281,BAtlas_54,C,classical,False,compatible,attestée à l'époque,False,False,2.915,ouest,1,awmc
+awmc:559:282,BAtlas_54,,,False,période inconnue,attestée non datée,False,True,2.824,ouest,2,awmc
+awmc:560:283,BAtlas_54,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,4.103,ouest,2,awmc
+awmc:230:284,BAtlas_54,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,26.014,ouest,2,awmc
+awmc:562:285,BAtlas_54,,,False,période inconnue,attestée non datée,False,False,5.857,ouest,2,awmc
+awmc:2701:286,BAmap65,,,False,période inconnue,attestée non datée,True,False,46.153,ouest,2,awmc
+awmc:271:287,BAmap65,,,False,période inconnue,attestée non datée,True,False,48.128,ouest,2,awmc
+awmc:265:288,BAmap65,,,False,période inconnue,attestée non datée,True,False,96.248,ouest,2,awmc
+awmc:270:289,BAmap65,,,False,période inconnue,attestée non datée,True,False,107.767,ouest,2,awmc
+awmc:263:290,,,,False,période inconnue,attestée non datée,False,False,24.478,ouest,2,awmc
+awmc:188:291,BAmap65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,62.846,ouest,2,awmc
+awmc:272:292,BAtlas65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,49.742,ouest,2,awmc
+awmc:264:293,,,,False,période inconnue,attestée non datée,False,False,12.811,ouest,2,awmc
+awmc:262:294,,,,False,période inconnue,attestée non datée,False,False,60.528,ouest,2,awmc
+awmc:261:295,,,,False,période inconnue,attestée non datée,False,True,16.505,ouest,2,awmc
+awmc:2215:296,BAtlas_60,RL?,"late-antique,roman",True,postérieure seulement,attestée à une autre époque,False,False,15.087,ouest,2,awmc
+awmc:2228:297,BAmap61,H?R?,"hellenistic-republican,roman",True,compatible,attestée à l'époque,False,False,88.387,ouest,1,awmc
+awmc:2232:298,BAmap61,H?R,"hellenistic-republican,roman",True,compatible,attestée à l'époque,True,False,17.117,ouest,1,awmc
+awmc:2227:299,BAmap61,H?R,"hellenistic-republican,roman",True,compatible,attestée à l'époque,False,False,13.437,ouest,1,awmc
+awmc:2227:300,BAmap61,H?R,"hellenistic-republican,roman",True,compatible,attestée à l'époque,False,False,26.133,ouest,1,awmc
+awmc:2227:301,BAmap61,H?R,"hellenistic-republican,roman",True,compatible,attestée à l'époque,False,False,11.683,ouest,1,awmc
+awmc:2226:302,BAmap61,,,False,période inconnue,attestée non datée,False,False,30.49,ouest,2,awmc
+awmc:2687:303,BAmap61,CR,"classical,roman",False,compatible,attestée à l'époque,False,False,11.193,ouest,1,awmc
+awmc:2225:304,BAmap61,R?L,"late-antique,roman",True,postérieure seulement,attestée à une autre époque,False,False,45.982,ouest,2,awmc
+awmc:2688:305,BAmap61,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,16.832,ouest,2,awmc
+awmc:2689:306,BAmap61,A,archaic,False,antérieure seulement,attestée à une autre époque,False,False,17.959,ouest,2,awmc
+awmc:2224:307,BAmap61,,,False,période inconnue,attestée non datée,False,False,29.144,ouest,2,awmc
+awmc:1978:308,BAtlas69,,,False,période inconnue,attestée non datée,False,False,23.241,ouest,2,awmc
+awmc:1975:309,BAtlas69,,,False,période inconnue,attestée non datée,True,False,5.03,ouest,2,awmc
+awmc:1977:310,BAtlas69,,,False,période inconnue,attestée non datée,True,False,13.36,ouest,2,awmc
+awmc:1976:311,BAtlas69,,,False,période inconnue,attestée non datée,False,False,24.869,ouest,2,awmc
+awmc:1980:312,BAtlas69,,,False,période inconnue,attestée non datée,False,False,52.499,ouest,2,awmc
+awmc:1967:313,BAtlas69,,,False,période inconnue,attestée non datée,True,False,6.958,ouest,2,awmc
+awmc:1966:314,BAtlas69,,,False,période inconnue,attestée non datée,False,False,27.545,ouest,2,awmc
+awmc:1965:315,BAtlas69,,,False,période inconnue,attestée non datée,True,False,5.217,ouest,2,awmc
+awmc:1964:316,BAtlas69,,,False,période inconnue,attestée non datée,True,False,4.109,ouest,2,awmc
+awmc:1970:317,BAtlas69,,,False,période inconnue,attestée non datée,True,False,5.699,ouest,2,awmc
+awmc:2274:318,,,,False,période inconnue,attestée non datée,,True,22.639,ouest,2,awmc
+awmc:2257:319,,,,False,période inconnue,attestée non datée,False,True,3.62,ouest,2,awmc
+awmc:2256:320,,,,False,période inconnue,attestée non datée,False,True,3.349,ouest,2,awmc
+awmc:1858:321,BAtlas72,,,False,période inconnue,attestée non datée,True,True,26.954,ouest,2,awmc
+awmc:1857:322,BAtlas72,,,False,période inconnue,attestée non datée,False,True,22.984,ouest,2,awmc
+awmc:1872:323,BAtlas72,,,False,période inconnue,attestée non datée,True,False,53.434,ouest,2,awmc
+awmc:1873:324,BAtlas72,,,False,période inconnue,attestée non datée,True,False,9.32,ouest,2,awmc
+awmc:1856:325,BAtlas72,,,False,période inconnue,attestée non datée,True,True,22.975,ouest,2,awmc
+awmc:1859:326,BAtlas72,,,False,période inconnue,attestée non datée,False,True,179.812,ouest,2,awmc
+awmc:1871:327,BAtlas72,,,False,période inconnue,attestée non datée,True,False,40.122,ouest,2,awmc
+awmc:1951:328,BAtlas69,,,False,période inconnue,attestée non datée,False,False,36.695,ouest,2,awmc
+awmc:1954:329,BAtlas69,,,False,période inconnue,attestée non datée,False,False,13.007,ouest,2,awmc
+awmc:1968:330,BAtlas69,,,False,période inconnue,attestée non datée,False,False,17.68,ouest,2,awmc
+awmc:1955:331,BAtlas69,,,False,période inconnue,attestée non datée,True,False,80.327,ouest,2,awmc
+awmc:1957:332,BAtlas69,,,False,période inconnue,attestée non datée,False,False,47.581,ouest,2,awmc
+awmc:1956:333,BAtlas69,,,False,période inconnue,attestée non datée,False,False,61.593,ouest,2,awmc
+awmc:1958:334,BAtlas69,,,False,période inconnue,attestée non datée,True,True,141.833,ouest,2,awmc
+awmc:1962:335,BAtlas69,,,False,période inconnue,attestée non datée,False,False,49.415,ouest,2,awmc
+awmc:1960:336,BAtlas69,,,False,période inconnue,attestée non datée,True,False,9.097,ouest,2,awmc
+awmc:1959:337,BAtlas69,,,False,période inconnue,attestée non datée,False,False,38.649,ouest,2,awmc
+awmc:1963:338,BAtlas69,,,False,période inconnue,attestée non datée,False,False,38.264,ouest,2,awmc
+awmc:1971:339,Batlas69,,,False,période inconnue,attestée non datée,True,True,118.203,ouest,2,awmc
+awmc:1973:340,BAtlas69,,,False,période inconnue,attestée non datée,False,False,53.287,ouest,2,awmc
+awmc:1972:341,BAtlas69,,,False,période inconnue,attestée non datée,True,False,53.65,ouest,2,awmc
+awmc:440:342,BAmap68,,,False,période inconnue,attestée non datée,False,True,17.036,ouest,2,awmc
+awmc:425:343,BAmap68,,,False,période inconnue,attestée non datée,False,True,21.682,ouest,2,awmc
+awmc:442:344,BAmap68,,,False,période inconnue,attestée non datée,True,True,14.248,ouest,2,awmc
+awmc:439:345,BAmap68,,,False,période inconnue,attestée non datée,True,False,30.681,ouest,2,awmc
+awmc:441:346,BAmap68,,,False,période inconnue,attestée non datée,False,True,27.189,ouest,2,awmc
+awmc:423:347,BAmap68,,,False,période inconnue,attestée non datée,True,True,13.184,ouest,2,awmc
+awmc:438:348,BAmap68,,,False,période inconnue,attestée non datée,False,False,202.335,ouest,2,awmc
+awmc:454:349,BAmap68,,,False,période inconnue,attestée non datée,False,False,77.606,ouest,2,awmc
+awmc:426:350,BAmap68,,,False,période inconnue,attestée non datée,False,True,33.987,ouest,2,awmc
+awmc:443:351,BAmap68,,,False,période inconnue,attestée non datée,True,True,53.471,ouest,2,awmc
+awmc:446:352,BAmap68,,,False,période inconnue,attestée non datée,True,True,13.567,ouest,2,awmc
+awmc:424:353,BAmap68,,,False,période inconnue,attestée non datée,True,True,12.666,ouest,2,awmc
+awmc:445:354,BAmap68,,,False,période inconnue,attestée non datée,False,True,19.833,ouest,2,awmc
+awmc:455:355,BAmap68,,,False,période inconnue,attestée non datée,False,True,23.315,ouest,2,awmc
+awmc:444:356,BAmap68,,,False,période inconnue,attestée non datée,False,True,86.915,ouest,2,awmc
+awmc:456:357,BAmap68,,,False,période inconnue,attestée non datée,True,True,12.437,ouest,2,awmc
+awmc:1961:358,BAtlas69,,,False,période inconnue,attestée non datée,False,False,29.221,ouest,2,awmc
+awmc:422:359,BAmap68,,,False,période inconnue,attestée non datée,True,True,31.604,ouest,2,awmc
+awmc:421:360,BAmap68,,,False,période inconnue,attestée non datée,False,True,23.901,ouest,2,awmc
+awmc:420:361,BAmap68,,,False,période inconnue,attestée non datée,True,True,24.473,ouest,2,awmc
+awmc:427:362,BAmap68,,,False,période inconnue,attestée non datée,False,True,221.782,ouest,2,awmc
+awmc:419:363,BAmap68,,,False,période inconnue,attestée non datée,False,True,188.453,ouest,2,awmc
+awmc:418:364,BAmap68,,,False,période inconnue,attestée non datée,True,True,10.216,ouest,2,awmc
+awmc:123:365,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,8.35,ouest,2,awmc
+awmc:115:366,,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,15.802,ouest,2,awmc
+awmc:116:367,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,41.765,ouest,2,awmc
+awmc:1861:368,BAtlas72,,,False,période inconnue,attestée non datée,False,False,22.096,ouest,2,awmc
+awmc:1860:369,BAtlas72,,,False,période inconnue,attestée non datée,False,True,16.442,ouest,2,awmc
+awmc:1874:370,BAtlas72,,,False,période inconnue,attestée non datée,False,False,46.76,ouest,2,awmc
+awmc:1862:371,BAtlas69,,,False,période inconnue,attestée non datée,False,True,45.036,ouest,2,awmc
+awmc:1864:372,BAtlas72,,,False,période inconnue,attestée non datée,True,True,15.779,ouest,2,awmc
+awmc:1863:373,BAtlas72,,,False,période inconnue,attestée non datée,True,True,16.91,ouest,2,awmc
+awmc:1870:374,BAtlas72,,,False,période inconnue,attestée non datée,False,True,18.081,ouest,2,awmc
+awmc:1869:375,BAtlas72,,,False,période inconnue,attestée non datée,True,True,28.225,ouest,2,awmc
+awmc:1865:376,BAtlas72,,,False,période inconnue,attestée non datée,False,True,63.804,ouest,2,awmc
+awmc:1867:377,BAtlas72,,,False,période inconnue,attestée non datée,False,True,57.906,ouest,2,awmc
+awmc:453:378,BAmap68,,,False,période inconnue,attestée non datée,False,True,75.958,ouest,2,awmc
+awmc:457:379,BAmap68,,,False,période inconnue,attestée non datée,False,True,57.586,ouest,2,awmc
+awmc:452:380,BAmap68,,,False,période inconnue,attestée non datée,True,True,28.358,ouest,2,awmc
+awmc:436:381,BAmap68,,,False,période inconnue,attestée non datée,False,True,108.284,ouest,2,awmc
+awmc:458:382,BAmap68,,,False,période inconnue,attestée non datée,False,False,5.719,ouest,2,awmc
+awmc:447:383,BAmap68,,,False,période inconnue,attestée non datée,False,False,217.351,ouest,2,awmc
+awmc:437:384,BAmap68,,,False,période inconnue,attestée non datée,False,True,95.211,ouest,2,awmc
+awmc:435:385,BAmap68,,,False,période inconnue,attestée non datée,False,True,55.335,ouest,2,awmc
+awmc:449:386,BAmap68,,,False,période inconnue,attestée non datée,False,False,25.566,ouest,2,awmc
+awmc:459:387,BAmap68,,,False,période inconnue,attestée non datée,True,True,124.046,ouest,2,awmc
+awmc:450:388,BAmap68,,,False,période inconnue,attestée non datée,False,False,54.657,ouest,2,awmc
+awmc:433:389,BAmap68,,,False,période inconnue,attestée non datée,False,True,87.6,ouest,2,awmc
+awmc:448:390,,,,False,période inconnue,attestée non datée,False,False,78.884,ouest,2,awmc
+awmc:432:391,BAmap68,,,False,période inconnue,attestée non datée,False,False,7.569,ouest,2,awmc
+awmc:428:392,BAmap68,,,False,période inconnue,attestée non datée,False,True,1.96,ouest,2,awmc
+awmc:451:393,BAmap68,,,False,période inconnue,attestée non datée,False,True,90.936,ouest,2,awmc
+awmc:430:394,BAmap68,,,False,période inconnue,attestée non datée,True,False,6.241,ouest,2,awmc
+awmc:460:395,BAmap68,,,False,période inconnue,attestée non datée,True,True,87.953,ouest,2,awmc
+awmc:429:396,BAmap68,,,False,période inconnue,attestée non datée,True,True,20.46,ouest,2,awmc
+awmc:431:397,BAmap68,,,False,période inconnue,attestée non datée,False,False,6.765,ouest,2,awmc
+awmc:1875:398,BAtlas72,,,False,période inconnue,attestée non datée,True,False,27.979,ouest,2,awmc
+awmc:1868:399,BAtlas72,,,False,période inconnue,attestée non datée,False,False,10.062,ouest,2,awmc
+awmc:1878:400,BAtlas72,,,False,période inconnue,attestée non datée,False,False,16.444,ouest,2,awmc
+awmc:1866:401,BAtlas72,,,False,période inconnue,attestée non datée,True,True,10.166,ouest,2,awmc
+awmc:1877:402,BAtlas72,,,False,période inconnue,attestée non datée,False,False,68.758,ouest,2,awmc
+awmc:1876:403,BAtlas72,,,False,période inconnue,attestée non datée,False,False,51.238,ouest,2,awmc
+awmc:360:404,BAmap66,,,False,période inconnue,attestée non datée,True,False,4.907,ouest,2,awmc
+awmc:362:405,BAmap66,,,False,période inconnue,attestée non datée,False,False,6.51,ouest,2,awmc
+awmc:363:406,BAmap66,,,False,période inconnue,attestée non datée,True,False,8.576,ouest,2,awmc
+awmc:364:407,BAmap66,,,False,période inconnue,attestée non datée,False,False,37.186,ouest,2,awmc
+awmc:365:408,BAmap66,,,False,période inconnue,attestée non datée,False,False,46.337,ouest,2,awmc
+awmc:359:409,BAmap66,,,False,période inconnue,attestée non datée,False,False,94.053,ouest,2,awmc
+awmc:361:410,,,,False,période inconnue,attestée non datée,False,False,91.692,ouest,2,awmc
+awmc:367:411,,,,False,période inconnue,attestée non datée,True,False,5.735,ouest,2,awmc
+awmc:366:412,BAmap66,,,False,période inconnue,attestée non datée,True,False,75.721,ouest,2,awmc
+awmc:368:413,BAmap66,,,False,période inconnue,attestée non datée,False,False,123.615,ouest,2,awmc
+awmc:372:414,BAmap66,,,False,période inconnue,attestée non datée,False,False,72.541,ouest,2,awmc
+awmc:371:415,BAmap66,,,False,période inconnue,attestée non datée,False,False,48.727,ouest,2,awmc
+awmc:369:416,BAmap66,,,False,période inconnue,attestée non datée,True,False,8.724,ouest,2,awmc
+awmc:370:417,BAmap66,,,False,période inconnue,attestée non datée,True,False,4.748,ouest,2,awmc
+awmc:434:418,BAmap68,,,False,période inconnue,attestée non datée,False,True,1.929,ouest,2,awmc
+awmc:120:419,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,20.993,ouest,2,awmc
+awmc:117:420,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,10.28,ouest,2,awmc
+awmc:119:421,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,28.642,ouest,2,awmc
+awmc:124:422,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,29.074,ouest,2,awmc
+awmc:118:423,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,36.954,ouest,2,awmc
+awmc:121:424,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,13.33,ouest,2,awmc
+awmc:277:425,BAmap67,,,False,période inconnue,attestée non datée,False,True,66.486,ouest,2,awmc
+awmc:280:426,BAmap67,,,False,période inconnue,attestée non datée,False,True,143.517,ouest,2,awmc
+awmc:279:427,BAmap67,,,False,période inconnue,attestée non datée,False,True,209.388,ouest,2,awmc
+awmc:114:428,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,38.894,ouest,2,awmc
+awmc:111:429,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,123.926,ouest,2,awmc
+awmc:383:430,BAmap66,,,False,période inconnue,attestée non datée,True,True,4.435,ouest,2,awmc
+awmc:113:431,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,23.472,ouest,2,awmc
+awmc:391:432,BAmap66,,,False,période inconnue,attestée non datée,False,True,54.99,ouest,2,awmc
+awmc:393:433,BAmap66,,,False,période inconnue,attestée non datée,False,False,62.935,ouest,2,awmc
+awmc:112:434,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,20.87,ouest,2,awmc
+awmc:389:435,BAmap66,,,False,période inconnue,attestée non datée,False,True,21.108,ouest,2,awmc
+awmc:382:436,BAmap66,,,False,période inconnue,attestée non datée,True,True,6.271,ouest,2,awmc
+awmc:388:437,BAmap66,,,False,période inconnue,attestée non datée,False,True,6.426,ouest,2,awmc
+awmc:122:438,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,137.023,ouest,2,awmc
+awmc:276:439,BAmap67,,,False,période inconnue,attestée non datée,False,True,35.05,ouest,2,awmc
+awmc:278:440,BAmap67,,,False,période inconnue,attestée non datée,False,True,99.2,ouest,2,awmc
+awmc:312:441,BAmap89,,,False,période inconnue,attestée non datée,False,True,95.617,ouest,2,awmc
+awmc:125:442,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,105.286,ouest,2,awmc
+awmc:303:443,BAmap67,,,False,période inconnue,attestée non datée,False,True,10.297,ouest,2,awmc
+awmc:302:444,BAmap67,,,False,période inconnue,attestée non datée,False,True,62.0,ouest,2,awmc
+awmc:283:445,BAmap67,,,False,période inconnue,attestée non datée,False,False,42.472,ouest,2,awmc
+awmc:315:446,BAmap89,,,False,période inconnue,attestée non datée,False,True,4.771,centre,2,awmc
+awmc:314:447,BAmap89,,,False,période inconnue,attestée non datée,False,True,8.219,centre,2,awmc
+awmc:392:448,BAmap66,,,False,période inconnue,attestée non datée,True,False,17.915,ouest,2,awmc
+awmc:357:449,BAmap66,L,late-antique,False,postérieure seulement,attestée à une autre époque,False,False,80.296,ouest,2,awmc
+awmc:358:450,BAmap66,,,False,période inconnue,attestée non datée,True,False,3.311,ouest,2,awmc
+awmc:373:451,BAmap66,,,False,période inconnue,attestée non datée,False,False,122.635,ouest,2,awmc
+awmc:356:452,BAmap66,,,False,période inconnue,attestée non datée,False,False,97.689,ouest,2,awmc
+awmc:346:453,BAmap65,,,False,période inconnue,attestée non datée,True,False,3.272,ouest,2,awmc
+awmc:347:454,BAmap65,,,False,période inconnue,attestée non datée,True,False,4.372,ouest,2,awmc
+awmc:349:455,BAmap66,,,False,période inconnue,attestée non datée,True,True,8.321,ouest,2,awmc
+awmc:352:456,BAmap66,,,False,période inconnue,attestée non datée,False,True,14.078,ouest,2,awmc
+awmc:350:457,BAmap66,,,False,période inconnue,attestée non datée,True,True,23.958,ouest,2,awmc
+awmc:281:458,BAmap67,,,False,période inconnue,attestée non datée,False,True,46.548,ouest,2,awmc
+awmc:282:459,BAmap67,,,False,période inconnue,attestée non datée,False,True,75.826,ouest,2,awmc
+awmc:128:460,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,108.494,ouest,2,awmc
+awmc:300:461,Bamap67,,,False,période inconnue,attestée non datée,True,True,3.845,ouest,2,awmc
+awmc:301:462,BAmap67,,,False,période inconnue,attestée non datée,False,True,18.06,ouest,2,awmc
+awmc:299:463,Bamap67,,,False,période inconnue,attestée non datée,False,False,5.195,ouest,2,awmc
+awmc:110:464,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,254.69,ouest,2,awmc
+awmc:313:465,BAmap89,,,False,période inconnue,attestée non datée,False,True,300.172,centre,2,awmc
+awmc:284:466,BAmap67,,,False,période inconnue,attestée non datée,False,False,39.961,ouest,2,awmc
+awmc:107:467,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,33.258,ouest,2,awmc
+awmc:390:468,BAmap66,,,False,période inconnue,attestée non datée,False,True,55.241,ouest,2,awmc
+awmc:381:469,BAmap66,,,False,période inconnue,attestée non datée,True,True,15.364,ouest,2,awmc
+awmc:108:470,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,48.286,ouest,2,awmc
+awmc:105:471,,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,35.914,ouest,2,awmc
+awmc:109:472,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,10.728,ouest,2,awmc
+awmc:387:473,BAmap66,,,False,période inconnue,attestée non datée,False,True,14.269,ouest,2,awmc
+awmc:106:474,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,24.649,ouest,2,awmc
+awmc:380:475,BAmap66,,,False,période inconnue,attestée non datée,True,True,35.225,ouest,2,awmc
+awmc:386:476,BAmap66,,,False,période inconnue,attestée non datée,False,True,17.983,ouest,2,awmc
+awmc:385:477,BAmpa66,,,False,période inconnue,attestée non datée,False,True,19.405,ouest,2,awmc
+awmc:353:478,BAmap66,,,False,période inconnue,attestée non datée,False,True,78.278,ouest,2,awmc
+awmc:374:479,BAmap66,,,False,période inconnue,attestée non datée,False,False,32.134,ouest,2,awmc
+awmc:1766:480,BA_66,,,False,période inconnue,attestée non datée,False,False,2.022,ouest,2,awmc
+awmc:348:481,BAmap66,,,False,période inconnue,attestée non datée,True,True,78.892,ouest,2,awmc
+awmc:379:482,BAmap66,,,False,période inconnue,attestée non datée,True,True,8.238,ouest,2,awmc
+awmc:354:483,BAmap66,,,False,période inconnue,attestée non datée,True,False,10.757,ouest,2,awmc
+awmc:377:484,BAmap66,,,False,période inconnue,attestée non datée,False,True,36.595,ouest,2,awmc
+awmc:351:485,BAmap66,,,False,période inconnue,attestée non datée,True,True,61.186,ouest,2,awmc
+awmc:355:486,BAmap66,,,False,période inconnue,attestée non datée,False,False,6.796,ouest,2,awmc
+awmc:343:487,BAmap65,,,False,période inconnue,attestée non datée,False,False,11.428,ouest,2,awmc
+awmc:285:488,BAmap67,,,False,période inconnue,attestée non datée,False,False,83.031,ouest,2,awmc
+awmc:286:489,BAmap67,,,False,période inconnue,attestée non datée,False,False,14.322,ouest,2,awmc
+awmc:292:490,BAmap67,,,False,période inconnue,attestée non datée,False,True,13.383,ouest,2,awmc
+awmc:291:491,BAmap67,,,False,période inconnue,attestée non datée,True,True,4.637,ouest,2,awmc
+awmc:293:492,BAmap67,,,False,période inconnue,attestée non datée,False,True,20.491,ouest,2,awmc
+awmc:126:493,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,109.854,ouest,2,awmc
+awmc:127:494,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,9.873,ouest,2,awmc
+awmc:289:495,,,,False,période inconnue,attestée non datée,False,False,101.656,ouest,2,awmc
+awmc:298:496,BAmap67,,,False,période inconnue,attestée non datée,False,False,74.449,ouest,2,awmc
+awmc:287:497,BAmap67,,,False,période inconnue,attestée non datée,False,False,78.528,ouest,2,awmc
+awmc:384:498,BAmap66,,,False,période inconnue,attestée non datée,False,False,36.907,ouest,2,awmc
+awmc:378:499,BAmap66,,,False,période inconnue,attestée non datée,True,True,12.247,ouest,2,awmc
+awmc:344:500,BAmap65,,,False,période inconnue,attestée non datée,True,False,12.762,ouest,2,awmc
+awmc:375:501,BAmap66,,,False,période inconnue,attestée non datée,False,True,115.669,ouest,2,awmc
+awmc:193:502,BAmap65,,,False,période inconnue,attestée non datée,False,True,74.994,ouest,2,awmc
+awmc:340:503,Bamap65,,,False,période inconnue,attestée non datée,False,True,39.486,ouest,2,awmc
+awmc:376:504,BAmap66,,,False,période inconnue,attestée non datée,False,True,48.179,ouest,2,awmc
+awmc:192:505,BAmap65,,,False,période inconnue,attestée non datée,True,True,103.428,ouest,2,awmc
+awmc:341:506,BAmap65,,,False,période inconnue,attestée non datée,False,False,34.786,ouest,2,awmc
+awmc:396:507,BAmap66,,,False,période inconnue,attestée non datée,False,False,26.537,ouest,2,awmc
+awmc:2704:508,BAmap65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,20.34,ouest,2,awmc
+awmc:163:509,BAmap65,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,13.179,ouest,2,awmc
+awmc:2697:510,BAmap65,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,15.904,ouest,2,awmc
+awmc:184:511,BAmap65,,,False,période inconnue,attestée non datée,True,False,32.846,ouest,2,awmc
+awmc:2702:512,BAmap65,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,10.758,ouest,2,awmc
+awmc:2698:513,,,,False,période inconnue,attestée non datée,True,True,46.983,ouest,2,awmc
+awmc:185:514,BAmap65,,,False,période inconnue,attestée non datée,False,False,10.822,ouest,2,awmc
+awmc:187:515,BAmap65,,,False,période inconnue,attestée non datée,False,False,3.457,ouest,2,awmc
+awmc:164:516,BAmap65,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,17.153,ouest,2,awmc
+awmc:169:517,BAmap65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,122.839,ouest,2,awmc
+awmc:186:518,BAmap65,,,False,période inconnue,attestée non datée,False,False,3.541,ouest,2,awmc
+awmc:182:519,BAtlas_65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,38.314,ouest,2,awmc
+awmc:275:520,BAmp65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,17.441,ouest,2,awmc
+awmc:168:521,BAmap65,,,False,période inconnue,attestée non datée,False,True,10.236,ouest,2,awmc
+awmc:167:522,BAmap65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,31.431,ouest,2,awmc
+awmc:183:523,BAtlas65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,120.225,ouest,2,awmc
+awmc:165:524,BAmap65,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,41.038,ouest,2,awmc
+awmc:345:525,BAmap65,,,False,période inconnue,attestée non datée,True,False,40.122,ouest,2,awmc
+awmc:2222:526,BAmap61,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,156.37,ouest,2,awmc
+awmc:274:527,BAma65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,226.026,ouest,2,awmc
+awmc:166:528,BAmap65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,23.847,ouest,2,awmc
+awmc:170:529,BAtlas65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,33.136,ouest,2,awmc
+awmc:174:530,BAmap65,,,False,période inconnue,attestée non datée,True,False,11.464,ouest,2,awmc
+awmc:181:531,BAmap65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,41.983,ouest,2,awmc
+awmc:172:532,BAmap65,,,False,période inconnue,attestée non datée,False,False,30.184,ouest,2,awmc
+awmc:173:533,BAmap65,,,False,période inconnue,attestée non datée,False,False,19.531,ouest,2,awmc
+awmc:180:534,BAmap65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,27.045,ouest,2,awmc
+awmc:175:535,BAmap65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,12.452,ouest,2,awmc
+awmc:190:536,BAmap65,,,False,période inconnue,attestée non datée,False,False,17.333,ouest,2,awmc
+awmc:260:537,,,,False,période inconnue,attestée non datée,False,False,24.023,ouest,2,awmc
+awmc:189:538,BAmap65,,,False,période inconnue,attestée non datée,True,False,82.257,ouest,2,awmc
+awmc:171:539,BAmap65,,,False,période inconnue,attestée non datée,True,True,111.077,ouest,2,awmc
+awmc:259:540,,,,False,période inconnue,attestée non datée,True,False,53.838,ouest,2,awmc
+awmc:229:541,BAtlas_65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,132.869,ouest,2,awmc
+awmc:2703:542,BAmap65,,,False,période inconnue,attestée non datée,True,False,29.826,ouest,2,awmc
+awmc:342:543,BAmap65,,,False,période inconnue,attestée non datée,False,False,16.053,ouest,2,awmc
+awmc:179:544,BAmap65,,,False,période inconnue,attestée non datée,False,False,32.743,ouest,2,awmc
+awmc:176:545,BAmap65,,,False,période inconnue,attestée non datée,True,True,23.935,ouest,2,awmc
+awmc:2221:546,BAmap61,,,False,période inconnue,attestée non datée,False,True,3.774,ouest,2,awmc
+awmc:2685:547,BAmap61,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,120.376,ouest,2,awmc
+awmc:177:548,BAmap65,,,False,période inconnue,attestée non datée,False,True,31.478,ouest,2,awmc
+awmc:258:549,BAtlas_65,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,42.349,ouest,2,awmc
+awmc:191:550,BAmap65,,,False,période inconnue,attestée non datée,True,True,72.967,ouest,2,awmc
+awmc:178:551,BAmap65,,,False,période inconnue,attestée non datée,True,False,40.956,ouest,2,awmc
+awmc:227:552,BAmap62,,,False,période inconnue,attestée non datée,True,True,4.553,ouest,2,awmc
+awmc:226:553,BAmap65,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,30.788,ouest,2,awmc
+awmc:228:554,BAmap62,,,False,période inconnue,attestée non datée,False,True,9.247,ouest,2,awmc
+awmc:156:555,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,41.204,ouest,2,awmc
+awmc:222:556,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,103.964,ouest,2,awmc
+awmc:150:557,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,38.166,ouest,2,awmc
+awmc:2686:558,BAmap61,C?R?,"classical,roman",True,compatible,attestée à l'époque,False,False,34.799,ouest,1,awmc
+awmc:2230:559,BAmap61,,,False,période inconnue,attestée non datée,True,False,2.241,ouest,2,awmc
+awmc:2223:560,BAmap61,L,late-antique,False,postérieure seulement,attestée à une autre époque,False,False,59.991,ouest,2,awmc
+awmc:2229:561,BAmap61,,,False,période inconnue,attestée non datée,True,False,29.042,ouest,2,awmc
+awmc:2231:562,BAmap61,,,False,période inconnue,attestée non datée,False,False,4.108,ouest,2,awmc
+awmc:2250:563,BAmap56,,,False,période inconnue,attestée non datée,False,False,8.658,ouest,2,awmc
+awmc:2240:564,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,0.166,ouest,2,awmc
+awmc:2240:565,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,13.842,ouest,2,awmc
+awmc:2240:566,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,0.103,ouest,2,awmc
+awmc:2240:567,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,57.428,ouest,2,awmc
+awmc:7:568,BAmap56,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,39.37,ouest,2,awmc
+awmc:2242:569,BAmpa56,,,False,période inconnue,attestée non datée,False,False,29.883,ouest,2,awmc
+awmc:2238:570,BAmap 56,,,False,période inconnue,attestée non datée,True,True,5.755,ouest,2,awmc
+awmc:155:571,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,21.391,ouest,2,awmc
+awmc:157:572,,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,25.686,ouest,2,awmc
+awmc:2693:573,BAtlas_63,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,10.717,ouest,2,awmc
+awmc:161:574,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,7.2,ouest,2,awmc
+awmc:2246:575,BAmap56,,,False,période inconnue,attestée non datée,True,True,2.275,ouest,2,awmc
+awmc:223:576,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,23.255,ouest,2,awmc
+awmc:220:577,BAmap62,,,False,période inconnue,attestée non datée,True,True,91.944,ouest,2,awmc
+awmc:557:578,BAtlas_62,,,False,période inconnue,attestée non datée,False,False,5.383,ouest,2,awmc
+awmc:2243:579,BAmap56,C,classical,False,compatible,attestée à l'époque,True,False,28.78,ouest,1,awmc
+awmc:158:580,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,68.532,ouest,2,awmc
+awmc:2690:581,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,28.206,ouest,2,awmc
+awmc:160:582,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,5.735,ouest,2,awmc
+awmc:2244:583,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,52.195,ouest,2,awmc
+awmc:224:584,BAmap62,,,False,période inconnue,attestée non datée,True,False,39.32,ouest,2,awmc
+awmc:221:585,BAmap62,,,False,période inconnue,attestée non datée,True,True,128.213,ouest,2,awmc
+awmc:162:586,,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,5.137,ouest,2,awmc
+awmc:151:587,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,100.136,ouest,2,awmc
+awmc:159:588,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,4.272,ouest,2,awmc
+awmc:219:589,BAmap62,,,False,période inconnue,attestée non datée,True,True,52.182,ouest,2,awmc
+awmc:2684:590,BAmap56,,,False,période inconnue,attestée non datée,False,True,12.822,ouest,2,awmc
+awmc:152:591,,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,25.933,ouest,2,awmc
+awmc:153:592,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,28.395,ouest,2,awmc
+awmc:154:593,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,23.009,ouest,2,awmc
+awmc:218:594,BAmap62,,,False,période inconnue,attestée non datée,True,False,19.138,ouest,2,awmc
+awmc:2245:595,BAmap56,,,False,période inconnue,attestée non datée,False,True,61.048,ouest,2,awmc
+awmc:145:596,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,92.914,ouest,2,awmc
+awmc:225:597,BAmap62,,,False,période inconnue,attestée non datée,False,False,12.712,ouest,2,awmc
+awmc:148:598,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,12.21,ouest,2,awmc
+awmc:216:599,BAmap62,,,False,période inconnue,attestée non datée,True,False,46.333,ouest,2,awmc
+awmc:2247:600,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,50.515,ouest,2,awmc
+awmc:2251:601,BAmap56,,,False,période inconnue,attestée non datée,True,False,33.524,ouest,2,awmc
+awmc:2239:602,BAmap56,,,False,période inconnue,attestée non datée,False,True,29.517,ouest,2,awmc
+awmc:2249:603,BAmap56,,,False,période inconnue,attestée non datée,False,False,22.762,ouest,2,awmc
+awmc:2248:604,BAmap56,,,False,période inconnue,attestée non datée,False,True,82.484,ouest,2,awmc
+awmc:2241:605,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,17.105,ouest,2,awmc
+awmc:2241:606,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,39.758,ouest,2,awmc
+awmc:2241:607,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,27.098,ouest,2,awmc
+awmc:2241:608,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,107.648,ouest,2,awmc
+awmc:2252:609,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,5.648,ouest,2,awmc
+awmc:2253:610,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,20.823,ouest,2,awmc
+awmc:2683:611,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,74.21,ouest,2,awmc
+awmc:2681:612,BAmap56,,,False,période inconnue,attestée non datée,False,False,39.178,ouest,2,awmc
+awmc:2255:613,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,49.512,ouest,2,awmc
+awmc:294:614,BAmap67,,,False,période inconnue,attestée non datée,False,True,69.999,ouest,2,awmc
+awmc:310:615,BAmap89,,,False,période inconnue,attestée non datée,False,True,256.883,centre,2,awmc
+awmc:417:616,BAmap89,,,False,période inconnue,attestée non datée,False,False,54.631,centre,2,awmc
+awmc:104:617,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,4.872,ouest,2,awmc
+awmc:290:618,BAmap67,,,False,période inconnue,attestée non datée,True,False,31.373,ouest,2,awmc
+awmc:297:619,Bamap67,,,False,période inconnue,attestée non datée,False,False,8.002,ouest,2,awmc
+awmc:103:620,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,4.581,ouest,2,awmc
+awmc:416:621,BAmap89,,,False,période inconnue,attestée non datée,False,False,96.421,centre,2,awmc
+awmc:295:622,BAmap67,,,False,période inconnue,attestée non datée,True,True,6.861,ouest,2,awmc
+awmc:296:623,BAmap67,,,False,période inconnue,attestée non datée,True,False,8.65,ouest,2,awmc
+awmc:102:624,BAmap67,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,6.725,ouest,2,awmc
+awmc:288:625,BAmap67,,,False,période inconnue,attestée non datée,False,False,2.796,ouest,2,awmc
+awmc:101:626,BAmap64,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,3.137,ouest,2,awmc
+awmc:545:627,BAmap64,,,False,période inconnue,attestée non datée,True,False,24.301,ouest,2,awmc
+awmc:311:628,BAmap89,,,False,période inconnue,attestée non datée,False,False,78.32,ouest,2,awmc
+awmc:541:629,BAmap64,,,False,période inconnue,attestée non datée,True,False,58.272,ouest,2,awmc
+awmc:544:630,BAmap64,,,False,période inconnue,attestée non datée,True,True,43.132,ouest,2,awmc
+awmc:544:631,BAmap64,,,False,période inconnue,attestée non datée,True,True,20.373,ouest,2,awmc
+awmc:546:632,BAmap64,,,False,période inconnue,attestée non datée,False,False,39.334,ouest,2,awmc
+awmc:540:633,BAmap64,,,False,période inconnue,attestée non datée,False,True,339.663,ouest,2,awmc
+awmc:547:634,BAmap64,,,False,période inconnue,attestée non datée,False,True,51.646,ouest,2,awmc
+awmc:2695:635,BAmap64,,,False,période inconnue,attestée non datée,True,False,17.536,ouest,2,awmc
+awmc:2696:636,BAmap64,,,False,période inconnue,attestée non datée,True,False,133.358,ouest,2,awmc
+awmc:534:637,BAmap64,,,False,période inconnue,attestée non datée,True,False,201.31,ouest,2,awmc
+awmc:535:638,BAmap64,,,False,période inconnue,attestée non datée,False,False,10.059,ouest,2,awmc
+awmc:415:639,BAmap89,,,False,période inconnue,attestée non datée,False,True,539.343,centre,2,awmc
+awmc:539:640,BAmap64,,,False,période inconnue,attestée non datée,False,False,69.915,ouest,2,awmc
+awmc:548:641,BAmap64,,,False,période inconnue,attestée non datée,True,True,4.991,ouest,2,awmc
+awmc:548:642,BAmap64,,,False,période inconnue,attestée non datée,True,True,98.164,ouest,2,awmc
+awmc:548:643,BAmap64,,,False,période inconnue,attestée non datée,True,True,16.312,ouest,2,awmc
+awmc:548:644,BAmap64,,,False,période inconnue,attestée non datée,True,True,41.964,ouest,2,awmc
+awmc:548:645,BAmap64,,,False,période inconnue,attestée non datée,True,True,62.816,ouest,2,awmc
+awmc:538:646,BAmap64,,,False,période inconnue,attestée non datée,True,True,199.547,ouest,2,awmc
+awmc:413:647,BAmap63,,,False,période inconnue,attestée non datée,True,True,181.426,ouest,2,awmc
+awmc:536:648,BAmap64,,,False,période inconnue,attestée non datée,False,False,97.349,ouest,2,awmc
+awmc:399:649,BAmap63,HRL,"hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,False,True,41.009,ouest,1,awmc
+awmc:397:650,BAmap66,,,False,période inconnue,attestée non datée,False,False,61.8,ouest,2,awmc
+awmc:400:651,BAtlas_63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,177.894,ouest,2,awmc
+awmc:403:652,BAmap66,,,False,période inconnue,attestée non datée,True,False,47.858,ouest,2,awmc
+awmc:401:653,BAmap66,,,False,période inconnue,attestée non datée,True,False,154.39,ouest,2,awmc
+awmc:402:654,BAmap66,,,False,période inconnue,attestée non datée,False,True,7.93,ouest,2,awmc
+awmc:398:655,BAmap66,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,3.788,ouest,2,awmc
+awmc:395:656,BAmap63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,168.222,ouest,2,awmc
+awmc:395:657,BAmap63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,22.763,ouest,2,awmc
+awmc:404:658,BAmap63,HRL,"hellenistic-republican,late-antique,roman",False,compatible,attestée à l'époque,False,False,164.708,ouest,1,awmc
+awmc:2692:659,BAtlas_63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,300.705,ouest,2,awmc
+awmc:531:660,BAtlas_64,,,False,période inconnue,attestée non datée,False,False,66.254,ouest,2,awmc
+awmc:405:661,BAmap63,,,False,période inconnue,attestée non datée,False,False,36.254,ouest,2,awmc
+awmc:412:662,BAmap63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,107.316,ouest,2,awmc
+awmc:532:663,BAtlas64,,,False,période inconnue,attestée non datée,False,False,76.25,ouest,2,awmc
+awmc:533:664,BAmap64,,,False,période inconnue,attestée non datée,True,False,66.674,ouest,2,awmc
+awmc:411:665,BAmap63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,151.718,ouest,2,awmc
+awmc:409:666,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,24.159,ouest,2,awmc
+awmc:409:667,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,13.351,ouest,2,awmc
+awmc:409:668,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,61.624,ouest,2,awmc
+awmc:409:669,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,19.209,ouest,2,awmc
+awmc:409:670,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,12.786,ouest,2,awmc
+awmc:409:671,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,0.044,ouest,2,awmc
+awmc:409:672,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,0.211,ouest,2,awmc
+awmc:409:673,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,21.455,ouest,2,awmc
+awmc:409:674,BAtlas63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,11.14,ouest,2,awmc
+awmc:250:675,,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,129.534,ouest,2,awmc
+awmc:408:676,BAmap63,,,False,période inconnue,attestée non datée,False,False,29.403,ouest,2,awmc
+awmc:530:677,BAmap64,,,False,période inconnue,attestée non datée,True,False,69.148,ouest,2,awmc
+awmc:305:678,BAmap89,,,False,période inconnue,attestée non datée,False,False,5.543,ouest,2,awmc
+awmc:97:679,BAmap64,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,2.434,ouest,2,awmc
+awmc:100:680,BAmap64,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,7.155,ouest,2,awmc
+awmc:543:681,BAmap64,,,False,période inconnue,attestée non datée,False,False,93.362,ouest,2,awmc
+awmc:96:682,BAmpa64,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,21.062,ouest,2,awmc
+awmc:410:683,BAmap64,,,False,période inconnue,attestée non datée,True,True,18.559,ouest,2,awmc
+awmc:410:684,BAmap64,,,False,période inconnue,attestée non datée,True,True,202.946,ouest,2,awmc
+awmc:308:685,BAmap89,,,False,période inconnue,attestée non datée,False,True,231.261,centre,2,awmc
+awmc:306:686,BAmap89,,,False,période inconnue,attestée non datée,False,True,75.925,ouest,2,awmc
+awmc:99:687,BAmap64,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,4.854,ouest,2,awmc
+awmc:98:688,BAmap64,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,20.349,ouest,2,awmc
+awmc:406:689,BAmap63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,192.61,ouest,2,awmc
+awmc:407:690,BAmap63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,72.659,ouest,2,awmc
+awmc:394:691,BAmap63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,45.104,ouest,2,awmc
+awmc:2691:692,,,,False,période inconnue,attestée non datée,True,True,35.556,ouest,2,awmc
+awmc:248:693,BAtlas_63,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,162.931,ouest,2,awmc
+awmc:255:694,,,,False,période inconnue,attestée non datée,True,False,59.989,ouest,2,awmc
+awmc:254:695,,,,False,période inconnue,attestée non datée,True,False,18.937,ouest,2,awmc
+awmc:251:696,,,,False,période inconnue,attestée non datée,False,True,96.305,ouest,2,awmc
+awmc:252:697,,,,False,période inconnue,attestée non datée,False,False,80.068,ouest,2,awmc
+awmc:253:698,,,,False,période inconnue,attestée non datée,False,False,90.125,ouest,2,awmc
+awmc:537:699,BAmap64,,,False,période inconnue,attestée non datée,False,False,32.695,ouest,2,awmc
+awmc:95:700,BAmap64,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,11.091,ouest,2,awmc
+awmc:309:701,Bamap89,,,False,période inconnue,attestée non datée,False,True,10.102,centre,2,awmc
+awmc:307:702,BAmap89,,,False,période inconnue,attestée non datée,False,True,189.908,centre,2,awmc
+awmc:2694:703,BAmap64,,,False,période inconnue,attestée non datée,True,True,14.543,ouest,2,awmc
+awmc:542:704,BAmap64,,,False,période inconnue,attestée non datée,False,True,15.191,ouest,2,awmc
+awmc:304:705,BAmap89,,,False,période inconnue,attestée non datée,True,True,36.154,ouest,2,awmc
+awmc:94:706,BAmap64,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,31.333,ouest,2,awmc
+awmc:514:707,BAmap87,,,False,période inconnue,attestée non datée,False,False,33.454,ouest,2,awmc
+awmc:529:708,BAmap87,,,False,période inconnue,attestée non datée,False,True,81.977,centre,2,awmc
+awmc:517:709,BAmap87,,,False,période inconnue,attestée non datée,False,True,19.412,ouest,2,awmc
+awmc:518:710,BAmap87,,,False,période inconnue,attestée non datée,False,True,6.195,ouest,2,awmc
+awmc:528:711,BAmap87,,,False,période inconnue,attestée non datée,True,True,22.192,ouest,2,awmc
+awmc:507:712,BAmap87,,,False,période inconnue,attestée non datée,True,True,12.606,ouest,2,awmc
+awmc:516:713,BAmap87,,,False,période inconnue,attestée non datée,False,True,7.747,ouest,2,awmc
+awmc:515:714,BAmap87,,,False,période inconnue,attestée non datée,False,False,88.948,ouest,2,awmc
+awmc:511:715,BAmap87,,,False,période inconnue,attestée non datée,False,True,37.208,ouest,2,awmc
+awmc:527:716,BAmap87,,,False,période inconnue,attestée non datée,True,True,14.658,ouest,2,awmc
+awmc:519:717,BAmap87,,,False,période inconnue,attestée non datée,False,True,9.148,ouest,2,awmc
+awmc:526:718,BAmap87,,,False,période inconnue,attestée non datée,True,True,12.711,ouest,2,awmc
+awmc:249:719,,,,False,période inconnue,attestée non datée,True,True,67.276,ouest,2,awmc
+awmc:503:720,BAmap87,,,False,période inconnue,attestée non datée,False,False,50.107,ouest,2,awmc
+awmc:502:721,BAmap87,,,False,période inconnue,attestée non datée,True,True,25.427,ouest,2,awmc
+awmc:505:722,BAmap87,,,False,période inconnue,attestée non datée,False,True,48.771,ouest,2,awmc
+awmc:504:723,BAmap87,,,False,période inconnue,attestée non datée,False,True,5.858,ouest,2,awmc
+awmc:501:724,BAmap87,,,False,période inconnue,attestée non datée,False,True,213.67,ouest,2,awmc
+awmc:499:725,BAmap87,,,False,période inconnue,attestée non datée,False,True,67.424,ouest,2,awmc
+awmc:500:726,BAmap87,,,False,période inconnue,attestée non datée,False,True,33.173,ouest,2,awmc
+awmc:245:727,BAmap86,,,False,période inconnue,attestée non datée,False,False,20.465,ouest,2,awmc
+awmc:498:728,BAmap87,,,False,période inconnue,attestée non datée,True,True,42.027,ouest,2,awmc
+awmc:217:729,BAmap62,,,False,période inconnue,attestée non datée,True,False,12.983,ouest,2,awmc
+awmc:149:730,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,2.683,ouest,2,awmc
+awmc:212:731,BAmap62,,,False,période inconnue,attestée non datée,False,True,11.735,ouest,2,awmc
+awmc:194:732,BAmap62,,,False,période inconnue,attestée non datée,False,False,27.534,ouest,2,awmc
+awmc:196:733,BAmap62,,,False,période inconnue,attestée non datée,False,False,19.247,ouest,2,awmc
+awmc:195:734,BAmap62,,,False,période inconnue,attestée non datée,False,False,24.23,ouest,2,awmc
+awmc:146:735,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,108.12,ouest,2,awmc
+awmc:206:736,BAmap62,,,False,période inconnue,attestée non datée,False,False,5.072,ouest,2,awmc
+awmc:208:737,BAmap62,,,False,période inconnue,attestée non datée,False,False,30.302,ouest,2,awmc
+awmc:210:738,BAmap62,,,False,période inconnue,attestée non datée,True,True,90.499,ouest,2,awmc
+awmc:147:739,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,29.279,ouest,2,awmc
+awmc:209:740,BAmap62,,,False,période inconnue,attestée non datée,False,False,16.218,ouest,2,awmc
+awmc:558:741,BAtlas_62,,,False,période inconnue,attestée non datée,False,False,2.646,ouest,2,awmc
+awmc:213:742,BAmap62,,,False,période inconnue,attestée non datée,True,True,190.048,ouest,2,awmc
+awmc:197:743,BAmap62,,,False,période inconnue,attestée non datée,False,False,22.178,ouest,2,awmc
+awmc:205:744,BAmap62,,,False,période inconnue,attestée non datée,True,False,74.979,ouest,2,awmc
+awmc:198:745,BAmap62,,,False,période inconnue,attestée non datée,False,False,14.774,ouest,2,awmc
+awmc:207:746,BAmap62,,,False,période inconnue,attestée non datée,False,False,29.341,ouest,2,awmc
+awmc:211:747,BAmap62,,,False,période inconnue,attestée non datée,True,True,41.955,ouest,2,awmc
+awmc:215:748,BAmap62,,,False,période inconnue,attestée non datée,False,False,20.262,ouest,2,awmc
+awmc:144:749,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,206.897,ouest,2,awmc
+awmc:2:750,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,35.778,ouest,2,awmc
+awmc:2:751,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,79.669,ouest,2,awmc
+awmc:214:752,BAmap62,,,False,période inconnue,attestée non datée,True,False,12.638,ouest,2,awmc
+awmc:142:753,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,133.602,ouest,2,awmc
+awmc:204:754,BAmap62,,,False,période inconnue,attestée non datée,True,False,100.023,ouest,2,awmc
+awmc:203:755,,,,False,période inconnue,attestée non datée,True,False,45.472,ouest,2,awmc
+awmc:201:756,BAmap62,,,False,période inconnue,attestée non datée,True,True,147.492,ouest,2,awmc
+awmc:143:757,BAmap62,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,32.015,ouest,2,awmc
+awmc:202:758,BAmap62,,,False,période inconnue,attestée non datée,False,True,9.742,ouest,2,awmc
+awmc:200:759,BAmap62,,,False,période inconnue,attestée non datée,False,False,5.985,ouest,2,awmc
+awmc:2682:760,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,92.799,ouest,2,awmc
+awmc:3:761,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,96.3,ouest,2,awmc
+awmc:2680:762,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,26.889,ouest,2,awmc
+awmc:2254:763,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,121.159,ouest,2,awmc
+awmc:1:764,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,82.978,ouest,2,awmc
+awmc:4:765,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,78.994,ouest,2,awmc
+awmc:0:766,Bamap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,76.145,ouest,2,awmc
+awmc:6:767,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,65.087,ouest,2,awmc
+awmc:2679:768,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,18.476,ouest,2,awmc
+awmc:5:769,BAmap56,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,60.266,ouest,2,awmc
+awmc:565:770,BAtlas_54,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,22.061,ouest,2,awmc
+awmc:2677:771,BAtlas_54,,,False,période inconnue,attestée non datée,False,False,10.136,ouest,2,awmc
+awmc:563:772,BAtlas_54,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,127.351,ouest,2,awmc
+awmc:564:773,BAtlas_54,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,24.281,ouest,2,awmc
+awmc:564:774,BAtlas_54,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,25.534,ouest,2,awmc
+awmc:580:775,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,46.093,ouest,2,awmc
+awmc:591:776,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,64.729,ouest,2,awmc
+awmc:581:777,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,94.561,ouest,2,awmc
+awmc:592:778,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,108.542,ouest,2,awmc
+awmc:2654:779,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,34.593,ouest,2,awmc
+awmc:199:780,BAmap62,,,False,période inconnue,attestée non datée,False,False,15.574,ouest,2,awmc
+awmc:137:781,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,23.312,ouest,2,awmc
+awmc:247:782,,,,False,période inconnue,attestée non datée,True,True,126.26,ouest,2,awmc
+awmc:140:783,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,290.847,ouest,2,awmc
+awmc:135:784,BAmap52,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,10.322,ouest,2,awmc
+awmc:246:785,,,,False,période inconnue,attestée non datée,False,True,74.354,ouest,2,awmc
+awmc:133:786,BAmap52,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,20.614,ouest,2,awmc
+awmc:134:787,BAmap52,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,5.41,ouest,2,awmc
+awmc:130:788,BAmap52,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,4.266,ouest,2,awmc
+awmc:129:789,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,12.663,ouest,2,awmc
+awmc:129:790,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,0.27,ouest,2,awmc
+awmc:129:791,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,0.125,ouest,2,awmc
+awmc:129:792,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,26.888,ouest,2,awmc
+awmc:129:793,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,0.243,ouest,2,awmc
+awmc:129:794,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,49.702,ouest,2,awmc
+awmc:129:795,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,45.027,ouest,2,awmc
+awmc:129:796,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,0.201,ouest,2,awmc
+awmc:9:797,BAmap56,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,16.406,ouest,2,awmc
+awmc:2666:798,BAtlas_51,,,False,période inconnue,attestée non datée,False,False,33.511,ouest,2,awmc
+awmc:138:799,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,43.354,ouest,2,awmc
+awmc:8:800,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,84.684,ouest,2,awmc
+awmc:136:801,BAmap52,C,classical,False,compatible,attestée à l'époque,False,False,10.536,ouest,1,awmc
+awmc:136:802,BAmap52,C,classical,False,compatible,attestée à l'époque,False,False,55.58,ouest,1,awmc
+awmc:141:803,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,11.433,ouest,2,awmc
+awmc:139:804,BAmap52,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,4.326,ouest,2,awmc
+awmc:582:805,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,99.697,ouest,2,awmc
+awmc:12:806,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,18.425,ouest,2,awmc
+awmc:2671:807,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,43.265,ouest,2,awmc
+awmc:2673:808,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,16.369,ouest,2,awmc
+awmc:593:809,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,35.668,ouest,2,awmc
+awmc:2651:810,BAtlas_49,RL?,"late-antique,roman",True,postérieure seulement,attestée à une autre époque,False,False,268.814,ouest,2,awmc
+awmc:2655:811,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,10.602,ouest,2,awmc
+awmc:2653:812,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,43.025,ouest,2,awmc
+awmc:2650:813,BAtlas_49,,,False,période inconnue,attestée non datée,True,True,25.336,ouest,2,awmc
+awmc:2652:814,BAtlas_49,,,False,période inconnue,attestée non datée,False,False,30.532,ouest,2,awmc
+awmc:569:815,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,51.107,ouest,2,awmc
+awmc:588:816,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,350.485,ouest,2,awmc
+awmc:568:817,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,34.108,ouest,2,awmc
+awmc:132:818,BAmap52,L,late-antique,False,postérieure seulement,attestée à une autre époque,False,False,35.707,ouest,2,awmc
+awmc:131:819,BAmap52,L,late-antique,False,postérieure seulement,attestée à une autre époque,False,False,38.134,ouest,2,awmc
+awmc:2675:820,BAmap52,L,late-antique,False,postérieure seulement,attestée à une autre époque,False,False,11.789,ouest,2,awmc
+awmc:2676:821,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,50.03,ouest,2,awmc
+awmc:239:822,BAmap86,,,False,période inconnue,attestée non datée,False,False,19.378,ouest,2,awmc
+awmc:32:823,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,84.419,ouest,2,awmc
+awmc:233:824,BAmap86,,,False,période inconnue,attestée non datée,False,False,231.577,ouest,2,awmc
+awmc:34:825,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,58.424,ouest,2,awmc
+awmc:235:826,BAmap86,,,False,période inconnue,attestée non datée,False,False,28.148,ouest,2,awmc
+awmc:31:827,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,171.35,ouest,2,awmc
+awmc:2664:828,BAtlas_51,,,False,période inconnue,attestée non datée,False,False,55.167,ouest,2,awmc
+awmc:11:829,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,83.941,ouest,2,awmc
+awmc:2672:830,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,50.839,ouest,2,awmc
+awmc:2663:831,BAtlas_51,,,False,période inconnue,attestée non datée,True,False,50.671,ouest,2,awmc
+awmc:2670:832,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,20.897,ouest,2,awmc
+awmc:10:833,BAmap56,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,59.846,ouest,2,awmc
+awmc:583:834,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,6.493,ouest,2,awmc
+awmc:2658:835,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,161.409,ouest,2,awmc
+awmc:30:836,BAmap22,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,5.847,ouest,2,awmc
+awmc:13:837,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,88.428,ouest,2,awmc
+awmc:508:838,BAmap87,,,False,période inconnue,attestée non datée,False,True,75.879,ouest,2,awmc
+awmc:520:839,BAmap87,,,False,période inconnue,attestée non datée,False,True,5.849,ouest,2,awmc
+awmc:506:840,BAmap87,,,False,période inconnue,attestée non datée,False,True,41.949,ouest,2,awmc
+awmc:509:841,BAmap87,,,False,période inconnue,attestée non datée,False,True,61.755,ouest,2,awmc
+awmc:521:842,BAmap87,,,False,période inconnue,attestée non datée,False,True,14.909,ouest,2,awmc
+awmc:525:843,BAmap87,,,False,période inconnue,attestée non datée,True,True,8.745,ouest,2,awmc
+awmc:510:844,BAmap87,,,False,période inconnue,attestée non datée,False,True,290.697,ouest,2,awmc
+awmc:524:845,BAmap87,,,False,période inconnue,attestée non datée,True,True,63.702,ouest,2,awmc
+awmc:513:846,BAmap87,,,False,période inconnue,attestée non datée,False,False,89.049,ouest,2,awmc
+awmc:522:847,BAmap87,,,False,période inconnue,attestée non datée,False,True,50.173,ouest,2,awmc
+awmc:512:848,BAmap87,,,False,période inconnue,attestée non datée,False,False,82.697,ouest,2,awmc
+awmc:523:849,Bmap87,,,False,période inconnue,attestée non datée,False,True,14.791,ouest,2,awmc
+awmc:414:850,BAman87,,,False,période inconnue,attestée non datée,False,False,607.618,ouest,2,awmc
+awmc:256:851,,,,False,période inconnue,attestée non datée,True,False,38.838,ouest,2,awmc
+awmc:257:852,,,,False,période inconnue,attestée non datée,False,True,409.486,ouest,2,awmc
+awmc:244:853,BAmap86,,,False,période inconnue,attestée non datée,False,False,349.374,ouest,2,awmc
+awmc:236:854,BAmap86,,,False,période inconnue,attestée non datée,False,True,337.177,ouest,2,awmc
+awmc:240:855,BAmap86,,,False,période inconnue,attestée non datée,True,False,43.551,ouest,2,awmc
+awmc:241:856,BAmap86,,,False,période inconnue,attestée non datée,False,False,245.056,ouest,2,awmc
+awmc:497:857,BAmap87,,,False,période inconnue,attestée non datée,False,True,115.642,ouest,2,awmc
+awmc:496:858,BAmap87,,,False,période inconnue,attestée non datée,False,True,39.545,ouest,2,awmc
+awmc:495:859,BAmap87,,,False,période inconnue,attestée non datée,False,True,72.471,ouest,2,awmc
+awmc:494:860,BAmap87,,,False,période inconnue,attestée non datée,False,False,7.92,ouest,2,awmc
+awmc:243:861,BAmap86,,,False,période inconnue,attestée non datée,False,False,69.425,ouest,2,awmc
+awmc:242:862,BAmap86,,,False,période inconnue,attestée non datée,False,False,51.004,ouest,2,awmc
+awmc:2660:863,BAtlas_51,,,False,période inconnue,attestée non datée,False,False,6.454,ouest,2,awmc
+awmc:2665:864,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,87.178,ouest,2,awmc
+awmc:2667:865,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,17.759,ouest,2,awmc
+awmc:2661:866,BAtlas_51,,,False,période inconnue,attestée non datée,True,False,50.606,ouest,2,awmc
+awmc:2669:867,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,27.048,ouest,2,awmc
+awmc:14:868,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,33.561,ouest,2,awmc
+awmc:2662:869,BAtlas_51,,,False,période inconnue,attestée non datée,False,False,28.113,ouest,2,awmc
+awmc:2659:870,BAtlas_51,,,False,période inconnue,attestée non datée,False,False,75.564,ouest,2,awmc
+awmc:29:871,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,97.637,ouest,2,awmc
+awmc:2668:872,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,57.377,ouest,2,awmc
+awmc:15:873,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,24.086,ouest,2,awmc
+awmc:586:874,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,73.089,ouest,2,awmc
+awmc:584:875,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,163.779,ouest,2,awmc
+awmc:19:876,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,52.221,ouest,2,awmc
+awmc:16:877,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,71.697,ouest,2,awmc
+awmc:587:878,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,161.163,ouest,2,awmc
+awmc:585:879,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,78.141,ouest,2,awmc
+awmc:17:880,BAmap51,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,19.094,ouest,2,awmc
+awmc:655:881,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,9.501,ouest,2,awmc
+awmc:655:882,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,67.971,ouest,2,awmc
+awmc:655:883,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,33.055,ouest,2,awmc
+awmc:655:884,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,0.0,ouest,2,awmc
+awmc:599:885,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,9.972,ouest,2,awmc
+awmc:570:886,BAtlas_49,,,False,période inconnue,attestée non datée,True,True,41.51,ouest,2,awmc
+awmc:567:887,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,83.959,ouest,2,awmc
+awmc:2674:888,BAtlas_50,,,False,période inconnue,attestée non datée,False,False,12.444,ouest,2,awmc
+awmc:594:889,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,96.53,ouest,2,awmc
+awmc:594:890,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,53.082,ouest,2,awmc
+awmc:595:891,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,146.433,ouest,2,awmc
+awmc:2657:892,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,184.997,ouest,2,awmc
+awmc:589:893,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,40.477,ouest,2,awmc
+awmc:574:894,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,168.758,ouest,2,awmc
+awmc:579:895,BAtlas_49,,,False,période inconnue,attestée non datée,False,False,25.573,ouest,2,awmc
+awmc:575:896,BAtlas_49,,,False,période inconnue,attestée non datée,False,True,178.309,ouest,2,awmc
+awmc:20:897,BAmap22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,53.539,ouest,2,awmc
+awmc:18:898,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,29.719,ouest,2,awmc
+awmc:18:899,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,2.091,ouest,2,awmc
+awmc:18:900,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,1.263,ouest,2,awmc
+awmc:18:901,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,150.607,ouest,2,awmc
+awmc:23:902,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,1.173,ouest,2,awmc
+awmc:23:903,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,376.986,ouest,2,awmc
+awmc:23:904,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,0.644,ouest,2,awmc
+awmc:23:905,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,80.691,ouest,2,awmc
+awmc:596:906,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,36.206,ouest,2,awmc
+awmc:598:907,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,72.585,ouest,2,awmc
+awmc:600:908,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,53.51,ouest,2,awmc
+awmc:654:909,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,26.451,ouest,2,awmc
+awmc:2656:910,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,,True,72.021,ouest,2,awmc
+awmc:2579:911,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,30.344,ouest,2,awmc
+awmc:818:912,BAtlas_21,,,False,période inconnue,attestée non datée,True,True,2.661,ouest,2,awmc
+awmc:572:913,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,64.852,ouest,2,awmc
+awmc:597:914,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,77.219,ouest,2,awmc
+awmc:597:915,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,90.001,ouest,2,awmc
+awmc:576:916,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,81.124,ouest,2,awmc
+awmc:577:917,BAtlas_49,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,90.292,ouest,2,awmc
+awmc:2557:918,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,5.902,ouest,2,awmc
+awmc:2552:919,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,35.678,ouest,2,awmc
+awmc:590:920,BAtlas_49,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,20.095,ouest,2,awmc
+awmc:238:921,BAmap86,,,False,période inconnue,attestée non datée,False,False,56.996,ouest,2,awmc
+awmc:234:922,BAmap86,,,False,période inconnue,attestée non datée,False,False,4.572,ouest,2,awmc
+awmc:231:923,,,,False,période inconnue,attestée non datée,False,False,2.951,ouest,2,awmc
+awmc:33:924,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,135.922,ouest,2,awmc
+awmc:232:925,BAmap86,,,False,période inconnue,attestée non datée,False,False,102.508,ouest,2,awmc
+awmc:237:926,BAmap86,,,False,période inconnue,attestée non datée,True,False,33.437,ouest,2,awmc
+awmc:28:927,BAmap52,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,180.114,ouest,2,awmc
+awmc:27:928,BAmap52,R,roman,False,postérieure seulement,attestée à une autre époque,False,True,153.299,ouest,2,awmc
+awmc:26:929,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,0.15,ouest,2,awmc
+awmc:26:930,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,14.946,ouest,2,awmc
+awmc:26:931,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,11.897,ouest,2,awmc
+awmc:26:932,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,278.846,ouest,2,awmc
+awmc:26:933,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,0.262,ouest,2,awmc
+awmc:26:934,BAtlas22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,97.996,ouest,2,awmc
+awmc:1834:935,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,83.722,ouest,2,awmc
+awmc:816:936,BAtlas_21,,,False,période inconnue,attestée non datée,False,False,27.843,ouest,2,awmc
+awmc:22:937,BAmap22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,147.178,ouest,2,awmc
+awmc:22:938,BAmap22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,3.059,ouest,2,awmc
+awmc:656:939,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,178.513,ouest,2,awmc
+awmc:24:940,BAmap22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,310.764,ouest,2,awmc
+awmc:815:941,BAtlas_21,,,False,période inconnue,attestée non datée,True,False,73.502,ouest,2,awmc
+awmc:817:942,BAtlas_21,,,False,période inconnue,attestée non datée,True,False,17.132,ouest,2,awmc
+awmc:21:943,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,111.332,ouest,2,awmc
+awmc:796:944,BAtlas_22,,,False,période inconnue,attestée non datée,True,False,10.424,ouest,2,awmc
+awmc:2577:945,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,141.59,ouest,2,awmc
+awmc:25:946,BAmap22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,355.79,ouest,2,awmc
+awmc:2553:947,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,59.266,ouest,2,awmc
+awmc:630:948,BAtlas_21,,,False,période inconnue,attestée non datée,False,False,16.899,ouest,2,awmc
+awmc:578:949,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,67.132,ouest,2,awmc
+awmc:629:950,BAtlas_21,,,False,période inconnue,attestée non datée,True,False,70.837,ouest,2,awmc
+awmc:601:951,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,129.087,ouest,2,awmc
+awmc:631:952,BAtlas_21,,,False,période inconnue,attestée non datée,False,False,22.394,ouest,2,awmc
+awmc:571:953,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,135.209,ouest,2,awmc
+awmc:2555:954,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,151.183,ouest,2,awmc
+awmc:627:955,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,53.25,ouest,2,awmc
+awmc:797:956,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,79.636,ouest,2,awmc
+awmc:626:957,BAtlas_21,,,False,période inconnue,attestée non datée,False,True,81.812,ouest,2,awmc
+awmc:814:958,BAtlas_21,,,False,période inconnue,attestée non datée,False,False,44.616,ouest,2,awmc
+awmc:2578:959,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,59.074,ouest,2,awmc
+awmc:2580:960,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,46.601,ouest,2,awmc
+awmc:798:961,BAtlas_22,,,False,période inconnue,attestée non datée,False,False,20.08,ouest,2,awmc
+awmc:794:962,BAtlas_22,,,False,période inconnue,attestée non datée,True,False,57.696,ouest,2,awmc
+awmc:625:963,BAtlas_21,,,False,période inconnue,attestée non datée,False,True,23.609,ouest,2,awmc
+awmc:1835:964,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,97.688,ouest,2,awmc
+awmc:795:965,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,25.511,ouest,2,awmc
+awmc:809:966,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,231.089,ouest,2,awmc
+awmc:628:967,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,42.088,ouest,2,awmc
+awmc:467:968,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,32.963,ouest,2,awmc
+awmc:466:969,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,30.394,ouest,2,awmc
+awmc:2556:970,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,124.605,ouest,2,awmc
+awmc:633:971,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,65.896,ouest,2,awmc
+awmc:810:972,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,304.754,ouest,2,awmc
+awmc:469:973,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,198.645,ouest,2,awmc
+awmc:2551:974,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,47.311,ouest,2,awmc
+awmc:465:975,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,32.105,ouest,2,awmc
+awmc:468:976,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,65.438,ouest,2,awmc
+awmc:619:977,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,35.933,ouest,2,awmc
+awmc:470:978,BAtlas_21,,,False,période inconnue,attestée non datée,False,False,0.839,ouest,2,awmc
+awmc:478:979,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,98.857,ouest,2,awmc
+awmc:473:980,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,96.689,ouest,2,awmc
+awmc:2554:981,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,175.07,ouest,2,awmc
+awmc:638:982,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,15.059,ouest,2,awmc
+awmc:639:983,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,97.44,ouest,2,awmc
+awmc:618:984,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,46.281,ouest,2,awmc
+awmc:636:985,BAtlas_21,,,False,période inconnue,attestée non datée,False,False,35.37,ouest,2,awmc
+awmc:635:986,BAtlas_21,,,False,période inconnue,attestée non datée,True,False,36.977,ouest,2,awmc
+awmc:617:987,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,27.543,ouest,2,awmc
+awmc:617:988,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,53.373,ouest,2,awmc
+awmc:617:989,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,2.328,ouest,2,awmc
+awmc:2549:990,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,15.261,ouest,2,awmc
+awmc:811:991,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,64.985,ouest,2,awmc
+awmc:811:992,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,79.401,ouest,2,awmc
+awmc:634:993,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,29.923,ouest,2,awmc
+awmc:640:994,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,146.851,ouest,2,awmc
+awmc:471:995,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,97.973,ouest,2,awmc
+awmc:477:996,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,25.979,ouest,2,awmc
+awmc:474:997,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,85.271,ouest,2,awmc
+awmc:475:998,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,37.23,ouest,2,awmc
+awmc:637:999,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,18.418,ouest,2,awmc
+awmc:472:1000,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,28.02,ouest,2,awmc
+awmc:620:1001,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,139.314,ouest,2,awmc
+awmc:2559:1002,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,160.177,ouest,2,awmc
+awmc:2559:1003,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,1.512,ouest,2,awmc
+awmc:2559:1004,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,1.684,ouest,2,awmc
+awmc:2559:1005,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,112.422,ouest,2,awmc
+awmc:479:1006,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,276.227,ouest,2,awmc
+awmc:476:1007,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,31.888,ouest,2,awmc
+awmc:615:1008,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,117.088,ouest,2,awmc
+awmc:2563:1009,BAtlas_21,,,False,période inconnue,attestée non datée,True,True,9.135,ouest,2,awmc
+awmc:2550:1010,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,52.94,ouest,2,awmc
+awmc:2558:1011,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,22.896,ouest,2,awmc
+awmc:2548:1012,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,12.108,ouest,2,awmc
+awmc:2547:1013,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,39.694,ouest,2,awmc
+awmc:616:1014,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,32.033,ouest,2,awmc
+awmc:2546:1015,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,73.981,ouest,2,awmc
+awmc:812:1016,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,101.319,ouest,2,awmc
+awmc:461:1017,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,42.988,ouest,2,awmc
+awmc:2582:1018,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,59.203,ouest,2,awmc
+awmc:1833:1019,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,149.187,ouest,2,awmc
+awmc:2581:1020,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,26.205,ouest,2,awmc
+awmc:1831:1021,BAtlas_23,,,False,période inconnue,attestée non datée,False,True,8.669,ouest,2,awmc
+awmc:1832:1022,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,30.181,ouest,2,awmc
+awmc:2583:1023,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,7.587,ouest,2,awmc
+awmc:641:1024,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,97.97,ouest,2,awmc
+awmc:614:1025,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,52.425,ouest,2,awmc
+awmc:642:1026,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,32.907,ouest,2,awmc
+awmc:813:1027,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,128.988,ouest,2,awmc
+awmc:2562:1028,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,87.338,ouest,2,awmc
+awmc:611:1029,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,False,26.968,ouest,2,awmc
+awmc:645:1030,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,139.101,ouest,2,awmc
+awmc:607:1031,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,2.501,ouest,2,awmc
+awmc:607:1032,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,160.05,ouest,2,awmc
+awmc:608:1033,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,108.0,ouest,2,awmc
+awmc:1829:1034,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,103.772,ouest,2,awmc
+awmc:632:1035,BAtlas_21,,,False,période inconnue,attestée non datée,True,False,25.482,ouest,2,awmc
+awmc:609:1036,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,155.992,ouest,2,awmc
+awmc:1830:1037,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,True,True,604.401,ouest,2,awmc
+awmc:624:1038,BAtlas_21,,,False,période inconnue,attestée non datée,False,False,58.121,ouest,2,awmc
+awmc:1836:1039,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,303.794,ouest,2,awmc
+awmc:480:1040,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,167.284,ouest,2,awmc
+awmc:802:1041,BAtlas_22,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,309.389,ouest,2,awmc
+awmc:481:1042,BAtlas_21,,,False,période inconnue,attestée non datée,True,False,14.351,ouest,2,awmc
+awmc:1828:1043,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,27.896,ouest,2,awmc
+awmc:1828:1044,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,6.577,ouest,2,awmc
+awmc:1828:1045,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,21.532,ouest,2,awmc
+awmc:799:1046,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,True,False,41.503,ouest,2,awmc
+awmc:651:1047,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,44.733,ouest,2,awmc
+awmc:2560:1048,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,133.305,ouest,2,awmc
+awmc:621:1049,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,50.456,ouest,2,awmc
+awmc:2564:1050,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,18.988,ouest,2,awmc
+awmc:803:1051,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,8.257,ouest,2,awmc
+awmc:650:1052,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,12.266,ouest,2,awmc
+awmc:482:1053,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,9.938,ouest,2,awmc
+awmc:805:1054,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,12.846,ouest,2,awmc
+awmc:805:1055,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,6.694,ouest,2,awmc
+awmc:643:1056,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,35.302,ouest,2,awmc
+awmc:644:1057,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,18.672,ouest,2,awmc
+awmc:2561:1058,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,False,13.896,ouest,2,awmc
+awmc:2544:1059,BAtlas_21,RL,"late-antique,roman",False,postérieure seulement,attestée à une autre époque,False,True,111.47,ouest,2,awmc
+awmc:2569:1060,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,True,True,27.958,ouest,2,awmc
+awmc:2576:1061,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,88.663,ouest,2,awmc
+awmc:2576:1062,BAtlas_22,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,4.335,ouest,2,awmc
+awmc:647:1063,BAtlas_21,R,roman,False,postérieure seulement,attestée à une autre époque,False,False,10.958,ouest,2,awmc

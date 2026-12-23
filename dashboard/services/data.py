@@ -121,18 +121,38 @@ def _check(key: str) -> Path:
     return p
 
 
-@st.cache_data(show_spinner=False)
+def _identite(key: str) -> tuple[str, int, int]:
+    # Le dictionnaire FILES et le disque peuvent changer entre deux reruns.
+    # Une entrée en cache ne doit jamais masquer un fichier absent ou remplacé.
+    p = _check(key)
+    stat = p.stat()
+    return str(p), stat.st_mtime_ns, stat.st_size
+
+
+@st.cache_data(show_spinner=False, max_entries=80)
+def _json_cache(identite: tuple[str, int, int]) -> dict:
+    return json.loads(Path(identite[0]).read_text(encoding="utf-8"))
+
+
+@st.cache_data(show_spinner=False, max_entries=128)
+def _csv_cache(identite: tuple[str, int, int], usecols: tuple | None) -> pd.DataFrame:
+    return pd.read_csv(identite[0], usecols=list(usecols) if usecols else None)
+
+
 def json_file(key: str) -> dict:
-    return json.loads(_check(key).read_text(encoding="utf-8"))
+    return _json_cache(_identite(key))
 
 
-@st.cache_data(show_spinner=False)
 def csv(key: str, required: tuple = (), usecols: tuple | None = None) -> pd.DataFrame:
-    df = pd.read_csv(_check(key), usecols=list(usecols) if usecols else None)
+    df = _csv_cache(_identite(key), usecols)
     missing = [c for c in required if c not in df.columns]
     if missing:
         raise DataUnavailable(f"{FILES[key]} : colonnes manquantes {missing}")
     return df
+
+
+csv.clear = _csv_cache.clear
+json_file.clear = _json_cache.clear
 
 
 def file_status() -> pd.DataFrame:

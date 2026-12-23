@@ -2,7 +2,7 @@
 
 Les données sont relues à chaque affichage (une modification dans Neo4j est visible immédiatement) ; seuls les
 calculs sont mis en cache, indexés par le CONTENU des données extraites. Sans Neo4j, la page le dit ; le mode
-« fichiers » est proposé explicitement comme mode hors connexion, qui ne démontre pas le couplage.
+« fichiers » est signalé explicitement comme mode hors connexion, qui ne démontre pas le couplage.
 """
 from __future__ import annotations
 
@@ -169,7 +169,7 @@ def ravitaillement(djson: str, params: tuple) -> dict:
         else:
             dec = "non applicable : les vivres ne manquent pas sur cet itinéraire"
         lignes.append(dict(itineraire=x["itineraire"], causes=" ; ".join(c), decision=dec))
-    return dict(lignes=lignes, arcs=cible, resultat=depots(djson, cible) if cible else None)
+    return dict(lignes=lignes, arcs=cible, resultat=depots(djson, cible, params) if cible else None)
 
 
 @st.cache_data(ttl=3600, show_spinner=False, max_entries=64)
@@ -185,11 +185,11 @@ def saisonnalite(djson: str, params: tuple) -> list:
 
 
 @st.cache_data(ttl=3600, show_spinner=False, max_entries=64)
-def depots(djson: str, arcs: tuple) -> dict:
+def depots(djson: str, arcs: tuple, params: tuple = ()) -> dict:
     net, b = _modele(djson, True)
     legs = {a.leg_id: a for a in net.arcs}
     ch = [legs[x] for x in arcs]
-    sc = lm.Scenario(f=1.0)
+    sc = nw.scenario_defaut(json.loads(djson), **dict(params))
     pl = lm.depots_pl(net, sc, b, ch)
     fr = lm.depots_front(net, sc, b, ch) if pl["faisable"] else []
     return dict(pl=pl, front=fr)

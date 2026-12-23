@@ -1,0 +1,582 @@
+{
+ "code": "S2",
+ "gel": "cb7270303cb1734c7def37a48c10b028fdb50a1fe818917bce9c5f784a78ff97",
+ "distance_min_km": null,
+ "cout_distance_h": null,
+ "cout_min_h": null,
+ "nom": "Suse → Persépolis",
+ "o": "pleiades:912936",
+ "d": "pleiades:922695",
+ "horizon": 90,
+ "type": "confirmatoire",
+ "validation": {
+  "auteur": "Ératosthène (via Strabon)",
+  "stades": 4200,
+  "ref": "Strab. 15.3.1 (4 200 stades)"
+ },
+ "emprise": [
+  45.2535370543,
+  55.8904279399,
+  26.9351972978,
+  35.1899344716
+ ],
+ "comptes": {
+  "lieux": 78,
+  "sommets_route": 72,
+  "liens_par_statut": {
+   "attestée à l'époque": 0,
+   "attestée non datée": 70,
+   "attestée à une autre époque": 0,
+   "hypothétique": 248
+  },
+  "points_eau": 0,
+  "liens": {
+   "documentée": 70,
+   "raccordement": 6,
+   "connexion Pleiades": 0,
+   "hypothétique": 242
+  }
+ },
+ "secondes_reseau": 4.6,
+ "base": {
+  "exclus_sans_climat": 0,
+  "arcs_etapes": 626,
+  "arcs_apres_elagage": 624,
+  "noeuds_etapes": 78,
+  "secondes_etapes": 0.0,
+  "part_sans_climat": 0.0,
+  "mois": {
+   "1": {
+    "points": [],
+    "plus_tot": null,
+    "secondes_pd": 0.0
+   },
+   "4": {
+    "points": [],
+    "plus_tot": null,
+    "secondes_pd": 0.0
+   },
+   "7": {
+    "points": [],
+    "plus_tot": null,
+    "secondes_pd": 0.0
+   },
+   "10": {
+    "points": [],
+    "plus_tot": null,
+    "secondes_pd": 0.01
+   }
+  }
+ },
+ "sensibilite": [
+  {
+   "parametre": "kappa",
+   "valeur": 0.6,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 558,
+   "arcs_apres_elagage": 558,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "kappa",
+   "valeur": 0.9,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 683,
+   "arcs_apres_elagage": 678,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "h_jour",
+   "valeur": 6.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 577,
+   "arcs_apres_elagage": 577,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "h_jour",
+   "valeur": 8.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 664,
+   "arcs_apres_elagage": 660,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "phi_hors_route",
+   "valeur": 0.6,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 548,
+   "arcs_apres_elagage": 547,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "phi_hors_route",
+   "valeur": 1.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 696,
+   "arcs_apres_elagage": 693,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.1,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "alt_col",
+   "valeur": 1800.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "alt_col",
+   "valeur": 2600.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.02
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "seuil_neige",
+   "valeur": 0.5,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.02
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "seuil_neige",
+   "valeur": 2.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.02
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "s",
+   "valeur": 0.3,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.02
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "s",
+   "valeur": 0.7,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.02
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "reseau",
+   "valeur": "N2",
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "reseau",
+   "valeur": "N3",
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  },
+  {
+   "parametre": "source",
+   "valeur": "power",
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 626,
+   "arcs_apres_elagage": 624,
+   "noeuds_etapes": 78,
+   "secondes_etapes": 0.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "4": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "7": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.0
+    },
+    "10": {
+     "points": [],
+     "plus_tot": null,
+     "secondes_pd": 0.01
+    }
+   }
+  }
+ ],
+ "proportionnalite": {
+  "1": {
+   "n": 0
+  },
+  "4": {
+   "n": 0
+  },
+  "7": {
+   "n": 0
+  },
+  "10": {
+   "n": 0
+  }
+ },
+ "plne": {
+  "noeuds": 21,
+  "arcs": 182,
+  "controles": [],
+  "accord": false
+ },
+ "dijkstra_continu": {
+  "faisable": false,
+  "km": 0,
+  "jours": 0
+ },
+ "secondes_total": 2.0,
+ "validation_resultat": {
+  "faisable": false
+ }
+}

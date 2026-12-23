@@ -16,7 +16,14 @@ MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sep
 CAS = {"HK": "Hindou Kouch (329)", "GD": "Gédrosie (325)", "PG": "Portes persiques (330)"}
 
 L.page_header("Logistique et climat", "Étapes des trois cas d'étude, eau et vivres disponibles, normales climatiques "
-              "mensuelles et épisodes météo rapportés par les sources", natures=("historique",), question="WeatherZone")
+              "mensuelles et épisodes météo rapportés par les sources", natures=("historique",),
+              question="Quelles conditions climatiques attendent une armée aux étapes, selon le mois de passage ?")
+L.reading("Choisissez un cas d'étude et un **mois** : la carte colore chaque étape selon la condition de ce mois "
+          "(neige, chaleur ou aucune alerte) et affiche la température maximale moyenne. Le tableau suivant donne la "
+          "même information pour chaque liaison et chaque mois ; le mois choisi y est encadré. Ce sont des normales "
+          "modernes (2001–2025), pas le climat de l'Antiquité.", title="Comment lire cette page")
+COND = {"neige": ("#2F6FA8", "neige (≥ 1 mm/j)"), "chaleur": ("#A85A14", "chaleur (Tmax ≥ 35 °C)"),
+        "aucune": ("#7B8794", "aucune alerte")}           # palette vérifiée (séparation daltonisme, contraste ≥ 3:1)
 
 try:
     cl = D.csv("climate_monthly", required=("point_id", "nom", "mois", "tmax_c", "tmax_sd_c", "neige_mm_j",
@@ -38,22 +45,22 @@ lg = legs[legs.cas == cas]
 cm = cl[cl.mois == mois].set_index("point_id")
 nd["tmax"] = nd.point_id.map(cm.tmax_c)
 nd["neige"] = nd.point_id.map(cm.neige_mm_j)
+nd["cond"] = ["neige" if n >= 1 else ("chaleur" if t_ >= 35 else "aucune") for t_, n in zip(nd.tmax, nd.neige)]
 
 # ------------------------------------------------------------------------------------------ 1. carte (sans trait)
-st.markdown("#### 1. Étapes, eau et vivres (aucun trait entre les lieux)")
+st.markdown(f"#### 1. Les étapes en {MOIS[mois - 1].rstrip('.')} : neige, chaleur ou aucune alerte")
 fig = go.Figure()
-COL = {"oui": theme.VERT, "non": theme.BRIQUE, "inconnu": theme.GRIS}
-for v, color in COL.items():
-    d = nd[nd.eau == v]
-    if d.empty:
-        continue
-    fig.add_trace(go.Scattergeo(lon=d.lon, lat=d.lat, mode="markers+text", text=d.node_id + " · " + d.nom.str.slice(0, 22),
-                                textposition="top center", textfont=dict(size=11, color=theme.NUIT),
-                                name=f"eau : {v}", marker=dict(size=13, color=color, line=dict(width=1, color="white")),
-                                customdata=d[["nom", "vivres", "tmax", "neige", "justification"]].values,
-                                hovertemplate="<b>%{customdata[0]}</b><br>vivres : %{customdata[1]}<br>Tmax moyenne : "
-                                              "%{customdata[2]:.1f} °C ; neige %{customdata[3]:.2f} mm/j<br>"
-                                              "%{customdata[4]}<extra></extra>"))
+for c_, (color, lib) in COND.items():
+    d = nd[nd.cond == c_]
+    fig.add_trace(go.Scattergeo(lon=d.lon, lat=d.lat, mode="markers+text",
+                                text=[f"{i} · {x:.0f} °C" if pd.notna(x) else i for i, x in zip(d.node_id, d.tmax)],
+                                textposition="top center", textfont=dict(size=12, color=theme.NUIT),
+                                name=f"{lib} : {len(d)} étape(s)",
+                                marker=dict(size=15, color=color, line=dict(width=2, color="white")),
+                                customdata=d[["nom", "eau", "vivres", "tmax", "neige"]].values,
+                                hovertemplate="<b>%{customdata[0]}</b><br>Tmax moyenne : %{customdata[3]:.1f} °C ; "
+                                              "neige : %{customdata[4]:.2f} mm/j<br>eau : %{customdata[1]} ; vivres : "
+                                              "%{customdata[2]}<extra></extra>"))
 pad = 6          # cadre assez large pour situer les étapes (côtes, fleuves, lacs) : correctif D-19
 fig.update_geos(projection_type="mercator", resolution=50, showcountries=False, showcoastlines=True,
                 coastlinecolor="#A0937A", showland=True, landcolor="#F1EADB", showocean=True, oceancolor="#DCE7EE",
@@ -62,7 +69,12 @@ fig.update_geos(projection_type="mercator", resolution=50, showcountries=False, 
 fig.update_layout(height=430, margin=dict(l=0, r=0, t=10, b=0), legend=dict(orientation="h", y=-0.02))
 st.plotly_chart(fig, width="stretch")
 L.source("Lieux Pleiades (ou point de région déclaré ; HK4 : point d'échantillonnage du corridor, pas un lieu attesté). "
-         "« inconnu » : ni les sources ni la géographie ne l'indiquent (jamais converti en « non »).")
+         "Étiquette : identifiant de l'étape et moyenne des maxima journaliers du mois choisi (NASA POWER 2001–2025). "
+         "Aucun trait n'est tracé entre les lieux : l'itinéraire exact n'est pas documenté.")
+st.markdown("**Eau et vivres aux étapes** (indépendants du mois)")
+L.md_table([dict(étape=f"{r.node_id} · {r.nom}", eau=r.eau, vivres=r.vivres, justification=r.justification)
+            for r in nd.itertuples()])
+st.caption("« inconnu » : ni les sources ni la géographie ne l'indiquent (jamais converti en « non »).")
 
 # ------------------------------------------------------------------------------------------ 2. alertes par arc et par mois
 st.markdown("#### 2. Contraintes climatiques par arc et par mois (relations SUBJECT_TO)")
@@ -81,11 +93,13 @@ fig = go.Figure(go.Heatmap(z=z.values, x=MOIS, y=z.index, zmin=0, zmax=2, showsc
                            colorscale=[[0, "#EFE9DC"], [0.5, "#E0A458"], [1, "#7FA7C9"]],
                            text=t.round(0).astype(int).astype(str).values, texttemplate="%{text}",
                            hovertemplate="%{y}<br>%{x} : Tmax moyenne %{text} °C<extra></extra>"))
+fig.add_shape(type="rect", x0=mois - 1.5, x1=mois - 0.5, y0=-0.5, y1=len(z) - 0.5,
+              line=dict(color=theme.NUIT, width=3))                 # mois choisi
 fig.update_layout(height=60 + 34 * len(z), margin=dict(t=10, l=10))
 st.plotly_chart(fig, width="stretch")
-L.source("Chiffre : moyenne des maxima journaliers (°C) des zones traversées. Orange : chaleur (une zone ≥ 35 °C) ; "
-         "bleu : neige (une zone ≥ 1 mm/jour). Normales NASA POWER (MERRA-2) 2001–2025 : approximation déclarée du "
-         "climat de l'Antiquité.")
+L.source(f"Chiffre : moyenne des maxima journaliers (°C) des zones traversées ; cadre : {MOIS[mois - 1]} (mois choisi). "
+         "Orange : chaleur (une zone ≥ 35 °C) ; bleu : neige (une zone ≥ 1 mm/jour). Normales NASA POWER (MERRA-2) "
+         "2001–2025 : approximation déclarée du climat de l'Antiquité.")
 
 # ------------------------------------------------------------------------------------------ 3. météo rapportée
 st.markdown("#### 3. Ce que rapportent les sources, à côté des normales")
@@ -94,8 +108,9 @@ w = wx[wx.rattachement.isin(key)]
 L.md_table([dict(observation=r.obs_id, passage=r.citation, phénomène=r.phenomene, saison=r.saison,
                  extrait=f"« {r.extrait} »") for r in w.itertuples()])
 note = {"HK": "Les normales ne signalent de neige (≥ 1 mm/j) que de janvier à mars sur le versant de Kapisa ; les "
-              "sources décrivent une neige profonde au début du printemps 329. Le facteur de neige du modèle est donc "
-              "calé sur la durée rapportée, pas déduit des normales.",
+              "sources décrivent une neige profonde au début du printemps 329. Le facteur de neige a été calé sur la durée "
+              "rapportée dans l'ancien protocole civil, pas déduit des normales ; ce calage n'est pas utilisé ici pour "
+              "valider A3.",
         "GD": "Les normales donnent 40 à 47 °C de maxima moyens en été sur la route côtière ; Arrien rapporte chaleur, "
               "soif et une crue subite. Aucune alerte neige.",
         "PG": "En janvier, les normales donnent 0,46 mm/j de neige aux Portes, sous le seuil de 1 mm/j ; Diodore rapporte "
@@ -108,7 +123,8 @@ L.limits("**Correctif du 2026-12-13** : la variable T2M_MAX de la climatologie P
 
 # ------------------------------------------------------------------------------------------ 4. cohérence rétrospective
 st.markdown("#### 4. Durées rapportées par les sources et simple calcul distance / vitesse (rétrospectif)")
-L.limits("Comparaison descriptive des ordres de grandeur : aucun itinéraire n'est optimisé ni recommandé ; la distance "
+L.limits("Comparaison descriptive des ordres de grandeur : ce calcul descriptif n'optimise aucun itinéraire et n'en "
+         "recommande aucun (les itinéraires optimaux sont sur la page « Les choix d'Alexandre ») ; la distance "
          "est la droite entre deux étapes attestées allongée d'un facteur de détour f ∈ [1,2 ; 1,5] (hypothèse).",
          title="Nature")
 if cas == "HK":
@@ -117,7 +133,8 @@ if cas == "HK":
                      calcul=f"{v7['modele_min']} à {v7['modele_max']} jours (f, facteur de montagne m)",
                      lecture="dans la plage" if v7["dans_la_plage"] else "hors de la plage"),
                 dict(cas="traversée de 329 (calage)", source=c9["source"], rapporté="16–17 jours",
-                     calcul=f"facteur de neige s ∈ {c9['s_compatible_meme_trace_que_327']}",
+                     calcul="facteur de neige s ∈ [{} ; {}]".format(
+                         *(L.fr(v, 2) for v in c9["s_compatible_meme_trace_que_327"])),
                      lecture="calage, pas une validation")])
     st.caption(c9["remarque"] + ".")
 elif cas == "GD":

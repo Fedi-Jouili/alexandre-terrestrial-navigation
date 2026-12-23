@@ -26,3 +26,15 @@ eda/09_carte_zone_etude,"historique (EDA, notebook 01)",09 carte zone etude,True
 09_sensitivity/robustness_vs_uncertainty,expérimental (synthétique),Stabilité de l'optimum et survie du front de Pareto sous perturbation des paramètres,True,True
 10_final/methodology_diagram,illustratif (diagramme méthodologique),Enchaînement des phases et séparation des deux volets,True,True
 10_final/abstract_weighted_graph,expérimental (synthétique),Graphe abstrait pondéré et solution de compromis,True,True
+16_geo/01_zone_lieux_compatibilite,historique,Lieux Pleiades de la zone selon la compatibilité chronologique,True,True
+16_geo/02_lieux_region_types,historique,"Lieux par région, attestation et type",True,True
+16_geo/03_routes_periode_region,historique,Routes AWMC par période et Itiner-e par certitude,True,True
+16_geo/04_relief_altitudes,géographie moderne (observée),Altitude et distribution par région,True,True
+16_geo/05_mnt_controle_copernicus,géographie moderne (observée),Contrôle de GMTED2010 par Copernicus GLO-90,True,True
+16_geo/06_hydrographie_debits,géographie moderne (modélisée),Cours d'eau HydroRIVERS par débit,True,True
+16_geo/07_climat_power_janvier_juillet,géographie moderne (réanalyse),Climat POWER en janvier et juillet,True,True
+16_geo/08_climat_cycles_regionaux,géographie moderne (réanalyse),Saisonnalité par région,True,True
+16_geo/09_climat_power_vs_worldclim,géographie moderne (comparaison),Accord POWER – WorldClim,True,True
+16_geo/10_journee_de_marche,historique et littérature,Ordres de grandeur de la journée de déplacement,True,True
+16_geo/11_coherence_sources,historique (cohérence),Desserte des lieux et recoupement des réseaux,True,True
+16_geo/12_cartes_disponibilite,historique (disponibilité),Disponibilité des données par maille de 2°,True,True

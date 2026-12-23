@@ -12,7 +12,7 @@ module ne lit aucun fichier. Les hypothèses de modèle viennent du protocole fi
    - étiquetage : programmation dynamique sur le réseau espace-temps ; à date et étape égales, dominance sur
      (eau ≥, vivres ≥, déficit ≤) ; l'attente est un arc explicite, ce qui rend inutile une dominance entre dates ;
    - PLNE sur le réseau espace-temps (OR-Tools, SCIP) : flot unitaire, variables de ressources et grand M ;
-   - force brute (tests) : tous les chemins élémentaires et toutes les attentes.
+   - force brute (tests) : toutes les marches bornées par l’horizon, retours compris.
    Ordre lexicographique : date d'arrivée, puis déficit d'eau. Le front (arrivée, déficit) s'obtient par
    ε-contrainte exacte (objectifs entiers).
 3. Ravitaillement le long d'un itinéraire fixé : PL des livraisons aux dépôts (simplexe GLOP) avec lecture des
@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import itertools
 import math
+from numbers import Integral
 import time
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -185,9 +186,59 @@ def mois_du_jour(sc: Scenario, t: int) -> int:
     return (sc.mois - 1 + t // JOURS_MOIS) % 12 + 1
 
 
+def _entier_positif_ou_nul(x):
+    return isinstance(x, Integral) and not isinstance(x, bool) and x >= 0
+
+
+def _valider(net, sc, b):
+    if not _entier_positif_ou_nul(sc.horizon) or not _entier_positif_ou_nul(sc.mois) or not 1 <= sc.mois <= 12:
+        raise ValueError("Horizon en jours entiers et mois de départ de 1 à 12 requis")
+    if not sc.epsilon >= 0 or sc.inconnu not in ("absent", "present"):
+        raise ValueError("Budget ou traitement des ressources inconnu invalide")
+    if not all(_entier_positif_ou_nul(v) for v in (b.autonomie_eau, b.autonomie_vivres.get(sc.colonne))):
+        raise ValueError("Capacités entières non négatives et colonne connue requises")
+    vitesse = b.vitesse if sc.vitesse is None else sc.vitesse
+    ration = b.ration_kg if sc.ration_kg is None else sc.ration_kg
+    if any(not math.isfinite(v) or v <= 0 for v in (vitesse, sc.f, sc.m, sc.s, ration)):
+        raise ValueError("Vitesse, facteurs et ration doivent être strictement positifs et finis")
+    if len({a.leg_id for a in net.arcs}) != len(net.arcs):
+        raise ValueError("Identifiants d’arcs non uniques")
+    for a in net.arcs:
+        if not math.isfinite(a.ortho_km) or a.ortho_km <= 0 or not math.isfinite(a.alt_max):
+            raise ValueError(f"Distance ou altitude invalide sur {a.leg_id}")
+        if any(not _entier_positif_ou_nul(m) or not 1 <= m <= 12 for m in a.fermeture):
+            raise ValueError(f"Mois de fermeture invalide sur {a.leg_id}")
+        if (not a.tmax or len(a.neige) != len(a.tmax) or (a.tmax_sd and len(a.tmax_sd) != len(a.tmax))
+                or any(len(z) != 12 or not all(map(math.isfinite, z))
+                       for serie in (a.tmax, a.neige, a.tmax_sd) for z in serie)):
+            raise ValueError(f"Climat incomplet sur {a.leg_id}, douze mois finis par zone requis")
+
+
+def _valider_plan(net, sc, b, chemin, attentes=None):
+    _valider(net, sc, b)
+    attentes = [0] * len(chemin) if attentes is None else list(attentes)
+    if len(attentes) != len(chemin):
+        raise ValueError("Une attente avant chaque étape est requise")
+    arcs = {a.leg_id: a for a in net.arcs}
+    depart = net.origine
+    for a, att in zip(chemin, attentes, strict=True):
+        if depart == net.destination or a.de != depart or arcs.get(a.leg_id) != a:
+            raise ValueError(f"Arc absent, altéré ou disjoint au départ de {depart}")
+        if not _entier_positif_ou_nul(att) or (att and not sc.attente):
+            raise ValueError("Attente interdite ou durée non entière positive ou nulle")
+        if att and (len(net.temp_noeud.get(depart, ())) != 12 or not all(map(math.isfinite, net.temp_noeud[depart]))):
+            raise ValueError(f"Température mensuelle manquante au lieu d’attente {depart}")
+        depart = a.vers
+    if depart != net.destination:
+        raise ValueError("Le plan ne rejoint pas la destination")
+    return attentes
+
+
 def duree_arc(a: Arc, sc: Scenario, b: Besoins, t: int) -> int:
     """Jours de marche (entiers : l'armée campe chaque soir) pour un départ au jour t."""
-    v = (sc.vitesse or b.vitesse) * (sc.m if a.alt_max >= ALT_MONTAGNE else 1.0)
+    v = (b.vitesse if sc.vitesse is None else sc.vitesse) * (sc.m if a.alt_max >= ALT_MONTAGNE else 1.0)
+    if not (v > 0 and sc.f > 0 and sc.s > 0 and a.ortho_km > 0) or not _entier_positif_ou_nul(t):
+        raise ValueError("Vitesse, distance, facteurs ou date de départ invalides")
     if a.neige_alerte(mois_du_jour(sc, t)):
         v *= sc.s
     return max(1, math.ceil(a.ortho_km * sc.f / v - 1e-9))
@@ -209,6 +260,9 @@ class Solution:
     taille: int = 0                               # étiquettes créées, ou variables de la PLNE
     statut: str = ""                              # « optimal », « infaisable » (prouvé), « limite de temps »
 
+    code_natif: str | None = None
+    borne: float | None = None  # objectif scalaire du solveur, pas une date arrondie
+
     @property
     def arcs(self) -> list:
         return [e[1] for e in self.etapes if e[0] == "marche"]
@@ -220,6 +274,7 @@ class Solution:
 
 # ======================================================================================== 2. RCSPP
 def etiquetage(net: Reseau, sc: Scenario, b: Besoins) -> Solution:
+    _valider(net, sc, b)
     t0 = time.perf_counter()
     W, F, H, eps = b.autonomie_eau, b.autonomie_vivres[sc.colonne], sc.horizon, sc.epsilon
     lab = [(net.origine, 0, W, F, 0, -1, "départ", None)]
@@ -311,20 +366,32 @@ def _espace_temps(net: Reseau, sc: Scenario, b: Besoins):
     return [x for x in arcs if x[1] in good and x[0] in good]
 
 
+def _code_solveur(st):
+    from ortools.linear_solver import pywraplp
+    return next((code for code in ("OPTIMAL", "FEASIBLE", "INFEASIBLE", "NOT_SOLVED", "ABNORMAL",
+                                    "MODEL_INVALID", "UNBOUNDED") if st == getattr(pywraplp.Solver, code, None)),
+                f"INCONNU_{st}")
+
+
 def plne(net: Reseau, sc: Scenario, b: Besoins, solveur: str = "SCIP", limite_s: float = 120.0,
          detail: bool = False) -> Solution:
-    """detail = False (défaut, protocoles gelés) : comportement d'origine, seule une solution OPTIMALE est renvoyée.
-    detail = True (tableau de bord, correctif D-03) : la solution trouvée avant la limite de temps est renvoyée avec le
-    statut « faisable » (sans preuve d'optimalité) ; sans solution : « limite de temps » ou « erreur » (statut anormal du
-    solveur) ; « infaisable » seulement si SCIP le démontre (l'interruption est traitée par src/logistics/resolution.py)."""
+    """En mode détaillé, conserve aussi le témoin FEASIBLE. Le statut natif reste accessible."""
     from ortools.linear_solver import pywraplp
+    _valider(net, sc, b)
+    if not math.isfinite(limite_s) or limite_s <= 0:
+        raise ValueError("Limite strictement positive en secondes requise")
+    nom = f"PLNE ({solveur})"
+    if net.origine == net.destination:
+        return Solution(nom, True, 0, 0, statut="optimal", code_natif="TRIVIAL", borne=0)
     t0 = time.perf_counter()
     W, F, H = b.autonomie_eau, b.autonomie_vivres[sc.colonne], sc.horizon
     arcs = _espace_temps(net, sc, b)
     if not arcs:
-        return Solution("PLNE (SCIP)", False, secondes=time.perf_counter() - t0, statut="infaisable")
+        return Solution(nom, False, secondes=time.perf_counter() - t0, statut="infaisable", code_natif="AUCUN_CHEMIN_TEMPOREL")
     s = pywraplp.Solver.CreateSolver(solveur)
-    s.SetTimeLimit(int(limite_s * 1000))
+    if s is None:
+        return Solution(nom, False, statut="erreur", code_natif="INDISPONIBLE")
+    s.SetTimeLimit(max(1, int(limite_s * 1000)))
     cmax = max(c for _, _, c, _, _ in arcs)
     epscap = min(sc.epsilon, H)
     MW, MF, MD = W + cmax, F + cmax, epscap + cmax
@@ -363,17 +430,13 @@ def plne(net: Reseau, sc: Scenario, b: Besoins, solveur: str = "SCIP", limite_s:
     s.Minimize(sum(v[1] * x[k] for v in dest for k in in_[v]) + sum(Dv[v] for v in dest) / (H + 2))
     st = s.Solve()
     sec = time.perf_counter() - t0
-    trouve = st == pywraplp.Solver.OPTIMAL or (detail and st == pywraplp.Solver.FEASIBLE)
-    if not trouve:
-        if not detail:                                   # comportement d'origine (protocoles A/B/C et banc d'essai)
-            statut = "infaisable" if st == pywraplp.Solver.INFEASIBLE else "limite de temps"
-        elif st == pywraplp.Solver.INFEASIBLE:
-            statut = "infaisable"
-        elif st == pywraplp.Solver.NOT_SOLVED:            # SCIP arrêté sans solution : ici, seule la limite de temps
-            statut = "limite de temps"
-        else:                                            # ABNORMAL, MODEL_INVALID, UNBOUNDED
-            statut = "erreur"
-        return Solution(f"PLNE ({solveur})", False, secondes=sec, taille=s.NumVariables(), statut=statut)
+    code = _code_solveur(st)
+    borne = s.Objective().BestBound() if code in ("OPTIMAL", "FEASIBLE") else None
+    if code != "OPTIMAL" and not (detail and code == "FEASIBLE"):
+        statut = {"INFEASIBLE": "infaisable", "NOT_SOLVED": "limite de temps",
+                  "FEASIBLE": "limite de temps"}.get(code, "erreur")
+        return Solution(nom, False, secondes=sec, taille=s.NumVariables(), statut=statut,
+                        code_natif=code, borne=borne)
     used = [arcs[k] for k in range(len(arcs)) if x[k].solution_value() > 0.5]
     used.sort(key=lambda a: a[0][1])
     steps = []
@@ -387,7 +450,7 @@ def plne(net: Reseau, sc: Scenario, b: Besoins, solveur: str = "SCIP", limite_s:
     arr = steps[-1][3]
     darr = [Dv[v].solution_value() for v in dest if any(x[k].solution_value() > 0.5 for k in in_[v])][0]
     return Solution(f"PLNE ({solveur})", True, int(arr), int(round(darr)), steps, sec, s.NumVariables(),
-                    "optimal" if st == pywraplp.Solver.OPTIMAL else "faisable")
+                    "optimal" if st == pywraplp.Solver.OPTIMAL else "faisable", code, borne)
 
 
 def simuler(net: Reseau, sc: Scenario, b: Besoins, chemin: list, attentes: list | None = None,
@@ -399,8 +462,8 @@ def simuler(net: Reseau, sc: Scenario, b: Besoins, chemin: list, attentes: list 
     t, w, f, d, dv, Rh, Rc, jn, jc = 0, W, F, 0, 0, 0.0, 0.0, 0, 0
     violations = []
     node = net.origine
-    attentes = attentes or [0] * len(chemin)
-    for a, att in zip(chemin, attentes):
+    attentes = _valider_plan(net, sc, b, chemin, attentes)
+    for a, att in zip(chemin, attentes, strict=True):
         for _ in range(att):
             fe, fv = fournit(net, sc, "eau", node), fournit(net, sc, "vivres", node)
             T = net.temp_noeud[node][mois_du_jour(sc, t) - 1]
@@ -439,46 +502,73 @@ def simuler(net: Reseau, sc: Scenario, b: Besoins, chemin: list, attentes: list 
     nodes = [net.origine] + [a.vers for a in chemin]
     eps_ = {e for n in nodes for e in net.episodes.get(n, [])}
     D = sum(e[2] if sc.D_haut else e[1] for e in eps_)
-    return dict(faisable=True, duree=t, deficit_eau=d, deficit_vivres=dv, R_hommes=round(Rh, 3),
+    hors_bornes = t > sc.horizon or d > sc.epsilon
+    return dict(faisable=not hors_bornes, admissible=not (hors_bornes or violations or dv),
+                raison="horizon dépassé" if t > sc.horizon else "budget dépassé" if d > sc.epsilon else "",
+                duree=t, deficit_eau=d, deficit_vivres=dv, R_hommes=round(Rh, 3),
                 R_chevaux=round(Rc, 3), D=round(D, 3), jours_neige=jn, jours_chaleur=jc,
                 episodes=";".join(sorted(e[0] for e in eps_)), violations=violations)
 
 
 def force_brute(net: Reseau, sc: Scenario, b: Besoins) -> Solution:
-    """Tous les chemins élémentaires et toutes les attentes avant chaque arc (petits réseaux, petit horizon)."""
+    """Marches bornées par H, retours et attentes compris. Réservé aux petits graphes."""
+    _valider(net, sc, b)
     t0 = time.perf_counter()
     best = None
-    for ch in net.chemins():
-        ranges = [range(sc.horizon + 1) if sc.attente else range(1)] * len(ch)
-        for att in itertools.product(*ranges):
-            if sum(att) > sc.horizon:
-                continue
-            r = simuler(net, sc, b, ch, list(att))
-            if not r["faisable"] or r["duree"] > sc.horizon or r["deficit_eau"] > sc.epsilon:
-                continue
-            key = (r["duree"], r["deficit_eau"])
-            if best is None or key < best[0]:
-                best = (key, ch, att)
+    pile = [(net.origine, 0, [], [], [])]
+    while pile:
+        node, t, chemin, attentes, etapes = pile.pop()
+        if node == net.destination:
+            r = simuler(net, sc, b, chemin, attentes)
+            if r["faisable"]:
+                cle = (r["duree"], r["deficit_eau"])
+                if best is None or cle < best[0]:
+                    best = (cle, etapes)
+            continue
+        fin = min(sc.horizon, best[0][0]) if best else sc.horizon
+        for a in net.sortants(node):
+            for depart in range(t, fin if sc.attente else min(fin, t+1)):
+                if a.ferme(mois_du_jour(sc, depart)):
+                    continue
+                arrivee = depart + duree_arc(a, sc, b, depart)
+                if arrivee <= fin:
+                    pause = [("attente", node, t, depart)] if depart > t else []
+                    pile.append((a.vers, arrivee, chemin + [a], attentes + [depart-t],
+                                 etapes + pause + [("marche", a.leg_id, depart, arrivee)]))
     if best is None:
-        return Solution("force brute", False, secondes=time.perf_counter() - t0)
-    (arr, dmin), ch, att = best
-    return Solution("force brute", True, arr, dmin, [("marche", a.leg_id, None, None) for a in ch],
-                    time.perf_counter() - t0)
+        return Solution("force brute", False, secondes=time.perf_counter() - t0, statut="infaisable")
+    (arr, deficit), steps = best
+    return Solution("force brute", True, arr, deficit, steps, time.perf_counter()-t0, statut="optimal")
 
 
-def front_rcspp(net: Reseau, sc: Scenario, b: Besoins, methode=etiquetage, max_points: int = 50) -> list:
-    """Front exact (arrivée, déficit d'eau) par ε-contrainte : on resserre ε sous le dernier déficit trouvé."""
+class Front(list):
+    """Liste de témoins avec certificat d'épuisement du domaine ε."""
+    def __init__(self, points, complet, motif, epsilon_suivant=None):
+        super().__init__(points)
+        self.complet = complet
+        self.motif = motif
+        self.epsilon_suivant = epsilon_suivant
+
+
+def front_rcspp(net: Reseau, sc: Scenario, b: Besoins, methode=etiquetage, max_points: int | None = None) -> Front:
+    """Énumère les vecteurs (arrivée, déficit). Chaque résolution optimale réduit ε d'au moins un jour."""
     from dataclasses import replace
+    _valider(net, sc, b)
+    if max_points is not None and not _entier_positif_ou_nul(max_points):
+        raise ValueError("Plafond de points entier positif ou nul requis")
     pts, eps = [], sc.epsilon
-    for _ in range(max_points):
+    while max_points is None or len(pts) < max_points:
         sol = methode(net, replace(sc, epsilon=eps), b)
-        if not sol.faisable:
-            break
+        if not sol.faisable or sol.statut != "optimal":
+            return Front(pts, sol.statut == "infaisable", sol.statut, eps)
+        if (not _entier_positif_ou_nul(sol.deficit) or sol.deficit > eps
+                or (pts and sol.arrivee <= pts[-1].arrivee)):
+            raise ValueError("Violation de l'ordre strict du front")
         pts.append(sol)
         if sol.deficit == 0:
-            break
+            return Front(pts, True, "déficit nul")
         eps = sol.deficit - 1
-    return pts
+    return Front(pts, False, "plafond de points", eps)
 
 
 # ======================================================================================== 3. dépôts
@@ -494,16 +584,36 @@ def _jours_arcs(net, sc, b, chemin):
 def _depot_model(net, sc, b, chemin, res, solveur, ouverts=None, max_depots=None, besoin_extra=None,
                  capacite_extra=None):
     from ortools.linear_solver import pywraplp
+    _valider_plan(net, sc, b, chemin)
+    if res not in ("eau", "vivres") or (max_depots is not None and not _entier_positif_ou_nul(max_depots)):
+        raise ValueError("Ressource ou plafond de dépôts invalide")
     cap = b.autonomie_eau if res == "eau" else b.autonomie_vivres[sc.colonne]
-    tau = [t_ + (besoin_extra or {}).get(a.leg_id, 0.0) for t_, a in zip(_jours_arcs(net, sc, b, chemin), chemin)]
+    durees = _jours_arcs(net, sc, b, chemin)
+    tau = [t + (besoin_extra or {}).get(a.leg_id, 0.0) for t, a in zip(durees, chemin)]
     nodes = [net.origine] + [a.vers for a in chemin]
     K = len(chemin)
+    dates = [0, *itertools.accumulate(durees)]
+    capacites = [cap + (capacite_extra or {}).get(n, 0.0) for n in nodes[:-1]]
+    if any(not math.isfinite(x) or x < 0 for x in tau + capacites):
+        raise ValueError("Besoin ou capacité invalide")
+    fermes = [a.leg_id for a, t in zip(chemin, dates) if a.ferme(mois_du_jour(sc, t))]
+    out = dict(ressource=res, capacite=cap, jours_arcs=tau, noeuds=nodes, faisable=False,
+               calendrier=dates, arcs_fermes=fermes, portee="stock sur trajet fixé sans attente",
+               arcs_trop_longs=[chemin[k].leg_id for k in range(K) if tau[k] > capacites[k]])
+    if fermes or dates[-1] > sc.horizon:
+        return dict(out, statut="infaisable", code_natif="CALENDRIER",
+                    raison="fermeture" if fermes else "horizon dépassé")
+    if not K:
+        return dict(out, faisable=True, statut="optimal", code_natif="TRIVIAL", cout=0., borne=0.,
+                    livraisons={}, visites=[], stocks=[], depots=[], duaux_capacite={}, duaux_besoin={})
     cumul = np.concatenate([[0.0], np.cumsum([a.ortho_km * sc.f for a in chemin])])
     s = pywraplp.Solver.CreateSolver(solveur)
+    if s is None:
+        return dict(out, statut="erreur", code_natif="INDISPONIBLE")
     y = [s.NumVar(0, s.infinity(), f"y{k}") for k in range(K)]          # stock au départ de l'étape k (jours)
     q = [s.NumVar(0, s.infinity(), f"q{k}") for k in range(K)]          # livraison au dépôt k (jours)
     r = [s.NumVar(0, s.infinity() if fournit(net, sc, res, nodes[k]) else 0, f"r{k}") for k in range(K)]
-    capc = [s.Add(y[k] <= cap + (capacite_extra or {}).get(nodes[k], 0.0)) for k in range(K)]
+    capc = [s.Add(y[k] <= capacites[k]) for k in range(K)]
     bal = [s.Add(r[0] + q[0] - y[0] == 0)]
     for k in range(1, K):                                                # y_{k-1} + q_k + r_k − y_k = τ_{k-1}
         bal.append(s.Add(y[k - 1] + q[k] + r[k] - y[k] == tau[k - 1]))
@@ -528,20 +638,33 @@ def _depot_model(net, sc, b, chemin, res, solveur, ouverts=None, max_depots=None
                 s.Add(q[k] == 0)
     s.Minimize(sum(cumul[k] * q[k] for k in range(K)))
     st = s.Solve()
-    ok = st == pywraplp.Solver.OPTIMAL
-    out = dict(ressource=res, capacite=cap, jours_arcs=tau, noeuds=nodes, faisable=ok,
-               arcs_trop_longs=[chemin[k].leg_id for k in range(K) if tau[k] > cap])
-    if not ok:
+    code = _code_solveur(st)
+    out.update(code_natif=code, statut={"OPTIMAL": "optimal", "FEASIBLE": "faisable",
+               "INFEASIBLE": "infaisable", "NOT_SOLVED": "indéterminé"}.get(code, "erreur"))
+    if code not in ("OPTIMAL", "FEASIBLE"):
         return out
-    out.update(cout=s.Objective().Value(), livraisons={nodes[k]: q[k].solution_value() for k in range(K)
-                                                        if q[k].solution_value() > 1e-9},
-               stocks=[y[k].solution_value() for k in range(K)])
+    livraisons, visites = defaultdict(float), []
+    for k, a in enumerate(chemin):
+        charge = q[k].solution_value()
+        if charge > 1e-9:
+            livraisons[nodes[k]] += charge
+        visites.append(dict(index=k, noeud=nodes[k], arc=a.leg_id, depart=dates[k], arrivee=dates[k+1],
+                            cumul_km=float(cumul[k]), livraison=charge, gratuit=r[k].solution_value(),
+                            stock=y[k].solution_value(), besoin=tau[k], cout=float(cumul[k])*charge))
+    cout = s.Objective().Value()
+    out.update(faisable=True, cout=cout, livraisons=dict(livraisons), visites=visites,
+               stocks=[v['stock'] for v in visites], borne=cout if code == "OPTIMAL" else s.Objective().BestBound())
     if solveur == "GLOP":
-        # τ_k apparaît dans le bilan de l'étape k+1 et dans la couverture de l'arc k : dérivée = somme des duaux
-        out.update(duaux_besoin={chemin[k].leg_id: (bal[k + 1].dual_value() if k + 1 < K else 0.0)
-                                 + cover[k].dual_value() for k in range(K)},
-                   duaux_capacite={nodes[k]: capc[k].dual_value() for k in range(K)})
+        if code != "OPTIMAL":
+            return out
+        # Une perturbation par identifiant modifie toutes ses occurrences.
+        besoins, capacite = defaultdict(float), defaultdict(float)
+        for k, a in enumerate(chemin):
+            besoins[a.leg_id] += (bal[k+1].dual_value() if k+1 < K else 0.) + cover[k].dual_value()
+            capacite[nodes[k]] += capc[k].dual_value()
+        out.update(duaux_besoin=dict(besoins), duaux_capacite=dict(capacite))
     else:
+        out["visites_depots"] = [k for k, _ in z if q[k].solution_value() > 1e-9]
         # dépôts qui livrent réellement (une ouverture sans livraison, gratuite ici, n'est pas comptée)
         out.update(depots=[nodes[k] for k, zk in z if zk.solution_value() > 0.5 and q[k].solution_value() > 1e-9])
     return out
@@ -555,6 +678,7 @@ def depots_pl(net, sc, b, chemin, res="vivres", besoin_extra=None, capacite_extr
 
 
 def depots_plne(net, sc, b, chemin, res="vivres", max_depots=None) -> dict:
+    """Le plafond porte sur les visites livrées hors origine et hors ravitaillement gratuit."""
     return _depot_model(net, sc, b, chemin, res, "SCIP", max_depots=max_depots)
 
 

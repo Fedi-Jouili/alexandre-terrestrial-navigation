@@ -19,6 +19,32 @@ L.page_header("Neo4j et Cypher : le graphe de connaissances",
               "Le schéma du graphe de navigation terrestre, les requêtes qui fournissent les paramètres des "
               "modèles, et la provenance des données historiques", natures=("demonstration", "historique"),
               question="déplacement · étapes · itinéraires · segments · zones · contraintes")
+L.reading("Neo4j **stocke** les données ; les requêtes **Cypher** les extraient pour le solveur, qui ne lit rien "
+          "d'autre. Le schéma montre les types de nœuds et de relations ; les tableaux montrent ce qu'une requête "
+          "renvoie au modèle ; la provenance relie chaque valeur historique au passage de source qui la justifie.",
+          title="Comment lire cette page")
+st.markdown("#### Preuve de la chaîne pour les tronçons d'Alexandre : Neo4j → Cypher → solveur → Neo4j")
+from dashboard.services import alexandre as AX  # noqa: E402
+from src.graphs import alexandre as GA  # noqa: E402
+try:
+    inv = AX.inventaire()
+except RuntimeError as e:
+    L.unavailable("Inventaire des tronçons", e)
+else:
+    k_ = st.columns(4)
+    L.kpi(k_[0], f"{inv['troncons']}", "tronçons documentés (GeoScenario)")
+    L.kpi(k_[1], L.fr(inv["etapes"], 0), "étapes du réseau (GEO_STEP)")
+    L.kpi(k_[2], f"{inv['via']}", "étapes documentées imposables (VIA)")
+    L.kpi(k_[3], f"{inv['solutions']}", "solutions calculées réécrites (GeoSolution)")
+st.caption("Chaîne : Neo4j → Cypher → solveur exact → Neo4j → tableau de bord. La page « Les choix d'Alexandre » "
+           "lit ces solutions et relance le solveur à la demande ; aucune entrée ne vient d'un fichier.")
+with st.expander("Les trois requêtes Cypher : lecture du tronçon, lecture des étapes, écriture des solutions"):
+    st.markdown("**Lecture du tronçon et de ses paramètres**")
+    st.code(GA.Q_TRONCON.strip(), language="cypher")
+    st.markdown("**Lecture des étapes du réseau** (heures de marche et de franchissement, altitude, mois secs)")
+    st.code(GA.Q_ETAPES.strip(), language="cypher")
+    st.markdown("**Écriture des solutions (a), (b), (c) dans le graphe**")
+    st.code(GA.Q_SOLUTION.strip(), language="cypher")
 
 LABEL_COLORS = {"Place": theme.VERT, "HistoricalEvent": theme.BRIQUE, "Source": theme.NUIT, "Author": "#2F7FA8",
                 "Observation": theme.OR, "VerifiedObservation": "#C9A85E", "Passage": theme.GRIS,
@@ -71,8 +97,30 @@ L.md_table([
             "historique (descriptif)": n("Constraint"), "expérimental (décision)": n("NetConstraint"),
             "contenu": "contraintes PHYSIQUES et SAISONNIÈRES (fermetures, neige, autonomies), pas des règles juridiques"}),
 ])
-st.caption(f"Comptes : {origine_comptes}. Seules les étiquettes de la colonne « historique » ou « expérimental » existent "
-           "dans la base.")
+st.caption(f"Comptes issus de {origine_comptes}. Extrait du schéma de navigation.")
+st.markdown("**Du schéma maritime au schéma terrestre** (tronçons d'Alexandre)")
+L.md_table([
+    {"schéma maritime": "Ship (navire)", "schéma terrestre": f"{n('Army')} ; rythme de marche dans {n('GeoParameters')}",
+     "rôle": "le système qui se déplace et sa vitesse de référence (30 km/j, ORBIS)"},
+    {"schéma maritime": "Port", "schéma terrestre": f"{n('Place')} (DEPARTS_FROM, ARRIVES_AT, VIA)",
+     "rôle": "départ, arrivée et étapes nommées par la source"},
+    {"schéma maritime": "Route", "schéma terrestre": f"{n('GeoScenario')} → {n('GeoSolution')}",
+     "rôle": "trajet documenté, puis itinéraires calculés (a), (b) réécrits dans le graphe"},
+    {"schéma maritime": "Leg", "schéma terrestre": f"relation GEO_STEP ; {n('GeoSegment')}",
+     "rôle": "étape du réseau : heures de marche, altitude, gués ; géométrie du tracé"},
+    {"schéma maritime": "WeatherZone", "schéma terrestre": n("ClimateCell"),
+     "rôle": "normales climatiques mensuelles (température, pluie, neige)"},
+    {"schéma maritime": "Regulation", "schéma terrestre": f"règles de neige et de fermeture des cols dans "
+                                                         f"{n('GeoParameters')}",
+     "rôle": "contraintes physiques et saisonnières, pas des règles juridiques"},
+])
+with st.expander("Validation du solveur (annexe) · paramètres, étapes et requête des arcs"):
+    st.write(" · ".join(n(k) for k in ("GeoScenario", "GeoParameters", "ClimateCell", "GeoSegment", "GeoSolution")))
+    st.write("Chaque scénario partage des lieux identifiés avec le volet documentaire. Les étapes GEO_STEP "
+             "portent leurs propres durées. Cypher déduit les mois fermés à partir de la neige et de l’altitude. "
+             "La page Cartographie restitue les segments du parcours calculé.")
+    from src.graphs import civil
+    st.code(civil.Q_ARCS, language="cypher")
 
 # ------------------------------------------------------------------------------------------ 2. relations et schéma
 st.markdown("#### 2. Les cinq relations et le schéma de navigation")

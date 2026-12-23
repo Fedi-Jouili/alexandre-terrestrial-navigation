@@ -1,0 +1,126 @@
+{
+  "gel": "cb7270303cb1734c7def37a48c10b028fdb50a1fe818917bce9c5f784a78ff97",
+  "reseaux": {},
+  "comparaisons": {
+    "S1": {
+      "1": {
+        "points": 5,
+        "statut": "optimal",
+        "lecture_s": 19.363,
+        "calcul_s": 4.933,
+        "identique": true
+      },
+      "4": {
+        "points": 5,
+        "statut": "optimal",
+        "lecture_s": 9.04,
+        "calcul_s": 5.489,
+        "identique": true
+      },
+      "7": {
+        "points": 42,
+        "statut": "optimal",
+        "lecture_s": 8.949,
+        "calcul_s": 20.673,
+        "identique": true
+      },
+      "10": {
+        "points": 3,
+        "statut": "optimal",
+        "lecture_s": 9.0,
+        "calcul_s": 5.372,
+        "identique": true
+      }
+    },
+    "S2": {
+      "1": {
+        "points": 0,
+        "statut": "infaisable",
+        "lecture_s": 0.246,
+        "calcul_s": 0.016,
+        "identique": true
+      },
+      "4": {
+        "points": 0,
+        "statut": "infaisable",
+        "lecture_s": 0.067,
+        "calcul_s": 0.015,
+        "identique": true
+      },
+      "7": {
+        "points": 0,
+        "statut": "infaisable",
+        "lecture_s": 0.063,
+        "calcul_s": 0.014,
+        "identique": true
+      },
+      "10": {
+        "points": 0,
+        "statut": "infaisable",
+        "lecture_s": 0.057,
+        "calcul_s": 0.032,
+        "identique": true
+      }
+    },
+    "S3": {
+      "1": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 3.1,
+        "calcul_s": 0.273,
+        "identique": true
+      },
+      "4": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 2.429,
+        "calcul_s": 0.276,
+        "identique": true
+      },
+      "7": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 2.395,
+        "calcul_s": 0.27,
+        "identique": true
+      },
+      "10": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 2.457,
+        "calcul_s": 0.271,
+        "identique": true
+      }
+    },
+    "X1": {
+      "1": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 0.035,
+        "calcul_s": 0.011,
+        "identique": true
+      },
+      "4": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 0.028,
+        "calcul_s": 0.011,
+        "identique": true
+      },
+      "7": {
+        "points": 9,
+        "statut": "optimal",
+        "lecture_s": 0.036,
+        "calcul_s": 0.024,
+        "identique": true
+      },
+      "10": {
+        "points": 17,
+        "statut": "optimal",
+        "lecture_s": 0.028,
+        "calcul_s": 0.023,
+        "identique": true
+      }
+    }
+  }
+}

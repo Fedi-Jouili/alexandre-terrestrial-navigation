@@ -278,6 +278,25 @@ def network_documentation() -> dict:
 
 
 # ------------------------------------------------------------------------------------------- indicateurs
+def bilan_comparaisons(comp: pd.DataFrame, portee: pd.Series) -> dict:
+    """Séparer décompte des paires, groupes et indépendance des traditions."""
+    grp = comp.groupby("groupe").verdict.agg(lambda v: set(v))
+    indep = comp[comp.independantes]
+    est = comp[comp.tradition_a.isin(INDEP_ETABLIE) & comp.tradition_b.isin(INDEP_ETABLIE)
+               & (comp.tradition_a != comp.tradition_b)]
+    return dict(paires=len(comp), concordances=int((comp.verdict == "concordance").sum()),
+                    contradictions=int((comp.verdict == "contradiction").sum()),
+                    differences_de_contexte=int((comp.verdict == "différence de contexte").sum()),
+                    groupes=int(len(grp)), groupes_avec_contradiction=int(sum("contradiction" in v for v in grp)),
+                    groupes_concordants_seulement=int(sum(v == {"concordance"} for v in grp)),
+                    groupes_contexte_seulement=int(sum(v == {"différence de contexte"} for v in grp)),
+                    paires_traditions_differentes=len(indep),
+                    paires_independance_etablie=len(est),
+                    concordances_independance_etablie=int((est.verdict == "concordance").sum()),
+                    contradictions_independance_etablie=int((est.verdict == "contradiction").sum()),
+                    divergences_internes_arrien=int(portee.isin(["divergence", "conteste"]).sum()))
+
+
 def indicators(obs: pd.DataFrame, segcov: pd.DataFrame, evcov: pd.DataFrame) -> dict:
     ret = obs[obs.statut_unification == "retenue"]
     comp = pd.read_csv(META / "source_comparisons.csv")
@@ -377,21 +396,7 @@ def indicators(obs: pd.DataFrame, segcov: pd.DataFrame, evcov: pd.DataFrame) -> 
                     ecart_contradictions_max=round(float(contra.ecart_relatif.max()), 3),
                     C_B_epsilon_max=e2["C_B_epsilon_max_80pct_necessaire"])
     # X
-    grp = comp.groupby("groupe").verdict.agg(lambda v: set(v))
-    indep = comp[comp.independantes]
-    est = comp[comp.tradition_a.isin(INDEP_ETABLIE) & comp.tradition_b.isin(INDEP_ETABLIE)
-               & (comp.tradition_a != comp.tradition_b)]
-    out["X"] = dict(paires=len(comp), concordances=int((comp.verdict == "concordance").sum()),
-                    contradictions=int((comp.verdict == "contradiction").sum()),
-                    differences_de_contexte=int((comp.verdict == "différence de contexte").sum()),
-                    groupes=int(len(grp)), groupes_avec_contradiction=int(sum("contradiction" in v for v in grp)),
-                    groupes_concordants_seulement=int(sum(v == {"concordance"} for v in grp)),
-                    groupes_contexte_seulement=int(sum(v == {"différence de contexte"} for v in grp)),
-                    paires_traditions_differentes=len(indep),
-                    paires_independance_etablie=len(est),
-                    concordances_independance_etablie=int((est.verdict == "concordance").sum()),
-                    contradictions_independance_etablie=int((est.verdict == "contradiction").sum()),
-                    divergences_internes_arrien=int(ret.portee.isin(["divergence", "conteste"]).sum()))
+    out["X"] = bilan_comparaisons(comp, ret.portee)
     # K
     out["K"] = dict(decisions_documentees=len(dec), decisions_exploitables_C_D=0,
                     k_star=e2["C_D_k_star_aire_le_10pct"], segments_total=len(segcov),

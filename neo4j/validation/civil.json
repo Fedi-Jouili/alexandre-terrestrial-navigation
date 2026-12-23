@@ -1,0 +1,248 @@
+{
+  "gel": "cb7270303cb1734c7def37a48c10b028fdb50a1fe818917bce9c5f784a78ff97",
+  "reseaux": {
+    "S1": {
+      "etapes": 117050,
+      "segments": 61464,
+      "admissibles_base": 112787
+    },
+    "S2": {
+      "etapes": 626,
+      "segments": 628,
+      "admissibles_base": 624
+    },
+    "S3": {
+      "etapes": 31306,
+      "segments": 13933,
+      "admissibles_base": 30672
+    },
+    "X1": {
+      "etapes": 276,
+      "segments": 232,
+      "admissibles_base": 276
+    }
+  },
+  "comparaisons": {
+    "S1": {
+      "1": {
+        "points": 5,
+        "statut": "optimal",
+        "lecture_s": 8.772,
+        "calcul_s": 2.569,
+        "identique": true
+      },
+      "4": {
+        "points": 5,
+        "statut": "optimal",
+        "lecture_s": 8.383,
+        "calcul_s": 2.894,
+        "identique": true
+      },
+      "7": {
+        "points": 42,
+        "statut": "optimal",
+        "lecture_s": 8.435,
+        "calcul_s": 11.257,
+        "identique": true
+      },
+      "10": {
+        "points": 3,
+        "statut": "optimal",
+        "lecture_s": 8.386,
+        "calcul_s": 3.009,
+        "identique": true
+      }
+    },
+    "S2": {
+      "1": {
+        "points": 0,
+        "statut": "infaisable",
+        "lecture_s": 0.109,
+        "calcul_s": 0.009,
+        "identique": true
+      },
+      "4": {
+        "points": 0,
+        "statut": "infaisable",
+        "lecture_s": 0.101,
+        "calcul_s": 0.008,
+        "identique": true
+      },
+      "7": {
+        "points": 0,
+        "statut": "infaisable",
+        "lecture_s": 0.098,
+        "calcul_s": 0.01,
+        "identique": true
+      },
+      "10": {
+        "points": 0,
+        "statut": "infaisable",
+        "lecture_s": 0.1,
+        "calcul_s": 0.017,
+        "identique": true
+      }
+    },
+    "S3": {
+      "1": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 2.308,
+        "calcul_s": 0.173,
+        "identique": true
+      },
+      "4": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 2.296,
+        "calcul_s": 0.188,
+        "identique": true
+      },
+      "7": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 2.354,
+        "calcul_s": 0.177,
+        "identique": true
+      },
+      "10": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 2.27,
+        "calcul_s": 0.196,
+        "identique": true
+      }
+    },
+    "X1": {
+      "1": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 0.087,
+        "calcul_s": 0.007,
+        "identique": true
+      },
+      "4": {
+        "points": 1,
+        "statut": "optimal",
+        "lecture_s": 0.091,
+        "calcul_s": 0.008,
+        "identique": true
+      },
+      "7": {
+        "points": 9,
+        "statut": "optimal",
+        "lecture_s": 0.085,
+        "calcul_s": 0.019,
+        "identique": true
+      },
+      "10": {
+        "points": 17,
+        "statut": "optimal",
+        "lecture_s": 0.085,
+        "calcul_s": 0.013,
+        "identique": true
+      }
+    }
+  },
+  "inventaire": {
+    "noeuds": {
+      "AnalysisRegion": 3,
+      "AncientRoad": 1064,
+      "Army": 1,
+      "ArmyDivision": 8,
+      "Author": 23,
+      "ClimateCell": 241,
+      "ConditionComponent": 20,
+      "Constraint": 7,
+      "DocumentedDecision": 10,
+      "GeoHypothesis": 6,
+      "GeoParameters": 4,
+      "GeoScenario": 5,
+      "GeoSegment": 76257,
+      "GeoSolution": 87,
+      "HistoricalEvent": 25,
+      "HistoricalPeriod": 182,
+      "InformationGap": 71,
+      "Leg": 14,
+      "NarrativeSegment": 24,
+      "NetConstraint": 73,
+      "NetLeg": 345,
+      "NetNode": 199,
+      "NetVehicle": 19,
+      "NetZone": 46,
+      "Network": 19,
+      "Observation": 100,
+      "Parameter": 22,
+      "Passage": 210,
+      "Place": 9041,
+      "ResistanceCriterion": 60,
+      "Resource": 4,
+      "Route": 5,
+      "Source": 29,
+      "TestabilityCondition": 12,
+      "Tradition": 7,
+      "TravelObservation": 12,
+      "UncertaintyStatus": 5,
+      "VerifiedObservation": 360,
+      "WeatherZone": 43
+    },
+    "relations": {
+      "AGREES_WITH": 31,
+      "APPLIES_TO": 80,
+      "ARRIVES_AT": 364,
+      "ASSESSES": 60,
+      "ASSUMES": 30,
+      "AT_EVENT": 5,
+      "AT_SEGMENT": 13,
+      "BELONGS_TO_PERIOD": 30161,
+      "COMPONENT_OF": 20,
+      "CONCERNS": 62,
+      "CROSSES": 379,
+      "DEPARTS_FROM": 364,
+      "DIVERGES_FROM": 31,
+      "DOCUMENTED_BY": 25,
+      "DOCUMENTS": 189,
+      "DUPLICATE_OF": 40,
+      "EVIDENCED_BY": 36,
+      "EXTRACTED_FROM": 360,
+      "FOLLOWED_BY": 23,
+      "FOR_ARMY": 5,
+      "FROM_EVENT": 24,
+      "FROM_SOURCE": 1098,
+      "GEOGRAPHIC_CONNECTION": 3160,
+      "GEO_STEP": 149258,
+      "HAS_LEG": 14,
+      "HAS_OBSERVATION": 100,
+      "HAS_RESOURCE": 34,
+      "HAS_SOLUTION": 87,
+      "HAS_STATUS": 1413,
+      "INFORMS": 255,
+      "IN_NETWORK": 682,
+      "IN_PERIOD": 677,
+      "IN_REGION": 3493,
+      "IN_SOURCE": 210,
+      "IN_TRADITION": 214,
+      "LOCATED_AT": 36,
+      "MEASURES": 61,
+      "MENTIONED_IN": 100,
+      "MISSING_FOR": 71,
+      "NOT_COMPARABLE_WITH": 24,
+      "OCCURRED_AT": 24,
+      "SUBJECT_TO": 982,
+      "TO_EVENT": 24,
+      "USES_PARAMETERS": 4,
+      "USES_SEGMENT": 76257,
+      "USES_SOURCE": 20,
+      "VALIDATES": 4,
+      "WRITTEN_BY": 24
+    }
+  },
+  "comptes": {
+    "uri": "bolt://localhost:7687",
+    "version": "5.26.35",
+    "edition": "community",
+    "nodes": 88663,
+    "relationships": 270628
+  },
+  "double_import": true
+}

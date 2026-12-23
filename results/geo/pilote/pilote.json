@@ -1,0 +1,1004 @@
+{
+ "scenario": "transport civil Sardes → Suse (pilote exploratoire)",
+ "emprise": [
+  25.5,
+  50.5,
+  28.5,
+  42.0
+ ],
+ "parametres": {
+  "kappa": 0.75,
+  "h_jour": 7.0,
+  "phi_hors_route": 0.8,
+  "autonomie_eau": 3,
+  "autonomie_vivres": 15,
+  "alt_col": 2200.0,
+  "jmin": 0.75,
+  "jmax": 3.0,
+  "jadj": 20.0,
+  "classes": [
+   "documentée",
+   "connexion Pleiades",
+   "raccordement",
+   "hypothétique"
+  ]
+ },
+ "reseau": {
+  "lieux": 794,
+  "sommets_route": 36920,
+  "points_eau": 75,
+  "liens": {
+   "documentée": 36113,
+   "raccordement": 1300,
+   "connexion Pleiades": 17,
+   "hypothétique": 2512
+  }
+ },
+ "validation": {
+  "source": "Hérodote, Histoires V, 52-54 (vers 430 av. J.-C., antérieur à Alexandre)",
+  "relais": 111,
+  "parasanges": 450,
+  "stades": 13500,
+  "jours": 90,
+  "stade_m": [
+   157.0,
+   192.0
+  ],
+  "km_herodote": [
+   2120,
+   2592
+  ]
+ },
+ "dijkstra": {
+  "temps": {
+   "km": 2363.240830427242,
+   "heures": 723.3155243849025,
+   "jours_continus": 103.3307891978432,
+   "alt_max": 1774.0,
+   "montee_m": 14763.75,
+   "km_par_classe": {
+    "documentée": 1013.1869317020727,
+    "connexion Pleiades": 0.0,
+    "raccordement": 12.876068183517061,
+    "hypothétique": 1337.1778305416526
+   }
+  },
+  "distance": {
+   "km": 2330.7614858866305,
+   "heures": 754.3765609540335,
+   "jours_continus": 107.7680801362905,
+   "alt_max": 1774.0,
+   "montee_m": 13697.25,
+   "km_par_classe": {
+    "documentée": 341.5386663666224,
+    "connexion Pleiades": 0.0,
+    "raccordement": 6.330718670542527,
+    "hypothétique": 1982.892100849466
+   }
+  }
+ },
+ "etapes": {
+  "arcs": 8048,
+  "lieux": 869,
+  "secondes": 25.6
+ },
+ "m1": [
+  {
+   "mois": 1,
+   "inconnu": "absent",
+   "faisable": false,
+   "statut": "infaisable",
+   "secondes": 0.65
+  },
+  {
+   "mois": 1,
+   "inconnu": "present",
+   "faisable": true,
+   "statut": "optimal",
+   "secondes": 0.62,
+   "arrivee": 106,
+   "deficit": 31,
+   "attente": 0,
+   "etapes": 38,
+   "arcs": [
+    "g04158",
+    "g00371",
+    "g04594",
+    "g00384",
+    "g00328",
+    "g04656",
+    "g02176",
+    "g02178",
+    "g02167",
+    "g02181",
+    "g02169",
+    "g02173",
+    "g05864",
+    "g05948",
+    "g02163",
+    "g02242",
+    "g06188",
+    "g02866",
+    "g06071",
+    "g02231",
+    "g07707",
+    "g07345",
+    "g03260",
+    "g03644",
+    "g07436",
+    "g04085",
+    "g07409",
+    "g07450",
+    "g03626",
+    "g03637",
+    "g03538",
+    "g03570",
+    "g03273",
+    "g00039",
+    "g03287",
+    "g07080",
+    "g00013",
+    "g04109"
+   ],
+   "km": 2537.8,
+   "km_par_classe": {
+    "documentée": 1095.5,
+    "connexion Pleiades": 0.0,
+    "raccordement": 42.8,
+    "hypothétique": 1399.5
+   },
+   "part_non_documentee": 0.568
+  },
+  {
+   "mois": 4,
+   "inconnu": "absent",
+   "faisable": false,
+   "statut": "infaisable",
+   "secondes": 0.68
+  },
+  {
+   "mois": 4,
+   "inconnu": "present",
+   "faisable": true,
+   "statut": "optimal",
+   "secondes": 0.64,
+   "arrivee": 102,
+   "deficit": 45,
+   "attente": 0,
+   "etapes": 27,
+   "arcs": [
+    "g04158",
+    "g04620",
+    "g04556",
+    "g02393",
+    "g06424",
+    "g06008",
+    "g06667",
+    "g03847",
+    "g02220",
+    "g07707",
+    "g07345",
+    "g03260",
+    "g03644",
+    "g07436",
+    "g04085",
+    "g07409",
+    "g07450",
+    "g03626",
+    "g03637",
+    "g03538",
+    "g03570",
+    "g03273",
+    "g00039",
+    "g03287",
+    "g07080",
+    "g00013",
+    "g04109"
+   ],
+   "km": 2447.4,
+   "km_par_classe": {
+    "documentée": 1037.4,
+    "connexion Pleiades": 0.0,
+    "raccordement": 17.5,
+    "hypothétique": 1392.5
+   },
+   "part_non_documentee": 0.576
+  },
+  {
+   "mois": 7,
+   "inconnu": "absent",
+   "faisable": false,
+   "statut": "infaisable",
+   "secondes": 0.67
+  },
+  {
+   "mois": 7,
+   "inconnu": "present",
+   "faisable": true,
+   "statut": "optimal",
+   "secondes": 0.63,
+   "arrivee": 102,
+   "deficit": 45,
+   "attente": 0,
+   "etapes": 27,
+   "arcs": [
+    "g04158",
+    "g04620",
+    "g04556",
+    "g02393",
+    "g06424",
+    "g06008",
+    "g06667",
+    "g03847",
+    "g02220",
+    "g07707",
+    "g07345",
+    "g03260",
+    "g03644",
+    "g07436",
+    "g04085",
+    "g07409",
+    "g07450",
+    "g03626",
+    "g03637",
+    "g03538",
+    "g03570",
+    "g03273",
+    "g00039",
+    "g03287",
+    "g07080",
+    "g00013",
+    "g04109"
+   ],
+   "km": 2447.4,
+   "km_par_classe": {
+    "documentée": 1037.4,
+    "connexion Pleiades": 0.0,
+    "raccordement": 17.5,
+    "hypothétique": 1392.5
+   },
+   "part_non_documentee": 0.576
+  },
+  {
+   "mois": 10,
+   "inconnu": "absent",
+   "faisable": false,
+   "statut": "infaisable",
+   "secondes": 0.64
+  },
+  {
+   "mois": 10,
+   "inconnu": "present",
+   "faisable": true,
+   "statut": "optimal",
+   "secondes": 0.6,
+   "arrivee": 102,
+   "deficit": 45,
+   "attente": 0,
+   "etapes": 27,
+   "arcs": [
+    "g04158",
+    "g04620",
+    "g04556",
+    "g02393",
+    "g06424",
+    "g06008",
+    "g06667",
+    "g03847",
+    "g02220",
+    "g07707",
+    "g07345",
+    "g03260",
+    "g03644",
+    "g07436",
+    "g04085",
+    "g07409",
+    "g07450",
+    "g03626",
+    "g03637",
+    "g03538",
+    "g03570",
+    "g03273",
+    "g00039",
+    "g03287",
+    "g07080",
+    "g00013",
+    "g04109"
+   ],
+   "km": 2447.4,
+   "km_par_classe": {
+    "documentée": 1037.4,
+    "connexion Pleiades": 0.0,
+    "raccordement": 17.5,
+    "hypothétique": 1392.5
+   },
+   "part_non_documentee": 0.576
+  }
+ ],
+ "front": {
+  "1-present": [
+   {
+    "arrivee": 106,
+    "deficit": 31,
+    "km": 2537.8,
+    "km_par_classe": {
+     "documentée": 1095.5,
+     "connexion Pleiades": 0.0,
+     "raccordement": 42.8,
+     "hypothétique": 1399.5
+    },
+    "part_non_documentee": 0.568
+   },
+   {
+    "arrivee": 107,
+    "deficit": 29,
+    "km": 2536.0,
+    "km_par_classe": {
+     "documentée": 902.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 40.7,
+     "hypothétique": 1592.7
+    },
+    "part_non_documentee": 0.644
+   },
+   {
+    "arrivee": 108,
+    "deficit": 28,
+    "km": 2557.6,
+    "km_par_classe": {
+     "documentée": 893.5,
+     "connexion Pleiades": 0.0,
+     "raccordement": 41.2,
+     "hypothétique": 1622.9
+    },
+    "part_non_documentee": 0.651
+   },
+   {
+    "arrivee": 109,
+    "deficit": 26,
+    "km": 2533.6,
+    "km_par_classe": {
+     "documentée": 700.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 39.1,
+     "hypothétique": 1793.9
+    },
+    "part_non_documentee": 0.723
+   },
+   {
+    "arrivee": 110,
+    "deficit": 25,
+    "km": 2589.5,
+    "km_par_classe": {
+     "documentée": 902.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 40.7,
+     "hypothétique": 1646.2
+    },
+    "part_non_documentee": 0.651
+   },
+   {
+    "arrivee": 111,
+    "deficit": 24,
+    "km": 2611.1,
+    "km_par_classe": {
+     "documentée": 893.5,
+     "connexion Pleiades": 0.0,
+     "raccordement": 41.2,
+     "hypothétique": 1676.4
+    },
+    "part_non_documentee": 0.658
+   },
+   {
+    "arrivee": 112,
+    "deficit": 22,
+    "km": 2598.2,
+    "km_par_classe": {
+     "documentée": 700.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 39.1,
+     "hypothétique": 1858.5
+    },
+    "part_non_documentee": 0.73
+   },
+   {
+    "arrivee": 113,
+    "deficit": 21,
+    "km": 2619.2,
+    "km_par_classe": {
+     "documentée": 737.9,
+     "connexion Pleiades": 0.0,
+     "raccordement": 41.3,
+     "hypothétique": 1840.0
+    },
+    "part_non_documentee": 0.718
+   },
+   {
+    "arrivee": 114,
+    "deficit": 20,
+    "km": 2641.7,
+    "km_par_classe": {
+     "documentée": 779.7,
+     "connexion Pleiades": 0.0,
+     "raccordement": 44.0,
+     "hypothétique": 1818.0
+    },
+    "part_non_documentee": 0.705
+   },
+   {
+    "arrivee": 115,
+    "deficit": 19,
+    "km": 2673.6,
+    "km_par_classe": {
+     "documentée": 779.7,
+     "connexion Pleiades": 0.0,
+     "raccordement": 44.0,
+     "hypothétique": 1849.9
+    },
+    "part_non_documentee": 0.708
+   },
+   {
+    "arrivee": 117,
+    "deficit": 18,
+    "km": 2659.2,
+    "km_par_classe": {
+     "documentée": 737.9,
+     "connexion Pleiades": 0.0,
+     "raccordement": 41.3,
+     "hypothétique": 1880.0
+    },
+    "part_non_documentee": 0.723
+   },
+   {
+    "arrivee": 118,
+    "deficit": 17,
+    "km": 2681.7,
+    "km_par_classe": {
+     "documentée": 779.7,
+     "connexion Pleiades": 0.0,
+     "raccordement": 44.0,
+     "hypothétique": 1858.0
+    },
+    "part_non_documentee": 0.709
+   },
+   {
+    "arrivee": 120,
+    "deficit": 16,
+    "km": 2846.9,
+    "km_par_classe": {
+     "documentée": 785.8,
+     "connexion Pleiades": 0.0,
+     "raccordement": 43.4,
+     "hypothétique": 2017.7
+    },
+    "part_non_documentee": 0.724
+   },
+   {
+    "arrivee": 122,
+    "deficit": 15,
+    "km": 2840.6,
+    "km_par_classe": {
+     "documentée": 744.0,
+     "connexion Pleiades": 0.0,
+     "raccordement": 40.7,
+     "hypothétique": 2055.9
+    },
+    "part_non_documentee": 0.738
+   },
+   {
+    "arrivee": 123,
+    "deficit": 14,
+    "km": 2863.1,
+    "km_par_classe": {
+     "documentée": 785.8,
+     "connexion Pleiades": 0.0,
+     "raccordement": 43.4,
+     "hypothétique": 2033.9
+    },
+    "part_non_documentee": 0.726
+   }
+  ],
+  "1-absent": [],
+  "7-present": [
+   {
+    "arrivee": 102,
+    "deficit": 45,
+    "km": 2447.4,
+    "km_par_classe": {
+     "documentée": 1037.4,
+     "connexion Pleiades": 0.0,
+     "raccordement": 17.5,
+     "hypothétique": 1392.5
+    },
+    "part_non_documentee": 0.576
+   },
+   {
+    "arrivee": 103,
+    "deficit": 38,
+    "km": 2488.9,
+    "km_par_classe": {
+     "documentée": 1127.2,
+     "connexion Pleiades": 0.0,
+     "raccordement": 39.3,
+     "hypothétique": 1322.4
+    },
+    "part_non_documentee": 0.547
+   },
+   {
+    "arrivee": 104,
+    "deficit": 35,
+    "km": 2512.6,
+    "km_par_classe": {
+     "documentée": 1177.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 38.7,
+     "hypothétique": 1296.3
+    },
+    "part_non_documentee": 0.531
+   },
+   {
+    "arrivee": 105,
+    "deficit": 33,
+    "km": 2510.4,
+    "km_par_classe": {
+     "documentée": 990.5,
+     "connexion Pleiades": 0.0,
+     "raccordement": 36.1,
+     "hypothétique": 1483.8
+    },
+    "part_non_documentee": 0.605
+   },
+   {
+    "arrivee": 106,
+    "deficit": 31,
+    "km": 2537.8,
+    "km_par_classe": {
+     "documentée": 1095.5,
+     "connexion Pleiades": 0.0,
+     "raccordement": 42.8,
+     "hypothétique": 1399.5
+    },
+    "part_non_documentee": 0.568
+   },
+   {
+    "arrivee": 107,
+    "deficit": 29,
+    "km": 2524.9,
+    "km_par_classe": {
+     "documentée": 902.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 40.7,
+     "hypothétique": 1581.6
+    },
+    "part_non_documentee": 0.643
+   },
+   {
+    "arrivee": 108,
+    "deficit": 28,
+    "km": 2546.5,
+    "km_par_classe": {
+     "documentée": 893.5,
+     "connexion Pleiades": 0.0,
+     "raccordement": 41.2,
+     "hypothétique": 1611.8
+    },
+    "part_non_documentee": 0.649
+   },
+   {
+    "arrivee": 109,
+    "deficit": 26,
+    "km": 2533.6,
+    "km_par_classe": {
+     "documentée": 700.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 39.1,
+     "hypothétique": 1793.9
+    },
+    "part_non_documentee": 0.723
+   },
+   {
+    "arrivee": 110,
+    "deficit": 25,
+    "km": 2589.5,
+    "km_par_classe": {
+     "documentée": 902.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 40.7,
+     "hypothétique": 1646.2
+    },
+    "part_non_documentee": 0.651
+   },
+   {
+    "arrivee": 111,
+    "deficit": 24,
+    "km": 2611.1,
+    "km_par_classe": {
+     "documentée": 893.5,
+     "connexion Pleiades": 0.0,
+     "raccordement": 41.2,
+     "hypothétique": 1676.4
+    },
+    "part_non_documentee": 0.658
+   },
+   {
+    "arrivee": 112,
+    "deficit": 22,
+    "km": 2598.2,
+    "km_par_classe": {
+     "documentée": 700.6,
+     "connexion Pleiades": 0.0,
+     "raccordement": 39.1,
+     "hypothétique": 1858.5
+    },
+    "part_non_documentee": 0.73
+   },
+   {
+    "arrivee": 113,
+    "deficit": 21,
+    "km": 2619.2,
+    "km_par_classe": {
+     "documentée": 737.9,
+     "connexion Pleiades": 0.0,
+     "raccordement": 41.3,
+     "hypothétique": 1840.0
+    },
+    "part_non_documentee": 0.718
+   },
+   {
+    "arrivee": 114,
+    "deficit": 20,
+    "km": 2641.7,
+    "km_par_classe": {
+     "documentée": 779.7,
+     "connexion Pleiades": 0.0,
+     "raccordement": 44.0,
+     "hypothétique": 1818.0
+    },
+    "part_non_documentee": 0.705
+   },
+   {
+    "arrivee": 115,
+    "deficit": 19,
+    "km": 2668.8,
+    "km_par_classe": {
+     "documentée": 779.7,
+     "connexion Pleiades": 0.0,
+     "raccordement": 44.0,
+     "hypothétique": 1845.1
+    },
+    "part_non_documentee": 0.708
+   },
+   {
+    "arrivee": 117,
+    "deficit": 18,
+    "km": 2659.2,
+    "km_par_classe": {
+     "documentée": 737.9,
+     "connexion Pleiades": 0.0,
+     "raccordement": 41.3,
+     "hypothétique": 1880.0
+    },
+    "part_non_documentee": 0.723
+   },
+   {
+    "arrivee": 118,
+    "deficit": 17,
+    "km": 2681.7,
+    "km_par_classe": {
+     "documentée": 779.7,
+     "connexion Pleiades": 0.0,
+     "raccordement": 44.0,
+     "hypothétique": 1858.0
+    },
+    "part_non_documentee": 0.709
+   },
+   {
+    "arrivee": 120,
+    "deficit": 16,
+    "km": 2846.9,
+    "km_par_classe": {
+     "documentée": 785.8,
+     "connexion Pleiades": 0.0,
+     "raccordement": 43.4,
+     "hypothétique": 2017.7
+    },
+    "part_non_documentee": 0.724
+   },
+   {
+    "arrivee": 122,
+    "deficit": 15,
+    "km": 2828.9,
+    "km_par_classe": {
+     "documentée": 744.0,
+     "connexion Pleiades": 0.0,
+     "raccordement": 40.7,
+     "hypothétique": 2044.2
+    },
+    "part_non_documentee": 0.737
+   },
+   {
+    "arrivee": 123,
+    "deficit": 14,
+    "km": 2851.4,
+    "km_par_classe": {
+     "documentée": 785.8,
+     "connexion Pleiades": 0.0,
+     "raccordement": 43.4,
+     "hypothétique": 2022.2
+    },
+    "part_non_documentee": 0.724
+   }
+  ],
+  "7-absent": []
+ },
+ "documente_seul": [
+  {
+   "mois": 1,
+   "inconnu": "absent",
+   "faisable": false,
+   "statut": "infaisable",
+   "secondes": 0.21
+  },
+  {
+   "mois": 7,
+   "inconnu": "absent",
+   "faisable": false,
+   "statut": "infaisable",
+   "secondes": 0.2
+  }
+ ],
+ "documente_seul_dijkstra": {
+  "faisable": false,
+  "km": null,
+  "heures": null,
+  "jours_continus": null
+ },
+ "accord": {
+  "etiquetage_sans_contrainte": 101,
+  "dijkstra_jours_entiers": 101.0,
+  "dijkstra_continu_jours": 103.33
+ },
+ "sensibilite": [
+  {
+   "parametre": "kappa",
+   "valeur": 0.6,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 133,
+   "deficit": 51,
+   "km": 2562.1,
+   "part_non_documentee": 0.574
+  },
+  {
+   "parametre": "kappa",
+   "valeur": 0.6,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "kappa",
+   "valeur": 0.9,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 88,
+   "deficit": 25,
+   "km": 2579.8,
+   "part_non_documentee": 0.563
+  },
+  {
+   "parametre": "kappa",
+   "valeur": 0.9,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "h_jour",
+   "valeur": 6.0,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 122,
+   "deficit": 49,
+   "km": 2504.2,
+   "part_non_documentee": 0.528
+  },
+  {
+   "parametre": "h_jour",
+   "valeur": 6.0,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "h_jour",
+   "valeur": 8.0,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 95,
+   "deficit": 21,
+   "km": 2598.9,
+   "part_non_documentee": 0.574
+  },
+  {
+   "parametre": "h_jour",
+   "valeur": 8.0,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "phi_hors_route",
+   "valeur": 0.6,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 125,
+   "deficit": 50,
+   "km": 2583.4,
+   "part_non_documentee": 0.472
+  },
+  {
+   "parametre": "phi_hors_route",
+   "valeur": 0.6,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "phi_hors_route",
+   "valeur": 1.0,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 89,
+   "deficit": 19,
+   "km": 2528.8,
+   "part_non_documentee": 0.906
+  },
+  {
+   "parametre": "phi_hors_route",
+   "valeur": 1.0,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "autonomie_eau",
+   "valeur": 2,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 106,
+   "deficit": 47,
+   "km": 2537.8,
+   "part_non_documentee": 0.568
+  },
+  {
+   "parametre": "autonomie_eau",
+   "valeur": 2,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "autonomie_eau",
+   "valeur": 5,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 106,
+   "deficit": 15,
+   "km": 2537.0,
+   "part_non_documentee": 0.542
+  },
+  {
+   "parametre": "autonomie_eau",
+   "valeur": 5,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "autonomie_vivres",
+   "valeur": 10,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 106,
+   "deficit": 31,
+   "km": 2537.8,
+   "part_non_documentee": 0.568
+  },
+  {
+   "parametre": "autonomie_vivres",
+   "valeur": 10,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "autonomie_vivres",
+   "valeur": 30,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 106,
+   "deficit": 31,
+   "km": 2537.8,
+   "part_non_documentee": 0.568
+  },
+  {
+   "parametre": "autonomie_vivres",
+   "valeur": 30,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "alt_col",
+   "valeur": 1800.0,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 106,
+   "deficit": 31,
+   "km": 2537.8,
+   "part_non_documentee": 0.568
+  },
+  {
+   "parametre": "alt_col",
+   "valeur": 1800.0,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  },
+  {
+   "parametre": "alt_col",
+   "valeur": 2600.0,
+   "inconnu": "present",
+   "faisable": true,
+   "arrivee": 106,
+   "deficit": 31,
+   "km": 2537.8,
+   "part_non_documentee": 0.568
+  },
+  {
+   "parametre": "alt_col",
+   "valeur": 2600.0,
+   "inconnu": "absent",
+   "faisable": false,
+   "arrivee": null,
+   "deficit": null,
+   "km": null,
+   "part_non_documentee": null
+  }
+ ],
+ "secondes": 394.7
+}

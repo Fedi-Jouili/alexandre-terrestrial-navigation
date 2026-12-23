@@ -61,6 +61,8 @@ suivi/Cartographie_Revision/captures/
 # ===== Produits régénérables et archive locale =====
 Poster_Package_Definitive.zip
 archive/
+# archives datées des captures du tableau de bord (copies des anciennes captures)
+dashboard/screenshots/archive_*/
 
 # ===== Système et éditeurs =====
 .vscode/
@@ -76,3 +78,79 @@ suivi/**/sources_avant/**/*.pdf
 # ===== Livrables conservés en local seulement (choix de l'auteur) =====
 poster/
 reports/
+Poster_Package_Definitive/poster.pdf
+# modèle numérique de terrain GMTED2010 (104 Mo, domaine public) : python tools/fetch_gmted2010.py
+# et échantillon Copernicus GLO-90 (≈ 55 Mo) : python tools/fetch_geo_sources.py --groupes copernicus
+Data/raw/dem/
+
+# ===== Extension géographique : données retéléchargeables (python tools/fetch_geo_sources.py) =====
+# WorldClim 2.1 : redistribution interdite sans permission (brut ET valeurs dérivées par point)
+Data/raw/logistics/climate/worldclim/
+Data/processed/geo/climat_worldclim_points.parquet
+results/alexandre/*/entrees.json.gz
+# HydroRIVERS (≈ 158 Mo) et Itiner-e (34 Mo) : volumineux, retéléchargeables
+Data/raw/hydrography/
+Data/raw/roads/itiner_e/*.gpkg
+# sorties dérivées volumineuses, régénérées par python tools/prepare_geo_data.py
+Data/processed/geo/hydrographie_hydrorivers.gpkg
+# téléchargements interrompus et quarantaine
+*.part
+Data/interim/quarantaine/
+# Environnements de contrôle, historique interne et données sous conditions
+.venv-*/
+results/archive_runs/
+results/v2/validation/notebooks_execution_*.json
+neo4j/validation/archive_*/
+neo4j/validation/essai_*.json
+results/geo/confirmatoire/ESSAI/
+results/geo/confirmatoire/*/*.gz
+Data/raw/historical_texts/isidore*
+Data/raw/historical_texts/tlg00*.xml
+Data/processed/geo/routes_antiques.gpkg
+Data/processed/geo/observations_antiques.csv
+Data/raw/roads/
+Data/raw/logistics/orbis/orbis_*.csv
+Data/raw/pleiades/time-periods.ttl
+# Profils navigateur et auxiliaires locaux
+*.xdv
+*.synctex
+# Entrées et copies de vérification locales
+results/final/evidence/pytest_reprise.log
+results/final/evidence/pytest_validation.log
+results/geo/confirmatoire/*/itineraires.geojson
+results/geo/confirmatoire/*/relief.jpg
+results/geo/confirmatoire/*/relief.json
+*.dump
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Preuves de travail, sauvegardes et sorties locales du niveau A.
+NIVEAU_A/sauvegarde/
+NIVEAU_A/*.log
+NIVEAU_A/captures/
+NIVEAU_A/*.gpkg
+NIVEAU_A/demonstration_interne.zip
+NIVEAU_A/sources_avant.zip
+
+# Preuves locales privées et tables volumineuses de la sensibilité B.
+NIVEAU_A/validation_436/*.log
+NIVEAU_B/sources_avant_B.zip
+NIVEAU_B/captures/
+NIVEAU_B/*.log
+NIVEAU_B/mailles_*.csv
+NIVEAU_B/lieux_isoles.csv
+NIVEAU_B/motifs_isolement.csv
+NIVEAU_B/occurrences.csv
+
+# Dossiers de contrôle locaux et archives de travail privées.
+CONSOLIDATION/prive/
+NIVEAU_D/*.zip
+NIVEAU_D/*.log
+NIVEAU_D/*.png
+NIVEAU_D/index_archives.*
+NIVEAU_C/*.zip
+NIVEAU_C/expositions_*.csv
+# Sous-ensemble des profils climatiques réservé à la démonstration locale.
+dashboard/etapes_reference.json

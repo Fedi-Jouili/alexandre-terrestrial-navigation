@@ -1,3 +1,4 @@
+import json
 import sys
 from pathlib import Path
 
@@ -38,6 +39,20 @@ if L.exploring():
     st.dataframe(inv[["dataset", "institution", "statut", "licence", "licence_verifiee", "n_observations"]],
                  hide_index=True, width="stretch")
 L.source("Data/metadata/data_inventory.csv")
+
+geo_path = ROOT/"results/geo/chiffres_donnees_geo.json"
+if geo_path.exists():
+    geo = json.loads(geo_path.read_text(encoding="utf-8"))
+    st.markdown("#### Données du transport civil")
+    a,b,c = st.columns(3)
+    a.metric("Lieux dans l’emprise", L.fr(geo["lieux_zone"], 0))
+    b.metric("Cellules POWER", geo["power_points"])
+    c.metric("Dalles de contrôle altimétrique", geo["mnt_dalles"])
+    st.write(f"Neige manquante dans {geo['power_manquants_par_variable_pct']['PRECSNOLAND']} % des mesures. "
+             "Le modèle utilise la cellule complète la plus proche. Le relief lissé peut abaisser des cols "
+             "de plus de 400 m. L’hydrographie renseigne les franchissements, sans garantie d’eau potable.")
+    st.caption("POWER 2001–2025 · WorldClim 1970–2000 · GMTED2010 et Copernicus GLO-90 · Pleiades et AWMC. "
+               "Ces observations modernes servent à comparer des hypothèses. Voir les notebooks 16 et 17.")
 
 st.markdown("#### 2. Tables traitées : dimensions, pertes, valeurs manquantes, doublons")
 rows = []

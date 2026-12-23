@@ -4,8 +4,8 @@ Ce document est **autonome** : il suffit pour concevoir un poster A1 scientifiqu
 Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fichiers (`src/evaluation/final_numbers.py`).
 
 ## 1. Identité
-- **Titre** : Aide à la navigation terrestre par la recherche opérationnelle
-- **Sous-titre** : Alexandre le Grand (334–323 av. J.-C.) : graphes de connaissances, climat et optimisation multicritère.
+- **Titre** : Alexandre le Grand a-t-il choisi le bon trajet ?
+- **Sous-titre** : Graphe de connaissances Neo4j et recherche opérationnelle pour la navigation terrestre.
 - **Auteur** : Fedi Jouili — 2e année, groupe A.
 - **Établissement** : École Supérieure de la Statistique et de l'Analyse de l'Information (ESSAI) — Université de
   Carthage.
@@ -13,7 +13,7 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 - **Logos** : ESSAI et Université de Carthage à ajouter ; ils ne sont pas dans le dépôt (voir `assets/README.md`).
 
 ## 2. Problématique (formulation de travail, sous réserve de validation par l'enseignant)
-> Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il d'intégrer les contraintes de navigation terrestre et de comparer des scénarios abstraits de déplacement afin d'éclairer la prise de décision ?
+> Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il d'intégrer les contraintes de navigation terrestre et de comparer des scénarios de déplacement (réseaux abstraits, puis tronçons reconstitués de la campagne d'Alexandre) afin d'éclairer la prise de décision ?
 
 ## 3. Message central (chaîne de preuve)
 **Données → Graphe → Cypher → Modèles → Résultats → Aide à la décision.**
@@ -30,17 +30,31 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
      cas** (le support ne change pas l'optimum).
 
 ## 4. Séparation obligatoire des natures
-- **Historique** : sources antiques lues, descriptif et rétrospectif. Aucun classement de cible, aucun itinéraire
-  militaire optimisé.
+- **Historique** : sources antiques lues, descriptif. Aucun classement de cible.
+- **Comparaison des tronçons d'Alexandre** (exploratoire, conditionnelle au modèle ; `figures/alexandre/`) :
+  durée documentée contre optimum du modèle à 30 km/j. Pella → Sestos : 20 j contre 17 j,
+  route par les étapes à -0.1 % de longueur de l'optimum. Hindou Kouch 329 : 16–17 j
+  contre 18 j ; il faut un **rythme de base** de 36 km/j **sur route plate**, soit
+  **13.0 km/j au sol**. Gédrosie : 60 j contre 12 j, aucun rythme plausible.
+  Deux résultats : (i) la fermeture stricte des cols (39 j en avril) est réfutée par la traversée
+  de 329 ; (ii) sur Babylone → Suse, une somme pondérée n'atteint que 4 des 9
+  compromis du front, le plafond de jours secs les atteint tous. Toujours écrire « sous les hypothèses du modèle ».
 - **Climat moderne** : NASA POWER 2001–2025, approximation déclarée.
-- **Expérimental abstrait** : réseaux S, A, B, N07…, sans lieu réel ; toutes les optimisations y tournent.
+- **Expérimental abstrait** : réseaux S, A, B, N07…, sans lieu réel, pour les expériences contrôlées.
+- **Transport de l'armée d'Alexandre** : durée minimale de chaque tronçon selon la charge de l'armée (troupe en
+  marche 30 km/j, armée chargée 20 km/j, convoi lourd 12 km/j) ; par exemple Babylone → Suse : 16,
+  24 et 41 jours (source : 20 jours). Plan de marche jour par jour dans
+  l'onglet « Transport de l'armée d'Alexandre » de la cartographie (`figures/dashboard/18_cartographie_alexandre.png`).
+- **Validation du solveur (annexe, hors poster)** : trajets civils fictifs, protocole confirmatoire gelé
+  (`tables/comparaison.csv`, `tables/hypotheses.csv`). Ce n'est pas un résultat sur Alexandre.
 - **Synthétique** : comparaison d'algorithmes et expérience de testabilité sur instances générées (protocoles gelés).
 
 ## 5. Chiffres clés (à utiliser tels quels)
 | Clé | Valeur | Unité | Contexte | Méthode | Fichier source | Statut | Interprétation | Limite |
 |---|---|---|---|---|---|---|---|---|
-| raw_files | 278 | fichiers | données brutes téléchargées | inventaire de Data/raw | `results/key_numbers.json` | vérifié (SHA-256, test) | toutes les sources brutes sont journalisées | — |
-| sources_downloaded | 29 | sources | sources distinctes téléchargées | journal des téléchargements | `results/key_numbers.json` | vérifié | — | — |
+| raw_files | 561 | fichiers | inventaire local | inventaire de Data/raw | `results/key_numbers.json` | vérifié localement | inventaire distinct du journal | provenance partielle de trois fichiers |
+| raw_conformes | 558/561 | fichiers | intégrité | SHA-256 | `results/final/evidence/controle_ro.json` | vérifié | empreinte conforme au journal | trois empreintes locales seules |
+| sources_downloaded | 37 | sources | sources distinctes téléchargées | journal des téléchargements | `results/key_numbers.json` | vérifié | — | — |
 | observations_total | 220 | observations | observations historiques unifiées | extraits vérifiés dans le chapitre cité | `Data/processed/availability_v2_summary.json` | vérifié | chaque nombre historique a sa preuve textuelle | une absence de mention n'est pas une absence de fait |
 | observations_retenues | 214/220 | observations | après retrait des doublons | doublons signalés | `Data/processed/availability_v2_summary.json` | vérifié | — | — |
 | army_rows | 16 | lignes | effectifs et renforts rapportés | extraits vérifiés | `Data/metadata/army_strength.csv` | vérifié | données descriptives | n'alimentent aucune optimisation réelle |
@@ -51,10 +65,10 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 | climate_alerts | 152 | mois-points | alertes chaleur, neige, pluie, altitude | seuils déclarés | `Data/processed/climate_alerts.csv` | vérifié | — | — |
 | heat_alerts | 116 | mois-points | alertes chaleur (≥ 35 °C) | moyenne des maxima journaliers | `Data/processed/climate_alerts.csv` | vérifié | — | le maximum absolu aurait donné 274 |
 | tmax_gap | 9,0 | °C | écart maximum absolu − moyenne des maxima journaliers | moyenne sur 516 mois-points | `Data/processed/climate_monthly.csv` | vérifié | justifie la correction de variable | — |
-| neo4j_nodes | 10 974 | nœuds | graphe Neo4j complet | MATCH (n) RETURN count(n) | `neo4j/validation/validation_report.json` | vérifié | — | — |
-| neo4j_rels | 38 299 | relations | graphe Neo4j complet | MATCH ()-[r]->() RETURN count(r) | `neo4j/validation/validation_report.json` | vérifié | — | — |
-| neo4j_exp_nodes | 701/10974 | nœuds | réseaux expérimentaux (Network, Net*) | comptes par étiquette | `neo4j/validation/validation_report.json` | vérifié | espace expérimental séparé de l'historique | — |
-| neo4j_checks_ok | 15/15 | contrôles | validation avec réimport | tools/neo4j_validate.py --reimport | `neo4j/validation/validation_report.json` | vérifié | comptes base = fichiers, provenance, idempotence, séparation | — |
+| neo4j_nodes | 116 840 | nœuds | graphe Neo4j complet | MATCH (n) RETURN count(n) | `neo4j/validation/validation_report.json` | vérifié | — | — |
+| neo4j_rels | 398 555 | relations | graphe Neo4j complet | MATCH ()-[r]->() RETURN count(r) | `neo4j/validation/validation_report.json` | vérifié | — | — |
+| neo4j_exp_nodes | 701/116840 | nœuds | réseaux expérimentaux (Network, Net*) | comptes par étiquette | `neo4j/validation/validation_report.json` | vérifié | espace expérimental séparé de l'historique | — |
+| neo4j_checks_ok | 18/18 | contrôles | validation avec réimport | tools/neo4j_validate.py --reimport | `neo4j/validation/validation_report.json` | vérifié | comptes base = fichiers, provenance, idempotence, séparation | — |
 | cypher_queries | 35 | requêtes | catalogue documenté | src/graphs/queries.py | `src/graphs/queries.py` | exécutées par la validation | — | — |
 | networks | 19 | réseaux | réseaux expérimentaux abstraits | définitions + JSON + Neo4j | `Data/experimental/networks/manifest.json` | vérifié | — | aucun lieu réel |
 | abc_cases | 76 | cas | 19 réseaux × 4 mois | protocole figé | `results/final/summary.json` | confirmatoire | — | — |
@@ -131,11 +145,184 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 | carto_routes | 5 | itinéraires | itinéraires décrits par les sources (Route) |  | `Data/processed/cartographie/historique_instantane.json` | vérifié | — | segments schématiques, tracé inconnu |
 | carto_legs | 14 | tronçons | tronçons des itinéraires décrits (Leg) |  | `Data/processed/cartographie/historique_instantane.json` | vérifié | — | — |
 | carto_segments | 22/24 | segments | segments narratifs entre deux épisodes localisés |  | `Data/processed/cartographie/historique_instantane.json` | vérifié | — | les autres ne sont pas tracés |
-| tests_passed | 336 | tests | suite complète | python -m pytest tests dashboard/tests | `results/final/evidence/pytest_final.log` | exécuté | — | des tests verts n'excluent pas toute erreur |
+| civil_cas | 256 | cas | quatre scénarios, quatre mois et seize réglages | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| civil_points | 87 | points | fronts de base | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| civil_inf | 68 | cas | absence de chemin | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_inf | 0 | cas | S1 sans chemin | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_scip | 47/47 | accords | S1 janvier et juillet | PLNE à budget fixé | `results/geo/confirmatoire/S1/resultats.json` | contrôle | — | instance réduite |
+| S1_min | 82 | j | S1 extrême sur 64 réglages et mois | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_max | 126 | j | S1 extrême sur 64 réglages et mois | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_1_T | 99 | j | S1, mois 1, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_1_E_j | 34,29 | j exposés | S1, mois 1, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_1_km | 2361,9 | km | S1, mois 1, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_1_points | 5 | solutions | S1, mois 1, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_1_part_hyp | 63,08 | % | S1, mois 1, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_1_min_E_j | 12,19 | j exposés | S1, mois 1, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_1_dernier_T | 103 | j | S1, mois 1, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_4_T | 98 | j | S1, mois 4, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_4_E_j | 56,64 | j exposés | S1, mois 4, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_4_km | 2345,5 | km | S1, mois 4, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_4_points | 5 | solutions | S1, mois 4, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_4_part_hyp | 48,34 | % | S1, mois 4, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_4_min_E_j | 44,0 | j exposés | S1, mois 4, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_4_dernier_T | 106 | j | S1, mois 4, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_7_T | 98 | j | S1, mois 7, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_7_E_j | 98,0 | j exposés | S1, mois 7, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_7_km | 2339,5 | km | S1, mois 7, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_7_points | 42 | solutions | S1, mois 7, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_7_part_hyp | 47,57 | % | S1, mois 7, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_7_min_E_j | 11,41 | j exposés | S1, mois 7, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_7_dernier_T | 180 | j | S1, mois 7, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_10_T | 98 | j | S1, mois 10, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_10_E_j | 9,44 | j exposés | S1, mois 10, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_10_km | 2342,9 | km | S1, mois 10, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_10_points | 3 | solutions | S1, mois 10, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_10_part_hyp | 47,64 | % | S1, mois 10, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_10_min_E_j | 0,0 | j exposés | S1, mois 10, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S1_10_dernier_T | 100 | j | S1, mois 10, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S2_inf | 64 | cas | S2 sans chemin | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S2_scip | 0/0 | accords | S2 janvier et juillet | PLNE à budget fixé | `results/geo/confirmatoire/S2/resultats.json` | contrôle | — | instance réduite |
+| S3_inf | 0 | cas | S3 sans chemin | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_scip | 2/2 | accords | S3 janvier et juillet | PLNE à budget fixé | `results/geo/confirmatoire/S3/resultats.json` | contrôle | — | instance réduite |
+| S3_min | 4 | j | S3 extrême sur 64 réglages et mois | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_max | 5 | j | S3 extrême sur 64 réglages et mois | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_1_T | 5 | j | S3, mois 1, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_1_E_j | 0,0 | j exposés | S3, mois 1, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_1_km | 112,2 | km | S3, mois 1, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_1_points | 1 | solutions | S3, mois 1, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_1_part_hyp | 21,68 | % | S3, mois 1, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_1_min_E_j | 0,0 | j exposés | S3, mois 1, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_1_dernier_T | 5 | j | S3, mois 1, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_4_T | 5 | j | S3, mois 4, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_4_E_j | 0,0 | j exposés | S3, mois 4, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_4_km | 112,2 | km | S3, mois 4, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_4_points | 1 | solutions | S3, mois 4, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_4_part_hyp | 21,68 | % | S3, mois 4, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_4_min_E_j | 0,0 | j exposés | S3, mois 4, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_4_dernier_T | 5 | j | S3, mois 4, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_7_T | 5 | j | S3, mois 7, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_7_E_j | 5,0 | j exposés | S3, mois 7, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_7_km | 112,2 | km | S3, mois 7, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_7_points | 1 | solutions | S3, mois 7, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_7_part_hyp | 21,68 | % | S3, mois 7, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_7_min_E_j | 5,0 | j exposés | S3, mois 7, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_7_dernier_T | 5 | j | S3, mois 7, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_10_T | 5 | j | S3, mois 10, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_10_E_j | 0,0 | j exposés | S3, mois 10, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_10_km | 112,2 | km | S3, mois 10, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_10_points | 1 | solutions | S3, mois 10, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_10_part_hyp | 21,68 | % | S3, mois 10, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_10_min_E_j | 0,0 | j exposés | S3, mois 10, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| S3_10_dernier_T | 5 | j | S3, mois 10, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_inf | 4 | cas | X1 sans chemin | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_scip | 10/10 | accords | X1 janvier et juillet | PLNE à budget fixé | `results/geo/confirmatoire/X1/resultats.json` | contrôle | — | instance réduite |
+| X1_min | 38 | j | X1 extrême sur 64 réglages et mois | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_max | 83 | j | X1 extrême sur 64 réglages et mois | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_1_T | 49 | j | X1, mois 1, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_1_E_j | 0,0 | j exposés | X1, mois 1, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_1_km | 1034,3 | km | X1, mois 1, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_1_points | 1 | solutions | X1, mois 1, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_1_part_hyp | 100,0 | % | X1, mois 1, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_1_min_E_j | 0,0 | j exposés | X1, mois 1, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_1_dernier_T | 49 | j | X1, mois 1, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_4_T | 49 | j | X1, mois 4, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_4_E_j | 22,58 | j exposés | X1, mois 4, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_4_km | 1034,3 | km | X1, mois 4, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_4_points | 1 | solutions | X1, mois 4, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_4_part_hyp | 100,0 | % | X1, mois 4, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_4_min_E_j | 22,58 | j exposés | X1, mois 4, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_4_dernier_T | 49 | j | X1, mois 4, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_7_T | 49 | j | X1, mois 7, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_7_E_j | 49,0 | j exposés | X1, mois 7, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_7_km | 1034,3 | km | X1, mois 7, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_7_points | 9 | solutions | X1, mois 7, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_7_part_hyp | 100,0 | % | X1, mois 7, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_7_min_E_j | 33,68 | j exposés | X1, mois 7, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_7_dernier_T | 150 | j | X1, mois 7, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_10_T | 49 | j | X1, mois 10, base, T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_10_E_j | 41,99 | j exposés | X1, mois 10, base, E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_10_km | 1039,3 | km | X1, mois 10, base, km | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_10_points | 17 | solutions | X1, mois 10, base, points | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_10_part_hyp | 100,0 | % | X1, mois 10, base, part_hyp | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_10_min_E_j | 0,0 | j exposés | X1, mois 10, base, min_E_j | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| X1_10_dernier_T | 109 | j | X1, mois 10, base, dernier_T | PD et Dijkstra | `results/geo/confirmatoire/comparaison.csv` | simulation civile | — | graphe discrétisé, climat moderne |
+| budget_T | 153 | j | S1 juillet sous plafond de 50 j secs | PD et Dijkstra | `results/geo/confirmatoire/S1/resultats.json` | simulation civile | — | graphe discrétisé, climat moderne |
+| budget_E | 46,93 | j | S1 juillet sous plafond de 50 j secs | PD et Dijkstra | `results/geo/confirmatoire/S1/resultats.json` | simulation civile | — | graphe discrétisé, climat moderne |
+| budget_wait | 22 | j | S1 juillet sous plafond de 50 j secs | PD et Dijkstra | `results/geo/confirmatoire/S1/resultats.json` | simulation civile | — | graphe discrétisé, climat moderne |
+| alx_a1_doc | 20 | jours | Pella → Sestos (334 av. J.-C.) : durée rapportée | Arr. Anab. 1.11.3–5 | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_opt | 17 | jours | Pella → Sestos (334 av. J.-C.) : optimum (a), 30 km/j, mois documenté | front de Pareto exact, arrivée la plus rapide | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_km | 542 | km | Pella → Sestos (334 av. J.-C.) : longueur du tracé (a) | segments GeoSegment | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_gap | 18 | % | Pella → Sestos (334 av. J.-C.) : écart (c) / (a) | (jours documentés − T(a)) / T(a) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_sol | 27,1 | km/j | Pella → Sestos (334 av. J.-C.) : vitesse au sol | longueur de (a) / jours documentés | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | tracé réel inconnu |
+| alx_a1_p20 | 26 | jours | Pella → Sestos (334 av. J.-C.) : optimum (a) au rythme de base de 20 km/j | Armée chargée (20 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_p12 | 47 | jours | Pella → Sestos (334 av. J.-C.) : optimum (a) au rythme de base de 12 km/j | Convoi lourd (12 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_base | 26 | km/j | Pella → Sestos (334 av. J.-C.) : rythme de base équivalent sur route plate | plus grand rythme (6 à 40 km/j) pour lequel T(a) ≥ durée documentée | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_doc | 20 | jours | Babylone → Suse (331 av. J.-C.) : durée rapportée | Arr. Anab. 3.16.7 | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_opt | 16 | jours | Babylone → Suse (331 av. J.-C.) : optimum (a), 30 km/j, mois documenté | front de Pareto exact, arrivée la plus rapide | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_km | 396 | km | Babylone → Suse (331 av. J.-C.) : longueur du tracé (a) | segments GeoSegment | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_gap | 25 | % | Babylone → Suse (331 av. J.-C.) : écart (c) / (a) | (jours documentés − T(a)) / T(a) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_sol | 19,8 | km/j | Babylone → Suse (331 av. J.-C.) : vitesse au sol | longueur de (a) / jours documentés | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | tracé réel inconnu |
+| alx_a2_p20 | 24 | jours | Babylone → Suse (331 av. J.-C.) : optimum (a) au rythme de base de 20 km/j | Armée chargée (20 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_p12 | 41 | jours | Babylone → Suse (331 av. J.-C.) : optimum (a) au rythme de base de 12 km/j | Convoi lourd (12 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_base | 25 | km/j | Babylone → Suse (331 av. J.-C.) : rythme de base équivalent sur route plate | plus grand rythme (6 à 40 km/j) pour lequel T(a) ≥ durée documentée | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_doc | 16 | jours | Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329) : durée rapportée | Diod. 17.83.1 ; Curt. 7.3.22 | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_opt | 18 | jours | Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329) : optimum (a), 30 km/j, mois documenté | front de Pareto exact, arrivée la plus rapide | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_km | 208 | km | Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329) : longueur du tracé (a) | segments GeoSegment | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_gap | -11 | % | Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329) : écart (c) / (a) | (jours documentés − T(a)) / T(a) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_sol | 13,0 | km/j | Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329) : vitesse au sol | longueur de (a) / jours documentés | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | tracé réel inconnu |
+| alx_a3p_p20 | 28 | jours | Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329) : optimum (a) au rythme de base de 20 km/j | Armée chargée (20 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_p12 | 46 | jours | Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329) : optimum (a) au rythme de base de 12 km/j | Convoi lourd (12 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_base | 36 | km/j | Hindou Kouch au printemps, Alexandrie du Caucase → Drapsaka (329) : rythme de base équivalent sur route plate | plus grand rythme (6 à 40 km/j) pour lequel T(a) ≥ durée documentée | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3e_doc | 10 | jours | Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327) : durée rapportée | Arr. Anab. 4.22.3–4 | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3e_opt | 9 | jours | Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327) : optimum (a), 30 km/j, mois documenté | front de Pareto exact, arrivée la plus rapide | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3e_km | 208 | km | Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327) : longueur du tracé (a) | segments GeoSegment | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3e_gap | 11 | % | Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327) : écart (c) / (a) | (jours documentés − T(a)) / T(a) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3e_sol | 20,8 | km/j | Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327) : vitesse au sol | longueur de (a) / jours documentés | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | tracé réel inconnu |
+| alx_a3e_p20 | 14 | jours | Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327) : optimum (a) au rythme de base de 20 km/j | Armée chargée (20 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3e_p12 | 23 | jours | Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327) : optimum (a) au rythme de base de 12 km/j | Convoi lourd (12 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3e_base | 29 | km/j | Hindou Kouch à la fin du printemps, Drapsaka → Alexandrie du Caucase (327) : rythme de base équivalent sur route plate | plus grand rythme (6 à 40 km/j) pour lequel T(a) ≥ durée documentée | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a4_doc | 60 | jours | Gédrosie, Ora (≈ Rhambakia) → Pura (325) : durée rapportée | Arr. Anab. 6.24.1 | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a4_opt | 12 | jours | Gédrosie, Ora (≈ Rhambakia) → Pura (325) : optimum (a), 30 km/j, mois documenté | front de Pareto exact, arrivée la plus rapide | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a4_km | 281 | km | Gédrosie, Ora (≈ Rhambakia) → Pura (325) : longueur du tracé (a) | segments GeoSegment | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | A4 : arrivée = point de région |
+| alx_a4_gap | 400 | % | Gédrosie, Ora (≈ Rhambakia) → Pura (325) : écart (c) / (a) | (jours documentés − T(a)) / T(a) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a4_sol | — | km/j | Gédrosie, Ora (≈ Rhambakia) → Pura (325) : vitesse au sol | longueur de (a) / jours documentés | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | tracé réel inconnu |
+| alx_a4_p20 | 18 | jours | Gédrosie, Ora (≈ Rhambakia) → Pura (325) : optimum (a) au rythme de base de 20 km/j | Armée chargée (20 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a4_p12 | 30 | jours | Gédrosie, Ora (≈ Rhambakia) → Pura (325) : optimum (a) au rythme de base de 12 km/j | Convoi lourd (12 km/j) | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a4_base | — | km/j | Gédrosie, Ora (≈ Rhambakia) → Pura (325) : rythme de base équivalent sur route plate | plus grand rythme (6 à 40 km/j) pour lequel T(a) ≥ durée documentée | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_b_opt | 18 | jours | A1 : optimum par les étapes documentées (b) | réseau par couches | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_b_km | 541 | km | A1 : longueur de (b) |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a1_trace_pct | -0,1 | % | A1 : écart de longueur (b) / (a) |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | le choix de route n'explique pas l'écart de durée | — |
+| alx_a3p_doc_var | 17 | jours | A3 (329) : durée rapportée, variante | Diod. 17.83.1 ; Curt. 7.3.22 | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_strict_T | 39 | jours | A3 (329) : optimum en avril sous fermeture stricte des cols | col enneigé au-dessus de 2 200 m fermé | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | incompatible avec les 16 à 17 jours rapportés | durées de 329 déjà utilisées pour caler un facteur de neige (ancien protocole) |
+| alx_a3p_strict_km | 601 | km | A3 (329) : détour sous fermeture stricte |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_strict_wait | 13 | jours | A3 (329) : attente sous fermeture stricte |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a3p_strict_none | 3/12 | mois | A3 (329) : mois de départ sans aucun trajet sous fermeture stricte | horizon de 60 jours | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_front | 9 | points | A2, novembre : front de Pareto (durée, jours secs) | exact | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_supported | 4/9 | points | A2 : points supportés (somme pondérée) | enveloppe convexe exacte = programme linéaire | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_unsupported | 5/9 | points | A2 : points non supportés | aucune pondération ne les atteint ; l'ε-contrainte les atteint tous | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_u_T | 38 | jours | A2 : premier compromis non supporté, durée |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_u_E | 8,0 | jours secs | A2 : premier compromis non supporté, exposition |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_fast_E | 13,47 | jours secs | A2 : exposition du trajet le plus rapide |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_cap_T | 47 | jours | A2 : plafond de 0,5 jour sec, durée | ε-contrainte | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_cap_km | 432 | km | A2 : plafond de 0,5 jour sec, longueur (autre route) |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_a2_cap_wait | 30 | jours | A2 : plafond de 0,5 jour sec, attente |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | l'attente est gratuite dans le modèle | — |
+| alx_a2_cap_E | 0,47 | jours secs | A2 : plafond de 0,5 jour sec, exposition |  | `results/alexandre/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| alx_neo4j_nodes | 28 177 | nœuds | nœuds ajoutés par la comparaison des tronçons | inventaire restreint ALX-/AX | `results/alexandre/synthese.json` | vérifié | — | — |
+| alx_steps | 99 711 | étapes | étapes GEO_STEP des quatre réseaux de tronçons |  | `results/alexandre/synthese.json` | vérifié | — | — |
+| alx_solutions | 89 | solutions | solutions réécrites dans Neo4j (GeoSolution ALX-) |  | `results/alexandre/synthese.json` | vérifié | — | — |
+| alx_equiv_ok | 144/144 | cas | solveur vectorisé = programmation dynamique de référence | mêmes points, itinéraires, départs et attentes | `results/alexandre/evidence/equivalence_front_couches_20261223.log` | vérifié | — | — |
+| alx_equiv_speedup | 19 | fois | accélération du solveur vectorisé | temps cumulé des 144 cas | `results/alexandre/evidence/equivalence_front_couches_20261223.log` | mesuré | — | dépend de la machine |
+| tests_passed | 525 | tests | suite complète | python -m pytest tests dashboard/tests | `results/final/evidence/pytest_final.log` | exécuté | — | des tests verts n'excluent pas toute erreur |
 | tests_failed | 0 | tests | suite complète |  | `results/final/evidence/pytest_final.log` | exécuté | — | — |
 | tests_skipped | 0 | tests | suite complète |  | `results/final/evidence/pytest_final.log` | exécuté | — | — |
 
 ## 6. Structure recommandée (A1 paysage, 841 × 594 mm, trois colonnes, fond blanc ou ivoire)
+Le poster livré (`poster.pdf`) suit l'ordre : correspondance du sujet maritime (Ship, Port, Route/Leg, WeatherZone,
+Regulation → étiquettes Neo4j), chaîne Neo4j → Cypher → solveur → Neo4j, optimisation exacte, transport de l'armée
+selon sa charge ;
+au centre, les choix d'Alexandre (`figures/alexandre/alexandre_troncons.png` et tableau) ; à droite, les deux
+résultats (`figures/alexandre/alexandre_neige.png`, `figures/alexandre/alexandre_pareto.png`).
+Autre organisation possible :
 1. **Problématique**, avec la chaîne de preuve en bandeau (`figures/couplage/couplage.png`).
 2. **Données et contraintes** : sources vérifiées, climat moderne déclaré, contraintes physiques adaptant la
    réglementation (`figures/historique/v3_historique_climat_moderne.png`).

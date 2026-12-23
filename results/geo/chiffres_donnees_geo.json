@@ -1,0 +1,134 @@
+{
+ "lieux_zone": 15722,
+ "pleiades_total": 42545,
+ "pleiades_non_localises_total": 7594,
+ "lieux_approximatifs_par_region_pct": {
+  "centre": 10.7,
+  "est": 10.6,
+  "ouest": 17.6
+ },
+ "lieux_par_region": {
+  "ouest": 12495,
+  "centre": 2509,
+  "est": 718
+ },
+ "lieux_precision": {
+  "precise": 13184,
+  "rough": 1991,
+  "related": 547
+ },
+ "lieux_compat": {
+  "postérieure seulement": 7088,
+  "compatible": 6551,
+  "période inconnue": 825,
+  "antérieure et postérieure (continuité non attestée)": 727,
+  "antérieure seulement": 531
+ },
+ "lieux_compat_precis_par_region": {
+  "ouest": 4667,
+  "centre": 690,
+  "est": 257
+ },
+ "types_noeuds": [
+  "settlement",
+  "urban",
+  "station",
+  "spring",
+  "well",
+  "oasis"
+ ],
+ "lieux_habitat_compat_precis_par_region": {
+  "ouest": 2729,
+  "centre": 401,
+  "est": 122
+ },
+ "points_eau_attestes_par_region": {
+  "ouest": 35,
+  "est": 3
+ },
+ "stations_par_region": {
+  "ouest": 79,
+  "centre": 1
+ },
+ "routes_awmc_km": 62873.9,
+ "routes_awmc_km_par_region_compat": {
+  "centre|période inconnue": 1848.0,
+  "ouest|antérieure seulement": 18.0,
+  "ouest|compatible": 1373.3,
+  "ouest|postérieure seulement": 25363.2,
+  "ouest|période inconnue": 34271.3
+ },
+ "routes_awmc_km_par_region": {
+  "centre": 1848.0,
+  "ouest": 61025.8
+ },
+ "routes_awmc_trace_connu_pct": 35.8,
+ "routes_awmc_trace_connu_km_pct": 30.5,
+ "routes_awmc_geom_invalides": 0,
+ "itinere_km_par_region": {
+  "centre": 261.3,
+  "ouest": 111642.7
+ },
+ "itinere_troncons": 5251,
+ "orbis_aretes_zone": 906,
+ "orbis_noeuds_sans_coordonnees": 55,
+ "orbis_lon_max": 42.22,
+ "orbis_km_par_jour_route": 30.0,
+ "orbis_sinuosite_route_mediane": 1.075,
+ "mnt_dalles": 16,
+ "mnt_biais_median_m": -0.4,
+ "mnt_rmse_median_m": 5.6,
+ "mnt_rmse_max_m": 14.0,
+ "mnt_corr_min": 0.9852,
+ "mnt_sommet_sous_estime_median_m": 124.0,
+ "power_points": 241,
+ "power_manquants_pct": 2.77,
+ "power_manquants_par_variable_pct": {
+  "PRECSNOLAND": 8.3,
+  "PRECTOTCORR": 0.0,
+  "T2M": 0.0
+ },
+ "worldclim_manquants_pct": 8.71,
+ "t2m_power_vs_worldclim": {
+  "n": 2640,
+  "biais": 0.69,
+  "correlation": 0.99
+ },
+ "prec_power_vs_worldclim": {
+  "n": 2640,
+  "biais_mm_mois": -3.6,
+  "correlation": 0.885
+ },
+ "observations": 12,
+ "observations_verifiees": 12,
+ "hydro_troncons": 74511,
+ "hydro_km_par_region": {
+  "centre": 91302.0,
+  "est": 148890.0,
+  "ouest": 85233.0
+ },
+ "neo4j_erreurs": 0,
+ "neo4j_lieux_nouveaux": 0,
+ "neo4j_lieux_deja": 3252,
+ "fichiers_bruts_journal_2026_12_18": 114,
+ "octets_journal_2026_12_18": 220723557,
+ "sources_journal_2026_12_18": {
+  "nasa_power_grille": 104,
+  "gmted2010": 6,
+  "natural_earth": 4
+ },
+ "fichiers_bruts_collecte_2026_12_19": 173,
+ "octets_collecte_2026_12_19": 371492435,
+ "sources_collecte_2026_12_19": {
+  "nasa_power_grille": 137,
+  "copernicus_dem_glo90": 17,
+  "isidore_schoff_1914": 4,
+  "worldclim_21": 3,
+  "hydrorivers": 3,
+  "herodotus_perseus": 2,
+  "xenophon_perseus": 2,
+  "orbis_v2": 2,
+  "itiner_e": 2,
+  "pleiades_vocabulaires": 1
+ }
+}

@@ -1,23 +1,31 @@
 {
- "date": "2026-12-16T23:46:55",
+ "date": "2026-12-23T01:34:21",
  "neo4j": {
   "uri": "bolt://localhost:7687",
   "version": "5.26.35",
   "edition": "community",
-  "nodes": 10974,
-  "relationships": 38299
+  "nodes": 116840,
+  "relationships": 398555
  },
  "requetes": {
   "Q01": {
    "titre": "Inventaire des nœuds",
    "question": "Que contient la base, par type d'entité ?",
    "params": {},
-   "lignes": 29,
-   "secondes": 0.029,
+   "lignes": 39,
+   "secondes": 0.04,
    "resultat": [
+    {
+     "type": "GeoSegment",
+     "n": 104330
+    },
     {
      "type": "Place",
      "n": 9041
+    },
+    {
+     "type": "AncientRoad",
+     "n": 1064
     },
     {
      "type": "VerifiedObservation",
@@ -26,6 +34,10 @@
     {
      "type": "NetLeg",
      "n": 345
+    },
+    {
+     "type": "ClimateCell",
+     "n": 241
     },
     {
      "type": "Passage",
@@ -38,6 +50,10 @@
     {
      "type": "HistoricalPeriod",
      "n": 182
+    },
+    {
+     "type": "GeoSolution",
+     "n": 176
     },
     {
      "type": "Observation",
@@ -64,12 +80,12 @@
      "n": 43
     },
     {
-     "type": "HistoricalEvent",
-     "n": 25
+     "type": "Source",
+     "n": 29
     },
     {
-     "type": "Source",
-     "n": 24
+     "type": "HistoricalEvent",
+     "n": 25
     },
     {
      "type": "NarrativeSegment",
@@ -96,6 +112,10 @@
      "n": 19
     },
     {
+     "type": "TravelObservation",
+     "n": 18
+    },
+    {
      "type": "Leg",
      "n": 14
     },
@@ -108,7 +128,15 @@
      "n": 10
     },
     {
+     "type": "GeoScenario",
+     "n": 10
+    },
+    {
      "type": "ArmyDivision",
+     "n": 8
+    },
+    {
+     "type": "GeoParameters",
      "n": 8
     },
     {
@@ -120,12 +148,24 @@
      "n": 7
     },
     {
+     "type": "GeoHypothesis",
+     "n": 6
+    },
+    {
      "type": "Route",
+     "n": 5
+    },
+    {
+     "type": "UncertaintyStatus",
      "n": 5
     },
     {
      "type": "Resource",
      "n": 4
+    },
+    {
+     "type": "AnalysisRegion",
+     "n": 3
     },
     {
      "type": "Army",
@@ -137,16 +177,36 @@
    "titre": "Inventaire des relations",
    "question": "Quels liens relient les entités, et combien ?",
    "params": {},
-   "lignes": 38,
-   "secondes": 0.05,
+   "lignes": 49,
+   "secondes": 0.089,
    "resultat": [
+    {
+     "relation": "GEO_STEP",
+     "n": 248969
+    },
+    {
+     "relation": "USES_SEGMENT",
+     "n": 104330
+    },
     {
      "relation": "BELONGS_TO_PERIOD",
      "n": 30161
     },
     {
+     "relation": "IN_REGION",
+     "n": 3493
+    },
+    {
      "relation": "GEOGRAPHIC_CONNECTION",
      "n": 3160
+    },
+    {
+     "relation": "HAS_STATUS",
+     "n": 1413
+    },
+    {
+     "relation": "FROM_SOURCE",
+     "n": 1104
     },
     {
      "relation": "SUBJECT_TO",
@@ -157,20 +217,24 @@
      "n": 682
     },
     {
+     "relation": "IN_PERIOD",
+     "n": 677
+    },
+    {
      "relation": "CROSSES",
      "n": 379
     },
     {
-     "relation": "EXTRACTED_FROM",
-     "n": 360
-    },
-    {
      "relation": "DEPARTS_FROM",
-     "n": 359
+     "n": 369
     },
     {
      "relation": "ARRIVES_AT",
-     "n": 359
+     "n": 369
+    },
+    {
+     "relation": "EXTRACTED_FROM",
+     "n": 360
     },
     {
      "relation": "INFORMS",
@@ -186,7 +250,11 @@
     },
     {
      "relation": "DOCUMENTS",
-     "n": 189
+     "n": 195
+    },
+    {
+     "relation": "HAS_SOLUTION",
+     "n": 176
     },
     {
      "relation": "HAS_OBSERVATION",
@@ -217,6 +285,10 @@
      "n": 60
     },
     {
+     "relation": "USES_SOURCE",
+     "n": 44
+    },
+    {
      "relation": "DUPLICATE_OF",
      "n": 40
     },
@@ -239,6 +311,10 @@
     {
      "relation": "AGREES_WITH",
      "n": 31
+    },
+    {
+     "relation": "ASSUMES",
+     "n": 30
     },
     {
      "relation": "DOCUMENTED_BY",
@@ -269,10 +345,6 @@
      "n": 23
     },
     {
-     "relation": "FROM_SOURCE",
-     "n": 22
-    },
-    {
      "relation": "COMPONENT_OF",
      "n": 20
     },
@@ -285,12 +357,24 @@
      "n": 13
     },
     {
+     "relation": "USES_PARAMETERS",
+     "n": 9
+    },
+    {
      "relation": "AT_EVENT",
      "n": 5
     },
     {
      "relation": "FOR_ARMY",
      "n": 5
+    },
+    {
+     "relation": "VALIDATES",
+     "n": 4
+    },
+    {
+     "relation": "VIA",
+     "n": 3
     }
    ]
   },
@@ -312,11 +396,12 @@
      "DOCUMENTS",
      "EVIDENCED_BY",
      "HAS_RESOURCE",
-     "FROM_SOURCE"
+     "FROM_SOURCE",
+     "IN_PERIOD"
     ]
    },
-   "lignes": 14,
-   "secondes": 0.069,
+   "lignes": 15,
+   "secondes": 0.109,
    "resultat": [
     {
      "relation": "BELONGS_TO_PERIOD",
@@ -330,7 +415,7 @@
     },
     {
      "relation": "DOCUMENTS",
-     "total": 189,
+     "total": 195,
      "sans_source": 0
     },
     {
@@ -350,7 +435,7 @@
     },
     {
      "relation": "FROM_SOURCE",
-     "total": 22,
+     "total": 1104,
      "sans_source": 0
     },
     {
@@ -366,6 +451,11 @@
     {
      "relation": "HAS_RESOURCE",
      "total": 34,
+     "sans_source": 0
+    },
+    {
+     "relation": "IN_PERIOD",
+     "total": 677,
      "sans_source": 0
     },
     {
@@ -395,7 +485,7 @@
    "question": "Quels événements de la campagne, quand, où, et selon quel passage d'Arrien ?",
    "params": {},
    "lignes": 25,
-   "secondes": 0.149,
+   "secondes": 0.077,
    "resultat": [
     {
      "evenement": "E01",
@@ -679,7 +769,7 @@
    "question": "Quels événements sont non localisés ou localisés par un nom porté par plusieurs lieux ?",
    "params": {},
    "lignes": 10,
-   "secondes": 0.119,
+   "secondes": 0.076,
    "resultat": [
     {
      "evenement": "E01",
@@ -758,7 +848,7 @@
    "question": "Quelles valeurs chiffrées (durées, pertes) chaque auteur antique fournit-il ?",
    "params": {},
    "lignes": 8,
-   "secondes": 0.146,
+   "secondes": 0.06,
    "resultat": [
     {
      "evenement": "Bataille d'Issos",
@@ -839,7 +929,7 @@
    "question": "Combien de mentions vérifiées chaque œuvre fournit-elle, et de quelle portée ?",
    "params": {},
    "lignes": 119,
-   "secondes": 0.114,
+   "secondes": 0.079,
    "resultat": [
     {
      "auteur": "Arrien",
@@ -1148,7 +1238,7 @@
    "question": "Que disent les autres auteurs (Diodore, Plutarque, puis Quinte-Curce, Justin, Strabon, Pline) par rapport à Arrien ?",
    "params": {},
    "lignes": 167,
-   "secondes": 0.152,
+   "secondes": 0.086,
    "resultat": [
     {
      "auteur": "Diodore de Sicile",
@@ -1577,7 +1667,7 @@
    "question": "Où les sources se contredisent-elles, s'accordent-elles, ou ne sont-elles pas comparables ?",
    "params": {},
    "lignes": 86,
-   "secondes": 0.115,
+   "secondes": 0.072,
    "resultat": [
     {
      "relation": "NOT_COMPARABLE_WITH",
@@ -2006,7 +2096,7 @@
    "question": "Pour quels segments du récit aucun coût de déplacement n'est-il documenté ?",
    "params": {},
    "lignes": 24,
-   "secondes": 0.078,
+   "secondes": 0.062,
    "resultat": [
     {
      "segment": "E01->E02",
@@ -2228,7 +2318,7 @@
    "question": "Les conditions d'un test d'optimalité sont-elles documentées ?",
    "params": {},
    "lignes": 12,
-   "secondes": 0.066,
+   "secondes": 0.043,
    "resultat": [
     {
      "code": "B",
@@ -2311,7 +2401,7 @@
     "code": "C-seg"
    },
    "lignes": 62,
-   "secondes": 0.184,
+   "secondes": 0.121,
    "resultat": [
     {
      "auteur": "Arrien",
@@ -2923,7 +3013,7 @@
     "code": "D"
    },
    "lignes": 1,
-   "secondes": 0.124,
+   "secondes": 0.106,
    "resultat": [
     {
      "chemin": [
@@ -2948,7 +3038,7 @@
    "question": "Des entités sont-elles isolées, sans aucune relation ?",
    "params": {},
    "lignes": 1,
-   "secondes": 0.008,
+   "secondes": 0.016,
    "resultat": [
     {
      "type": "Place",
@@ -3064,7 +3154,7 @@
     ]
    },
    "lignes": 25,
-   "secondes": 0.1,
+   "secondes": 0.473,
    "resultat": [
     {
      "type": "Place",
@@ -3080,8 +3170,8 @@
     },
     {
      "type": "Source",
-     "total": 24,
-     "distincts": 24,
+     "total": 29,
+     "distincts": 29,
      "doublons": 0
     },
     {
@@ -3225,59 +3315,11 @@
     "event_id": "E04"
    },
    "lignes": 18,
-   "secondes": 0.081,
+   "secondes": 0.053,
    "resultat": [
     {
      "lieu": "Miletus",
-     "lieu_relie": "Abydos",
-     "validite": "période non précisée par Pleiades (peut être romaine)",
-     "datation": "non datée"
-    },
-    {
-     "lieu": "Miletus",
-     "lieu_relie": "Delphinion (Miletos)",
-     "validite": "période non précisée par Pleiades (peut être romaine)",
-     "datation": "non datée"
-    },
-    {
-     "lieu": "Miletus",
-     "lieu_relie": "Temple of Athena (Miletus)",
-     "validite": "période non précisée par Pleiades (peut être romaine)",
-     "datation": "non datée"
-    },
-    {
-     "lieu": "Miletus",
-     "lieu_relie": "Cyzicus",
-     "validite": "période non précisée par Pleiades (peut être romaine)",
-     "datation": "non datée"
-    },
-    {
-     "lieu": "Miletus",
-     "lieu_relie": "Myrkinos",
-     "validite": "période non précisée par Pleiades (peut être romaine)",
-     "datation": "non datée"
-    },
-    {
-     "lieu": "Miletus",
-     "lieu_relie": "Assesos",
-     "validite": "période non précisée par Pleiades (peut être romaine)",
-     "datation": "non datée"
-    },
-    {
-     "lieu": "Miletus",
-     "lieu_relie": "Ionopolitikos/Latmikos Sinus",
-     "validite": "période non précisée par Pleiades (peut être romaine)",
-     "datation": "non datée"
-    },
-    {
-     "lieu": "Miletus",
-     "lieu_relie": "Heraclea ad Latmum/Pleistarcheia",
-     "validite": "période non précisée par Pleiades (peut être romaine)",
-     "datation": "non datée"
-    },
-    {
-     "lieu": "Miletus",
-     "lieu_relie": "Borysthenes (island)",
+     "lieu_relie": "Sinope",
      "validite": "période non précisée par Pleiades (peut être romaine)",
      "datation": "non datée"
     },
@@ -3289,37 +3331,55 @@
     },
     {
      "lieu": "Miletus",
-     "lieu_relie": "Pidasa",
+     "lieu_relie": "Borysthenes (island)",
      "validite": "période non précisée par Pleiades (peut être romaine)",
      "datation": "non datée"
     },
     {
      "lieu": "Miletus",
-     "lieu_relie": "Maeander (river)",
+     "lieu_relie": "Ionopolitikos/Latmikos Sinus",
      "validite": "période non précisée par Pleiades (peut être romaine)",
      "datation": "non datée"
     },
     {
      "lieu": "Miletus",
-     "lieu_relie": "Asia (Roman province)",
+     "lieu_relie": "Assesos",
      "validite": "période non précisée par Pleiades (peut être romaine)",
      "datation": "non datée"
     },
     {
      "lieu": "Miletus",
-     "lieu_relie": "Mylasa",
+     "lieu_relie": "Myrkinos",
      "validite": "période non précisée par Pleiades (peut être romaine)",
      "datation": "non datée"
     },
     {
      "lieu": "Miletus",
-     "lieu_relie": "Sinope",
+     "lieu_relie": "Cyzicus",
      "validite": "période non précisée par Pleiades (peut être romaine)",
      "datation": "non datée"
     },
     {
      "lieu": "Miletus",
-     "lieu_relie": "Tralles/Dia/Seleuceia ad Maeandrum/Kaisareia",
+     "lieu_relie": "Temple of Athena (Miletus)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Delphinion (Miletos)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Abydos",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Ionian League",
      "validite": "période non précisée par Pleiades (peut être romaine)",
      "datation": "non datée"
     },
@@ -3331,7 +3391,37 @@
     },
     {
      "lieu": "Miletus",
-     "lieu_relie": "Ionian League",
+     "lieu_relie": "Tralles/Dia/Seleuceia ad Maeandrum/Kaisareia",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Mylasa",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Asia (Roman province)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Maeander (river)",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Pidasa",
+     "validite": "période non précisée par Pleiades (peut être romaine)",
+     "datation": "non datée"
+    },
+    {
+     "lieu": "Miletus",
+     "lieu_relie": "Heraclea ad Latmum/Pleistarcheia",
      "validite": "période non précisée par Pleiades (peut être romaine)",
      "datation": "non datée"
     }
@@ -3342,7 +3432,7 @@
    "question": "Pour chaque condition : statut avant et après la révision, nature de l'information, couverture et nombre d'éléments qui l'informent ?",
    "params": {},
    "lignes": 12,
-   "secondes": 0.066,
+   "secondes": 0.045,
    "resultat": [
     {
      "code": "B",
@@ -3461,7 +3551,7 @@
     "code": "C-seg"
    },
    "lignes": 11,
-   "secondes": 0.425,
+   "secondes": 0.186,
    "resultat": [
     {
      "auteur": "Arrien",
@@ -3613,7 +3703,7 @@
     "code": "D"
    },
    "lignes": 35,
-   "secondes": 0.05,
+   "secondes": 0.045,
    "resultat": [
     {
      "groupe": "X01",
@@ -3974,7 +4064,7 @@
     "code": "C-seg"
    },
    "lignes": 22,
-   "secondes": 0.064,
+   "secondes": 0.057,
    "resultat": [
     {
      "nature": "absence de donnée",
@@ -4412,7 +4502,7 @@
     "code": "D"
    },
    "lignes": 1,
-   "secondes": 0.083,
+   "secondes": 0.061,
    "resultat": [
     {
      "code": "D",
@@ -4435,7 +4525,7 @@
    "question": "Pour chaque condition, combien de manques relèvent d'une absence de donnée, d'une impossibilité d'identification, d'une incertitude ou d'une hypothèse non vérifiable ?",
    "params": {},
    "lignes": 13,
-   "secondes": 0.029,
+   "secondes": 0.027,
    "resultat": [
     {
      "code": "B",
@@ -4511,7 +4601,7 @@
     "route_id": "DOC-PG-PORTES"
    },
    "lignes": 6,
-   "secondes": 0.068,
+   "secondes": 0.053,
    "resultat": [
     {
      "ordre": 0,
@@ -4640,7 +4730,7 @@
     "mois": 3
    },
    "lignes": 4,
-   "secondes": 0.087,
+   "secondes": 0.069,
    "resultat": [
     {
      "arc": "HK-a",
@@ -4687,7 +4777,7 @@
     "mois": 7
    },
    "lignes": 27,
-   "secondes": 0.05,
+   "secondes": 0.043,
    "resultat": [
     {
      "zone": "E14",
@@ -4887,7 +4977,7 @@
     "crit_id": "E08-R1"
    },
    "lignes": 3,
-   "secondes": 0.147,
+   "secondes": 0.09,
    "resultat": [
     {
      "episode": "E08",
@@ -4931,7 +5021,7 @@
     "cas": "GD"
    },
    "lignes": 7,
-   "secondes": 0.142,
+   "secondes": 0.097,
    "resultat": [
     {
      "arc": "GD-c1",
@@ -5045,7 +5135,7 @@
    "question": "Quels effectifs, renforts et démobilisations les sources donnent-elles, et où ?",
    "params": {},
    "lignes": 34,
-   "secondes": 0.035,
+   "secondes": 0.052,
    "resultat": [
     {
      "annee": 324.0,
@@ -5360,7 +5450,7 @@
    "question": "Quel est le rang de résistance observée de chaque épisode de confrontation, et son incertitude ?",
    "params": {},
    "lignes": 12,
-   "secondes": 0.049,
+   "secondes": 0.032,
    "resultat": [
     {
      "episode": "E08",
@@ -5501,13 +5591,13 @@
    "question": "Quels réseaux abstraits peut-on charger dans les solveurs ?",
    "params": {},
    "lignes": 19,
-   "secondes": 0.037,
+   "secondes": 0.036,
    "resultat": [
     {
      "reseau": "NET-DYN",
      "topologie": "mise à jour dynamique",
      "role": "expérience de mise à jour dynamique (isolée)",
-     "version": 27,
+     "version": 205,
      "arcs": 4
     },
     {
@@ -5645,7 +5735,7 @@
     "id": "NET-SAISON"
    },
    "lignes": 4,
-   "secondes": 0.07,
+   "secondes": 0.062,
    "resultat": [
     {
      "arc": "c1",
@@ -5696,7 +5786,7 @@
     "id": "NET-SAISON"
    },
    "lignes": 12,
-   "secondes": 0.039,
+   "secondes": 0.051,
    "resultat": [
     {
      "arc": "c1",
@@ -5911,7 +6001,7 @@
     "id": "NET-SAISON"
    },
    "lignes": 1,
-   "secondes": 0.056,
+   "secondes": 0.037,
    "resultat": [
     {
      "vehicule": {
@@ -5939,7 +6029,7 @@
    "question": "Quels itinéraires calculés ont été enregistrés, et par quels arcs passent-ils ?",
    "params": {},
    "lignes": 0,
-   "secondes": 0.037,
+   "secondes": 0.032,
    "resultat": []
   }
  }

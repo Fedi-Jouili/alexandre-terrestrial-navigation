@@ -1,0 +1,23 @@
+{
+ "erreurs": [],
+ "tables": {
+  "nodes_place": 3252,
+  "nodes_ancient_road": 1064,
+  "rels_road_period": 677,
+  "nodes_travel_observation": 12,
+  "rels_observation_source": 12,
+  "nodes_climate_cell": 241,
+  "nodes_region": 3,
+  "rels_place_region": 3252,
+  "rels_cell_region": 241,
+  "nodes_hypothesis": 6,
+  "nodes_scenario": 5,
+  "rels_scenario_hypothesis": 30,
+  "nodes_solution": 87,
+  "rels_observation_scenario": 4,
+  "nodes_uncertainty_status": 5,
+  "nodes_source": 9
+ },
+ "lieux_deja_dans_le_graphe": 3252,
+ "lieux_nouveaux": 0
+}

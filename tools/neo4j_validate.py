@@ -124,6 +124,42 @@ def main() -> int:
         c = counts(g)
         rep["comptes"] = c
         exp = expected_from_sources()
+        if c["noeuds"].get("GeoScenario"):
+            from tools.neo4j_civil import tables, RAPPORT
+            from src.geodata.neo4j_geo import attendus
+            t_geo = tables()
+            sources = set(kg.AUTHORS) | set(av2.SOURCES_V2) | set(lkg.EXTERNAL_SOURCES)
+            lieux = set(pd.read_csv(ROOT / "Data/processed/places.csv", usecols=["place_id"]).place_id)
+            lieux.update(x["place_id"] for x in lkg.payload()["places"])
+            for k, v in attendus(t_geo, sources, lieux).items():
+                exp[k] = exp.get(k, 0) + v
+            if RAPPORT.exists():
+                preuve = json.loads(RAPPORT.read_text(encoding="utf-8"))
+                nets = preuve["reseaux"]
+                exp["GeoParameters"] = exp["USES_PARAMETERS"] = len(nets)
+                exp["GeoSegment"] = exp["USES_SEGMENT"] = sum(x["segments"] for x in nets.values())
+                exp["GEO_STEP"] = sum(x["etapes"] for x in nets.values())
+                exp["USES_SOURCE"] = 5 * len(nets)
+                check("civil_reimport", preuve["double_import"] and len(nets) == 4, nets)
+                check("civil_cypher", len(preuve["comparaisons"]) == 4 and all(
+                    len(m) == 4 and all(x["identique"] for x in m.values()) for m in preuve["comparaisons"].values()),
+                    preuve["comparaisons"])
+            else:
+                check("civil_reimport", False, "Exécuter tools/neo4j_civil.py --double")
+        # comparaison rétrospective des tronçons d'Alexandre (tools/build_alexandre.py) : inventaire déclaré par la
+        # construction, relu dans la base par les mêmes requêtes restreintes à ALX-/AX (contrôle séparé). Il complète
+        # les comptes globaux seulement pour les types déjà suivis : un type que la comparaison globale ne suit pas
+        # (DOCUMENTS, aussi porté par les observations vérifiées v2) n'y entre pas avec le seul compte d'ALX.
+        alx = ROOT / "results" / "alexandre" / "synthese.json"
+        if alx.exists() and c["noeuds"].get("GeoScenario"):
+            from src.graphs import alexandre as GA
+            declare = json.loads(alx.read_text(encoding="utf-8")).get("neo4j", {})
+            relu = GA.inventaire(g)
+            check("alexandre_inventaire", relu == declare,
+                  {k: dict(declare=declare.get(k), base=relu.get(k)) for k in sorted(set(relu) | set(declare))})
+            for k, v in declare.items():
+                if k in exp:
+                    exp[k] += v
         got = {**c["noeuds"], **c["relations"]}
         diff = {k: dict(attendu=v, base=got.get(k, 0)) for k, v in exp.items() if got.get(k, 0) != v}
         check("comparaison_sources_base", not diff, diff or {k: v for k, v in exp.items()})

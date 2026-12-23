@@ -98,7 +98,7 @@ with onglets[0]:
     L.reading("La solution de l'étiquetage est un optimum démontré ; la PLNE la confirme sur tous les cas qu'elle conclut "
               "(page Couplage). Sur les grands réseaux, la PLNE peut ne pas conclure dans la limite de temps : ce n'est "
               "jamais une preuve d'infaisabilité.", title="Interprétation")
-    L.limits("Hypothèses : durées entières (on campe chaque soir), mois de 30 jours, vitesse fixe, ressources comptées en "
+    L.limits("Hypothèses : durées entières (on campe chaque soir), mois de 30 jours, vitesse du véhicule constante (paramètre lu dans le graphe), ressources comptées en "
              "jours d'autonomie, contraintes connues à l'avance (déterministes). Réseaux abstraits de 4 à 20 nœuds.")
 
 # ------------------------------------------------------------------------------------------ front
@@ -138,6 +138,9 @@ with onglets[2]:
     st.markdown("**Dual** (écrit explicitement et résolu séparément ; dualité forte et écarts complémentaires vérifiés) :")
     st.latex(r"\max\ \sum_k\tau_{k-1}u_k+F\sum_k v_k+\sum_k\tau_k w_k\quad\text{s.c.}\quad -u_k+u_{k+1}+v_k+w_k\le 0,\qquad u_k\le c_k")
     pl = R["pl"]
+    if pl["statut"] != "optimal":
+        st.warning(f"Résolution du modèle de stock · {pl['statut']}")
+        st.stop()
     st.markdown(f"**Résultat (NET-RESSOURCES, itinéraire {' → '.join(R['chemin'])}).** Besoins par arc : "
                 f"{', '.join(f'{t:g}' for t in R['jours'])} jours ({sum(R['jours']):g} au total) pour {pl['capacite']} jours "
                 f"emportés. Livraisons optimales : " + ", ".join(f"**{x:g} j** en {n}" for n, x in pl["livraisons"].items())
@@ -157,7 +160,7 @@ with onglets[3]:
     st.markdown("**Pourquoi $M=F$ ?** Une livraison ne peut dépasser la capacité moins le stock d'arrivée ($q_k\\le F-a_k\\le F$) : "
                 "la constante est **valide**, et **serrée** (atteinte quand le convoi arrive sans stock). Un $M$ trop grand "
                 "affaiblirait la relaxation linéaire et ralentirait la résolution.")
-    L.md_table([dict(**{"dépôts autorisés K'": x["max_depots"]}, **{"coût minimal (jour·km)": L.fr(x["cout"], 0) if x["faisable"] else "infaisable"},
+    L.md_table([dict(**{"dépôts autorisés K'": x["max_depots"]}, **{"coût minimal (jour·km)": L.fr(x["cout"], 0) if x["statut"] == "optimal" else x["statut"]},
                      **{"dépôts ouverts": ", ".join(x.get("depots", [])) or "—"}) for x in R["front_depots"]])
     st.caption("NET-RESSOURCES : résolu par SCIP à l'affichage ; résultats identiques à l'énumération des ensembles de dépôts "
                "(banc d'essai : 32 cas sur 32).")

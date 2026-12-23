@@ -1,12 +1,11 @@
 """Tableau de bord « Aide à la navigation terrestre par la recherche opérationnelle » (cours de recherche opérationnelle).
 
-    streamlit run dashboard/app.py          (depuis la racine du projet ; http://localhost:8501)
+    streamlit run app_ro.py          (depuis la racine du projet ; http://localhost:8501)
 
-Navigation (correctif D-04 de l'évaluation) : les pages du sujet (présentation, navigation, recherche opérationnelle,
-graphe de connaissances, validation et conclusions) viennent en premier ; les études complémentaires (testabilité
-historique, atlas, analyse documentaire) sont regroupées à la fin. Toutes les pages restent visibles dans le menu.
-Les pages lisent les résultats définitifs (dashboard/services/data.py) ; seuls de petits réseaux ABSTRAITS sont
-résolus à la demande.
+Navigation : un parcours principal numéroté (accueil et résultats, choix d'Alexandre, cartographie, climat, aide à la
+décision, Neo4j, conclusions), puis deux groupes d'annexes (méthode ; études historiques). Toutes les pages restent
+accessibles dans le menu. Les pages lisent les résultats définitifs (dashboard/services/data.py) ou Neo4j ; les
+tronçons d'Alexandre, les réseaux abstraits et les simulations civiles sont résolus à la demande.
 """
 from __future__ import annotations
 
@@ -44,24 +43,27 @@ def page(file: str, title: str, slug: str) -> st.Page:
 
 
 nav = st.navigation({
-    "Présentation": [page("p01_accueil.py", "Accueil et problématique", "accueil"),
-                     page("p13_fiche_armee.py", "Fiche du système de déplacement", "armee")],
-    "Navigation et environnement": [page("p18_cartographie.py", "Cartographie et trajectoires", "cartographie"),
-                                    page("p15_logistique_climat.py", "Climat, étapes et ressources", "logistique")],
-    "Recherche opérationnelle": [page("p05_modelisation.py", "Modèles mathématiques (M1, M2, M3)", "modele"),
-                                 page("p16_scenarios.py", "Aide à la décision et scénarios", "decision"),
-                                 page("p06_laboratoire.py", "Optimisation multicritère (laboratoire)", "laboratoire"),
-                                 page("p09_incertitude.py", "Sensibilité et incertitude", "incertitude")],
-    "Graphe de connaissances": [page("p04_graphe_neo4j.py", "Neo4j et Cypher", "neo4j"),
-                                page("p17_validation_couplage.py", "Couplage et mise à jour dynamique", "couplage")],
-    "Validation et conclusions": [page("p07_resultats_e1.py", "Résultats expérimentaux (E1)", "e1"),
-                                  page("p03_donnees_qualite.py", "Données et qualité", "donnees"),
-                                  page("p11_conclusions.py", "Conclusions", "conclusions")],
-    "Études complémentaires": [page("p08_resultats_e2.py", "Optimisation inverse (E2)", "e2"),
-                               page("p10_testabilite_historique.py", "Testabilité historique", "testabilite"),
-                               page("p02_contexte_historique.py", "Contexte historique", "contexte"),
-                               page("p12_atlas.py", "Atlas de la campagne", "atlas"),
-                               page("p14_resistance.py", "Analyse documentaire des épisodes", "episodes")],
+    "Parcours principal": [page("p01_accueil.py", "1. Accueil et résultats", "accueil"),
+                           page("p19_alexandre.py", "2. Les choix d'Alexandre", "alexandre"),
+                           page("p18_cartographie.py", "3. Cartographie et trajectoires", "cartographie"),
+                           page("p15_logistique_climat.py", "4. Climat, étapes et ressources", "logistique"),
+                           page("p16_scenarios.py", "5. Aide à la décision et scénarios", "decision"),
+                           page("p04_graphe_neo4j.py", "6. Neo4j et Cypher", "neo4j"),
+                           page("p11_conclusions.py", "7. Conclusions", "conclusions")],
+    "Annexes : méthode": [page("p05_modelisation.py", "Modèles mathématiques (M1, M2, M3)", "modele"),
+                          page("p06_laboratoire.py", "Optimisation multicritère (laboratoire)", "laboratoire"),
+                          page("p09_incertitude.py", "Sensibilité et incertitude", "incertitude"),
+                          page("p17_validation_couplage.py", "Couplage et mise à jour dynamique", "couplage"),
+                          page("p07_resultats_e1.py", "Résultats expérimentaux (E1)", "e1"),
+                          page("p03_donnees_qualite.py", "Données et qualité", "donnees"),
+                          page("p20_validation_civile.py", "Validation du solveur (trajets civils)", "validation-civile")],
+    "Annexes : études historiques": [page("p21_ordre_conquetes.py", "Ordre des conquêtes et détour côtier", "ordre-conquetes"),
+                                     page("p13_fiche_armee.py", "Fiche du système de déplacement", "armee"),
+                                     page("p02_contexte_historique.py", "Contexte historique", "contexte"),
+                                     page("p12_atlas.py", "Atlas de la campagne", "atlas"),
+                                     page("p14_resistance.py", "Analyse documentaire des épisodes", "episodes"),
+                                     page("p08_resultats_e2.py", "Optimisation inverse (E2)", "e2"),
+                                     page("p10_testabilite_historique.py", "Testabilité historique", "testabilite")],
 }, expanded=True)
 
 with st.sidebar:
@@ -75,10 +77,11 @@ with st.sidebar:
     else:
         st.caption(f"Neo4j indisponible ({s['message']}). Les pages utilisent l'export vérifié, daté.")
     st.caption(f"Instance : {INSTANCE} · version {VERSION}")
-    if rechargement.resume():
+    if layout.exploring() and rechargement.resume():     # message technique : mode Exploration seulement
         st.caption(rechargement.resume())
-    st.caption("Réseaux expérimentaux : abstraits. Données historiques : descriptives. Aucun lieu réel n'est classé, "
-               "aucun itinéraire n'est optimisé sur une géographie réelle.")
+    st.caption("Les 19 réseaux abstraits (E1, E2) ne classent aucun lieu réel. Les trajets géographiques (tronçons "
+               "d'Alexandre ; en annexe, validation du solveur sur des trajets civils) sont optimisés sur le réseau "
+               "reconstitué, sous des hypothèses énoncées sur chaque page.")
 
 try:
     nav.run()

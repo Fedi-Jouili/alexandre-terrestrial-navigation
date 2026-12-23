@@ -1,0 +1,2438 @@
+{
+ "code": "S3",
+ "gel": "cb7270303cb1734c7def37a48c10b028fdb50a1fe818917bce9c5f784a78ff97",
+ "distance_min_km": 104.77298326783583,
+ "cout_distance_h": 35.76775096528433,
+ "cout_min_h": 31.971084962123626,
+ "nom": "Éphèse → Sardes",
+ "o": "pleiades:599612",
+ "d": "pleiades:550867",
+ "horizon": 30,
+ "type": "confirmatoire",
+ "validation": {
+  "auteur": "Hérodote",
+  "stades": 540,
+  "ref": "Hdt. 5.54 (540 stades)",
+  "jours": 3,
+  "ref_jours": "Hdt. 5.54 : la route est allongée de 3 jours"
+ },
+ "emprise": [
+  24.342402982,
+  31.040286,
+  34.940164272,
+  41.488314
+ ],
+ "comptes": {
+  "lieux": 720,
+  "sommets_route": 8677,
+  "liens_par_statut": {
+   "attestée à l'époque": 358,
+   "attestée non datée": 2561,
+   "attestée à une autre époque": 5628,
+   "hypothétique": 2710
+  },
+  "points_eau": 0,
+  "liens": {
+   "documentée": 8531,
+   "raccordement": 585,
+   "connexion Pleiades": 16,
+   "hypothétique": 2125
+  }
+ },
+ "secondes_reseau": 7.9,
+ "base": {
+  "exclus_sans_climat": 0,
+  "arcs_etapes": 54644,
+  "arcs_apres_elagage": 53249,
+  "noeuds_etapes": 720,
+  "secondes_etapes": 20.0,
+  "part_sans_climat": 0.0,
+  "mois": {
+   "1": {
+    "points": [
+     {
+      "departs": [
+       0,
+       1
+      ],
+      "T": 5,
+      "E": 0,
+      "attente": 0,
+      "arcs": [
+       "g06943",
+       "g41007"
+      ],
+      "km": 112.2,
+      "km_par_statut": {
+       "attestée à l'époque": 0.0,
+       "attestée non datée": 35.3,
+       "attestée à une autre époque": 52.5,
+       "hypothétique": 24.3
+      },
+      "part_par_statut": {
+       "attestée à l'époque": 0.0,
+       "attestée non datée": 0.315,
+       "attestée à une autre époque": 0.4682,
+       "hypothétique": 0.2168
+      },
+      "alt_max": 551
+     }
+    ],
+    "plus_tot": 5,
+    "secondes_pd": 0.2
+   },
+   "4": {
+    "points": [
+     {
+      "departs": [
+       0,
+       1
+      ],
+      "T": 5,
+      "E": 0,
+      "attente": 0,
+      "arcs": [
+       "g06943",
+       "g41007"
+      ],
+      "km": 112.2,
+      "km_par_statut": {
+       "attestée à l'époque": 0.0,
+       "attestée non datée": 35.3,
+       "attestée à une autre époque": 52.5,
+       "hypothétique": 24.3
+      },
+      "part_par_statut": {
+       "attestée à l'époque": 0.0,
+       "attestée non datée": 0.315,
+       "attestée à une autre époque": 0.4682,
+       "hypothétique": 0.2168
+      },
+      "alt_max": 551
+     }
+    ],
+    "plus_tot": 5,
+    "secondes_pd": 0.26
+   },
+   "7": {
+    "points": [
+     {
+      "departs": [
+       0,
+       1
+      ],
+      "T": 5,
+      "E": 500,
+      "attente": 0,
+      "arcs": [
+       "g06943",
+       "g41007"
+      ],
+      "km": 112.2,
+      "km_par_statut": {
+       "attestée à l'époque": 0.0,
+       "attestée non datée": 35.3,
+       "attestée à une autre époque": 52.5,
+       "hypothétique": 24.3
+      },
+      "part_par_statut": {
+       "attestée à l'époque": 0.0,
+       "attestée non datée": 0.315,
+       "attestée à une autre époque": 0.4682,
+       "hypothétique": 0.2168
+      },
+      "alt_max": 551
+     }
+    ],
+    "plus_tot": 5,
+    "secondes_pd": 0.21
+   },
+   "10": {
+    "points": [
+     {
+      "departs": [
+       0,
+       1
+      ],
+      "T": 5,
+      "E": 0,
+      "attente": 0,
+      "arcs": [
+       "g06943",
+       "g41007"
+      ],
+      "km": 112.2,
+      "km_par_statut": {
+       "attestée à l'époque": 0.0,
+       "attestée non datée": 35.3,
+       "attestée à une autre époque": 52.5,
+       "hypothétique": 24.3
+      },
+      "part_par_statut": {
+       "attestée à l'époque": 0.0,
+       "attestée non datée": 0.315,
+       "attestée à une autre époque": 0.4682,
+       "hypothétique": 0.2168
+      },
+      "alt_max": 551
+     }
+    ],
+    "plus_tot": 5,
+    "secondes_pd": 0.19
+   }
+  }
+ },
+ "sensibilite": [
+  {
+   "parametre": "kappa",
+   "valeur": 0.6,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 40533,
+   "arcs_apres_elagage": 39822,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 18.8,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05058",
+        "g30208"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.13
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05058",
+        "g30208"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.12
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g05058",
+        "g30208"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.13
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05058",
+        "g30208"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.14
+    }
+   }
+  },
+  {
+   "parametre": "kappa",
+   "valeur": 0.9,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 66606,
+   "arcs_apres_elagage": 64604,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 42.5,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08778",
+        "g13491"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.23
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08778",
+        "g13491"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.21
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 4,
+       "E": 400,
+       "attente": 0,
+       "arcs": [
+        "g08778",
+        "g13491"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.23
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08778",
+        "g13491"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.21
+    }
+   }
+  },
+  {
+   "parametre": "h_jour",
+   "valeur": 6.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 44539,
+   "arcs_apres_elagage": 43590,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 22.5,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05637",
+        "g33303"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.24
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05637",
+        "g33303"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.14
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g05637",
+        "g33303"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.13
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05637",
+        "g33303"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.14
+    }
+   }
+  },
+  {
+   "parametre": "h_jour",
+   "valeur": 8.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 63674,
+   "arcs_apres_elagage": 61815,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 24.3,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08255",
+        "g47846"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.14
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08255",
+        "g47846"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.13
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 4,
+       "E": 400,
+       "attente": 0,
+       "arcs": [
+        "g08255",
+        "g47846"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.14
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08255",
+        "g47846"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.14
+    }
+   }
+  },
+  {
+   "parametre": "phi_hors_route",
+   "valeur": 0.6,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 50867,
+   "arcs_apres_elagage": 50087,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 16.3,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05083",
+        "g37245"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.11
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05083",
+        "g37245"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.11
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g05083",
+        "g37245"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.11
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g05083",
+        "g37245"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.11
+    }
+   }
+  },
+  {
+   "parametre": "phi_hors_route",
+   "valeur": 1.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 58267,
+   "arcs_apres_elagage": 56205,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 16.3,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        2
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08887",
+        "g13129"
+       ],
+       "km": 104.8,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.0,
+        "attestée à une autre époque": 0.0,
+        "hypothétique": 104.8
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.0,
+        "attestée à une autre époque": 0.0,
+        "hypothétique": 1.0
+       },
+       "alt_max": 1068
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.13
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        2
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08887",
+        "g13129"
+       ],
+       "km": 104.8,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.0,
+        "attestée à une autre époque": 0.0,
+        "hypothétique": 104.8
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.0,
+        "attestée à une autre époque": 0.0,
+        "hypothétique": 1.0
+       },
+       "alt_max": 1068
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.12
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        2
+       ],
+       "T": 4,
+       "E": 400,
+       "attente": 0,
+       "arcs": [
+        "g08887",
+        "g13129"
+       ],
+       "km": 104.8,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.0,
+        "attestée à une autre époque": 0.0,
+        "hypothétique": 104.8
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.0,
+        "attestée à une autre époque": 0.0,
+        "hypothétique": 1.0
+       },
+       "alt_max": 1068
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.12
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        2
+       ],
+       "T": 4,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g08887",
+        "g13129"
+       ],
+       "km": 104.8,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.0,
+        "attestée à une autre époque": 0.0,
+        "hypothétique": 104.8
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.0,
+        "attestée à une autre époque": 0.0,
+        "hypothétique": 1.0
+       },
+       "alt_max": 1068
+      }
+     ],
+     "plus_tot": 4,
+     "secondes_pd": 0.12
+    }
+   }
+  },
+  {
+   "parametre": "alt_col",
+   "valeur": 1800.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 54644,
+   "arcs_apres_elagage": 53249,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 20.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.26
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.19
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.19
+    }
+   }
+  },
+  {
+   "parametre": "alt_col",
+   "valeur": 2600.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 54644,
+   "arcs_apres_elagage": 53249,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 20.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.19
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.19
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.21
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.25
+    }
+   }
+  },
+  {
+   "parametre": "seuil_neige",
+   "valeur": 0.5,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 54644,
+   "arcs_apres_elagage": 54096,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 20.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.15
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.17
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.17
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.19
+    }
+   }
+  },
+  {
+   "parametre": "seuil_neige",
+   "valeur": 2.0,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 54644,
+   "arcs_apres_elagage": 53249,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 20.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.16
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.16
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.16
+    }
+   }
+  },
+  {
+   "parametre": "s",
+   "valeur": 0.3,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 54644,
+   "arcs_apres_elagage": 53249,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 20.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.17
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.2
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    }
+   }
+  },
+  {
+   "parametre": "s",
+   "valeur": 0.7,
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 54644,
+   "arcs_apres_elagage": 53249,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 20.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.17
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.21
+    }
+   }
+  },
+  {
+   "parametre": "reseau",
+   "valeur": "N2",
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 46277,
+   "arcs_apres_elagage": 45009,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 11.6,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06802",
+        "g35274"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.11
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06802",
+        "g35274"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.1
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06802",
+        "g35274"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.1
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06802",
+        "g35274"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.1
+    }
+   }
+  },
+  {
+   "parametre": "reseau",
+   "valeur": "N3",
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 43852,
+   "arcs_apres_elagage": 42666,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 10.6,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06727",
+        "g33547"
+       ],
+       "km": 112.1,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 33.9,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 25.6
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.3028,
+        "attestée à une autre époque": 0.4686,
+        "hypothétique": 0.2286
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.09
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06727",
+        "g33547"
+       ],
+       "km": 112.1,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 33.9,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 25.6
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.3028,
+        "attestée à une autre époque": 0.4686,
+        "hypothétique": 0.2286
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.09
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06727",
+        "g33547"
+       ],
+       "km": 112.1,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 33.9,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 25.6
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.3028,
+        "attestée à une autre époque": 0.4686,
+        "hypothétique": 0.2286
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.1
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06727",
+        "g33547"
+       ],
+       "km": 112.1,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 33.9,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 25.6
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.3028,
+        "attestée à une autre époque": 0.4686,
+        "hypothétique": 0.2286
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.1
+    }
+   }
+  },
+  {
+   "parametre": "source",
+   "valeur": "power",
+   "exclus_sans_climat": 0,
+   "arcs_etapes": 54644,
+   "arcs_apres_elagage": 54297,
+   "noeuds_etapes": 720,
+   "secondes_etapes": 20.0,
+   "part_sans_climat": 0.0,
+   "mois": {
+    "1": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    },
+    "4": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.2
+    },
+    "7": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 500,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    },
+    "10": {
+     "points": [
+      {
+       "departs": [
+        0,
+        1
+       ],
+       "T": 5,
+       "E": 0,
+       "attente": 0,
+       "arcs": [
+        "g06943",
+        "g41007"
+       ],
+       "km": 112.2,
+       "km_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 35.3,
+        "attestée à une autre époque": 52.5,
+        "hypothétique": 24.3
+       },
+       "part_par_statut": {
+        "attestée à l'époque": 0.0,
+        "attestée non datée": 0.315,
+        "attestée à une autre époque": 0.4682,
+        "hypothétique": 0.2168
+       },
+       "alt_max": 551
+      }
+     ],
+     "plus_tot": 5,
+     "secondes_pd": 0.18
+    }
+   }
+  }
+ ],
+ "proportionnalite": {
+  "1": {
+   "n": 50,
+   "pearson": null,
+   "cv_ratio": null,
+   "proportionnels": true
+  },
+  "4": {
+   "n": 50,
+   "pearson": null,
+   "cv_ratio": null,
+   "proportionnels": true
+  },
+  "7": {
+   "n": 50,
+   "pearson": 1.0,
+   "cv_ratio": 0.0,
+   "proportionnels": true
+  },
+  "10": {
+   "n": 50,
+   "pearson": null,
+   "cv_ratio": null,
+   "proportionnels": true
+  }
+ },
+ "plne": {
+  "noeuds": 95,
+  "arcs": 3533,
+  "controles": [
+   {
+    "mois": 1,
+    "T_pd": 5,
+    "E_pd": 0,
+    "statut_plne": "optimal",
+    "T_plne": 5,
+    "variables_plne": 10,
+    "E_plne": 0,
+    "accord": true
+   },
+   {
+    "mois": 7,
+    "T_pd": 5,
+    "E_pd": 500,
+    "statut_plne": "optimal",
+    "T_plne": 5,
+    "variables_plne": 10,
+    "E_plne": 500,
+    "accord": true
+   }
+  ],
+  "accord": true
+ },
+ "dijkstra_continu": {
+  "faisable": true,
+  "km": 112.2,
+  "jours": 4.57
+ },
+ "secondes_total": 494.7,
+ "validation_resultat": {
+  "longueur_modele_km": [
+   104.8,
+   112.2
+  ],
+  "ref": "Hdt. 5.54 (540 stades)",
+  "principal": {
+   "intervalle_km": [
+    95.8,
+    107.9
+   ],
+   "recouvrement": true
+  },
+  "etendu": {
+   "intervalle_km": [
+    89.9,
+    107.9
+   ],
+   "recouvrement": true
+  },
+  "ponctuel": {
+   "parasange = 4 milles romains (Smith) → stade de 197,3 m": 106.6
+  },
+  "duree": {
+   "ref": "Hdt. 5.54 : la route est allongée de 3 jours",
+   "jours_antiques": 3,
+   "jours_modele": [
+    4,
+    5
+   ]
+  }
+ }
+}

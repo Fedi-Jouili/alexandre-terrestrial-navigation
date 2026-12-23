@@ -27,6 +27,27 @@ def _tests():
     return (int(m[-1]) if m else None, int(f[-1]) if f else 0, int(s[-1]) if s else 0)
 
 
+def bilan_saisonnier(abc):
+    """Contrôler les dénominateurs des annonces A, dont les fermetures permanentes."""
+    mois = (1, 4, 7, 10)
+    lignes = abc["A_irrealisables_par_mois"]
+    par_mois = {r["mois"]: r for r in lignes}
+    hors = abc["A_irrealisables_hors_fermeture_permanente_par_mois"]
+    if len(lignes) != len(mois) or set(par_mois) != set(mois) or set(hors) != set(map(str, mois)):
+        raise ValueError("Périodes ABC dupliquées ou incomplètes")
+    den = {}
+    for m, r in par_mois.items():
+        permanent = r["dont_fermeture_permanente"]
+        if not 0 <= permanent <= r["irrealisables"] <= r["cas"] or r["irrealisables"]-permanent != hors[str(m)]:
+            raise ValueError("Décompte des échecs ABC incohérent")
+        den[m] = r["cas"] - permanent
+    if (sum(r["cas"] for r in lignes) != abc["A_faisables_annonces"]
+            or sum(r["irrealisables"] for r in lignes) != abc["A_irrealisables"]):
+        raise ValueError("Totaux ABC incohérents")
+    return (hors["1"], den[1]), (sum(hors[str(m)] for m in mois[1:]), sum(den[m] for m in mois[1:])), sum(
+        r["dont_fermeture_permanente"] for r in lignes)
+
+
 def compute() -> dict:
     K = {}
 
@@ -35,8 +56,13 @@ def compute() -> dict:
                       source=source, statut=statut, interpretation=interpretation, limite=limite)
     kn = _js("results/key_numbers.json")
     av = _js("Data/processed/availability_v2_summary.json")
-    add("raw_files", kn["raw_files"], "fichiers", None, "données brutes téléchargées", "inventaire de Data/raw", "results/key_numbers.json",
-        "vérifié (SHA-256, test)", "toutes les sources brutes sont journalisées", "—")
+    add("raw_files", kn["raw_files"], "fichiers", None, "inventaire local", "inventaire de Data/raw", "results/key_numbers.json",
+        "vérifié localement", "inventaire distinct du journal", "provenance partielle de trois fichiers")
+    audit = _js("results/final/evidence/controle_ro.json")["bruts"]
+    if audit["fichiers"] != kn["raw_files"] or audit["erreurs"]:
+        raise ValueError("inventaire à contrôler")
+    add("raw_conformes",audit["conformes_journal"],"fichiers",audit["fichiers"],"intégrité","SHA-256",
+        "results/final/evidence/controle_ro.json","vérifié","empreinte conforme au journal","trois empreintes locales seules")
     add("sources_downloaded", kn["sources_downloaded"], "sources", None, "sources distinctes téléchargées", "journal des téléchargements",
         "results/key_numbers.json", "vérifié", "", "")
     add("observations_total", av["observations_total"], "observations", None, "observations historiques unifiées",
@@ -108,15 +134,13 @@ def compute() -> dict:
         "results/final/abc.csv", "confirmatoire", "", "")
     add("abc_milp_timeouts", A["plne_limite_atteinte"], "cas", A["cas"], "PLNE non conclue dans la limite de 120 s", "SCIP",
         "results/final/abc.csv", "confirmatoire", "rapportés, non retirés", "machine chargée pendant la mesure")
-    hp = A["A_irrealisables_hors_fermeture_permanente_par_mois"]
-    pm = {r["mois"]: r for r in A["A_irrealisables_par_mois"]}
-    den = {m: pm[m]["cas"] - pm[m]["dont_fermeture_permanente"] for m in pm}
-    add("abc_a_unreal_winter", hp["1"], "plans", den[1], "plans A irréalisables au départ de janvier, hors fermeture permanente",
+    hiver, autres, permanents = bilan_saisonnier(A)
+    add("abc_a_unreal_winter", hiver[0], "plans", hiver[1], "plans A irréalisables au départ de janvier, hors fermeture permanente",
         "rejeu sous les contraintes complètes", "results/final/abc.csv", "confirmatoire", "effet des contraintes saisonnières", "")
-    add("abc_a_unreal_other", sum(hp[str(m)] for m in (4, 7, 10)), "plans", sum(den[m] for m in (4, 7, 10)),
+    add("abc_a_unreal_other", autres[0], "plans", autres[1],
         "plans A irréalisables au départ d'avril, juillet ou octobre, hors fermeture permanente", "rejeu",
         "results/final/abc.csv", "confirmatoire", "conforme au résultat attendu par le protocole", "")
-    add("abc_a_permanent", sum(pm[m]["dont_fermeture_permanente"] for m in pm), "plans", A["A_faisables_annonces"],
+    add("abc_a_permanent", permanents, "plans", A["A_faisables_annonces"],
         "plans A irréalisables à cause d'une fermeture permanente (NET-INCOMPATIBLE, chaque mois)", "rejeu",
         "results/final/abc.csv", "confirmatoire", "A ignore aussi les fermetures permanentes : l'attendu « 0 en été » ne vaut que hors ce cas", "")
     add("abc_a_food", A["A_irrealisables_causes"]["jours_sans_vivres"], "plans", A["A_irrealisables"],
@@ -271,11 +295,130 @@ def compute() -> dict:
         add("carto_legs", Cc["troncons"], "tronçons", None, "tronçons des itinéraires décrits (Leg)", "", src, "vérifié", "", "")
         add("carto_segments", Cc["segments_entre_lieux_localises"], "segments", Cc["segments"],
             "segments narratifs entre deux épisodes localisés", "", src, "vérifié", "", "les autres ne sont pas tracés")
+    civil = "results/geo/confirmatoire/"
+    df = pd.read_csv(ROOT / civil / "comparaison.csv")
+    base = df[df.parametre=="base"]
+    if len(df)!=256 or not (df["T"].fillna(-1)==df.Dijkstra.fillna(-1)).all():
+        raise ValueError("vérifier les comparaisons géographiques")
+    def indicateur(k, value, unit, sens, file="comparaison.csv", limite="graphe discrétisé, climat moderne"):
+        add(k,value,unit,None,sens,"PD et Dijkstra",civil+file,"simulation civile","",limite)
+    indicateur("civil_cas",len(df),"cas","quatre scénarios, quatre mois et seize réglages")
+    indicateur("civil_points",int(base.points.sum()),"points","fronts de base")
+    indicateur("civil_inf",int((df.statut=="infaisable").sum()),"cas","absence de chemin")
+    for code in ("S1","S2","S3","X1"):
+        sub = df[df.code==code]
+        indicateur(code+"_inf",int((sub.statut=="infaisable").sum()),"cas",code+" sans chemin")
+        r = _js(civil+code+"/resultats.json")
+        checks = r["plne"]["controles"]
+        add(code+"_scip",sum(bool(x["accord"]) for x in checks),"accords",len(checks),code+" janvier et juillet",
+            "PLNE à budget fixé",civil+code+"/resultats.json","contrôle","", "instance réduite")
+        if sub["T"].notna().any():
+            for suffix, num in (("min",sub["T"].min()),("max",sub["T"].max())):
+                indicateur(code+"_"+suffix,int(num),"j",code+" extrême sur 64 réglages et mois")
+        for row in base[base.code==code].itertuples():
+            if not row.points:
+                continue
+            for attr,unit in (("T","j"),("E_j","j exposés"),("km","km"),("points","solutions"),
+                              ("part_hyp","%"),("min_E_j","j exposés"),("dernier_T","j")):
+                val = getattr(row,attr)
+                if attr in ("T","points","dernier_T"):
+                    val = int(val)
+                if attr=="part_hyp":
+                    val = round(val*100,2)
+                indicateur(f"{code}_{row.mois}_{attr}",val,unit,f"{code}, mois {row.mois}, base, {attr}")
+    s1 = _js(civil+"S1/resultats.json")
+    p50 = next(x for x in s1["base"]["mois"]["7"]["points"] if x["E"]<=5000)
+    for k,x,unit in (("budget_T",p50["T"],"j"),("budget_E",p50["E"]/100,"j"),("budget_wait",p50["attente"],"j")):
+        indicateur(k,x,unit,"S1 juillet sous plafond de 50 j secs","S1/resultats.json")
+    alexandre(add)
     add("tests_passed", p, "tests", None, "suite complète", "python -m pytest tests dashboard/tests", "results/final/evidence/pytest_final.log",
         "exécuté", "", "des tests verts n'excluent pas toute erreur")
     add("tests_failed", f, "tests", None, "suite complète", "", "results/final/evidence/pytest_final.log", "exécuté", "", "")
     add("tests_skipped", sk, "tests", None, "suite complète", "", "results/final/evidence/pytest_final.log", "exécuté", "", "")
     return K
+
+
+def alexandre(add) -> None:
+    """Comparaison exploratoire des tronçons d'Alexandre : results/alexandre/synthese.json (tools/build_alexandre.py,
+    chaîne Neo4j → Cypher → solveur → Neo4j) et journal d'équivalence du solveur (tools/verifier_alexandre.py)."""
+    src = "results/alexandre/synthese.json"
+    S = _js(src)
+    X = S["synthese"]
+    st = "exploratoire (conditionnel au modèle)"
+    for code, t in X.items():
+        k, a = code.lower(), t["a"]
+        add(f"alx_{k}_doc", t["jours_documentes"], "jours", None, f"{t['nom']} : durée rapportée", t["citation"], src, st,
+            "", "")
+        add(f"alx_{k}_opt", a["T"], "jours", None, f"{t['nom']} : optimum (a), 30 km/j, mois documenté",
+            "front de Pareto exact, arrivée la plus rapide", src, st, "", "")
+        add(f"alx_{k}_km", round(a["km"]), "km", None, f"{t['nom']} : longueur du tracé (a)", "segments GeoSegment",
+            src, st, "", "A4 : arrivée = point de région" if code == "A4" else "")
+        add(f"alx_{k}_gap", round(t["verdict"]["ecart_duree_pct"]), "%", None, f"{t['nom']} : écart (c) / (a)",
+            "(jours documentés − T(a)) / T(a)", src, st, "", "")
+        add(f"alx_{k}_sol", t["vitesse_sol_kmj"], "km/j", None, f"{t['nom']} : vitesse au sol",
+            "longueur de (a) / jours documentés", src, st, "", "tracé réel inconnu")
+        for nom_p, pr in t["presets"].items():          # transport de l'armée selon sa charge (ORBIS)
+            if int(pr["rythme"]) != 30:
+                add(f"alx_{k}_p{int(pr['rythme'])}", pr["a"], "jours", None,
+                    f"{t['nom']} : optimum (a) au rythme de base de {int(pr['rythme'])} km/j", nom_p, src, st, "", "")
+        pb = t["rythme_explicatif"]
+        add(f"alx_{k}_base", None if pb is None else int(pb), "km/j", None,
+            f"{t['nom']} : rythme de base équivalent sur route plate",
+            "plus grand rythme (6 à 40 km/j) pour lequel T(a) ≥ durée documentée", src, st, "", "")
+    a1 = X["A1"]
+    add("alx_a1_b_opt", a1["b"]["T"], "jours", None, "A1 : optimum par les étapes documentées (b)", "réseau par couches",
+        src, st, "", "")
+    add("alx_a1_b_km", round(a1["b"]["km"]), "km", None, "A1 : longueur de (b)", "", src, st, "", "")
+    add("alx_a1_trace_pct", a1["verdict"]["ecart_trace_pct"], "%", None, "A1 : écart de longueur (b) / (a)", "", src, st,
+        "le choix de route n'explique pas l'écart de durée", "")
+    h = X["A3P"]
+    m = str(h["mois"])
+    sd = h["mois_par_mois_strict"]
+    add("alx_a3p_doc_var", h["jours_variante"], "jours", None, "A3 (329) : durée rapportée, variante", h["citation"], src,
+        st, "", "")
+    add("alx_a3p_strict_T", sd[m]["T"], "jours", None, "A3 (329) : optimum en avril sous fermeture stricte des cols",
+        "col enneigé au-dessus de 2 200 m fermé", src, st, "incompatible avec les 16 à 17 jours rapportés",
+        "durées de 329 déjà utilisées pour caler un facteur de neige (ancien protocole)")
+    add("alx_a3p_strict_km", round(sd[m]["km"]), "km", None, "A3 (329) : détour sous fermeture stricte", "", src, st, "", "")
+    add("alx_a3p_strict_wait", sd[m]["attente"], "jours", None, "A3 (329) : attente sous fermeture stricte", "", src, st,
+        "", "")
+    add("alx_a3p_strict_none", sum(v is None for v in sd.values()), "mois", 12,
+        "A3 (329) : mois de départ sans aucun trajet sous fermeture stricte", "horizon de 60 jours", src, st, "", "")
+    P = X["A2"]["front_a_points"]
+    sup = [p for p in P if p["supporte"]]
+    non = [p for p in P if not p["supporte"]]
+    cap = min((p for p in P if p["E_jours"] <= 0.5), key=lambda p: p["T"])
+    add("alx_a2_front", len(P), "points", None, "A2, novembre : front de Pareto (durée, jours secs)", "exact", src, st,
+        "", "")
+    add("alx_a2_supported", len(sup), "points", len(P), "A2 : points supportés (somme pondérée)",
+        "enveloppe convexe exacte = programme linéaire", src, st, "", "")
+    add("alx_a2_unsupported", len(non), "points", len(P), "A2 : points non supportés",
+        "aucune pondération ne les atteint ; l'ε-contrainte les atteint tous", src, st, "", "")
+    add("alx_a2_u_T", non[0]["T"], "jours", None, "A2 : premier compromis non supporté, durée", "", src, st, "", "")
+    add("alx_a2_u_E", non[0]["E_jours"], "jours secs", None, "A2 : premier compromis non supporté, exposition", "", src,
+        st, "", "")
+    add("alx_a2_fast_E", P[0]["E_jours"], "jours secs", None, "A2 : exposition du trajet le plus rapide", "", src, st, "",
+        "")
+    add("alx_a2_cap_T", cap["T"], "jours", None, "A2 : plafond de 0,5 jour sec, durée", "ε-contrainte", src, st, "", "")
+    add("alx_a2_cap_km", round(cap["km"]), "km", None, "A2 : plafond de 0,5 jour sec, longueur (autre route)", "", src,
+        st, "", "")
+    add("alx_a2_cap_wait", cap["attente"], "jours", None, "A2 : plafond de 0,5 jour sec, attente", "", src, st,
+        "l'attente est gratuite dans le modèle", "")
+    add("alx_a2_cap_E", cap["E_jours"], "jours secs", None, "A2 : plafond de 0,5 jour sec, exposition", "", src, st, "", "")
+    alx = S["neo4j"]
+    add("alx_neo4j_nodes", sum(alx[k] for k in ("GeoScenario", "GeoParameters", "GeoSegment", "GeoSolution",
+                                                 "TravelObservation", "Place")), "nœuds", None,
+        "nœuds ajoutés par la comparaison des tronçons", "inventaire restreint ALX-/AX", src, "vérifié", "", "")
+    add("alx_steps", alx["GEO_STEP"], "étapes", None, "étapes GEO_STEP des quatre réseaux de tronçons", "", src, "vérifié",
+        "", "")
+    add("alx_solutions", alx["GeoSolution"], "solutions", None, "solutions réécrites dans Neo4j (GeoSolution ALX-)", "",
+        src, "vérifié", "", "")
+    ev = sorted((ROOT / "results/alexandre/evidence").glob("equivalence_front_couches_*.log"))[-1]
+    eq = json.loads(ev.read_text(encoding="utf-8").strip().splitlines()[-1])
+    add("alx_equiv_ok", eq["identiques"], "cas", eq["cas"], "solveur vectorisé = programmation dynamique de référence",
+        "mêmes points, itinéraires, départs et attentes", str(ev.relative_to(ROOT)).replace("\\", "/"), "vérifié", "", "")
+    add("alx_equiv_speedup", round(eq["t_ref"] / eq["t_vec"]), "fois", None, "accélération du solveur vectorisé",
+        "temps cumulé des 144 cas", str(ev.relative_to(ROOT)).replace("\\", "/"), "mesuré", "", "dépend de la machine")
 
 
 def values() -> dict:

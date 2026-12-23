@@ -180,8 +180,7 @@ def test_d08_cible_du_clic():
 
 def test_d08_chaque_marqueur_cliquable_a_un_identifiant_de_fiche():
     at = run_page(P18)
-    carte = next(json.loads(e.proto.spec) for e in at.get("plotly_chart")
-                 if any(t.get("type") == "scattermap" for t in json.loads(e.proto.spec)["data"]))
+    carte = next(json.loads(e.proto.spec) for e in at.get("plotly_chart") if e.proto.id.endswith("-carte_hist"))
     for t in carte["data"]:
         for cd in t.get("customdata") or []:
             assert C.cible_du_clic([{"customdata": cd}]) is not None, cd
@@ -237,14 +236,22 @@ def test_d10_conclusions_utilisent_la_matrice_v2():
 
 
 def test_d04_navigation_complete_et_ordonnee():
+    """Menu simplifié (2026-12-23) : un parcours principal numéroté, puis les annexes ; toutes les pages restent
+    visibles (menu déplié) et chaque page du dossier figure au menu."""
     src = (ROOT / "dashboard" / "app.py").read_text(encoding="utf-8")
     assert "expanded=True" in src
-    groupes = ["Présentation", "Navigation et environnement", "Recherche opérationnelle", "Graphe de connaissances",
-               "Validation et conclusions", "Études complémentaires"]
+    groupes = ["Parcours principal", "Annexes : méthode", "Annexes : études historiques"]
     pos = [src.index(f'"{g}"') for g in groupes]
     assert pos == sorted(pos)
-    assert src.index("p16_scenarios.py") < src.index("Études complémentaires") < src.index("p14_resistance.py")
-    assert len([f for f in (ROOT / "dashboard" / "pages").glob("p*.py") if f.name in src]) == 18
+    principal = ("p01_accueil.py", "p19_alexandre.py", "p18_cartographie.py", "p15_logistique_climat.py",
+                 "p16_scenarios.py", "p04_graphe_neo4j.py", "p11_conclusions.py")
+    rangs = [src.index(f) for f in principal]
+    assert rangs == sorted(rangs) and rangs[-1] < src.index('"Annexes : méthode"')
+    assert src.index('"Annexes : études historiques"') < src.index("p14_resistance.py")
+    assert src.index('"Annexes : méthode"') < src.index("p20_validation_civile.py") < src.index('"Annexes : études historiques"')
+    pages = list((ROOT / "dashboard" / "pages").glob("p*.py"))
+    assert src.index('"Annexes : études historiques"') < src.index("p21_ordre_conquetes.py")
+    assert len(pages) == 21 and all(f.name in src for f in pages)
 
 
 def test_d05_modeles_m1_m2_m3_formules_et_resultats():
@@ -263,7 +270,8 @@ def test_d09_contenu_du_graphe_et_requete_vers_parametres():
     corps = texts(at)
     for c_ in ("système de déplacement", "WeatherZone", "NetVehicle", "NetConstraint", "pas des règles juridiques"):
         assert c_ in corps
-    for c_ in ("Ship", "professeur", "du sujet"):              # pages destinées à l'utilisateur : aucune consigne de cours
+    for c_ in ("professeur", "du sujet"):              # pages destinées à l'utilisateur : aucune consigne de cours
+        # (« Ship » retiré le 2026-12-23 : la correspondance maritime → terrestre est désormais affichée à dessein)
         assert c_ not in corps
     t = _tableau(at, "segment (NetLeg)")
     assert t is not None and set(t["segment (NetLeg)"]) == {"c1", "c2", "p1", "p2"}

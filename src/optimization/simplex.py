@@ -426,6 +426,8 @@ def branch_and_bound(lp: LP, integer_vars=None, max_nodes: int = 200) -> dict:
     """Séparation et évaluation, meilleur d'abord. Racine : simplexe primal (grand M) ; enfants : simplexe dual
     à partir du tableau du parent. Branchement sur la variable la plus fractionnaire (plus petit indice en cas
     d'égalité) : x_j ≤ ⌊v⌋ et x_j ≥ ⌈v⌉. Renvoie le journal des nœuds et la meilleure solution entière."""
+    if max_nodes < 1:
+        raise ValueError("La racine compte comme un nœud")
     integer_vars = list(range(len(lp.c)) if integer_vars is None else integer_vars)
     sign = 1 if lp.maximize else -1          # on compare des valeurs « plus grand = meilleur »
     root = build_tableau(lp)
@@ -448,7 +450,7 @@ def branch_and_bound(lp: LP, integer_vars=None, max_nodes: int = 200) -> dict:
     else:
         e["decision"] = "élagué : " + st
     next_id = 1
-    while open_nodes and next_id < max_nodes:
+    while open_nodes:
         open_nodes.sort(key=lambda t: -sign * t[0]["valeur"])
         entry, tab = open_nodes.pop(0)
         if best_val is not None and sign * entry["valeur"] <= sign * best_val:
@@ -460,6 +462,9 @@ def branch_and_bound(lp: LP, integer_vars=None, max_nodes: int = 200) -> dict:
             entry["decision"] = "solution entière : nouvelle meilleure"
             best, best_val = entry["x"], entry["valeur"]
             continue
+        if next_id + 2 > max_nodes:
+            open_nodes.append((entry, tab))
+            break
         j = min(frac)[1]
         v = entry["x"][j]
         lo = Fraction(v.numerator // v.denominator)
@@ -481,9 +486,15 @@ def branch_and_bound(lp: LP, integer_vars=None, max_nodes: int = 200) -> dict:
             else:
                 open_nodes.append((ce, child))
     for entry, _ in open_nodes:
-        if entry["decision"] is None:
-            entry["decision"] = "élagué par la borne"
-    return dict(log=log, x=best, valeur=best_val)
+        entry["decision"] = "ouvert à la limite de nœuds"
+    bornes = [entry["valeur"] for entry, _ in open_nodes]
+    if best_val is not None:
+        bornes.append(best_val)
+    incomplet = any(e["statut"] not in ("optimal", "inadmissible") for e in log)
+    statut = ("non conclu" if incomplet else "limite de nœuds" if open_nodes else
+              "optimal" if best is not None else "inadmissible")
+    borne = max(bornes, key=lambda x: sign*x) if bornes and not incomplet else None
+    return dict(log=log, x=best, valeur=best_val, statut=statut, borne=borne, ouverts=len(open_nodes))
 
 
 # =====================================================================================================

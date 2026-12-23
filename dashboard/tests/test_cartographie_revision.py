@@ -118,8 +118,8 @@ def test_app_verifie_le_code_avant_les_imports_du_projet():
 
 # ------------------------------------------------------------------------------------------ 2. carte historique
 def _carte(at):
-    return next(json.loads(e.proto.spec) for e in at.get("plotly_chart")
-                if any(t.get("type") == "scattermap" for t in json.loads(e.proto.spec)["data"]))
+    """La carte historique (clé « carte_hist ») : la page porte d'autres cartes, dont celle des trajets optimaux."""
+    return next(json.loads(e.proto.spec) for e in at.get("plotly_chart") if e.proto.id.endswith("-carte_hist"))
 
 
 def _trace(carte, debut):

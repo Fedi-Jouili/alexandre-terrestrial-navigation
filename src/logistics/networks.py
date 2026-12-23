@@ -475,12 +475,23 @@ def enregistrer_route(drv, net_id: str, route_uid: str, sol: dict, scenario: dic
     """Enregistre une route CALCULÉE sur un réseau expérimental (NetRoute -[:HAS_LEG]-> NetLeg)."""
     legs = [dict(leg_id=x[1], ordre=i, depart_jour=x[2], arrivee_jour=x[3])
             for i, x in enumerate([e for e in sol["etapes"] if e[0] == "marche"])]
+    if not sol.get("faisable") or not legs:
+        raise ValueError("Une route réalisable avec étapes est requise")
+
+    def sauvegarder(tx):
+        # La contrainte d'unicité empêche tout écrasement, même en cas de collision.
+        record = tx.run("""
+            MATCH (n:Network {net_id:$id})
+            CREATE (r:NetRoute {uid:$rid, net_id:$id, arrivee_jour:$arr, jours_sans_eau:$dfc,
+                    methode:$m, scenario:$sc, nature:'itinéraire calculé sur un réseau expérimental abstrait',
+                    cree_le:datetime()})-[:IN_NETWORK]->(n)
+            WITH r UNWIND $legs AS x
+            MATCH (l:NetLeg {uid:$id + ':' + x.leg_id})
+            CREATE (r)-[h:HAS_LEG]->(l) SET h += x RETURN count(h) AS nb
+            """, id=net_id, rid=route_uid, legs=legs, arr=sol["arrivee"], dfc=sol["deficit"],
+            m=sol["methode"], sc=json.dumps(scenario, ensure_ascii=False)).single()
+        if not record or record["nb"] != len(legs):
+            raise ValueError("Réseau ou étape absente, sauvegarde annulée")
+
     with drv.session() as s:
-        s.run("MATCH (n:Network {net_id: $id}) MERGE (r:NetRoute {uid: $rid}) "
-              "SET r.net_id = $id, r.arrivee_jour = $arr, r.jours_sans_eau = $dfc, r.methode = $m, r.scenario = $sc, "
-              "r.nature = 'itinéraire CALCULÉ sur un réseau expérimental abstrait', r.cree_le = datetime() "
-              "MERGE (r)-[:IN_NETWORK]->(n)", id=net_id, rid=route_uid, arr=sol["arrivee"], dfc=sol["deficit"],
-              m=sol["methode"], sc=json.dumps(scenario, ensure_ascii=False))
-        s.run("MATCH (r:NetRoute {uid: $rid})-[h:HAS_LEG]->() DELETE h", rid=route_uid)
-        s.run("UNWIND $legs AS x MATCH (r:NetRoute {uid: $rid}), (l:NetLeg {uid: $id + ':' + x.leg_id}) "
-              "MERGE (r)-[h:HAS_LEG]->(l) SET h += x", rid=route_uid, id=net_id, legs=legs)
+        s.execute_write(sauvegarder)

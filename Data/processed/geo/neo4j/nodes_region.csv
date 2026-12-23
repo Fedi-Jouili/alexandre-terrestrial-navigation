@@ -1,0 +1,4 @@
+region,lon_min,lon_max,uncertainty_status,definition
+ouest,19.0,40.0,6,convention d'analyse
+centre,40.0,55.0,6,convention d'analyse
+est,55.0,76.0,6,convention d'analyse

@@ -27,9 +27,10 @@ from src.evaluation import final_numbers  # noqa: E402
 
 OUT = ROOT / "Poster_Package_Definitive"
 PROB = ("Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il "
-        "d'intégrer les contraintes de navigation terrestre et de comparer des scénarios abstraits de déplacement afin "
-        "d'éclairer la prise de décision ?")
-FIGS = [  # source, dossier, titre, données, script, nature, priorité poster
+        "d'intégrer les contraintes de navigation terrestre et de comparer des scénarios de déplacement (réseaux "
+        "abstraits, puis tronçons reconstitués de la campagne d'Alexandre) afin d'éclairer la prise de décision ?")
+FIGS = [
+    # source, dossier, titre, données, script, nature, priorité poster
     ("reports/final/figures/couplage.png", "couplage", "Chaîne fonctionnelle Neo4j → Cypher → solveurs → tableau de bord",
      "code (src/logistics/networks.py, coupling.py)", "tools/build_final_report.py", "schéma", "1"),
     ("results/final/figures/abc_comparaison.png", "experiences", "Expérience A/B/C : plans irréalisables, retards, temps d'extraction",
@@ -54,6 +55,18 @@ FIGS = [  # source, dossier, titre, données, script, nature, priorité poster
      "Data/metadata/army_strength.csv", "tools/run_v3_results.py", "historique (descriptif)", "3"),
     ("results/v3/figures/v3_historique_resistance_smaa.png", "historique", "Résistance rapportée (SMAA-2), description",
      "Data/processed/resistance_smaa.csv", "tools/run_v3_results.py", "historique (descriptif)", "3"),
+]
+FIGS += [
+    ("results/final/figures/alexandre_troncons.png", "alexandre",
+     "Trajet le plus rapide selon le modèle pour les quatre tronçons documentés, lieux nommés par les sources",
+     "Neo4j (GeoScenario, VIA, GEO_STEP, GeoSegment, GeoSolution)", "tools/figures_alexandre.py",
+     "exploratoire (conditionnel au modèle)", "1"),
+    ("results/final/figures/alexandre_neige.png", "alexandre",
+     "Hindou Kouch : durée minimale par mois sous les deux règles de neige ; la fermeture stricte est réfutée",
+     "results/alexandre/synthese.json", "tools/figures_alexandre.py", "exploratoire (conditionnel au modèle)", "1"),
+    ("results/final/figures/alexandre_pareto.png", "alexandre",
+     "Babylone → Suse en novembre : front exact, points supportés et non supportés, plafond de jours secs",
+     "results/alexandre/synthese.json", "tools/figures_alexandre.py", "exploratoire (conditionnel au modèle)", "1"),
 ]
 CARTO_SRC = "results/final/figures/cartographie"
 FIGS += [
@@ -82,7 +95,9 @@ FIGS += [
      "Solutions calculées sur les 19 réseaux abstraits : durée minimale, déficit minimal, front de Pareto, sans contraintes, configuration A rejouée",
      "Neo4j (19 réseaux) ; étiquetage exact et ε-contrainte", "tools/export_carte_poster.py", "expérimental abstrait", "1"),
 ]
-SHOTS = [("18_cartographie", "Cartographie et trajectoires : carte historique en relief, épisodes numérotés, légende, fiche et chronologie (page complète)", "1"),
+SHOTS = [("19_alexandre", "Les choix d'Alexandre face au modèle : verdict, solutions (a), (b), (c), simulateur « Et si ? »", "1"),
+         ("18_cartographie_alexandre", "Cartographie : onglet « Transport de l'armée d'Alexandre » (cartes par tronçon, plan de marche)", "1"),
+         ("18_cartographie", "Cartographie et trajectoires : carte historique en relief, épisodes numérotés, légende, fiche et chronologie (page complète)", "1"),
          ("18_cartographie_vue_ensemble", "Cartographie : onglet « Vue d'ensemble des 19 réseaux » (solutions des solveurs)", "1"),
          ("18_cartographie_climat", "Cartographie : couches climatiques (climat moderne, alertes)", "2"),
          ("18_cartographie_hydrographie", "Cartographie : relief en couleurs et hydrographie (Natural Earth, AWMC)", "2"),
@@ -95,14 +110,16 @@ SHOTS = [("18_cartographie", "Cartographie et trajectoires : carte historique en
          ("13_armee", "Fiche du système de déplacement (armée d'Alexandre)", "2"),
          ("04_neo4j", "Neo4j et Cypher (correspondance du sujet, requête → paramètres)", "2"),
          ("01_accueil", "Accueil et problématique", "3")]
-TABLES = ["results/final/summary.json", "results/final/abc.csv", "results/final/abc_summary.json", "results/final/dynamique.json",
+TABLES = ["results/geo/confirmatoire/comparaison.csv","results/geo/confirmatoire/hypotheses.csv",
+          "results/final/summary.json", "results/final/abc.csv", "results/final/abc_summary.json", "results/final/dynamique.json",
           "results/final/banc_rcspp.csv", "results/final/banc_depots.csv", "results/final/banc_summary.json",
           "results/final/complement_non_conclus.csv", "results/final/complement_non_conclus_summary.json",
           "results/final/key_numbers_final.json", "results/v3/abstract/exemples_manuels.json",
           "results/v3/historical/retrospective_validation.json", "Data/experimental/networks/manifest.json",
           "neo4j/validation/validation_report.json", "neo4j/validation/persistence_report.json",
           "experiments/PROTOCOL_couplage_ABC.md", "experiments/PROTOCOL_couplage_ABC_SHA256.txt",
-          "results/final/evidence/pytest_final.log"]
+          "results/final/evidence/pytest_final.log", "results/alexandre/synthese.csv",
+          "experiments/NOTE_alexandre_exploratoire.md"]
 OBSOLETE = [
     ("poster/poster.pdf (dépôt)", "poster initial : problématique « conquérant optimal ? », sans auteurs ni couplage", "exclure"),
     ("Poster_Package_V3/, Poster_Package_Final/", "antérieurs au couplage Neo4j–solveurs et à l'expérience A/B/C", "exclure"),
@@ -110,8 +127,14 @@ OBSOLETE = [
     ("« 183 tests »", "compte avant les tests du couplage et du rapport", "remplacer par le compte actuel"),
     ("« démonstrations sur un réseau figé de 4 nœuds »", "la page d'aide à la décision lit 19 réseaux dans Neo4j", "remplacer"),
     ("« l'ε-contrainte atteint tout le front » ; « incertitude réaliste »", "affirmations fausses du rapport initial", "ne jamais reprendre"),
-    ("carte avec segments entre lieux réels", "contraire à la règle : aucun itinéraire tracé sur une géographie réelle", "exclure"),
+    ("tracé calculé présenté comme historique", "la géométrie des simulations civiles est hypothétique", "exclure"),
     ("T2M_MAX comme température maximale", "maximum absolu ; la moyenne des maxima journaliers est utilisée", "exclure"),
+    ("poster civil du 19/12 « Voyager dans l'espace d'Alexandre le Grand »", "remplacé le 23/12 par le poster « Alexandre le Grand a-t-il choisi le bon trajet ? »", "exclure"),
+    ("rapport final (reports/final/rapport_final.pdf)", "retiré le 23/12 : non demandé ; archivé dans reports/archive_rapport_final_supprime_20261223/", "ne pas citer"),
+    ("transport civil présenté comme résultat principal", "annexe de validation du solveur depuis le 23/12 ; le poster porte sur l'armée d'Alexandre", "exclure du poster"),
+    ("« aucun itinéraire militaire n'est optimisé »", "restriction levée le 22/12 : comparaison exploratoire, conditionnelle au modèle", "remplacer"),
+    ("88 663 nœuds ; 270 628 relations", "comptes avant l'import des tronçons d'Alexandre", "remplacer par les comptes actuels"),
+    ("« rythme de 36 km/j » sans précision (Hindou Kouch, 329)", "rythme de base sur route plate ; la vitesse au sol est d'environ 13 km/j", "toujours préciser les deux"),
 ]
 
 
@@ -171,8 +194,8 @@ Ce document est **autonome** : il suffit pour concevoir un poster A1 scientifiqu
 Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fichiers (`src/evaluation/final_numbers.py`).
 
 ## 1. Identité
-- **Titre** : Aide à la navigation terrestre par la recherche opérationnelle
-- **Sous-titre** : Alexandre le Grand (334–323 av. J.-C.) : graphes de connaissances, climat et optimisation multicritère.
+- **Titre** : Alexandre le Grand a-t-il choisi le bon trajet ?
+- **Sous-titre** : Graphe de connaissances Neo4j et recherche opérationnelle pour la navigation terrestre.
 - **Auteur** : Fedi Jouili — 2e année, groupe A.
 - **Établissement** : École Supérieure de la Statistique et de l'Analyse de l'Information (ESSAI) — Université de
   Carthage.
@@ -197,10 +220,23 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
      cas** (le support ne change pas l'optimum).
 
 ## 4. Séparation obligatoire des natures
-- **Historique** : sources antiques lues, descriptif et rétrospectif. Aucun classement de cible, aucun itinéraire
-  militaire optimisé.
+- **Historique** : sources antiques lues, descriptif. Aucun classement de cible.
+- **Comparaison des tronçons d'Alexandre** (exploratoire, conditionnelle au modèle ; `figures/alexandre/`) :
+  durée documentée contre optimum du modèle à 30 km/j. Pella → Sestos : {v['alx_a1_doc']} j contre {v['alx_a1_opt']} j,
+  route par les étapes à {v['alx_a1_trace_pct']} % de longueur de l'optimum. Hindou Kouch 329 : {v['alx_a3p_doc']}–{v['alx_a3p_doc_var']} j
+  contre {v['alx_a3p_opt']} j ; il faut un **rythme de base** de {v['alx_a3p_base']} km/j **sur route plate**, soit
+  **{v['alx_a3p_sol']} km/j au sol**. Gédrosie : {v['alx_a4_doc']} j contre {v['alx_a4_opt']} j, aucun rythme plausible.
+  Deux résultats : (i) la fermeture stricte des cols ({v['alx_a3p_strict_T']} j en avril) est réfutée par la traversée
+  de 329 ; (ii) sur Babylone → Suse, une somme pondérée n'atteint que {v['alx_a2_supported']} des {v['alx_a2_front']}
+  compromis du front, le plafond de jours secs les atteint tous. Toujours écrire « sous les hypothèses du modèle ».
 - **Climat moderne** : NASA POWER 2001–2025, approximation déclarée.
-- **Expérimental abstrait** : réseaux S, A, B, N07…, sans lieu réel ; toutes les optimisations y tournent.
+- **Expérimental abstrait** : réseaux S, A, B, N07…, sans lieu réel, pour les expériences contrôlées.
+- **Transport de l'armée d'Alexandre** : durée minimale de chaque tronçon selon la charge de l'armée (troupe en
+  marche 30 km/j, armée chargée 20 km/j, convoi lourd 12 km/j) ; par exemple Babylone → Suse : {v['alx_a2_opt']},
+  {v['alx_a2_p20']} et {v['alx_a2_p12']} jours (source : {v['alx_a2_doc']} jours). Plan de marche jour par jour dans
+  l'onglet « Transport de l'armée d'Alexandre » de la cartographie (`figures/dashboard/18_cartographie_alexandre.png`).
+- **Validation du solveur (annexe, hors poster)** : trajets civils fictifs, protocole confirmatoire gelé
+  (`tables/comparaison.csv`, `tables/hypotheses.csv`). Ce n'est pas un résultat sur Alexandre.
 - **Synthétique** : comparaison d'algorithmes et expérience de testabilité sur instances générées (protocoles gelés).
 
 ## 5. Chiffres clés (à utiliser tels quels)
@@ -209,6 +245,12 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 {kn_rows}
 
 ## 6. Structure recommandée (A1 paysage, 841 × 594 mm, trois colonnes, fond blanc ou ivoire)
+Le poster livré (`poster.pdf`) suit l'ordre : correspondance du sujet maritime (Ship, Port, Route/Leg, WeatherZone,
+Regulation → étiquettes Neo4j), chaîne Neo4j → Cypher → solveur → Neo4j, optimisation exacte, transport de l'armée
+selon sa charge ;
+au centre, les choix d'Alexandre (`figures/alexandre/alexandre_troncons.png` et tableau) ; à droite, les deux
+résultats (`figures/alexandre/alexandre_neige.png`, `figures/alexandre/alexandre_pareto.png`).
+Autre organisation possible :
 1. **Problématique**, avec la chaîne de preuve en bandeau (`figures/couplage/couplage.png`).
 2. **Données et contraintes** : sources vérifiées, climat moderne déclaré, contraintes physiques adaptant la
    réglementation (`figures/historique/v3_historique_climat_moderne.png`).
@@ -274,12 +316,15 @@ Les textes prêts à intégrer sont dans `13_Poster_Ready_Content.md`. Les élé
 3. Modèles exacts validés : RCSPP (programmation dynamique, PLNE), PL et dualité, grand M, multicritère.
 4. Démonstration expérimentale de l'apport du couplage.
 5. Tableau de bord comparant deux scénarios.
+6. Comparaison exploratoire, conditionnelle au modèle, de quatre tronçons documentés avec leur optimum.
 
 **Volets.**
 - *Historique* (descriptif) : {v['observations_total']} observations vérifiées, {v['army_rows']} effectifs,
   {v['supply_rows']} ravitaillements, {v['weather_rows']} épisodes météo, {v['param_rows']} paramètres,
   {v['climate_points']} points climatiques modernes.
 - *Expérimental* (abstrait) : {v['networks']} réseaux enregistrés dans Neo4j.
+- *Tronçons d'Alexandre* (exploratoire) : quatre tronçons, {v['alx_steps']} étapes et {v['alx_solutions']} solutions
+  dans Neo4j ; voir `experiments/NOTE_alexandre_exploratoire.md` (copie : `tables/NOTE_alexandre_exploratoire.md`).
 """)
     rows = [
         ("Fiche descriptive du véhicule", "Army (historique) ; NetVehicle (expérimental)", "pages Fiche du système de déplacement et Aide à la décision (fiche du véhicule lue dans Neo4j, Q34)", "captures 13_armee, 16_decision", "Satisfait avec adaptation justifiée", "caractéristiques historiques partiellement chiffrées"),
@@ -287,16 +332,17 @@ Les textes prêts à intégrer sont dans `13_Poster_Ready_Content.md`. Les élé
         ("Contraintes (réglementation)", "Constraint / NetConstraint : neige, fermeture, autonomies", "SUBJECT_TO, APPLIES_TO ; lues par Cypher et appliquées par les solveurs", "tests de couplage, A/B/C", "Satisfait avec adaptation justifiée", "contraintes physiques, pas juridiques"),
         ("Météo et climat", "normales modernes ; profils synthétiques (expérimental)", "WeatherZone / NetZone ; alertes", "climate_monthly.csv", "Satisfait avec adaptation justifiée", "climat moderne, approximation"),
         ("Indicateurs (durée, consommation, sécurité)", "durée, jours sans eau, ressources, violations", "comparaison de deux scénarios", "capture 16_decision", "Partiellement satisfait", "pas d'indicateur de confort"),
-        ("Neo4j : Ship, Port, Regulation, WeatherZone, Route, Leg", "Army/NetVehicle, Place/NetNode, Constraint/NetConstraint, WeatherZone/NetZone, Route/NetRoute, Leg/NetLeg", "base Neo4j", "validation_report.json", "Satisfait avec adaptation justifiée", "—"),
+        ("Neo4j : Ship, Port, Regulation, WeatherZone, Route, Leg", "Ship → Army, GeoParameters (rythme), NetVehicle ; Port → Place, NetNode ; Route/Leg → Route, Leg, GEO_STEP, GeoSegment, NetRoute, NetLeg ; WeatherZone → WeatherZone, ClimateCell, NetZone ; Regulation → Constraint, règle de neige, NetConstraint", "base Neo4j ; tableau de correspondance du poster", "validation_report.json", "Satisfait avec adaptation justifiée", "—"),
         ("Relations imposées", "identiques", "DEPARTS_FROM, ARRIVES_AT, CROSSES, SUBJECT_TO, APPLIES_TO", "comptes et extrémités vérifiés", "Satisfait", "—"),
         ("Cypher alimentant les modèles", "5 requêtes d'extraction", "lire_neo4j → vers_modele → solveurs", "test_coupling.py", "Satisfait", "—"),
         ("Solveurs (OR-Tools, NetworkX)", "SCIP, GLOP, HiGHS ; NetworkX (comparaison d'algorithmes)", "src/logistics/model.py", "tests", "Satisfait", "—"),
-        ("Routage sous contraintes météorologiques", "RCSPP dépendant du temps (neige, fermetures, attente)", "réseaux abstraits", "NET-SAISON, A/B/C", "Satisfait avec adaptation justifiée", "réseaux abstraits seulement"),
+        ("Routage sous contraintes météorologiques", "RCSPP dépendant du temps (neige, fermetures, attente)", "réseaux abstraits ; tronçons d'Alexandre ; validation civile en annexe", "NET-SAISON, A/B/C, figures/alexandre", "Satisfait avec adaptation justifiée", "climat moderne"),
+        ("Comparaison du trajet réel et de l'optimum", "tronçons documentés : optimum (a), étapes imposées (b), durée rapportée (c)", "page « Les choix d'Alexandre », simulateur « Et si ? »", "results/alexandre/synthese.csv", "Satisfait (exploratoire)", "verdicts conditionnels au modèle"),
         ("Arbitrage vitesse / consommation / horaires", "front (arrivée, jours sans eau), sensibilité, multicritère", "page d'aide à la décision", "front, compromis", "Partiellement satisfait", "la vitesse est un paramètre, pas une variable de décision"),
         ("Vérification de conformité", "rejeu d'un plan sous les contraintes complètes (violations)", "coupling.rejouer", "A/B/C", "Satisfait", "—"),
         ("Optimisation multicritère", "Pareto, ε-contrainte, somme pondérée, supportées, Proposition 1", "réseaux abstraits", "tests, page", "Satisfait", "Proposition 1 prudente"),
         ("Alertes", "neige, chaleur, pluie, altitude ; fermetures par mois", "pages Climat, étapes et ressources, Aide à la décision (alertes du plan)", "captures", "Satisfait", "—"),
-        ("Cartes", "atlas et étapes historiques (sans trait) ; graphe abstrait des itinéraires", "pages", "captures", "Satisfait avec adaptation justifiée", "aucun itinéraire tracé sur une géographie réelle (choix éthique)"),
+        ("Cartes", "atlas, réseaux abstraits et transport de l'armée d'Alexandre géoréférencé (plan de marche)", "pages", "captures", "Satisfait avec adaptation justifiée", "les tracés calculés restent des simulations du modèle"),
         ("Scénarios interactifs et comparaison des décisions", "deux scénarios côte à côte, résolution à la demande", "page d'aide à la décision", "test AppTest", "Satisfait", "réseaux abstraits"),
         ("Tableau de bord connecté à Neo4j et aux solveurs", "Streamlit dans Docker", "étapes exécutées affichées", "tests, captures", "Satisfait", "—"),
         ("Validation de la valeur ajoutée du couplage", "expérience A/B/C figée + mise à jour dynamique", f"{v['abc_a_unrealizable']}/{v['abc_a_announced']} plans A irréalisables ; B = C {v['abc_bc_equal']}/{v['abc_cases']}", "results/final/", "Satisfait", "le support n'améliore pas l'optimum ; c'est l'information qui compte"),
@@ -311,8 +357,7 @@ Les textes prêts à intégrer sont dans `13_Poster_Ready_Content.md`. Les élé
     write("03_Data_and_Sources.md", f"""
 # 3. Données et sources
 
-- **Données brutes** : {v['raw_files']} fichiers de {v['sources_downloaded']} sources, avec empreintes SHA-256
-  journalisées.
+- **Données brutes** : {v['raw_files']} fichiers, dont {v['raw_conformes']} empreintes conformes au journal de {v['sources_downloaded']} sources. Trois empreintes locales seules.
 - **Observations historiques** : {v['observations_total']} ({v['observations_retenues']} retenues), chacune avec un
   extrait vérifié dans le chapitre cité. Auteurs : Arrien, Diodore, Plutarque, Quinte-Curce, Justin. Lieux :
   Pleiades.
@@ -338,8 +383,11 @@ Les textes prêts à intégrer sont dans `13_Poster_Ready_Content.md`. Les élé
 - **Base** : Neo4j 5.26 (Docker, 127.0.0.1), {v['neo4j_nodes']} nœuds et {v['neo4j_rels']} relations, dont
   {v['neo4j_exp_nodes']} nœuds expérimentaux. Les espaces historique et expérimental sont **séparés** : aucune
   relation ne les relie, ce que contrôle la validation.
+- **Tronçons d'Alexandre** : {v['alx_neo4j_nodes']} nœuds (dont {v['alx_solutions']} solutions réécrites) et
+  {v['alx_steps']} étapes GEO_STEP ; relations VIA (étape documentée) et HAS_SOLUTION.
 - **Validation** : {v['neo4j_checks_ok']}/{d['neo4j_checks_ok']} contrôles. Les comptes égalent les fichiers ; ni
-  doublon ni relation documentaire sans source ; réimport idempotent ; persistance après redémarrage.
+  doublon ni relation documentaire sans source ; inventaire des tronçons relu dans la base ; réimport idempotent ;
+  persistance après redémarrage.
 - **Requêtes** : {v['cypher_queries']} requêtes documentées, dont Q31–Q35 pour les réseaux expérimentaux.
 - **Figures** : `figures/neo4j/schema_experimental.png` et `figures/neo4j/v3_neo4j_schema.png`.
 
@@ -462,9 +510,16 @@ la provenance et la mise à jour sans code. Neo4j n'est pas un solveur.
 # 9. Tableau de bord
 
 Streamlit dans Docker (127.0.0.1:8501 ; 8502 si ce port est occupé, voir le README), connecté à Neo4j et à
-OR-Tools. La navigation suit le sujet : présentation, navigation et environnement, recherche opérationnelle, graphe
-de connaissances, validation et conclusions ; les études complémentaires sont regroupées à la fin. Les pages
-historiques sont descriptives. La page **Aide à la décision et scénarios** :
+OR-Tools. Un parcours principal en sept pages (accueil et résultats, choix d'Alexandre, cartographie, climat et
+étapes, aide à la décision, Neo4j et Cypher, conclusions), puis les annexes de méthode et d'études historiques ; chaque
+page principale commence par « Comment lire cette page ».
+
+La page **Les choix d'Alexandre** lit dans Neo4j les solutions (a), (b), (c) de chaque tronçon : carte, verdict
+conditionnel, vitesse au sol et rythme de base équivalent (route plate), durée par mois et par rythme. Son simulateur
+« Et si ? » relance le solveur à la demande (mois, rythme 12 à 30 km/j, fermeture stricte des cols, étapes imposées,
+plafond de jours secs, réglages de neige), avec trois scénarios prêts à l'emploi.
+
+La page **Aide à la décision et scénarios** :
 - liste les réseaux depuis Neo4j et affiche la fiche du véhicule et les contraintes SUBJECT_TO (actives ou
   informatives) ;
 - règle **deux scénarios côte à côte** : mois, information complète ou incomplète, neige, budget ε, attente ;
@@ -476,7 +531,10 @@ historiques sont descriptives. La page **Aide à la décision et scénarios** :
 - n'applique le modèle des dépôts qu'aux itinéraires que seule l'autonomie en vivres rend infaisables ;
 - enregistre une NetRoute (mode Exploration).
 
-La page **Cartographie et trajectoires** (révisée le 2026-12-18) sépare deux espaces :
+La page **Cartographie et trajectoires** sépare trois usages.
+- **transport de l'armée d'Alexandre** : une carte cadrée par tronçon (trajet optimal, étapes d'Arrien, lieux
+  nommés), puis un planificateur (tronçon, mois, charge de l'armée, règle de neige) qui relance le solveur depuis
+  Neo4j et donne le plan de marche jour par jour ;
 - **carte historique** (descriptive) : relief hors ligne (Natural Earth, reprojeté en Web Mercator), régions antiques
   (AWMC), mers, fleuves et reliefs ; épisodes numérotés dans l'ordre chronologique et colorés par période ; ordre
   chronologique et itinéraires décrits tracés en droites schématiques, avec le sens des déplacements connus, jamais
@@ -488,7 +546,10 @@ La page **Cartographie et trajectoires** (révisée le 2026-12-18) sépare deux 
   superposition de la référence quand une contrainte est désactivée, comparaison de deux scénarios, avant / après une
   modification dans Neo4j. Aucune solution abstraite n'est projetée sur un lieu réel.
 
-Les étapes réellement exécutées sont affichées avec leur durée. La page **Valeur ajoutée du couplage** présente
+La validation du solveur sur des trajets civils (protocole gelé) est une page d'annexe. Une autre annexe, **Ordre des
+conquêtes et détour côtier**, chiffre en jours de marche l'ordre des villes prises (comparé à tous les ordres possibles,
+résolution exacte) et le détour par Tyr et l'Égypte ; elle ne juge pas la valeur des villes. Les étapes réellement
+exécutées sont affichées avec leur durée. La page **Valeur ajoutée du couplage** présente
 l'expérience A/B/C, la mise à jour dynamique et le banc d'essai. Toutes les captures (`figures/dashboard/`) sont
 prises sur l'application réelle.
 """)
@@ -526,7 +587,13 @@ s'évalue :
 Les modèles exacts sont validés, et le tableau de bord compare des scénarios. Volet historique :
 - la question « l'itinéraire historique était-il optimal ? » est **non testable** avec les sources disponibles ;
 - les durées rapportées donnent une concordance large (Hindou Kouch 327), un calibrage (329) et un désaccord
-  (Gédrosie).
+  (Gédrosie) ;
+- comparaison exploratoire des tronçons, sous les hypothèses du modèle : route proche de l'optimum là où elle est
+  connue (Pella → Sestos) ; écart de durée expliqué par le rythme ; la traversée de 329 ({v['alx_a3p_sol']} km/j au sol,
+  rythme de base de {v['alx_a3p_base']} km/j sur route plate) réfute la fermeture stricte des cols ; en Gédrosie,
+  aucun rythme plausible n'explique la durée ;
+- sur un front discret, l'ε-contrainte atteint des compromis qu'aucune somme pondérée ne trouve
+  ({v['alx_a2_unsupported']} sur {v['alx_a2_front']} pour Babylone → Suse).
 
 **Limites.**
 - Réseaux abstraits de 22 nœuds au plus.
@@ -536,7 +603,7 @@ Les modèles exacts sont validés, et le tableau de bord compare des scénarios.
 - Critères de ressources corrélés à la durée.
 - Proposition 1 prudente.
 - Pas d'indicateur de confort.
-- Confrontation historique descriptive.
+- Confrontation historique descriptive ; comparaison des tronçons exploratoire et conditionnelle au modèle.
 """)
     write("12_Bibliography.md", """
 # 12. Bibliographie (références réellement utilisées ; DOI vérifiés par Crossref)
@@ -557,6 +624,25 @@ Le fichier complet est `references/references.bib`.
 """)
     write("13_Poster_Ready_Content.md", f"""
 # 13. Textes prêts à intégrer
+
+**Alexandre le Grand a-t-il choisi le bon trajet ?** (exploratoire, sous les hypothèses du modèle)
+- Pella → Sestos : {v['alx_a1_doc']} j documentés, {v['alx_a1_opt']} j pour l'optimum ; la route par les étapes
+  d'Arrien diffère de l'optimum de {v['alx_a1_trace_pct']} % en longueur : l'écart tient au rythme, pas au trajet.
+- Hindou Kouch 329 : {v['alx_a3p_doc']}–{v['alx_a3p_doc_var']} j documentés, {v['alx_a3p_opt']} j pour l'optimum ;
+  rythme de base équivalent {v['alx_a3p_base']} km/j **sur route plate**, soit {v['alx_a3p_sol']} km/j **au sol**.
+- **La neige ralentit, elle ne ferme pas** : la fermeture stricte des cols donne {v['alx_a3p_strict_T']} j en avril
+  et aucun trajet de janvier à mars, contre {v['alx_a3p_doc']}–{v['alx_a3p_doc_var']} j rapportés : règle réfutée.
+- **Le plafond ε bat la somme pondérée** : Babylone → Suse, {v['alx_a2_front']} compromis exacts, une somme pondérée
+  n'en atteint que {v['alx_a2_supported']} ; avec 0,5 jour sec, {v['alx_a2_cap_T']} j et une autre route de
+  {v['alx_a2_cap_km']} km.
+- Correspondance du sujet : Ship → Army / GeoParameters / NetVehicle ; Port → Place / NetNode ; Route/Leg → Route,
+  Leg, GEO_STEP, GeoSegment / NetLeg ; WeatherZone → WeatherZone, ClimateCell / NetZone ; Regulation → Constraint,
+  règle de neige / NetConstraint.
+
+**Transport de l'armée : la charge compte.** Durée minimale à 30, 20 et 12 km/j (mois documenté) : A1
+{v['alx_a1_opt']}, {v['alx_a1_p20']}, {v['alx_a1_p12']} j ; A2 {v['alx_a2_opt']}, {v['alx_a2_p20']}, {v['alx_a2_p12']} j ;
+A3 (329) {v['alx_a3p_opt']}, {v['alx_a3p_p20']}, {v['alx_a3p_p12']} j ; A3 (327) {v['alx_a3e_opt']}, {v['alx_a3e_p20']},
+{v['alx_a3e_p12']} j ; A4 {v['alx_a4_opt']}, {v['alx_a4_p20']}, {v['alx_a4_p12']} j.
 
 **1. Problématique.** {PROB}
 
@@ -596,7 +682,7 @@ réécrite dans le graphe. Une modification dans le graphe change le résultat (
 c'est cette information qui fiabilise la décision.
 
 **9. Limites.** Réseaux abstraits ; climat moderne ; ordres de grandeur déclarés ; confrontation historique
-descriptive.
+descriptive ; comparaison des tronçons exploratoire, conditionnelle au rythme de référence et au réseau reconstitué.
 """)
     ver = "\n".join(f"| {k} | {fmt(x['valeur'], x['denominateur'])} | `{x['source']}` | {x['statut']} |" for k, x in K.items())
     obs = "\n".join(f"| {a} | {b} | {c} |" for a, b, c in OBSOLETE)
@@ -619,7 +705,7 @@ Chaque valeur est recalculée par `src/evaluation/final_numbers.py` au moment de
 
 def main() -> int:
     OUT.mkdir(exist_ok=True)
-    K = final_numbers.compute()
+    K = final_numbers.write()             # results/final/key_numbers_final.json (le rapport final a été retiré)
     schema_experimental()
     cat = []
     for src, dst, titre, donnees, script, nature, prio in FIGS:
@@ -655,8 +741,7 @@ def main() -> int:
         shutil.copy2(ROOT / "reports/final/formulations" / f, OUT / "formulations" / f)
     (OUT / "assets").mkdir(exist_ok=True)
     (OUT / "assets/README.md").write_text("# Logos\n\nLes logos de l'ESSAI et de l'Université de Carthage ne sont pas dans le "
-                                          "dépôt : les ajouter ici depuis les sources officielles de l'établissement avant de "
-                                          "composer le poster.\n", encoding="utf-8")
+                                          "dépôt : les ajouter ici depuis les sources officielles de l'établissement si une version avec logos est souhaitée.\n", encoding="utf-8")
     with (OUT / "figures_catalog.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(cat[0])); w.writeheader(); w.writerows(cat)
     with (OUT / "key_numbers.csv").open("w", encoding="utf-8", newline="") as f:
@@ -666,6 +751,7 @@ def main() -> int:
             w.writerow([k, x["valeur"], x["unite"], x["denominateur"], x["contexte"], x["methode"], x["source"], x["statut"],
                         x["interpretation"], x["limite"]])
     docs(K)
+    shutil.copy2(ROOT/"poster/poster.pdf", OUT/"poster.pdf")
     # contrôles : ressources référencées existantes ; aucun secret
     missing = []
     for md in OUT.glob("*.md"):

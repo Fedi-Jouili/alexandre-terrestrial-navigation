@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16T23:46:55",
+ "date": "2026-12-23T01:34:21",
  "controles": {
   "connexion_et_authentification": {
    "ok": true,
@@ -8,6 +8,18 @@
   "contraintes_unicite": {
    "ok": true,
    "detail": [
+    {
+     "name": "analysis_region",
+     "labelsOrTypes": "['AnalysisRegion']",
+     "properties": "['region']",
+     "type": "UNIQUENESS"
+    },
+    {
+     "name": "ancient_road_id",
+     "labelsOrTypes": "['AncientRoad']",
+     "properties": "['road_id']",
+     "type": "UNIQUENESS"
+    },
     {
      "name": "army_id",
      "labelsOrTypes": "['Army']",
@@ -18,6 +30,12 @@
      "name": "author_name",
      "labelsOrTypes": "['Author']",
      "properties": "['name']",
+     "type": "UNIQUENESS"
+    },
+    {
+     "name": "climate_cell_id",
+     "labelsOrTypes": "['ClimateCell']",
+     "properties": "['cell_id']",
      "type": "UNIQUENESS"
     },
     {
@@ -67,6 +85,42 @@
      "labelsOrTypes": "['InformationGap']",
      "properties": "['gap_id']",
      "type": "UNIQUENESS"
+    },
+    {
+     "name": "geo_hypothesis",
+     "labelsOrTypes": "['GeoHypothesis']",
+     "properties": "['code']",
+     "type": "UNIQUENESS"
+    },
+    {
+     "name": "geo_parameters_id",
+     "labelsOrTypes": "['GeoParameters']",
+     "properties": "['uid']",
+     "type": "UNIQUENESS"
+    },
+    {
+     "name": "geo_scenario",
+     "labelsOrTypes": "['GeoScenario']",
+     "properties": "['scenario_id']",
+     "type": "UNIQUENESS"
+    },
+    {
+     "name": "geo_segment_id",
+     "labelsOrTypes": "['GeoSegment']",
+     "properties": "['uid']",
+     "type": "UNIQUENESS"
+    },
+    {
+     "name": "geo_solution",
+     "labelsOrTypes": "['GeoSolution']",
+     "properties": "['solution_id']",
+     "type": "UNIQUENESS"
+    },
+    {
+     "name": "geo_step_id",
+     "labelsOrTypes": "['GEO_STEP']",
+     "properties": "['uid']",
+     "type": "RELATIONSHIP_UNIQUENESS"
     },
     {
      "name": "leg_id",
@@ -177,6 +231,18 @@
      "type": "UNIQUENESS"
     },
     {
+     "name": "travel_obs_id",
+     "labelsOrTypes": "['TravelObservation']",
+     "properties": "['obs_id']",
+     "type": "UNIQUENESS"
+    },
+    {
+     "name": "uncertainty_status",
+     "labelsOrTypes": "['UncertaintyStatus']",
+     "properties": "['code']",
+     "type": "UNIQUENESS"
+    },
+    {
      "name": "verified_obs",
      "labelsOrTypes": "['VerifiedObservation']",
      "properties": "['cand_id']",
@@ -192,14 +258,233 @@
   },
   "index": {
    "ok": true,
-   "detail": "32 index (dont ceux des contraintes)"
+   "detail": "44 index (dont ceux des contraintes)"
+  },
+  "civil_reimport": {
+   "ok": true,
+   "detail": {
+    "S1": {
+     "etapes": 117050,
+     "segments": 61464,
+     "admissibles_base": 112787
+    },
+    "S2": {
+     "etapes": 626,
+     "segments": 628,
+     "admissibles_base": 624
+    },
+    "S3": {
+     "etapes": 31306,
+     "segments": 13933,
+     "admissibles_base": 30672
+    },
+    "X1": {
+     "etapes": 276,
+     "segments": 232,
+     "admissibles_base": 276
+    }
+   }
+  },
+  "civil_cypher": {
+   "ok": true,
+   "detail": {
+    "S1": {
+     "1": {
+      "points": 5,
+      "statut": "optimal",
+      "lecture_s": 8.772,
+      "calcul_s": 2.569,
+      "identique": true
+     },
+     "4": {
+      "points": 5,
+      "statut": "optimal",
+      "lecture_s": 8.383,
+      "calcul_s": 2.894,
+      "identique": true
+     },
+     "7": {
+      "points": 42,
+      "statut": "optimal",
+      "lecture_s": 8.435,
+      "calcul_s": 11.257,
+      "identique": true
+     },
+     "10": {
+      "points": 3,
+      "statut": "optimal",
+      "lecture_s": 8.386,
+      "calcul_s": 3.009,
+      "identique": true
+     }
+    },
+    "S2": {
+     "1": {
+      "points": 0,
+      "statut": "infaisable",
+      "lecture_s": 0.109,
+      "calcul_s": 0.009,
+      "identique": true
+     },
+     "4": {
+      "points": 0,
+      "statut": "infaisable",
+      "lecture_s": 0.101,
+      "calcul_s": 0.008,
+      "identique": true
+     },
+     "7": {
+      "points": 0,
+      "statut": "infaisable",
+      "lecture_s": 0.098,
+      "calcul_s": 0.01,
+      "identique": true
+     },
+     "10": {
+      "points": 0,
+      "statut": "infaisable",
+      "lecture_s": 0.1,
+      "calcul_s": 0.017,
+      "identique": true
+     }
+    },
+    "S3": {
+     "1": {
+      "points": 1,
+      "statut": "optimal",
+      "lecture_s": 2.308,
+      "calcul_s": 0.173,
+      "identique": true
+     },
+     "4": {
+      "points": 1,
+      "statut": "optimal",
+      "lecture_s": 2.296,
+      "calcul_s": 0.188,
+      "identique": true
+     },
+     "7": {
+      "points": 1,
+      "statut": "optimal",
+      "lecture_s": 2.354,
+      "calcul_s": 0.177,
+      "identique": true
+     },
+     "10": {
+      "points": 1,
+      "statut": "optimal",
+      "lecture_s": 2.27,
+      "calcul_s": 0.196,
+      "identique": true
+     }
+    },
+    "X1": {
+     "1": {
+      "points": 1,
+      "statut": "optimal",
+      "lecture_s": 0.087,
+      "calcul_s": 0.007,
+      "identique": true
+     },
+     "4": {
+      "points": 1,
+      "statut": "optimal",
+      "lecture_s": 0.091,
+      "calcul_s": 0.008,
+      "identique": true
+     },
+     "7": {
+      "points": 9,
+      "statut": "optimal",
+      "lecture_s": 0.085,
+      "calcul_s": 0.019,
+      "identique": true
+     },
+     "10": {
+      "points": 17,
+      "statut": "optimal",
+      "lecture_s": 0.085,
+      "calcul_s": 0.013,
+      "identique": true
+     }
+    }
+   }
+  },
+  "alexandre_inventaire": {
+   "ok": true,
+   "detail": {
+    "ARRIVES_AT": {
+     "declare": 5,
+     "base": 5
+    },
+    "DEPARTS_FROM": {
+     "declare": 5,
+     "base": 5
+    },
+    "DOCUMENTS": {
+     "declare": 6,
+     "base": 6
+    },
+    "FROM_SOURCE": {
+     "declare": 6,
+     "base": 6
+    },
+    "GEO_STEP": {
+     "declare": 99711,
+     "base": 99711
+    },
+    "GeoParameters": {
+     "declare": 4,
+     "base": 4
+    },
+    "GeoScenario": {
+     "declare": 5,
+     "base": 5
+    },
+    "GeoSegment": {
+     "declare": 28073,
+     "base": 28073
+    },
+    "GeoSolution": {
+     "declare": 89,
+     "base": 89
+    },
+    "HAS_SOLUTION": {
+     "declare": 89,
+     "base": 89
+    },
+    "Place": {
+     "declare": 0,
+     "base": 0
+    },
+    "TravelObservation": {
+     "declare": 6,
+     "base": 6
+    },
+    "USES_PARAMETERS": {
+     "declare": 5,
+     "base": 5
+    },
+    "USES_SEGMENT": {
+     "declare": 28073,
+     "base": 28073
+    },
+    "USES_SOURCE": {
+     "declare": 24,
+     "base": 24
+    },
+    "VIA": {
+     "declare": 3,
+     "base": 3
+    }
+   }
   },
   "comparaison_sources_base": {
    "ok": true,
    "detail": {
     "Place": 9041,
     "HistoricalEvent": 25,
-    "Source": 24,
+    "Source": 29,
     "Author": 23,
     "Observation": 100,
     "VerifiedObservation": 360,
@@ -212,13 +497,13 @@
     "Parameter": 22,
     "ResistanceCriterion": 60,
     "HAS_RESOURCE": 34,
-    "DEPARTS_FROM": 359,
-    "ARRIVES_AT": 359,
+    "DEPARTS_FROM": 369,
+    "ARRIVES_AT": 369,
     "CROSSES": 379,
     "LOCATED_AT": 36,
     "SUBJECT_TO": 982,
     "APPLIES_TO": 80,
-    "FROM_SOURCE": 22,
+    "FROM_SOURCE": 1104,
     "MEASURES": 61,
     "ASSESSES": 60,
     "Route": 5,
@@ -249,7 +534,27 @@
     "FOLLOWED_BY": 23,
     "GEOGRAPHIC_CONNECTION": 3160,
     "DUPLICATE_OF": 40,
-    "EXTRACTED_FROM": 360
+    "EXTRACTED_FROM": 360,
+    "AncientRoad": 1064,
+    "TravelObservation": 18,
+    "ClimateCell": 241,
+    "AnalysisRegion": 3,
+    "GeoHypothesis": 6,
+    "GeoScenario": 10,
+    "GeoSolution": 176,
+    "UncertaintyStatus": 5,
+    "IN_PERIOD": 677,
+    "IN_REGION": 3493,
+    "ASSUMES": 30,
+    "HAS_SOLUTION": 176,
+    "VALIDATES": 4,
+    "HAS_STATUS": 1413,
+    "GeoParameters": 8,
+    "USES_PARAMETERS": 9,
+    "GeoSegment": 104330,
+    "USES_SEGMENT": 104330,
+    "GEO_STEP": 248969,
+    "USES_SOURCE": 44
    }
   },
   "rattachements_v2": {
@@ -278,7 +583,7 @@
     },
     {
      "relation": "DOCUMENTS",
-     "total": 189,
+     "total": 195,
      "sans_source": 0
     },
     {
@@ -298,7 +603,7 @@
     },
     {
      "relation": "FROM_SOURCE",
-     "total": 22,
+     "total": 1104,
      "sans_source": 0
     },
     {
@@ -314,6 +619,11 @@
     {
      "relation": "HAS_RESOURCE",
      "total": 34,
+     "sans_source": 0
+    },
+    {
+     "relation": "IN_PERIOD",
+     "total": 677,
      "sans_source": 0
     },
     {
@@ -359,8 +669,8 @@
     },
     {
      "type": "Source",
-     "total": 24,
-     "distincts": 24,
+     "total": 29,
+     "distincts": 29,
      "doublons": 0
     },
     {
@@ -524,16 +834,16 @@
   "persistance_apres_redemarrage": {
    "ok": true,
    "detail": {
-    "rapport_precedent": "2026-12-16T16:35:52",
+    "rapport_precedent": "2026-12-23T01:31:51",
     "identique": true
    }
   },
   "requetes_scientifiques": {
    "ok": true,
    "detail": {
-    "Q01": 29,
-    "Q02": 38,
-    "Q03": 14,
+    "Q01": 39,
+    "Q02": 49,
+    "Q03": 15,
     "Q04": 25,
     "Q05": 10,
     "Q06": 8,
@@ -572,12 +882,20 @@
  "echecs": [],
  "comptes": {
   "noeuds": {
+   "AnalysisRegion": 3,
+   "AncientRoad": 1064,
    "Army": 1,
    "ArmyDivision": 8,
    "Author": 23,
+   "ClimateCell": 241,
    "ConditionComponent": 20,
    "Constraint": 7,
    "DocumentedDecision": 10,
+   "GeoHypothesis": 6,
+   "GeoParameters": 8,
+   "GeoScenario": 10,
+   "GeoSegment": 104330,
+   "GeoSolution": 176,
    "HistoricalEvent": 25,
    "HistoricalPeriod": 182,
    "InformationGap": 71,
@@ -596,40 +914,48 @@
    "ResistanceCriterion": 60,
    "Resource": 4,
    "Route": 5,
-   "Source": 24,
+   "Source": 29,
    "TestabilityCondition": 12,
    "Tradition": 7,
+   "TravelObservation": 18,
+   "UncertaintyStatus": 5,
    "VerifiedObservation": 360,
    "WeatherZone": 43
   },
   "relations": {
    "AGREES_WITH": 31,
    "APPLIES_TO": 80,
-   "ARRIVES_AT": 359,
+   "ARRIVES_AT": 369,
    "ASSESSES": 60,
+   "ASSUMES": 30,
    "AT_EVENT": 5,
    "AT_SEGMENT": 13,
    "BELONGS_TO_PERIOD": 30161,
    "COMPONENT_OF": 20,
    "CONCERNS": 62,
    "CROSSES": 379,
-   "DEPARTS_FROM": 359,
+   "DEPARTS_FROM": 369,
    "DIVERGES_FROM": 31,
    "DOCUMENTED_BY": 25,
-   "DOCUMENTS": 189,
+   "DOCUMENTS": 195,
    "DUPLICATE_OF": 40,
    "EVIDENCED_BY": 36,
    "EXTRACTED_FROM": 360,
    "FOLLOWED_BY": 23,
    "FOR_ARMY": 5,
    "FROM_EVENT": 24,
-   "FROM_SOURCE": 22,
+   "FROM_SOURCE": 1104,
    "GEOGRAPHIC_CONNECTION": 3160,
+   "GEO_STEP": 248969,
    "HAS_LEG": 14,
    "HAS_OBSERVATION": 100,
    "HAS_RESOURCE": 34,
+   "HAS_SOLUTION": 176,
+   "HAS_STATUS": 1413,
    "INFORMS": 255,
    "IN_NETWORK": 682,
+   "IN_PERIOD": 677,
+   "IN_REGION": 3493,
    "IN_SOURCE": 210,
    "IN_TRADITION": 214,
    "LOCATED_AT": 36,
@@ -640,6 +966,11 @@
    "OCCURRED_AT": 24,
    "SUBJECT_TO": 982,
    "TO_EVENT": 24,
+   "USES_PARAMETERS": 9,
+   "USES_SEGMENT": 104330,
+   "USES_SOURCE": 44,
+   "VALIDATES": 4,
+   "VIA": 3,
    "WRITTEN_BY": 24
   }
  },

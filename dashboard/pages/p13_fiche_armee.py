@@ -8,6 +8,7 @@ if str(ROOT) not in sys.path:
 import numpy as np  # noqa: E402
 import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
+from plotly.subplots import make_subplots  # noqa: E402
 
 from dashboard.components import layout as L, theme  # noqa: E402
 from dashboard.services import data as D  # noqa: E402
@@ -53,27 +54,68 @@ L.kpi(c[2], f"{p['autonomie_vivres']['bagages']} j / {p['autonomie_vivres']['leg
 L.kpi(c[3], f"{p['autonomie_eau']} jours", "eau emportée au plus (Diodore 17.49)")
 L.reading("Les effectifs viennent de 16 passages vérifiés (Arrien, Diodore, Plutarque, Quinte-Curce, Justin). Les "
           "sources ne concordent pas : une fourchette est montrée, jamais une moyenne. Aucun effectif n'est imputé "
-          "à aucun calcul. Les modèles d'optimisation sont démontrés sur des réseaux abstraits (page « Aide à la décision et "
-          "scénarios »), avec un véhicule générique dont les ordres de grandeur viennent de cette fiche.")
+          "à aucun calcul : la comparaison des tronçons (page « Les choix d'Alexandre ») porte sur la durée de marche, "
+          "au rythme de référence ORBIS, pas sur la taille de l'armée.")
 
 # ------------------------------------------------------------------------------------------ effectifs
-st.markdown("#### 1. Effectifs et renforts documentés")
-fig = go.Figure()
-for col, name, color, dx in (("fantassins", "fantassins", theme.NUIT, -0.12), ("cavaliers", "cavaliers", theme.BRIQUE, 0.12)):
-    d = army.dropna(subset=[f"{col}_bas"])
-    hi = d[f"{col}_haut"].fillna(d[f"{col}_bas"])
-    fig.add_trace(go.Scatter(
-        x=-d.annee + dx, y=d[f"{col}_bas"], mode="markers", name=f"{name} (borne basse ; trait : borne haute)",
-        marker=dict(color=color, size=9, symbol=["circle" if n.startswith("effectif") else "triangle-up" for n in d.nature]),
-        error_y=dict(type="data", array=(hi - d[f"{col}_bas"]).to_numpy(), arrayminus=np.zeros(len(d)), color=color),
-        customdata=d[["obs_id", "citation", "nature"]].values,
-        hovertemplate="%{customdata[0]} — %{customdata[1]}<br>%{customdata[2]}<br>%{y:,.0f}<extra></extra>"))
-fig.update_layout(height=380, xaxis=dict(title="année (av. J.-C.)", tickvals=list(range(-334, -323)),
-                                         ticktext=[str(y) for y in range(334, 323, -1)]),
-                  yaxis=dict(title="hommes", type="log"), margin=dict(t=10))
+st.markdown("#### 1. Effectifs et renforts documentés, source par source")
+# Palette catégorielle vérifiée (séparation daltonisme ΔE ≥ 16, contraste ≥ 3:1 sur fond blanc).
+GROUPES = {"armée": ("#0B4F9C", "effectif de l'armée (départ, engagé, retenu)"),
+           "renfort": ("#C28A12", "renfort ou détachement")}
+
+
+def borne(lo, hi) -> tuple:
+    """(début, fin, étiquette) d'une observation ; borne ouverte : « ≥ » (plus de) ou « ≤ » (au plus)."""
+    lo = None if np_isnan(lo) else float(lo)
+    hi = None if np_isnan(hi) else float(hi)
+    if lo is None and hi is None:
+        return None
+    if hi is None:
+        return lo, lo, f"≥ {L.fr(lo, 0)}"
+    if lo is None:
+        return hi, hi, f"≤ {L.fr(hi, 0)}"
+    return lo, hi, L.fr(lo, 0) if lo == hi else f"{L.fr(lo, 0)} – {L.fr(hi, 0)}"
+
+
+obs = army.sort_values(["annee", "obs_id"], ascending=[False, True]).copy()
+obs["ligne"] = [f"{a} · {n} · {c}" for a, n, c in zip(obs.annee, obs.nature, obs.citation)]
+obs["groupe"] = ["renfort" if n in ("renfort", "sous-ensemble") else "armée" for n in obs.nature]
+chiffrees = obs[obs[["fantassins_bas", "fantassins_haut", "cavaliers_bas", "cavaliers_haut"]].notna().any(axis=1)]
+fig = make_subplots(rows=1, cols=2, shared_yaxes=True, horizontal_spacing=0.04,
+                    subplot_titles=("Fantassins", "Cavaliers"), column_widths=[0.55, 0.45])
+for j, col in enumerate(("fantassins", "cavaliers"), start=1):
+    for g, (color, lib) in GROUPES.items():
+        sx, sy, px, py, txt, hov = [], [], [], [], [], []
+        for r in chiffrees[chiffrees.groupe == g].itertuples():
+            b_ = borne(getattr(r, f"{col}_bas"), getattr(r, f"{col}_haut"))
+            if b_ is None:
+                continue
+            lo, hi, lab = b_
+            if hi > lo:
+                sx += [lo, hi, None]
+                sy += [r.ligne, r.ligne, None]
+            px += [lo, hi] if hi > lo else [lo]
+            py += [r.ligne] * (2 if hi > lo else 1)
+            txt += ["", lab] if hi > lo else [lab]
+            hov += [f"{r.obs_id} · {r.citation}<br>{r.tradition}<br>{col} : {lab}"] * (2 if hi > lo else 1)
+        if sx:
+            fig.add_trace(go.Scatter(x=sx, y=sy, mode="lines", line=dict(color=color, width=2), showlegend=False,
+                                     hoverinfo="skip"), row=1, col=j)
+        fig.add_trace(go.Scatter(x=px, y=py, mode="markers+text", text=txt, textposition="middle right",
+                                 textfont=dict(size=11, color=theme.NUIT), name=lib, legendgroup=g, showlegend=j == 1,
+                                 marker=dict(color=color, size=9, line=dict(width=1.5, color="white")),
+                                 hovertext=hov, hovertemplate="%{hovertext}<extra></extra>"), row=1, col=j)
+fig.update_xaxes(rangemode="tozero", tickformat=",d", gridcolor="#E6E9ED", zeroline=True, zerolinecolor="#B8C0C8")
+fig.update_xaxes(title_text="hommes", range=[0, 150000], row=1, col=1)
+fig.update_xaxes(title_text="cavaliers", range=[0, 19000], row=1, col=2)
+fig.update_yaxes(categoryorder="array", categoryarray=list(chiffrees.ligne)[::-1], gridcolor="#F0F2F4")  # 334 en haut
+fig.update_layout(height=150 + 30 * len(chiffrees), separators=", ", plot_bgcolor="white",
+                  margin=dict(t=40, l=10, r=10, b=90), legend=dict(orientation="h", y=-0.16, x=0, yanchor="top"))
 st.plotly_chart(fig, width="stretch")
-L.source("Ronds : effectif de l'armée ou effectif engagé ; triangles : renfort ou sous-ensemble. Échelle "
-         "logarithmique. Plutarque 66 (325) donne le maximum atteint en Inde, pas l'effectif entré en Gédrosie.")
+L.source("Une ligne par passage, de 334 (en haut) à 324 (en bas). Échelle linéaire. Point seul : valeur unique ; "
+         "segment : fourchette donnée par la source ; « ≥ » : la source dit « plus de » ; « ≤ » : « au plus ». "
+         f"{len(obs) - len(chiffrees)} passage(s) sans effectif chiffré non tracé(s). Plutarque 66 (325) donne le "
+         "maximum atteint en Inde, pas l'effectif entré en Gédrosie.")
 if L.exploring():
     st.dataframe(army[["obs_id", "annee", "nature", "fantassins_bas", "fantassins_haut", "cavaliers_bas",
                        "cavaliers_haut", "citation", "tradition", "extrait"]], hide_index=True, width="stretch")

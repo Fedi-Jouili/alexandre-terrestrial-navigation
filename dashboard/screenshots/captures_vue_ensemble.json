@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18T13:00:10",
+  "date": "2026-12-23T14:37:26",
   "url": "http://127.0.0.1:8501",
   "mode": "Présentation",
   "navigateur": "msedge.exe",
@@ -11,14 +11,15 @@
       "running": "",
       "skeleton": 0,
       "title": "Cartographie et comparaison des trajectoires",
-      "plots": 8,
-      "drawn": 8,
+      "plots": 13,
+      "drawn": 13,
       "exceptions": 0,
+      "page_absente": 0,
       "errors": [],
-      "height": 2229,
+      "height": 2298,
       "fichier": "dashboard/screenshots/18_cartographie_vue_ensemble.png",
       "largeur": 1600,
-      "hauteur_capture": 2229
+      "hauteur_capture": 2298
     }
   ]
 }

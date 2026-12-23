@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17T18:21:29",
-  "url": "http://127.0.0.1:8502",
+  "date": "2026-12-23T14:39:51",
+  "url": "http://127.0.0.1:8501",
   "mode": "Présentation",
   "navigateur": "msedge.exe",
   "pages": [
@@ -11,14 +11,15 @@
       "running": "",
       "skeleton": 0,
       "title": "Cartographie et comparaison des trajectoires",
-      "plots": 7,
-      "drawn": 7,
+      "plots": 13,
+      "drawn": 13,
       "exceptions": 0,
+      "page_absente": 0,
       "errors": [],
-      "height": 1376,
+      "height": 1377,
       "fichier": "dashboard/screenshots/18_cartographie_neo4j_apres.png",
       "largeur": 1600,
-      "hauteur_capture": 1376
+      "hauteur_capture": 1377
     }
   ]
 }

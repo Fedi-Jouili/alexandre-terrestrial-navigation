@@ -1,16 +1,16 @@
 {
- "date": "2026-12-12T14:21:06",
- "sauvegarde": "neo4j/backups/dump_20261212T141947/neo4j.dump",
+ "date": "2026-12-19T13:10:19",
+ "sauvegarde": "neo4j/backups/dump_20261219T130913/neo4j.dump",
  "methode": "neo4j-admin database dump/load, image neo4j:5.26.35-community, serveur arrêté pendant le dump",
- "taille_octets": 3519012,
- "sha256": "3da06d2e45b6d6bf6d12bede10376b936cf4105ae40211838199fc60248f84dd",
+ "taille_octets": 4065794,
+ "sha256": "b5b1810a4e18fd2f57fb1fff14ee3c766d92e4f2a784e458e67a4606312dbff8",
  "comptes_restaures": {
-  "noeuds": 9627,
-  "relations": 34016
+  "noeuds": 10974,
+  "relations": 38299
  },
  "comptes_base_en_service": {
-  "noeuds": 9627,
-  "relations": 34016
+  "noeuds": 10974,
+  "relations": 38299
  },
  "identique": true,
  "nettoyage": "conteneur ro-restore-test et volume ro_alexandre_restore_test supprimés après contrôle"

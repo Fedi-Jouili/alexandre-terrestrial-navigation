@@ -46,8 +46,8 @@ X = exemples()
 (s_a, s_d, _), (s_a2, s_d2, s_att2) = X["saison"][0], X["saison"][-1]
 st.markdown("#### Problématique")
 st.markdown("*Comment le couplage d'un graphe de connaissances Neo4j et de modèles de recherche opérationnelle permet-il "
-            "d'intégrer les contraintes de navigation terrestre et de comparer des scénarios abstraits de déplacement afin "
-            "d'éclairer la prise de décision ?*")
+            "d'intégrer les contraintes de navigation terrestre et de comparer des scénarios de déplacement (réseaux "
+            "abstraits, puis tronçons reconstitués de la campagne d'Alexandre) afin d'éclairer la prise de décision ?*")
 L.note(f"Le couplage **intègre les contraintes de navigation de façon explicite, traçable et modifiable** : le graphe porte "
        "le véhicule, les étapes, les segments, les zones climatiques et les contraintes (SUBJECT_TO, APPLIES_TO) ; des "
        "requêtes Cypher en tirent les paramètres des modèles M1, M2 et M3 à chaque calcul. **Il éclaire la décision quand "
@@ -55,7 +55,38 @@ L.note(f"Le couplage **intègre les contraintes de navigation de façon explicit
        "annoncés faisables sont en réalité irréalisables. **Il ne change pas l'optimum à information égale** : Neo4j et des "
        f"fichiers donnent les mêmes solutions ({A['solutions_B_egales_C']}/{A['cas']}). Sa valeur ajoutée est donc "
        "structurelle (contraintes typées et reliées, provenance, mise à jour sans code) plutôt que numérique ; elle est "
-       "démontrée sur des réseaux abstraits, pas sur l'itinéraire réel d'Alexandre.", "Réponse")
+       "démontrée sur les réseaux abstraits et sur quatre tronçons documentés de la "
+       "campagne d'Alexandre, dont les solutions sont calculées depuis Neo4j et réécrites dans Neo4j.", "Réponse")
+
+st.markdown("#### Alexandre a-t-il choisi le meilleur trajet, selon le modèle ?")
+try:
+    from dashboard.services import alexandre as AX
+    from src.logistics.model import MOIS_FR
+    lignes = AX.synthese()
+    L.md_table(AX.tableau(lignes))
+    st.caption(AX.LEGENDE)
+    L.reading(AX.conclusions(lignes) + " Ces verdicts valent **sous les hypothèses du modèle** (rythme de référence "
+              "ORBIS, climat moderne, réseau reconstitué) ; le modèle ignore les objectifs militaires et politiques.",
+              title="Réponse conditionnelle au modèle")
+    rc, cp = AX.regle_cols(), AX.compromis()
+    puces = []
+    if rc and rc["refutee"]:
+        duree = f"{rc['strict']['T']} j" if rc["strict"] else "aucun trajet"
+        puces.append(f"- **Règle des cols testée** · {rc['troncon']['nom']}, départ en "
+                     f"{MOIS_FR[rc['troncon']['mois'] - 1]} : avec des cols enneigés fermés, l'optimum donne {duree} "
+                     f"contre {rc['rapporte']} rapportés : la règle stricte est réfutée ; le modèle retient par "
+                     "hypothèse une neige qui ralentit la marche.")
+    if cp and cp["n"] > 2 and cp["supportes"] < cp["n"]:
+        puces.append(f"- **Compromis durée × jours secs** · {cp['troncon']['nom']}, départ en "
+                     f"{MOIS_FR[cp['troncon']['mois'] - 1]} : {cp['supportes']} compromis sur {cp['n']} seulement "
+                     "sont trouvés par une somme pondérée ; l'ε-contrainte atteint les "
+                     f"{cp['n'] - cp['supportes']} autres.")
+    if puces:
+        st.markdown("**Deux constats du modèle** (recalculés depuis Neo4j)\n" + "\n".join(puces))
+    st.caption("Étude complémentaire, en annexe : [l'ordre des conquêtes et le prix du détour côtier](/ordre-conquetes) "
+               "(coût en jours de marche de l'ordre des villes prises et de la campagne par Tyr et l'Égypte).")
+except RuntimeError as e:
+    L.unavailable("Comparaison des tronçons d'Alexandre", e)
 
 st.markdown("#### Ce que montrent les résultats")
 L.md_table([
@@ -96,8 +127,10 @@ c1.markdown("**Valeur ajoutée de Neo4j (démontrée)**\n"
 c2.markdown("**Limites scientifiques**\n"
             f"- Réseaux **abstraits** et petits (4 à 20 nœuds) ; la PLNE ne conclut pas toujours en 120 s ({A['plne_limite_atteinte']} "
             f"cas sur {A['cas']}) ; l'étiquetage reste exact.\n"
-            "- Contraintes physiques et saisonnières, pas des règles juridiques ; vitesse fixe ; ressources en jours d'autonomie.\n"
-            "- Climat **moderne** (NASA POWER 2001–2025), pas antique ; volet historique **descriptif**.\n"
+            "- Contraintes physiques et saisonnières, pas des règles juridiques ; rythme de marche fixé par hypothèse "
+            "(paramètre, pas variable de décision) ; ressources en jours d'autonomie.\n"
+            "- Climat **moderne** (NASA POWER 2001–2025, WorldClim), pas antique ; épisodes historiques **descriptifs** ; "
+            "comparaison des tronçons **conditionnelle** au rythme de référence et au réseau reconstitué.\n"
             "- L'apport propre de Neo4j est structurel ; il n'est pas mesuré par un gain numérique.")
 st.markdown("**Perspectives.** Des réseaux plus grands et une heuristique pour la PLNE ; la vitesse comme variable de "
             "décision (arbitrage vitesse / consommation) ; des contraintes réglementaires typées dans le graphe ; des "
@@ -111,8 +144,9 @@ st.markdown(f"Sur des graphes où la vérité est connue, l'expérience E2 a mes
             f"{int(cnt.get('Documenté', 0))} documentée(s), {int(cnt.get('Partiellement documenté', 0))} partiellement, "
             f"{int(cnt.get('Non identifiable', 0))} non identifiable(s) (dont l'ensemble des alternatives et la valeur des lieux), "
             f"{int(cnt.get('Hypothèse non vérifiable', 0))} hypothèse(s) non vérifiable(s). **L'optimalité de l'itinéraire "
-            "d'Alexandre n'est ni confirmée ni réfutée** : c'est un résultat sur l'information disponible, et la raison pour "
-            "laquelle la décision est démontrée sur des réseaux abstraits.")
+            "d'Alexandre n'est ni confirmée ni réfutée** : c'est un résultat sur l'information disponible. C'est pourquoi la "
+            "comparaison des tronçons, plus haut, est formulée sous les hypothèses du modèle : elle mesure l'écart à un "
+            "optimum calculé, pas l'optimalité absolue d'un choix historique.")
 with st.expander("Hypothèses testées dans les études complémentaires (E1, E2)", expanded=False):
     E = e2["E2A"]
     gee = {g["facteur"]: g for g in e1["E1B"]}

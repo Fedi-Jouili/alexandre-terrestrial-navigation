@@ -1,52 +1,25 @@
-# Présentation orale (≈ 15 minutes) — trame
+# Trame de soutenance
 
-Support visuel : `poster/poster.pdf` et figures de `Data/figures/`. Chiffres : `results/key_numbers.json`.
+**Fedi Jouili · ESSAI · Université de Carthage · 2e année, groupe A**
 
-## 1. Accroche et originalité (1 min 30)
-« Alexandre a-t-il été un conquérant optimal ? La question est séduisante, mais que veut dire *optimal* ? Nous
-avons utilisé la recherche opérationnelle pour rendre cette question précise, puis vérifié si les données
-historiques permettent d'y répondre. » Originalité : croiser un graphe de connaissances historiques sourcé et un
-modèle d'optimisation multicritère, en refusant de mélanger les deux.
+## Ouverture
 
-## 2. Problématique (1 min)
-Compromis entre valeur des villes (P), difficulté (D) et déplacement (C). Nous ne présupposons ni optimalité ni
-non-optimalité.
+« Une caravane peut-elle traverser un territoire plus lentement et réduire fortement sa marche en climat sec ? Entre Sardes et Suse, le choix dépend du mois, des liaisons qu’on accepte et du coût de l’attente. J’ai construit un outil qui rend ces hypothèses visibles. »
 
-## 3. Données (2 min) — montrer la carte du poster
-* 10 sources obtenues sur 34 inventoriées, empreintes SHA-256.
-* 25 épisodes référencés dans Arrien, **vérifiés automatiquement dans le texte** ; 24 localisés dans Pleiades.
-* Anecdote méthodologique : la vérification a montré que la durée de 7 mois du siège de Tyr n'est pas chez Arrien
-  mais chez Plutarque et Diodore.
-* Biais : la couverture des lieux connus s'effondre vers l'est.
+## Cadre et données
 
-## 4. Graphes et Neo4j (1 min 30)
-Graphe de connaissances : lieux, événements, sources, auteurs, observations ; chaque relation porte sa source.
-Contrôles : 0 relation sans provenance, 0 orphelin. Démonstration possible d'une requête Cypher.
+Situer Alexandre et montrer la carte descriptive. Expliquer que les relais cités par Hérodote et les archives de voyageurs motivent la simulation civile. Faire préciser la différence entre une mention, un tracé connu et un corridor obtenu sur une grille. Souligner la différence de couverture entre l’ouest et l’est.
 
-## 5. Modèle mathématique (2 min 30) — montrer la formulation du poster
-Variables binaires d'arcs et de sommets ; trois objectifs ; conservation du flot ; MTZ. « Sans MTZ, le solveur
-crée des cycles parasites dans 18 instances sur 30 : nous l'avons vérifié. » Généralise l'Orienteering Problem →
-NP-difficile. Exemple jouet résolu à la main = résultat du solveur.
+## Modèles
 
-## 6. Algorithmes (2 min)
-Plus courts chemins (cas polynomial), PLNE exacte (HiGHS), glouton, recherche locale, recuit simulé. Chaque
-méthode validée contre une référence indépendante.
+Présenter les 19 réseaux de contrôle. Dans M1, les ressources et les dates déterminent les transitions admissibles. M2 relie une variation de capacité à la valeur marginale dans un programme linéaire. M3 décide de l’ouverture d’un dépôt. Pour les trajets civils, l’état devient le couple lieu–jour et le coût cumulé est l’exposition. Une contrainte fixe le plafond d’exposition, le solveur minimise la durée restante à parcourir.
 
-## 7. Résultats (2 min) — montrer le front de Pareto et le tableau des algorithmes
-* PLNE : optimum prouvé dans 240 cas sur 240, jusqu'à 60 sommets.
-* Heuristiques : optimum atteint dans 36,7 % (glouton) à 48,8 % (recuit) des cas.
-* Multicritère : ε-contrainte 40,2 % du front exact, somme pondérée 17,2 % — la somme pondérée manque les points
-  non supportés.
+## Démonstration
 
-## 8. Retour à l'histoire et limites (1 min 30) — montrer la courbe de sensibilité
-À ±20 % d'incertitude, la solution optimale ne reste la même que dans 75,3 % des cas ; à ±50 %, 48 %. Or P et D
-ne sont pas mesurés dans les sources. Limites : source dominante, géographie moderne, pas de relief.
+Suivre le [parcours chronométré](DASHBOARD_PRESENTATION_GUIDE.md). Commencer avec le trajet rapide S3, puis comparer S1 sans plafond et sous 50 jours secs. Justifier les 55 jours supplémentaires par la différence entre deux solutions. Seuls 22 jours du second parcours sont de l’attente. Le reste dépend des étapes et des conditions rencontrées. Afficher ensuite S2 pour expliquer une infaisabilité.
 
-## 9. Conclusion et contribution (1 min)
-« Notre réponse est négative mais rigoureuse : on ne peut ni affirmer ni infirmer l'optimalité d'Alexandre. Notre
-contribution est une chaîne reproductible et testée qui montre précisément pourquoi, et quelles données seraient
-nécessaires. »
+## Validation et conclusion
 
-## Conseils
-* Toujours dire si une figure est historique ou synthétique (étiquette sur chaque figure).
-* Ne jamais parler d'« itinéraire optimal d'Alexandre » : parler de « solution optimale d'une instance synthétique ».
+« Dijkstra retrouve les premières arrivées. Les contrôles en programmation entière portent sur des sous-graphes. La longueur d’un parcours peut être compatible avec un texte ancien alors que sa durée ne l’est pas. L’échec du test de non-redondance en juillet reste un résultat du protocole. L’outil permet de choisir entre des hypothèses de transport civil et de montrer où les informations manquent. »
+
+Terminer sur le prolongement le plus utile, chiffrer le coût des jours d’arrêt, puis tester d’autres règles de liaison sur de nouvelles données avec un autre gel.

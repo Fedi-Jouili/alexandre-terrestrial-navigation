@@ -1,0 +1,7 @@
+code,statement,uncertainty_status
+H-TOBLER,"Vitesse de marche selon la pente (Tobler 1993), × κ (caravane) × φ (route ou hors route)",5
+H-ETAPE,"Graphe d'étapes entre lieux attestés, durée arrondie au jour entier",6
+H-CORRIDOR,"Liaisons hypothétiques : corridors de moindre coût, raccordements, jonctions",6
+H-GUE,Franchir un grand fleuve coûte 3 heures (gué ou bac),6
+H-NEIGE,Mois enneigé (POWER) : vitesse × s ; col fermé au-dessus de ALT_COL,6
+H-CLIMAT,"Le climat moderne (WorldClim 1970–2000, POWER 2001–2025) approche celui de 334–323",6

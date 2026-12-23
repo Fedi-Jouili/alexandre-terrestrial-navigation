@@ -59,7 +59,19 @@ services:
       NEO4J_PASSWORD: "${NEO4J_PASSWORD:?Définir NEO4J_PASSWORD dans .env (voir .env.example)}"
       STREAMLIT_SERVER_FILE_WATCHER_TYPE: "none"   # déploiement : pas de surveillance des fichiers montés
     volumes:
-      - ./:/app:ro                            # code, données et résultats du projet, en lecture seule
+      - ./app_ro.py:/app/app_ro.py:ro
+      - ./dashboard:/app/dashboard:ro
+      - ./src:/app/src:ro
+      - ./Data:/app/Data:ro
+      - ./results:/app/results:ro
+      - ./experiments:/app/experiments:ro
+      - ./neo4j/validation:/app/neo4j/validation:ro
+      - ./visualisations:/app/visualisations:ro
+      - ./documentation:/app/documentation:ro
+      - ./references:/app/references:ro       # bibliographie (page Conclusions : références)
+      - ./.streamlit:/app/.streamlit:ro
+      - ./README.md:/app/README.md:ro
+    command: ["streamlit", "run", "app_ro.py", "--server.address=0.0.0.0", "--server.port=8501"]
     working_dir: /app
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health', timeout=4)"]

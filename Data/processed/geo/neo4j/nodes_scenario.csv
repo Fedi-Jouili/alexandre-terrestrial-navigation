@@ -1,0 +1,6 @@
+scenario_id,label,kind,origin,destination
+GEO-PILOTE,"Sardes → Suse (pilote, 2026-12-18)",pilote,pleiades:550867,pleiades:912936
+GEO-S1,Sardes → Suse,confirmatoire,pleiades:550867,pleiades:912936
+GEO-S2,Suse → Persépolis,confirmatoire,pleiades:912936,pleiades:922695
+GEO-S3,Éphèse → Sardes,confirmatoire,pleiades:599612,pleiades:550867
+GEO-X1,Hécatompylos ? → Alexandrie d'Arie,exploratoire,pleiades:942276,pleiades:961874
