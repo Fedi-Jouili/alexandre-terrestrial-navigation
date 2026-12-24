@@ -70,7 +70,7 @@ L.reading("Le vocabulaire distingue ce qui manque **dans les sources** (non docu
           "qui est **incertain ou contradictoire**, ce qui ne peut **pas être identifié** même avec plus de textes "
           "(paramètres latents : préférences, options connues du décideur) et les **hypothèses de modèle** qu'aucune "
           "source ne peut tester. Un statut n'a été changé que sur preuve.")
-L.source("Data/processed/availability_matrix_v2.csv (src/graphs/availability_v2.py) ; v1 conservée : availability_matrix.csv")
+L.source("matrice de disponibilité de l'information historique, version 2 (la version 1 est conservée)")
 
 # ------------------------------------------------------------------------------------------- 2. filtres et couvertures
 st.markdown("#### 3. Observations disponibles, par source et par condition")

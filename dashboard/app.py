@@ -57,7 +57,7 @@ nav = st.navigation({
                           page("p07_resultats_e1.py", "Résultats expérimentaux (E1)", "e1"),
                           page("p03_donnees_qualite.py", "Données et qualité", "donnees"),
                           page("p20_validation_civile.py", "Validation du solveur (trajets civils)", "validation-civile")],
-    "Annexes : études historiques": [page("p21_ordre_conquetes.py", "Ordre des conquêtes et détour côtier", "ordre-conquetes"),
+    "Annexes : études historiques": [page("p21_ordre_conquetes.py", "Toute la campagne : ordre des villes", "ordre-conquetes"),
                                      page("p13_fiche_armee.py", "Fiche du système de déplacement", "armee"),
                                      page("p02_contexte_historique.py", "Contexte historique", "contexte"),
                                      page("p12_atlas.py", "Atlas de la campagne", "atlas"),

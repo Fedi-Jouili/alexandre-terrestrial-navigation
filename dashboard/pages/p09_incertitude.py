@@ -101,4 +101,4 @@ if L.exploring():
 L.limits("Les niveaux d'incertitude (ε, m, κ) sont des scénarios expérimentaux, pas des estimations de l'incertitude "
          "des sources antiques ; les valeurs manquantes y sont tirées au hasard, ce qui n'est pas le cas dans les "
          "textes.")
-L.source("results/v2/e2/analysis/incertitude_verdicts.csv (bloc principal) ; démonstration : graphe jouet du notebook 05")
+L.source("expérience E2 : verdicts sous incertitude (bloc principal) ; démonstration : petit graphe fictif")

@@ -6,7 +6,7 @@ import html
 
 import plotly.graph_objects as go
 
-from src.maps import carte_historique as fond
+from src.maps import carte_historique as fond, fond_relief
 
 # Palette catégorielle vérifiée (luminance, chroma, séparation daltonisme ΔE ≥ 16,8, contraste ≥ 3:1 sur fond blanc).
 COUL = {"a": "#0B4F9C", "b": "#C28A12", "c": "#973E35", "w": "#7A2E8E"}
@@ -39,11 +39,6 @@ def carte(traces: list, lieux: list, hauteur: int = 520, largeur_min: float = 1.
     """traces : (nom, [(lon, lat), …], couleur, largeur) ; lieux : (rôle, nom, lon, lat) ;
     jalons : (nom, lon, lat, jour) des lieux traversés par la marche calculée."""
     f = go.Figure()
-    layers = []
-    img = fond.fond_image("relief_couleur")
-    if img:
-        layers.append(dict(sourcetype="image", type="raster", below="traces", source=img["source"],
-                           coordinates=img["coordinates"], opacity=0.85))
     pts = []
     for nom, xy, couleur, largeur in traces:
         if xy:
@@ -79,6 +74,11 @@ def carte(traces: list, lieux: list, hauteur: int = 520, largeur_min: float = 1.
             premier = False
     view = fond.cadrage(pts + [(d[2], d[3]) for d in lieux], largeur_min=largeur_min, marge=marge,
                         largeur_px=largeur_px)                      # zoom calculé pour la largeur réelle de la carte
+    # fond haute résolution rendu pour ce cadre (relief GMTED2010, eau Natural Earth 1:10 m) ; repli : image régionale
+    layers = [c for c in [fond_relief.couche(view["bounds"], largeur_px)] if c]
+    if not layers and (img := fond.fond_image("relief_couleur")):
+        layers.append(dict(sourcetype="image", type="raster", below="traces", source=img["source"],
+                           coordinates=img["coordinates"], opacity=0.85))
     # Cadrage robuste à la largeur réelle de la carte (même mécanisme que la carte historique) : `bounds` sert de
     # maxBounds à MapLibre, qui zoome depuis le niveau 1 jusqu'à ce que la fenêtre tienne dans la boîte des données.
     # `zoom` (décalage) et `largeur_px` ne servent plus qu'à l'export hors navigateur.
@@ -86,4 +86,66 @@ def carte(traces: list, lieux: list, hauteur: int = 520, largeur_min: float = 1.
                     height=hauteur, margin=dict(t=0, b=0, l=0, r=0), showlegend=legende,
                     legend=dict(x=0.01, y=0.99, xanchor="left", yanchor="top", bgcolor="rgba(255,255,255,0.88)",
                                 bordercolor="#D9CDB4", borderwidth=1, font=dict(size=12)))
+    return f
+
+
+# Lieux de la campagne entière : rôle → (groupe de légende, couleur, taille). Les bornes sont imposées par l'adversaire
+# (batailles, repli de Darius) ou par l'armée (Hyphase) ; les villes sont libres de changer de rang.
+ROLES_CAMPAGNE = {"ville": ("villes (numéro : rang dans l'ordre documenté)", NUIT, 10),
+                  "bataille": ("bornes imposées (batailles, repli de Darius, Hyphase)", COUL["w"], 12),
+                  "poursuite": ("bornes imposées (batailles, repli de Darius, Hyphase)", COUL["w"], 12),
+                  "demi-tour": ("bornes imposées (batailles, repli de Darius, Hyphase)", COUL["w"], 12),
+                  "départ": ("départ (Ilion) et arrivée (Babylone)", "#1E6B52", 15),
+                  "arrivée": ("départ (Ilion) et arrivée (Babylone)", "#1E6B52", 15)}
+
+
+def carte_campagne(lieux: list[dict], traces: list, hauteur: int = 560, largeur_px: int = 1100,
+                   noms: bool = False, marge: float = 0.06, legende: bool = True) -> go.Figure:
+    """Toute la campagne, ou une phase : tracés calculés et lieux numérotés dans l'ordre documenté.
+    lieux : dicts (ordre, nom, role, annee, lon, lat, approximatif) ; traces : (nom, [(lon, lat), …], couleur, largeur).
+    noms : nom à côté du numéro (vue d'une phase) ; sinon numéro seul, nom au survol (vue d'ensemble)."""
+    f = go.Figure()
+    pts = []
+    for nom, xy, couleur, largeur in traces:
+        if xy:
+            lon, lat = zip(*xy)
+            f.add_trace(go.Scattermap(lon=lon, lat=lat, mode="lines", name=nom, line=dict(width=largeur, color=couleur),
+                                      hovertemplate=f"{html.escape(nom)}<extra></extra>"))
+            pts += xy
+    # un marqueur par lieu : Babylone, prise en 331 et point d'arrivée de 323, porte ses deux rangs
+    par_lieu: dict = {}
+    for l in lieux:
+        par_lieu.setdefault((round(l["lon"], 4), round(l["lat"], 4)), []).append(l)
+    cx = (min(p[0] for p in pts) + max(p[0] for p in pts)) / 2 if pts else 0
+    vus = set()
+    for role, (groupe, couleur, taille) in ROLES_CAMPAGNE.items():
+        grp = [v for v in par_lieu.values() if v[-1]["role"] == role]
+        if not grp:
+            continue
+        for pos in ("top right", "top left"):
+            g2 = [v for v in grp if (v[0]["lon"] <= cx) == (pos == "top right")]
+            if not g2:
+                continue
+            rangs = [" · ".join(str(x["ordre"]) for x in v) for v in g2]
+            texte = [f"{r} {v[-1]['nom']}" if noms else r for r, v in zip(rangs, g2)]
+            survol = ["<br>".join(f"{x['ordre']}. {html.escape(x['nom'])} ({x['annee']} av. J.-C.)"
+                                  + (f" : {html.escape(x['approximatif'])}" if x.get("approximatif") else "")
+                                  for x in v) for v in g2]
+            f.add_trace(go.Scattermap(lon=[v[0]["lon"] for v in g2], lat=[v[0]["lat"] for v in g2], text=texte,
+                                      hovertext=survol, mode="markers+text", textposition=pos,
+                                      textfont=dict(size=13 if noms else 12, color=NUIT), name=groupe,
+                                      legendgroup=groupe, showlegend=groupe not in vus,
+                                      marker=dict(size=taille, color=couleur),
+                                      hovertemplate="%{hovertext}<extra></extra>"))
+            vus.add(groupe)
+    tous = pts + [(l["lon"], l["lat"]) for l in lieux]
+    view = fond.cadrage(tous, largeur_min=3.0, marge=marge, largeur_px=largeur_px)
+    layers = [c for c in [fond_relief.couche(view["bounds"], largeur_px)] if c]
+    if not layers and (img := fond.fond_image("relief_couleur")):
+        layers.append(dict(sourcetype="image", type="raster", below="traces", source=img["source"],
+                           coordinates=img["coordinates"], opacity=0.85))
+    f.update_layout(map=dict(style="white-bg", layers=layers, center=view["center"], zoom=1.0, bounds=view["bounds"]),
+                    height=hauteur, margin=dict(t=0, b=64 if legende else 0, l=0, r=0), showlegend=legende,
+                    legend=dict(orientation="h", x=0, xanchor="left", y=0, yanchor="top",   # sous la carte
+                                bgcolor="rgba(255,255,255,0)", font=dict(size=12)))
     return f

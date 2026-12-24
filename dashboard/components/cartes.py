@@ -18,7 +18,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from dashboard.components import theme
-from src.maps import carte_historique as CH
+from src.maps import carte_historique as CH, fond_relief as FR
 
 HIST, HIST_SUITE = theme.NUIT, "#4C6E8C"
 DUREE, DEFICIT, PARETO, NONSEL, FERME, REF = "#C62828", "#2E7D32", "#EF8A17", "#B5B5B5", "#7A1212", "#455A64"
@@ -101,12 +101,20 @@ def points_affiches(h: dict, ev: list[dict], opt: dict) -> list[tuple]:
     return pts
 
 
-def _couches_fond(fond: str, c: set, couches_geo: dict) -> tuple[str, list]:
+def _couches_fond(fond: str, c: set, couches_geo: dict, bounds: dict | None = None,
+                  largeur: int = 1300) -> tuple[str, list]:
     layers = []
     style = "carto-positron" if fond == "carto-positron" else "white-bg"
     if fond in ("ombre", "couleur"):
-        img = CH.fond_image("relief_ombre" if fond == "ombre" else "relief_couleur")
-        if img:
+        # fond haute résolution rendu pour le cadre de la carte (toute l'emprise si le cadrage automatique est coupé) ;
+        # fleuves non dessinés dans l'image : la couche « hydrographie » les affiche à la demande
+        e = CH.EMPRISE
+        cadre = bounds or dict(west=e["ouest"], east=e["est"], south=e["sud"], north=e["nord"])
+        haute = FR.couche(cadre, largeur, "ombre" if fond == "ombre" else "couleur", fleuves=False)
+        img = None if haute else CH.fond_image("relief_ombre" if fond == "ombre" else "relief_couleur")
+        if haute:
+            layers.append(haute)
+        elif img:
             layers.append(dict(sourcetype="image", type="raster", source=img["source"], coordinates=img["coordinates"],
                                below="traces", opacity=1.0))
         else:                                  # fond non construit : terres et mers locales (signalé par la page)
@@ -151,7 +159,9 @@ def fig_historique(h: dict, regions: dict, couches_geo: dict, opt: dict) -> go.F
     # au-dessus et reçoit le clic ; sa fiche cite les autres épisodes du lieu
     ev = sorted(episodes_affiches(h, regions, opt), key=lambda e: -num.get(e["event_id"], 0))
     vis = {e["event_id"] for e in ev}
-    style, layers = _couches_fond(FONDS.get(opt["fond"], "ombre"), c, couches_geo)
+    cad = CH.cadrage(points_affiches(h, ev, opt))
+    style, layers = _couches_fond(FONDS.get(opt["fond"], "ombre"), c, couches_geo,
+                                  cad["bounds"] if opt.get("cadrage", True) else None)
     fig = go.Figure()
 
     # --- itinéraires décrits : chaînes continues (ordre de la base), tirets, flèches de sens
@@ -308,7 +318,6 @@ def fig_historique(h: dict, regions: dict, couches_geo: dict, opt: dict) -> go.F
                                         text=[f"{e['libelle']}" for e in ev], textposition="middle right",
                                         textfont=dict(size=11, color=theme.NUIT, family="Open Sans Semibold")))
 
-    cad = CH.cadrage(points_affiches(h, ev, opt))
     carte = dict(style=style, center=cad["center"], zoom=1.0 if opt.get("cadrage", True) else cad["zoom"], layers=layers)
     if opt.get("cadrage", True):
         carte["bounds"] = cad["bounds"]
@@ -367,7 +376,8 @@ def legende_carte_html(compte_periodes: list[int], opt: dict, fond_libelle: str)
                     "symbolique, l'étendue réelle n'est pas quantifiée"))
     fond = [f"{html.escape(fond_libelle)}"]
     if FONDS.get(opt["fond"]) in ("ombre", "couleur", "plat"):
-        fond.append("Natural Earth (domaine public) : <b>géographie physique actuelle</b> (côtes, fleuves et lacs modernes)")
+        fond.append("relief GMTED2010 et Natural Earth (domaine public) : <b>géographie physique actuelle</b> (relief, "
+                    "côtes, fleuves et lacs modernes)")
     if "toponymes" in c:
         fond.append("noms : RÉGIONS ANTIQUES (AWMC, Barrington Atlas) ; <i>mers, fleuves</i>, reliefs et déserts (Natural "
                     "Earth, noms modernes)")

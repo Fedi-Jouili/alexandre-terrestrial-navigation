@@ -2,7 +2,7 @@
 
 | Contrôle | Résultat | Preuve |
 |---|---|---|
-| Tests (`pytest tests dashboard/tests`) | 525 réussis, 0 échecs, 0 ignorés | `tables/pytest_final.log` |
+| Tests (`pytest tests dashboard/tests`) | 571 réussis, 0 échecs, 0 ignorés | `tables/pytest_final.log` |
 | Neo4j (validation avec réimport) | 18/18 | `tables/validation_report.json` |
 | Couplage B = C | 76/76 | `tables/abc.csv` |
 | Étiquetage = PLNE (banc, cas conclus en 120 s) | 83/83 | `tables/banc_rcspp.csv` |

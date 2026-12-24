@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23T01:34:21",
+ "date": "2026-12-23T22:26:13",
  "neo4j": {
   "uri": "bolt://localhost:7687",
   "version": "5.26.35",
   "edition": "community",
-  "nodes": 116840,
-  "relationships": 398555
+  "nodes": 117852,
+  "relationships": 400550
  },
  "requetes": {
   "Q01": {
@@ -13,11 +13,11 @@
    "question": "Que contient la base, par type d'entité ?",
    "params": {},
    "lignes": 39,
-   "secondes": 0.04,
+   "secondes": 0.062,
    "resultat": [
     {
      "type": "GeoSegment",
-     "n": 104330
+     "n": 105260
     },
     {
      "type": "Place",
@@ -40,6 +40,10 @@
      "n": 241
     },
     {
+     "type": "GeoSolution",
+     "n": 240
+    },
+    {
      "type": "Passage",
      "n": 210
     },
@@ -50,10 +54,6 @@
     {
      "type": "HistoricalPeriod",
      "n": 182
-    },
-    {
-     "type": "GeoSolution",
-     "n": 176
     },
     {
      "type": "Observation",
@@ -78,6 +78,10 @@
     {
      "type": "WeatherZone",
      "n": 43
+    },
+    {
+     "type": "TravelObservation",
+     "n": 34
     },
     {
      "type": "Source",
@@ -112,10 +116,6 @@
      "n": 19
     },
     {
-     "type": "TravelObservation",
-     "n": 18
-    },
-    {
      "type": "Leg",
      "n": 14
     },
@@ -124,19 +124,19 @@
      "n": 12
     },
     {
+     "type": "GeoScenario",
+     "n": 11
+    },
+    {
      "type": "DocumentedDecision",
      "n": 10
     },
     {
-     "type": "GeoScenario",
-     "n": 10
+     "type": "GeoParameters",
+     "n": 9
     },
     {
      "type": "ArmyDivision",
-     "n": 8
-    },
-    {
-     "type": "GeoParameters",
      "n": 8
     },
     {
@@ -178,15 +178,15 @@
    "question": "Quels liens relient les entités, et combien ?",
    "params": {},
    "lignes": 49,
-   "secondes": 0.089,
+   "secondes": 0.153,
    "resultat": [
     {
      "relation": "GEO_STEP",
-     "n": 248969
+     "n": 249899
     },
     {
      "relation": "USES_SEGMENT",
-     "n": 104330
+     "n": 105260
     },
     {
      "relation": "BELONGS_TO_PERIOD",
@@ -206,7 +206,7 @@
     },
     {
      "relation": "FROM_SOURCE",
-     "n": 1104
+     "n": 1120
     },
     {
      "relation": "SUBJECT_TO",
@@ -226,11 +226,11 @@
     },
     {
      "relation": "DEPARTS_FROM",
-     "n": 369
+     "n": 370
     },
     {
      "relation": "ARRIVES_AT",
-     "n": 369
+     "n": 370
     },
     {
      "relation": "EXTRACTED_FROM",
@@ -241,20 +241,20 @@
      "n": 255
     },
     {
+     "relation": "HAS_SOLUTION",
+     "n": 240
+    },
+    {
      "relation": "IN_TRADITION",
      "n": 214
     },
     {
+     "relation": "DOCUMENTS",
+     "n": 211
+    },
+    {
      "relation": "IN_SOURCE",
      "n": 210
-    },
-    {
-     "relation": "DOCUMENTS",
-     "n": 195
-    },
-    {
-     "relation": "HAS_SOLUTION",
-     "n": 176
     },
     {
      "relation": "HAS_OBSERVATION",
@@ -286,7 +286,7 @@
     },
     {
      "relation": "USES_SOURCE",
-     "n": 44
+     "n": 48
     },
     {
      "relation": "DUPLICATE_OF",
@@ -299,6 +299,10 @@
     {
      "relation": "LOCATED_AT",
      "n": 36
+    },
+    {
+     "relation": "VIA",
+     "n": 35
     },
     {
      "relation": "HAS_RESOURCE",
@@ -358,7 +362,7 @@
     },
     {
      "relation": "USES_PARAMETERS",
-     "n": 9
+     "n": 10
     },
     {
      "relation": "AT_EVENT",
@@ -371,10 +375,6 @@
     {
      "relation": "VALIDATES",
      "n": 4
-    },
-    {
-     "relation": "VIA",
-     "n": 3
     }
    ]
   },
@@ -401,7 +401,7 @@
     ]
    },
    "lignes": 15,
-   "secondes": 0.109,
+   "secondes": 0.281,
    "resultat": [
     {
      "relation": "BELONGS_TO_PERIOD",
@@ -415,7 +415,7 @@
     },
     {
      "relation": "DOCUMENTS",
-     "total": 195,
+     "total": 211,
      "sans_source": 0
     },
     {
@@ -435,7 +435,7 @@
     },
     {
      "relation": "FROM_SOURCE",
-     "total": 1104,
+     "total": 1120,
      "sans_source": 0
     },
     {
@@ -485,7 +485,7 @@
    "question": "Quels événements de la campagne, quand, où, et selon quel passage d'Arrien ?",
    "params": {},
    "lignes": 25,
-   "secondes": 0.077,
+   "secondes": 0.1,
    "resultat": [
     {
      "evenement": "E01",
@@ -769,7 +769,7 @@
    "question": "Quels événements sont non localisés ou localisés par un nom porté par plusieurs lieux ?",
    "params": {},
    "lignes": 10,
-   "secondes": 0.076,
+   "secondes": 0.122,
    "resultat": [
     {
      "evenement": "E01",
@@ -848,7 +848,7 @@
    "question": "Quelles valeurs chiffrées (durées, pertes) chaque auteur antique fournit-il ?",
    "params": {},
    "lignes": 8,
-   "secondes": 0.06,
+   "secondes": 0.148,
    "resultat": [
     {
      "evenement": "Bataille d'Issos",
@@ -929,7 +929,7 @@
    "question": "Combien de mentions vérifiées chaque œuvre fournit-elle, et de quelle portée ?",
    "params": {},
    "lignes": 119,
-   "secondes": 0.079,
+   "secondes": 0.243,
    "resultat": [
     {
      "auteur": "Arrien",
@@ -1238,7 +1238,7 @@
    "question": "Que disent les autres auteurs (Diodore, Plutarque, puis Quinte-Curce, Justin, Strabon, Pline) par rapport à Arrien ?",
    "params": {},
    "lignes": 167,
-   "secondes": 0.086,
+   "secondes": 0.146,
    "resultat": [
     {
      "auteur": "Diodore de Sicile",
@@ -1667,7 +1667,7 @@
    "question": "Où les sources se contredisent-elles, s'accordent-elles, ou ne sont-elles pas comparables ?",
    "params": {},
    "lignes": 86,
-   "secondes": 0.072,
+   "secondes": 0.141,
    "resultat": [
     {
      "relation": "NOT_COMPARABLE_WITH",
@@ -2096,7 +2096,7 @@
    "question": "Pour quels segments du récit aucun coût de déplacement n'est-il documenté ?",
    "params": {},
    "lignes": 24,
-   "secondes": 0.062,
+   "secondes": 0.121,
    "resultat": [
     {
      "segment": "E01->E02",
@@ -2318,7 +2318,7 @@
    "question": "Les conditions d'un test d'optimalité sont-elles documentées ?",
    "params": {},
    "lignes": 12,
-   "secondes": 0.043,
+   "secondes": 0.073,
    "resultat": [
     {
      "code": "B",
@@ -2401,7 +2401,7 @@
     "code": "C-seg"
    },
    "lignes": 62,
-   "secondes": 0.121,
+   "secondes": 0.177,
    "resultat": [
     {
      "auteur": "Arrien",
@@ -3013,7 +3013,7 @@
     "code": "D"
    },
    "lignes": 1,
-   "secondes": 0.106,
+   "secondes": 0.194,
    "resultat": [
     {
      "chemin": [
@@ -3038,7 +3038,7 @@
    "question": "Des entités sont-elles isolées, sans aucune relation ?",
    "params": {},
    "lignes": 1,
-   "secondes": 0.016,
+   "secondes": 0.033,
    "resultat": [
     {
      "type": "Place",
@@ -3154,7 +3154,7 @@
     ]
    },
    "lignes": 25,
-   "secondes": 0.473,
+   "secondes": 1.136,
    "resultat": [
     {
      "type": "Place",
@@ -3315,7 +3315,7 @@
     "event_id": "E04"
    },
    "lignes": 18,
-   "secondes": 0.053,
+   "secondes": 0.08,
    "resultat": [
     {
      "lieu": "Miletus",
@@ -3432,7 +3432,7 @@
    "question": "Pour chaque condition : statut avant et après la révision, nature de l'information, couverture et nombre d'éléments qui l'informent ?",
    "params": {},
    "lignes": 12,
-   "secondes": 0.045,
+   "secondes": 0.083,
    "resultat": [
     {
      "code": "B",
@@ -3551,7 +3551,7 @@
     "code": "C-seg"
    },
    "lignes": 11,
-   "secondes": 0.186,
+   "secondes": 0.297,
    "resultat": [
     {
      "auteur": "Arrien",
@@ -3703,7 +3703,7 @@
     "code": "D"
    },
    "lignes": 35,
-   "secondes": 0.045,
+   "secondes": 0.119,
    "resultat": [
     {
      "groupe": "X01",
@@ -4064,7 +4064,7 @@
     "code": "C-seg"
    },
    "lignes": 22,
-   "secondes": 0.057,
+   "secondes": 0.249,
    "resultat": [
     {
      "nature": "absence de donnée",
@@ -4205,7 +4205,7 @@
    "question": "Quelles décisions d'itinéraire les sources attestent-elles, avec quel passage et quel motif ?",
    "params": {},
    "lignes": 26,
-   "secondes": 0.09,
+   "secondes": 0.155,
    "resultat": [
     {
      "decision": "D01",
@@ -4502,7 +4502,7 @@
     "code": "D"
    },
    "lignes": 1,
-   "secondes": 0.061,
+   "secondes": 0.148,
    "resultat": [
     {
      "code": "D",
@@ -4525,7 +4525,7 @@
    "question": "Pour chaque condition, combien de manques relèvent d'une absence de donnée, d'une impossibilité d'identification, d'une incertitude ou d'une hypothèse non vérifiable ?",
    "params": {},
    "lignes": 13,
-   "secondes": 0.027,
+   "secondes": 0.05,
    "resultat": [
     {
      "code": "B",
@@ -4601,7 +4601,7 @@
     "route_id": "DOC-PG-PORTES"
    },
    "lignes": 6,
-   "secondes": 0.053,
+   "secondes": 0.099,
    "resultat": [
     {
      "ordre": 0,
@@ -4730,7 +4730,7 @@
     "mois": 3
    },
    "lignes": 4,
-   "secondes": 0.069,
+   "secondes": 0.15,
    "resultat": [
     {
      "arc": "HK-a",
@@ -4777,7 +4777,7 @@
     "mois": 7
    },
    "lignes": 27,
-   "secondes": 0.043,
+   "secondes": 0.087,
    "resultat": [
     {
      "zone": "E14",
@@ -4977,7 +4977,7 @@
     "crit_id": "E08-R1"
    },
    "lignes": 3,
-   "secondes": 0.09,
+   "secondes": 0.009,
    "resultat": [
     {
      "episode": "E08",
@@ -5021,7 +5021,7 @@
     "cas": "GD"
    },
    "lignes": 7,
-   "secondes": 0.097,
+   "secondes": 0.198,
    "resultat": [
     {
      "arc": "GD-c1",
@@ -5135,7 +5135,7 @@
    "question": "Quels effectifs, renforts et démobilisations les sources donnent-elles, et où ?",
    "params": {},
    "lignes": 34,
-   "secondes": 0.052,
+   "secondes": 0.076,
    "resultat": [
     {
      "annee": 324.0,
@@ -5450,7 +5450,7 @@
    "question": "Quel est le rang de résistance observée de chaque épisode de confrontation, et son incertitude ?",
    "params": {},
    "lignes": 12,
-   "secondes": 0.032,
+   "secondes": 0.065,
    "resultat": [
     {
      "episode": "E08",
@@ -5591,13 +5591,13 @@
    "question": "Quels réseaux abstraits peut-on charger dans les solveurs ?",
    "params": {},
    "lignes": 19,
-   "secondes": 0.036,
+   "secondes": 0.01,
    "resultat": [
     {
      "reseau": "NET-DYN",
      "topologie": "mise à jour dynamique",
      "role": "expérience de mise à jour dynamique (isolée)",
-     "version": 205,
+     "version": 299,
      "arcs": 4
     },
     {
@@ -5735,7 +5735,7 @@
     "id": "NET-SAISON"
    },
    "lignes": 4,
-   "secondes": 0.062,
+   "secondes": 0.131,
    "resultat": [
     {
      "arc": "c1",
@@ -5786,7 +5786,7 @@
     "id": "NET-SAISON"
    },
    "lignes": 12,
-   "secondes": 0.051,
+   "secondes": 0.085,
    "resultat": [
     {
      "arc": "c1",
@@ -6001,7 +6001,7 @@
     "id": "NET-SAISON"
    },
    "lignes": 1,
-   "secondes": 0.037,
+   "secondes": 0.051,
    "resultat": [
     {
      "vehicule": {
@@ -6029,7 +6029,7 @@
    "question": "Quels itinéraires calculés ont été enregistrés, et par quels arcs passent-ils ?",
    "params": {},
    "lignes": 0,
-   "secondes": 0.032,
+   "secondes": 0.071,
    "resultat": []
   }
  }

@@ -38,12 +38,12 @@ L.reading(f"{int(inv.statut.isin(['Déjà disponible localement', 'Téléchargé
 if L.exploring():
     st.dataframe(inv[["dataset", "institution", "statut", "licence", "licence_verifiee", "n_observations"]],
                  hide_index=True, width="stretch")
-L.source("Data/metadata/data_inventory.csv")
+L.source("inventaire des sources de données du projet")
 
 geo_path = ROOT/"results/geo/chiffres_donnees_geo.json"
 if geo_path.exists():
     geo = json.loads(geo_path.read_text(encoding="utf-8"))
-    st.markdown("#### Données du transport civil")
+    st.markdown("#### Données géographiques : lieux, climat, relief")
     a,b,c = st.columns(3)
     a.metric("Lieux dans l’emprise", L.fr(geo["lieux_zone"], 0))
     b.metric("Cellules POWER", geo["power_points"])
@@ -52,14 +52,17 @@ if geo_path.exists():
              "Le modèle utilise la cellule complète la plus proche. Le relief lissé peut abaisser des cols "
              "de plus de 400 m. L’hydrographie renseigne les franchissements, sans garantie d’eau potable.")
     st.caption("POWER 2001–2025 · WorldClim 1970–2000 · GMTED2010 et Copernicus GLO-90 · Pleiades et AWMC. "
-               "Ces observations modernes servent à comparer des hypothèses. Voir les notebooks 16 et 17.")
+               "Ces observations modernes servent à comparer des hypothèses.")
 
 st.markdown("#### 2. Tables traitées : dimensions, pertes, valeurs manquantes, doublons")
 rows = []
+TABLES = {"events": "épisodes historiques", "places": "lieux Pleiades", "curated_obs": "observations historiques",
+          "mentions": "mentions chiffrées d'Arrien", "cross": "mentions chiffrées de Diodore et Plutarque",
+          "availability": "matrice de disponibilité de l'information", "coverage": "couverture des segments du récit"}
 for key, idcol in (("events", "event_id"), ("places", "place_id"), ("curated_obs", "obs_id"), ("mentions", "cand_id"),
                    ("cross", "xid"), ("availability", "code"), ("coverage", "segment")):
     d = D.csv(key)
-    rows.append(dict(table=D.FILES[key], lignes=len(d), colonnes=d.shape[1],
+    rows.append(dict(table=TABLES[key], lignes=len(d), colonnes=d.shape[1],
                      cellules_manquantes=L.pct(d.isna().mean().mean()),
                      identifiants_en_double=int(d[idcol].duplicated().sum())))
 st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
@@ -69,7 +72,7 @@ if L.exploring():
     pl = D.csv("places")
     miss = pl.isna().mean().sort_values(ascending=False).rename("part manquante").reset_index()
     fig = px.bar(miss, x="index", y="part manquante", color_discrete_sequence=[theme.BRIQUE])
-    fig.update_layout(height=320, xaxis_title="colonne de places.csv", yaxis_tickformat=".0%",
+    fig.update_layout(height=320, xaxis_title="colonne de la table des lieux", yaxis_tickformat=".0%",
                       title="Valeurs manquantes des lieux Pleiades retenus")
     st.plotly_chart(fig, width="stretch")
 L.reading("Aucun identifiant n'est dupliqué dans les tables traitées. Les valeurs manquantes sont conservées "
@@ -94,7 +97,7 @@ L.reading(f"Le repérage automatique surestime fortement l'information utile : s
           "sujet. C'est ce qui justifie la lecture individuelle de chaque mention.")
 L.limits("Lecture en traduction anglaise ; seules les mentions chiffrées sont repérées ; les verdicts de lecture ont "
          "été établis par l'assistant d'IA et doivent être relus par l'équipe. Quinte-Curce n'est pas dans le corpus.")
-L.source("Data/metadata/verified_segment_observations.csv, Data/metadata/verified_cross_source_observations.csv")
+L.source("mentions chiffrées lues une à une : Arrien, Diodore, Plutarque")
 
 st.markdown("#### 4. Couverture des 24 segments du récit")
 cat = pd.Series(["coût complet" if c != "non documenté" else ("portions seulement" if p > 0 else "rien")
@@ -109,8 +112,9 @@ L.reading(f"Le coût complet d'un segment n'est documenté que pour {vc['coût c
           "alternative (itinéraire non emprunté) n'est chiffrée : c'est la condition C-A d'E2 qui manque (Q4).")
 if L.exploring():
     st.dataframe(cov, hide_index=True, width="stretch")
-L.source("Data/processed/segment_information_coverage.csv")
+L.source("couverture des 24 segments du récit, d'après les mentions vérifiées")
 
 if L.exploring():
-    st.markdown("#### 5. Versions des fichiers lus par le dashboard")
-    st.dataframe(D.file_status(), hide_index=True, width="stretch")
+    st.markdown("#### 5. Versions des jeux de données lus par le tableau de bord")
+    st.dataframe(D.file_status().drop(columns=["fichier"]).rename(columns={"cle": "jeu de données"}),
+                 hide_index=True, width="stretch")

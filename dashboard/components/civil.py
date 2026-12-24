@@ -18,7 +18,7 @@ from src.graphs import civil
 from src.graphs.temps_civil import bilan
 from src.geonet.modele import STATUTS
 from src.logistics.model import MOIS_FR
-from src.maps import carte_historique as fond
+from src.maps import carte_historique as fond, fond_relief
 
 ROOT = Path(__file__).resolve().parents[2]
 CONF = ROOT / "results/geo/confirmatoire"
@@ -79,15 +79,6 @@ def enregistre(code, mois):
 def carte(vues, historiques, afficher):
     f = go.Figure()
     layers = []
-    img = fond.fond_image("relief_couleur") if "Relief" in afficher else None
-    if img and len({v["code"] for v in vues}) == 1:
-        path = CONF/vues[0]["code"]/"relief.jpg"
-        if path.exists():
-            img = dict(source="data:image/jpeg;base64," + base64.b64encode(path.read_bytes()).decode(),
-                       coordinates=json.loads(path.with_suffix(".json").read_text(encoding="utf-8")))
-    if img:
-        layers.append(dict(sourcetype="image", type="raster", below="traces",
-                           source=img["source"], coordinates=img["coordinates"], opacity=0.87))
     cadre = [xy for v in vues if v["choix"] for xy in v["choix"]["coords"]]
     replis = []
     def points(items, label, color, size=7):
@@ -128,6 +119,20 @@ def carte(vues, historiques, afficher):
         noms = NOMS[v["code"]].split(" · ")[0].split(" → ")
         points([(lon[i], lat[i], noms[i]) for i in (0, -1)], " → ".join(noms)+" · "+tag, color, 13)
     view = fond.cadrage(cadre or replis, largeur_min=1.4, marge=.14)
+    if "Relief" in afficher:
+        # fond haute résolution rendu pour la zone visible (le zoom de la carte montre ≈ 1,6 fois le cadre)
+        haute = fond_relief.couche(fond_relief.elargir(view["bounds"], 1.8), 1150, "couleur", opacite=0.92)
+        img = None if haute else fond.fond_image("relief_couleur")
+        if img and len({v["code"] for v in vues}) == 1:
+            path = CONF/vues[0]["code"]/"relief.jpg"
+            if path.exists():
+                img = dict(source="data:image/jpeg;base64," + base64.b64encode(path.read_bytes()).decode(),
+                           coordinates=json.loads(path.with_suffix(".json").read_text(encoding="utf-8")))
+        if haute:
+            layers.insert(0, haute)
+        elif img:
+            layers.insert(0, dict(sourcetype="image", type="raster", below="traces",
+                                  source=img["source"], coordinates=img["coordinates"], opacity=0.87))
     if not cadre and not f.data:
         st.caption("Aucun parcours faisable à afficher.")
     if not f.data:

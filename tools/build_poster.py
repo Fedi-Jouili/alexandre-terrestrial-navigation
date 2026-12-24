@@ -34,16 +34,29 @@ def main() -> None:
     vals = final_numbers.values()
     out = re.sub(r"\[\[(\w+)\]\]", lambda m: fmt_final(vals[m.group(1)]), out)
     (P / "poster.tex").write_text(out, encoding="utf-8")
-    # ressources pour une version éditable (Canva) : uniquement les figures réelles utilisées
+    # ressources du poster (et d'une version éditable) : uniquement les figures réelles utilisées, copiées depuis les
+    # résultats ; PDF vectoriel s'il existe, sinon PNG. Les logos (assets/logo_*.png) sont fournis à part.
     import shutil
     assets = P / "assets"
     assets.mkdir(exist_ok=True)
-    for fig in re.findall(r"includegraphics\[[^\]]*\]\{([^}]+)\.pdf\}", tpl):
-        for ext in (".png", ".pdf"):
-            src = ROOT / "Data" / "figures" / (fig + ext)
-            if not src.exists():
-                src = ROOT / "results/final/figures" / (fig + ext)
-            shutil.copy2(src, assets / (Path(fig).name + ext))
+    sources = [ROOT / "results/final/figures", ROOT / "Data/figures", ROOT / "results/v3/figures",
+               ROOT / "Poster_Package_Definitive/figures"]
+    for fig in re.findall(r"includegraphics(?:\[[^\]]*\])?\{([^}]+)\}", tpl):
+        nom = Path(fig).stem
+        if "#" in fig or nom.startswith("logo_"):           # paramètre de macro ; logos fournis à part
+            continue
+        trouve = None
+        for ext in (".pdf", ".png"):
+            for d in sources:
+                c = d / (nom + ext) if (d / (nom + ext)).exists() else next(iter(sorted(d.rglob(nom + ext))), None)
+                if c is not None and c.exists():
+                    trouve = c
+                    break
+            if trouve:
+                break
+        if trouve is None:
+            raise FileNotFoundError(f"figure du poster introuvable dans les résultats : {nom}")
+        shutil.copy2(trouve, assets / trouve.name)
     for _ in range(2):
         r = subprocess.run(["xelatex", "-interaction=nonstopmode", "poster.tex"], cwd=P, capture_output=True,
                            text=True, encoding="utf-8", errors="replace")

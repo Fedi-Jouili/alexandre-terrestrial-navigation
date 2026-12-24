@@ -43,7 +43,7 @@ try:
     L.md_table(AX.tableau(lignes, lien=True))
     st.caption(AX.LEGENDE)
     L.reading(AX.conclusions(lignes), title="À retenir")
-    L.source("Neo4j (GeoScenario ALX-*, GeoSolution ALX-*), calculées par tools/build_alexandre.py ; durées : Arrien, "
+    L.source("Neo4j (tronçons GeoScenario et solutions GeoSolution ALX-*), calculées par le solveur exact ; durées : Arrien, "
              "Diodore, Quinte-Curce (extraits vérifiés).")
 except RuntimeError as e:
     L.unavailable("Comparaison des tronçons d'Alexandre", e)
@@ -66,7 +66,7 @@ try:
               "le graphe ne change pas l'optimum, il rend les contraintes explicites, traçables et modifiables sans "
               f"toucher au code (jour {dyn[0][1]} → {dyn[1][1]} après une fermeture écrite dans la base).",
               title="À retenir")
-    L.source("results/final/summary.json (protocole A/B/C figé, banc d'essai, mise à jour dynamique).")
+    L.source("résultats de l'expérience A/B/C (protocole figé), du banc d'essai et de la mise à jour dynamique.")
 except (D.DataUnavailable, KeyError) as e:
     L.unavailable("Résultats", e)
 

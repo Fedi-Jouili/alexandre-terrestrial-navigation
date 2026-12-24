@@ -14,6 +14,20 @@
   Leg, GEO_STEP, GeoSegment / NetLeg ; WeatherZone → WeatherZone, ClimateCell / NetZone ; Regulation → Constraint,
   règle de neige / NetConstraint.
 
+**Toute la campagne : l'ordre des villes** (exploratoire, relief continu, 30 km/j)
+- Trajectoire documentée d'Ilion (334) à Babylone (323), 31 lieux : 603 jours de marche,
+  14240 km.
+- Meilleur ordre des mêmes villes, batailles imposées respectées : 587 jours ; l'ordre suivi coûte
+  16 jours de plus (2.7 %).
+- L'ordre suivi est le meilleur dans 4 des 5 phases où il pouvait varier ;
+  Haute-Asie : rang 28 sur 362880, 15.6 jours de plus (Hindou Kouch
+  franchi deux fois).
+- Sans aucune contrainte (borne) : 503 jours, 66 de moins que l'ordre suivi
+  des mêmes villes (13.1 %) ; la même boucle dans l'autre sens coûte 0.1 jour
+  de plus.
+- Contrôles : mailles de 1′ contre 2′, écart ≤ 1.8 % ; déserts deux fois plus lents, même meilleur
+  ordre dans 6 phases sur 6.
+
 **Transport de l'armée : la charge compte.** Durée minimale à 30, 20 et 12 km/j (mois documenté) : A1
 17, 26, 47 j ; A2 16, 24, 41 j ;
 A3 (329) 18, 28, 46 j ; A3 (327) 9, 14,
@@ -28,7 +42,7 @@ A3 (329) 18, 28, 46 j ; A3 (327) 9, 14,
 - Contraintes physiques : neige, fermetures saisonnières, 4 jours d'eau, 30 jours de vivres.
 
 **3. Neo4j et Cypher.**
-- 116840 nœuds et 398555 relations.
+- 117852 nœuds et 400550 relations.
 - Relations du sujet : DEPARTS_FROM, ARRIVES_AT, CROSSES, SUBJECT_TO, APPLIES_TO.
 - 19 réseaux expérimentaux, séparés du volet historique.
 - 18/18 contrôles.
@@ -51,7 +65,7 @@ réécrite dans le graphe. Une modification dans le graphe change le résultat (
 
 **7. Validation.**
 - Calculs manuels, énumération, formulation indépendante, dual explicite.
-- 525 tests réussis.
+- 571 tests réussis.
 
 **8. Conclusion.** Le graphe n'est pas un solveur ; il rend les contraintes explicites, traçables et à jour, et
 c'est cette information qui fiabilise la décision.

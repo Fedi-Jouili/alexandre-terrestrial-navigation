@@ -53,7 +53,7 @@ L.reading("Même avec une information parfaite, une règle simple rate souvent l
           + ". Une instance est « triviale » quand l'optimum est le plus court chemin : toutes les méthodes partent "
           f"de lui et réussissent mécaniquement ({L.pct(S['trivialite_globale']['OP-C'])} des instances OP-C, "
           f"{L.pct(S['trivialite_globale']['OP-CD'])} des instances OP-CD), d'où la stratification.")
-L.source("results/v2/e1/analysis/taux_par_methode.csv")
+L.source("résultats de l'expérience E1 : taux de réussite par méthode")
 
 st.markdown("#### 2. Le taux baisse avec la taille")
 c1, c2 = st.columns(2)
@@ -69,7 +69,7 @@ tv = triv.melt(id_vars="n", var_name="problème", value_name="part")
 fig = px.bar(tv, x="n", y="part", color="problème", barmode="group", color_discrete_sequence=[theme.NUIT, theme.OR])
 fig.update_layout(height=400, yaxis_tickformat=".0%", yaxis_title="instances triviales", title="Trivialité selon la taille")
 c2.plotly_chart(fig, width="stretch")
-L.source("results/v2/e1/e1_raw.jsonl (agrégé), results/v2/e1/analysis/trivialite_par_n.csv")
+L.source("résultats bruts de l'expérience E1 (agrégés) et part des instances triviales selon la taille")
 
 st.markdown(f"#### 3. Comparaisons appariées (famille E1-A, {len(paired)} tests, correction de Holm)")
 pp = paired.assign(comparaison=lambda d: d.problem + " : " + d.A.map(METH) + " − " + d.B.map(METH))
@@ -83,7 +83,7 @@ L.reading(f"{int(pp.significatif_holm.sum())} différences significatives sur {l
 if L.exploring():
     st.dataframe(pp[["comparaison", "N", "diff_moy", "ic_bas", "ic_haut", "p_holm", "significatif_holm"]],
                  hide_index=True, width="stretch")
-L.source("results/v2/e1/analysis/E1A_comparaisons_appariees.csv")
+L.source("expérience E1A : comparaisons appariées des méthodes")
 
 st.markdown("#### 4. Ce qui rend l'optimum difficile à atteindre (famille E1-B, GEE logistique, Holm)")
 gee = pd.DataFrame(S["E1B"])
@@ -110,7 +110,7 @@ if len(pl):
     st.caption("Contrôle placebo (exploratoire) : OP-C n'utilise pas D, donc ρ ne peut pas l'influencer par "
                "construction. OR estimés : " + " ; ".join(f"{r.probleme} {L.fr(r.OR, 2)} [{L.fr(r.OR_bas, 2)} ; "
                                                           f"{L.fr(r.OR_haut, 2)}]" for r in pl.itertuples()))
-L.source("results/v2/e1/analysis/summary.json (E1B), exploratoire_gee_par_probleme.csv")
+L.source("expérience E1B : synthèse et modèle exploratoire par problème")
 
 st.markdown("#### 5. Temps de calcul et écarts à l'optimum")
 c1, c2 = st.columns(2)
@@ -145,7 +145,7 @@ cd_txt = (f" Pour OP-CD, l'écart médian est nul pour {L.nombre(len(zero), 'mé
 L.reading(f"Le PLNE reste rapide sur toute la plage testée (maximum {L.fr(S['temps_PLNE_max'], 1)} s à n = 60) : à cette "
           "échelle, aucune heuristique n'a d'avantage pratique sur la méthode exacte. Le recuit s'approche de l'optimum "
           "(écart médian faible) sans l'atteindre toujours." + cd_txt + factor)
-L.source("results/v2/e1/analysis/temps_medians.csv, ecarts_relatifs.csv, results/v2/validation/e1_recompute_repos.json")
+L.source("expérience E1 : temps médians et écarts relatifs, recalculés de façon indépendante pour contrôle")
 
 if L.exploring():
     st.markdown("#### 6. Explorer (descriptif, sans test statistique)")

@@ -132,7 +132,7 @@ def test_carte_fond_relief_cadrage_numeros_periodes():
     carte = _carte(at)
     m = carte["layout"]["map"]
     img = [l for l in m["layers"] if l.get("sourcetype") == "image"]
-    assert img and img[0]["source"].startswith("data:image/jpeg;base64,")          # relief hors ligne par défaut
+    assert img and img[0]["source"].startswith(("data:image/webp;base64,", "data:image/jpeg;base64,"))  # relief hors ligne
     h = K.historique()[0]
     num = CH.numeros(h)
     ep = _trace(carte, "épisodes datés")

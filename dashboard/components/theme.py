@@ -55,17 +55,31 @@ CSS = f"""
 </style>
 """
 
+# Polices des graphiques = polices de la page (Streamlit : Source Sans pour le texte, Source Serif pour les titres) :
+# les figures font corps avec le texte qui les entoure.
+SANS = '"Source Sans 3", "Source Sans Pro", "Segoe UI", Helvetica, Arial, sans-serif'
+SERIF = '"Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif'
+POLICE_GRAS = SANS
+_AXE = dict(gridcolor="#EEE7D7", gridwidth=1, zeroline=False, showline=True, linecolor="#CDBF9F", linewidth=1,
+            ticks="outside", tickcolor="#CDBF9F", ticklen=4, tickfont=dict(size=12, color=TEXTE2),
+            title=dict(font=dict(size=13, color=TEXTE2), standoff=10), automargin=True)
+
 _template = go.layout.Template()
 _template.layout = go.Layout(
-    font=dict(family="Segoe UI, Helvetica, Arial, sans-serif", size=15, color=NUIT),
-    title=dict(font=dict(family="Georgia, 'Times New Roman', serif", size=19, color=NUIT), x=0.0, xanchor="left"),
+    font=dict(family=SANS, size=14, color=NUIT),
+    title=dict(font=dict(family=SERIF, size=17, color=NUIT), x=0.0, xanchor="left", xref="paper"),
     colorway=SERIES, paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="white",
-    xaxis=dict(gridcolor="#E6DDC9", zerolinecolor="#CFC2A6", linecolor="#CFC2A6", ticks="outside"),
-    yaxis=dict(gridcolor="#E6DDC9", zerolinecolor="#CFC2A6", linecolor="#CFC2A6", ticks="outside"),
-    legend=dict(bgcolor="rgba(255,255,255,0.75)", bordercolor="#D9CDB4", borderwidth=1),
-    hoverlabel=dict(bgcolor="white", font_size=14, font_family="Segoe UI, Helvetica, Arial, sans-serif"),
-    margin=dict(l=60, r=24, t=60, b=56),
+    xaxis=_AXE, yaxis=_AXE,
+    legend=dict(bgcolor="rgba(255,255,255,0.85)", borderwidth=0, font=dict(size=12, color=NUIT),
+                title=dict(font=dict(size=12, color=TEXTE2))),
+    hoverlabel=dict(bgcolor="white", bordercolor="#CDBF9F", font=dict(size=13, family=SANS, color=NUIT)),
+    margin=dict(l=56, r=20, t=56, b=50),
+    bargap=0.32, bargroupgap=0.08,
     separators=", ",  # virgule décimale, espace des milliers
 )
+# Marques : barres séparées par un liseré blanc (2 px de fond entre deux aplats) ; marqueurs jamais coupés par l'axe.
+_template.data.bar = [go.Bar(marker=dict(line=dict(width=1.5, color="white")), cliponaxis=False,
+                             textfont=dict(size=12), outsidetextfont=dict(size=12, color=NUIT))]
+_template.data.scatter = [go.Scatter(cliponaxis=False)]
 pio.templates["ro"] = _template
 pio.templates.default = "plotly_white+ro"

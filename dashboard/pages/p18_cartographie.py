@@ -62,8 +62,8 @@ L.kpi(c[3], f"{len(reseaux)}", "réseaux expérimentaux abstraits")
 L.kpi(c[4], "oui" if ctl["chronologie_croissante"] and ctl["coordonnees_valides"] else "NON",
       "chronologie et coordonnées cohérentes")
 L.reading("Le premier onglet montre **le transport de l'armée d'Alexandre** : pour chaque tronçon documenté, le trajet "
-          "le plus rapide calculé par le modèle, puis un planificateur qui recalcule la marche selon le mois, la charge "
-          "de l'armée et la neige, avec le plan de marche jour par jour. L'onglet « Carte historique » situe les épisodes "
+          "le plus rapide calculé par le modèle, puis un planificateur qui recalcule la marche selon le mois, l'unité "
+          "en marche (infanterie, bagages, cavalerie) et la neige, avec le plan de marche jour par jour. L'onglet « Carte historique » situe les épisodes "
           "rapportés par les sources, sans calcul. Les onglets suivants montrent les réseaux expérimentaux abstraits et "
           "leurs solveurs.", title="Comment lire cette page")
 
@@ -73,7 +73,8 @@ onglets = st.tabs(["Transport de l'armée d'Alexandre", "Carte historique (descr
                    "Cypher et provenance"])
 alx_tab, onglets = onglets[0], onglets[1:]
 
-ARMEE = {"Troupe en marche (30 km/j)": 30.0, "Armée chargée (20 km/j)": 20.0, "Convoi lourd (12 km/j)": 12.0}
+from src.logistics import unites as U  # noqa: E402  (unités en marche et rythmes sourcés)
+ARMEE = {U.libelle(k): U.rythme(k) for k in U.UNITES}
 MOIS_ALX = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
             "novembre", "décembre"]
 TITRES_ALX = {"A1": "A1 · Pella → Sestos (334)", "A2": "A2 · Babylone → Suse (331)",
@@ -135,7 +136,7 @@ with alx_tab:
         st.caption(AX.LEGENDE)
 
         st.markdown("#### 2. Planifier la marche de l'armée")
-        st.markdown("Choisissez un tronçon, puis le mois de départ, la charge de l'armée et la règle de neige. Sans "
+        st.markdown("Choisissez un tronçon, puis le mois de départ, l'unité en marche et la règle de neige. Sans "
                     "calcul, la carte montre la solution de référence enregistrée dans Neo4j ; **Calculer la marche** "
                     "relit le tronçon par Cypher et relance le solveur exact.")
         code = st.radio("Tronçon", list(sc_alx), format_func=lambda c: TITRES_ALX.get(c, c), horizontal=True,
@@ -145,7 +146,10 @@ with alx_tab:
             f1, f2, f3 = st.columns(3)
             mois_m = f1.select_slider("Mois de départ", options=list(range(1, 13)), value=t["mois"],
                                       format_func=lambda m: MOIS_ALX[m - 1])
-            armee = f2.radio("Charge de l'armée (références ORBIS)", list(ARMEE))
+            armee = f2.radio("Unité en marche", list(ARMEE),
+                             help="Rythmes : " + " ; ".join(f"{U.UNITES[k][0]} : {U.source(k)}" for k in U.UNITES)
+                                  + ". Pour la cavalerie, la pente est traitée comme pour la marche à pied "
+                                    "(approximation).")
             neige = f3.radio("Neige", ["la neige ralentit la marche", "les cols enneigés sont fermés"])
             etapes_m = st.toggle("Passer par les étapes documentées", value=bool(t["etapes"]), disabled=not t["etapes"])
             lancer = st.form_submit_button("Calculer la marche", type="primary")
@@ -161,7 +165,9 @@ with alx_tab:
                 r = AX.et_si(**run)
             x = r["b"] if (run["etapes"] and r["b"]) else r["a"]
             ch = x["choix"] if x else None
-            st.markdown(f"**Marche calculée** : départ en {MOIS_ALX[run['mois'] - 1]}, {run['rythme']:.0f} km/j, "
+            unite = next((k for k in U.UNITES if U.rythme(k) == run["rythme"]), None)
+            st.markdown(f"**Marche calculée** : départ en {MOIS_ALX[run['mois'] - 1]}, "
+                        f"{U.UNITES[unite][0].lower() + ' · ' if unite else ''}{run['rythme']:.0f} km/j, "
                         f"{'cols enneigés fermés' if run['fermetures'] else 'la neige ralentit'}.")
             if ch is None:
                 st.warning("Aucun trajet possible dans l'horizon du tronçon avec ces réglages (par exemple des cols "
@@ -330,8 +336,9 @@ with onglets[0]:
                                 format_func=COUCHES.get, key="couches", placeholder="choisir des couches")
     fond = r1[1].selectbox("fond de carte", list(C.FONDS), index=list(C.FONDS).index(qget("fond", "")) if qget("fond", "")
                            in C.FONDS else 0, key="fond",
-                           help="Les fonds « hors ligne » viennent de Natural Earth (domaine public) et ne demandent pas "
-                                "Internet ; Carto et OpenTopoMap sont des tuiles en ligne.")
+                           help="Les fonds « hors ligne » (relief GMTED2010, côtes et fleuves Natural Earth, domaine public) "
+                                "sont rendus pour le cadre de la carte et ne demandent pas Internet ; Carto et OpenTopoMap "
+                                "sont des tuiles en ligne.")
     annee_max = r1[2].select_slider("chronologie : épisodes jusqu'à", list(range(334, 322, -1)), qget("annee", 323, int),
                                     format_func=lambda a: f"{a} av. J.-C.", key="annee_max",
                                     help="Faire avancer le curseur pour dérouler la campagne année par année.")
@@ -363,7 +370,7 @@ with onglets[0]:
                routes=set(rsel or []), regions=set(rg) or None, mois=mois, fond=fond, etiquettes=etiq, cadrage=cadrer,
                hauteur=900 if grande else 700)
     if C.FONDS[fond] in ("ombre", "couleur") and CH.fond_image("relief_ombre") is None:
-        st.warning("Fond de relief non construit : `python tools/build_fond_carte.py`. Fond « sans relief » utilisé.")
+        st.warning("Fond de relief indisponible : fond « sans relief » utilisé.")
     ev_vis = C.episodes_affiches(H, G["regions"], opt)
     # Correctif D-08 : la figure ne dépend PAS de la sélection ; si elle changeait à chaque clic, Streamlit
     # réinitialiserait la sélection et le clic suivant serait perdu. La sélection est montrée dans la fiche.
@@ -741,12 +748,13 @@ with onglets[5]:
     st.dataframe(pd.DataFrame([dict(étape=a, état=b, détail=c_, durée_ms=round(1000 * t, 1)) for a, b, c_, t in etapes]),
                  hide_index=True, width="stretch")
     man = {m["net_id"]: m for m in nw.manifeste()}
-    st.markdown(f"Provenance du réseau {net_id} : fichier `{man[net_id]['fichier']}` (SHA-256 `{man[net_id]['sha256'][:16]}…`), "
+    st.markdown(f"Provenance du réseau {net_id} : version de référence d'empreinte SHA-256 `{man[net_id]['sha256'][:16]}…`, "
                 f"{mes['source']}. Contraintes : " + ("; ".join(f"{x['c_id']} ({x['type']})" for x in d["contraintes"]) or "aucune") + ".")
     st.markdown("Provenance historique : lieux Pleiades (lien de chaque fiche), observations rattachées à leur passage "
                 "(citation), climat NASA POWER 2001–2025 (moyenne des maxima journaliers) et écart ERA5, hydrographie "
-                "Natural Earth et AWMC. Fonds hors ligne : relief ombré SR_50M et teintes hypsométriques HYP_50M_SR_W de "
-                "Natural Earth (domaine public), reprojetés en Web Mercator par `tools/build_fond_carte.py` ; noms des mers, "
+                "Natural Earth et AWMC. Fonds hors ligne : relief GMTED2010 (USGS/NGA, domaine public), ombré et teinté selon "
+                "l'altitude, côtes, lacs et fleuves Natural Earth 1:10 m (domaine public), rendus pour le cadre de chaque carte "
+                "en projection Web Mercator ; noms des mers, "
                 "reliefs et fleuves Natural Earth (name_fr), régions antiques AWMC (ODbL). Fonds en ligne : Carto (CARTO, "
                 "© OpenStreetMap) et OpenTopoMap (CC-BY-SA).")
 L.limits("Carte historique : descriptive. Les segments sont des droites schématiques entre lieux attestés, jamais un "

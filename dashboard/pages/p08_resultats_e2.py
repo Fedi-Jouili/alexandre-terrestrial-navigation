@@ -72,7 +72,7 @@ L.reading(f"Plus il y a d'alternatives, plus un chemin pris au hasard a de chanc
           f"taille fixe, H2a′). Mais contre un voyageur qui avance au hasard (R2), α reste élevé : différence moyenne "
           f"α_R1 − α_R2 = {L.fr(E['H2b']['diff_moyenne'], 3)} (H2b {h2b}). Les chemins courts sont souvent efficaces, "
           "car deux critères sur trois (D et C) croissent avec la longueur.")
-L.source("results/v2/e2/analysis/instances_flat.csv (1 point par instance), summary.json (E2A)")
+L.source("expérience E2A : une valeur par instance et synthèse")
 
 st.markdown("#### 3. Les tests séparent-ils les décideurs ?")
 LR = S["LR_I0_principal"]
@@ -112,7 +112,7 @@ L.reading(f"**Contre R1**, un chemin efficace est un indice modeste (LR médian 
 if L.exploring():
     st.dataframe(lr.style.format({"LR_médian": "{:.2f}", "LR_sup_3": "{:.1%}", "LR_sup_20": "{:.1%}"}),
                  hide_index=True, width="stretch")
-L.source("results/v2/e2/analysis/summary.json (LR_I0_principal, H2c, H2d) — bloc principal, "
+L.source("synthèse de l'expérience E2 (LR_I0_principal, H2c, H2d) — bloc principal, "
          f"{L.fr(LR['T-PE_OWS_vs_R1']['N'], 0)} instances")
 
 st.markdown("#### 4. Que révèle un choix sur les préférences ?")
@@ -141,7 +141,7 @@ L.reading(f"{L.pct(dims['vide'] / tot)} des chemins efficaces ne sont optimaux p
           f"compatible : elle révèle peu des préférences. Il faut **{S['C_D_k_star_aire_le_10pct']} décisions "
           "indépendantes** de mêmes préférences pour descendre sous 10 % (C-D). Plusieurs décisions permettent aussi de "
           "repérer un décideur incohérent avec toute somme pondérée — à condition qu'elles soient indépendantes.")
-L.source("summary.json (aire_mediane_k1, dimensions), decisions_multiples.csv")
+L.source("synthèse de l'expérience E2 (aire médiane, dimensions) et décisions multiples")
 
 st.markdown("#### 5. Démonstration : plusieurs décisions d'un même décideur")
 st.caption("Graphes abstraits ; le même décideur (mêmes poids) choisit dans chacune des situations. La région "
@@ -181,7 +181,7 @@ L.md_table([
 try:
     a7 = D.csv("e2_a7", required=("cle", "avant", "apres"))
     st.caption(f"Correction A7 (chemins « jumeaux ») : {len(a7)} valeurs du résumé modifiées, conclusions inchangées "
-               "(détail : results/v2/e2/correction_A7/).")
+               "(détail conservé avec les résultats de l'expérience).")
 except D.DataUnavailable:
     pass
 L.limits(f"Graphes de {inst.n.min()} à {inst.n.max()} sommets (énumération exacte) ; décideurs simulés ; les seuils (5 %, 80 %, LR 3, 10 %) "

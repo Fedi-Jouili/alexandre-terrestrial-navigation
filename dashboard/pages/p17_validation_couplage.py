@@ -29,10 +29,10 @@ except D.DataUnavailable as e:
 
 A, Bc = S_["abc"], S_["banc"]
 st.markdown("#### 1. Expérience A/B/C : ce que le graphe apporte à la décision")
-L.md_table([dict(configuration="A", solveur_reçoit="topologie, distances, véhicule, ressources ; SANS contraintes saisonnières",
+L.md_table([dict(configuration="A", **{"le solveur reçoit": "topologie, distances, colonne en marche (rythme), ressources ; SANS contraintes saisonnières"},
                  source="fichiers JSON"),
-            dict(configuration="B", solveur_reçoit="toutes les informations", source="fichiers JSON"),
-            dict(configuration="C", solveur_reçoit="toutes les informations", source="Neo4j (Cypher)")])
+            dict(configuration="B", **{"le solveur reçoit": "toutes les informations"}, source="fichiers JSON"),
+            dict(configuration="C", **{"le solveur reçoit": "toutes les informations"}, source="Neo4j (Cypher)")])
 c = st.columns(4)
 L.kpi(c[0], f"{A['solutions_B_egales_C']}/{A['cas']}", "cas où B et C donnent la même solution (même solveur, mêmes données)")
 L.kpi(c[1], f"{A['A_irrealisables']}/{A['A_faisables_annonces']}", "plans A irréalisables une fois rejoués sous les vraies contraintes")
@@ -57,10 +57,10 @@ L.reading(
     f"par mois) ; les autres partent tous en janvier ({hp.get('1', '?')}), aucun en avril, juillet ou octobre. "
     "**Effet du support (B contre C)** : avec les mêmes informations, Neo4j donne exactement les "
     f"mêmes données et les mêmes solutions ({A['solutions_B_egales_C']}/{A['cas']}) ; il ne change pas l'optimum et "
-    "l'extraction est plus lente. Son apport est ailleurs : contraintes typées et reliées aux arcs et au véhicule, "
+    "l'extraction est plus lente. Son apport est ailleurs : contraintes typées et reliées aux arcs et à la colonne en marche, "
     "provenance interrogeable, mise à jour sans modifier le code.", title="Lecture")
 L.limits("Neo4j n'est pas un solveur : il fournit des données. Les configurations A, B et C utilisent le même solveur. "
-         "Protocole figé : experiments/PROTOCOL_couplage_ABC.md (empreinte SHA-256 vérifiée avant le calcul). "
+         "Protocole figé avant le calcul (empreinte SHA-256 vérifiée). "
          f"Contrôle PLNE sur B : {A['etiquetage_egal_plne']} accords sur {A['plne_conclus']} cas conclus "
          f"({A['plne_optimal']} optimums, {A['plne_infaisable_prouve']} infaisabilités prouvées) ; "
          f"{A['plne_limite_atteinte']} cas non conclus dans la limite de 120 s, rapportés tels quels.")

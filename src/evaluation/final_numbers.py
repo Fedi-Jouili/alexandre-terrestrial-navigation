@@ -150,6 +150,13 @@ def compute() -> dict:
     add("dyn_ok", sum(bool(v) for v in Dy["controles"].values()), "contrôles", len(Dy["controles"]),
         "mise à jour dynamique NET-DYN", "modification → Cypher → solveur → restauration", "results/final/dynamique.json",
         "confirmatoire", "", "réseau isolé")
+    add("dyn_total", len(Dy["controles"]), "contrôles", None, "mise à jour dynamique NET-DYN : contrôles prévus", "",
+        "results/final/dynamique.json", "confirmatoire", "", "")
+    arrivees = {e: j for e, j, _ in Dy["arrivees"]}
+    for cle, etape in (("dyn_avant_j", "avant"), ("dyn_ferme_j", "après modification"),
+                       ("dyn_restaure_j", "après restauration")):
+        add(cle, arrivees[etape], "jours", None, f"NET-DYN, arrivée {etape}", "fermeture saisie dans Neo4j, relue par Cypher",
+            "results/final/summary.json", "confirmatoire", "", "réseau isolé")
     add("bench_cases", Bc["rcspp_cas"], "cas", None, "banc complémentaire RCSPP (6 à 22 nœuds)", "protocole figé",
         "results/final/banc_rcspp.csv", "confirmatoire", "", "")
     add("bench_feasible", Bc["rcspp_faisables"], "cas", Bc["rcspp_cas"], "cas faisables", "", "results/final/banc_rcspp.csv", "confirmatoire", "", "")
@@ -331,11 +338,72 @@ def compute() -> dict:
     for k,x,unit in (("budget_T",p50["T"],"j"),("budget_E",p50["E"]/100,"j"),("budget_wait",p50["attente"],"j")):
         indicateur(k,x,unit,"S1 juillet sous plafond de 50 j secs","S1/resultats.json")
     alexandre(add)
+    campagne(add)
     add("tests_passed", p, "tests", None, "suite complète", "python -m pytest tests dashboard/tests", "results/final/evidence/pytest_final.log",
         "exécuté", "", "des tests verts n'excluent pas toute erreur")
     add("tests_failed", f, "tests", None, "suite complète", "", "results/final/evidence/pytest_final.log", "exécuté", "", "")
     add("tests_skipped", sk, "tests", None, "suite complète", "", "results/final/evidence/pytest_final.log", "exécuté", "", "")
+    add("tests_total", None if p is None else p + f + sk, "tests", None, "suite complète", "",
+        "results/final/evidence/pytest_final.log", "exécuté", "", "")
     return K
+
+
+def campagne(add) -> None:
+    """Toute la campagne, ordre des villes (exploratoire) : results/alexandre/campagne/synthese.json, écrit par
+    tools/build_campagne.py (chaîne Neo4j → Cypher → solveur exact → Neo4j). Rythme de référence : 30 km/j."""
+    src = "results/alexandre/campagne/synthese.json"
+    S = _js(src)
+    r = S["rythmes"]["30"]
+    st = "exploratoire (conditionnel au modèle)"
+    n_lieux = round((1 + (1 + 4 * S["construction"]["corridors"]) ** 0.5) / 2)     # graphe complet : n(n − 1) corridors
+    ph = r["phases"]
+    var = [k for k, v in ph.items() if v["n_ordres"] > 1]
+    opt = [k for k in var if v_ok(ph[k])]
+    lb = r["libre"]
+    add("camp_etapes", S["import"]["via"], "étapes", None, "ordre documenté d'Ilion (334) à Babylone (323)",
+        "Babylone deux fois (331 et 323)", src, st, "", "")
+    add("camp_lieux", n_lieux, "lieux", None, "lieux distincts de la campagne", "épisodes Neo4j et villes nommées par Arrien",
+        src, st, "", "Malles, Hyphase et Pura : points de peuple, de fleuve ou de région")
+    add("camp_villes", len(lb["optimum"]) - 2, "villes", None, "villes de l'ordre libre", "batailles et Hyphase retirées",
+        src, st, "", "")
+    add("camp_traj_j", round(r["trajectoire_documentee"]), "jours", None, "trajectoire documentée, 30 km/j",
+        "plus courts chemins sur le relief continu", src, st, "", "sièges et séjours non comptés")
+    add("camp_traj_km", round(r["km"]["documente"]), "km", None, "trajectoire documentée", "", src, st, "", "")
+    add("camp_phases_j", round(r["par_phases"]), "jours", None, "meilleur ordre, bornes imposées respectées",
+        "énumération exacte par phase", src, st, "", "")
+    prix = r["trajectoire_documentee"] - r["par_phases"]
+    add("camp_prix_j", round(prix), "jours", None, "marche en plus pour l'ordre suivi", "", src, st, "", "")
+    add("camp_prix_pct", round(100 * prix / r["par_phases"], 1), "%", None, "marche en plus pour l'ordre suivi", "", src,
+        st, "", "")
+    add("camp_libre_doc_j", round(lb["cout_documente"]), "jours", None, "mêmes villes dans l'ordre suivi", "", src, st,
+        "", "")
+    add("camp_libre_opt_j", round(lb["cout_optimum"]), "jours", None, "meilleur ordre sans contrainte (borne)",
+        "PLNE exacte, coupes de Dantzig, Fulkerson et Johnson", src, st, "", "ignore ennemis, chronologie et saisons")
+    add("camp_libre_gain_j", round(lb["ecart"]), "jours", None, "gain de la borne sur l'ordre suivi", "", src, st, "", "")
+    add("camp_libre_gain_pct", round(lb["ecart_pct"], 1), "%", None, "gain de la borne sur l'ordre suivi", "", src, st,
+        "", "")
+    add("camp_libre_km", round(r["km"]["libre_optimum"]), "km", None, "meilleur ordre sans contrainte", "", src, st, "", "")
+    add("camp_inverse_j", round(lb["boucle_inverse"]["cout"] - lb["cout_optimum"], 1), "jour", None,
+        "même boucle dans l'autre sens", "", src, st, "le sens de la boucle est indifférent", "")
+    add("camp_p4_rang", ph["P4"]["rang"], "rang", ph["P4"]["n_ordres"], "Haute-Asie (330–326) : rang de l'ordre suivi",
+        "énumération de tous les ordres", src, st, "", "")
+    add("camp_p4_ordres", ph["P4"]["n_ordres"], "ordres", None, "Haute-Asie : ordres possibles des 9 villes", "", src,
+        st, "", "")
+    add("camp_p4_ecart_j", round(ph["P4"]["ecart"], 1), "jours", None, "Haute-Asie : écart au meilleur ordre", "", src, st,
+        "double traversée de l'Hindou Kouch", "")
+    add("camp_phases_opt", len(opt), "phases", len(var), "phases où l'ordre pouvait varier, ordre suivi optimal à 0,1 %",
+        "", src, st, "", "")
+    add("camp_phases_var", len(var), "phases", None, "phases où l'ordre des villes pouvait varier", "", src, st, "", "")
+    add("camp_res_max", round(max(abs(x["ecart_pct"]) for x in S["controle_resolution"]), 1), "%", None,
+        "écart entre mailles de 1′ et de 2′ (sept paires)", "", src, "contrôle", "", "")
+    sd = S["sensibilite_deserts"]
+    add("camp_desert_meme", sum(p["meme_optimum"] for p in sd["phases"]), "phases", len(sd["phases"]),
+        "sensibilité : déserts deux fois plus lents, même meilleur ordre", "", src, "contrôle", "", "")
+
+
+def v_ok(p: dict) -> bool:
+    """Ordre suivi optimal à 0,1 % près (égalité pratique)."""
+    return p["ecart"] <= max(0.001 * p["cout_optimum"], 1e-9)
 
 
 def alexandre(add) -> None:

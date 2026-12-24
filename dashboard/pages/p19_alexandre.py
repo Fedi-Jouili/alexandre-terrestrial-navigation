@@ -55,17 +55,62 @@ PRESETS = {
 }
 
 L.page_header("Les choix d'Alexandre face au modèle",
-              "Quatre tronçons documentés de la campagne comparés à l'optimum calculé par le modèle de recherche "
-              "opérationnelle", natures=("historique", "exploratoire"),
-              question="Alexandre a-t-il choisi le meilleur trajet, selon le modèle ?")
+              "Toute la campagne, puis quatre tronçons documentés, comparés à l'optimum calculé par le modèle de "
+              "recherche opérationnelle", natures=("historique", "exploratoire"),
+              question="Alexandre a-t-il choisi le meilleur ordre des villes et le meilleur trajet, selon le modèle ?")
+
+def _campagne() -> None:
+    """Toute la campagne en résumé : ordre suivi contre meilleur ordre des mêmes villes (analyse complète sur la page
+    « Toute la campagne »). Lecture Cypher des solutions précalculées."""
+    from dashboard.components.alexandre import carte_campagne
+    from dashboard.services import campagne as SC
+    try:
+        lx, sol = SC.ordre(), SC.solutions(A.RYTHME_REFERENCE)
+    except RuntimeError as e:
+        L.unavailable("Toute la campagne", e)
+        return
+    traj, opt = sol[("trajectoire", "documente")], sol[("phases", "optimum")]
+    lib_doc, lib = sol[("libre", "documente")], sol[("libre", "optimum")]
+    p4 = sol[("P4", "optimum")]
+    st.markdown("### Toute la campagne : l'ordre des villes")
+    st.markdown("Les tronçons, plus bas, valident le modèle là où une source antique donne la durée. Pour toute la "
+                "campagne, la question est l'**ordre des villes** : les mêmes villes, prises dans un autre ordre, "
+                "auraient-elles demandé moins de marche ? Les batailles restent là où l'adversaire les a imposées.")
+    k = st.columns(3)
+    L.kpi(k[0], f"{L.fr(traj['days'], 0)} j",
+          f"trajectoire documentée d'Ilion à Babylone, 334–323 ({L.fr(traj['km'], 0)} km, 30 km/j)")
+    L.kpi(k[1], f"{L.fr(opt['days'], 0)} j", "meilleur ordre des mêmes villes, batailles imposées respectées")
+    L.kpi(k[2], f"{L.fr(lib['days'], 0)} j", "meilleur ordre sans aucune contrainte (borne théorique)")
+    pts = [dict(ordre=i + 1, nom=r["nom"], role=r["role"], annee=r["annee"], lon=r["lon"], lat=r["lat"],
+                approximatif=r.get("approximatif")) for i, r in enumerate(lx)]
+    st.plotly_chart(carte_campagne(pts, [("ordre documenté (chemin du modèle entre deux lieux)",
+                                          SC.trace(tuple(traj["legs"])), COUL["c"], 3),
+                                         ("meilleur ordre, batailles imposées respectées",
+                                          SC.trace(tuple(opt["legs"])), COUL["a"], 5)], hauteur=500),
+                    width="stretch", key="alx_campagne")
+    ecart = traj["days"] - opt["days"]
+    ou = ("presque tout en Haute-Asie (330–326)" if p4["gap_days"] >= 0.9 * ecart else
+          f"dont {L.fr(p4['gap_days'], 0)} en Haute-Asie (330–326)")
+    st.caption(f"Sous les hypothèses du modèle (relief continu, hors route, sans saison ni ennemi), l'ordre suivi "
+               f"coûte {L.fr(ecart, 0)} jours de marche de plus que le meilleur ordre qui respecte les batailles "
+               f"imposées (+{L.fr(100 * ecart / opt['days'], 1)} %), {ou}, où l'Hindou Kouch est franchi deux "
+               "fois. Sans aucune contrainte, l'écart pour les mêmes "
+               f"villes monte à {L.fr(lib_doc['days'] - lib['days'], 0)} jours ({L.fr(lib['gap_pct'], 1)} %). "
+               "Numéros : rang dans l'ordre documenté. Analyse complète, phase par phase : "
+               "[toute la campagne](/ordre-conquetes).")
+
 
 L.reading(
+    "En haut, **toute la campagne** : l'ordre dans lequel Alexandre a pris les villes, comparé au meilleur ordre des "
+    "mêmes villes. Plus bas, **quatre tronçons** dont une source antique donne la durée, avec trois solutions. "
     "**(a) Optimum physique** : le trajet le plus rapide entre les deux lieux, calculé sur le réseau (relief, "
     "fleuves, neige, mois secs). **(b) Optimum par les étapes documentées** : le même calcul, en passant "
     "obligatoirement par les lieux que la source nomme. **(c) Trajet documenté** : la durée rapportée par la source "
     "antique ; son tracé exact n'est pas connu. Le verdict vaut **sous les hypothèses du modèle** : rythme de "
     "référence de 30 km/j (Scheidel 2015), climat moderne, réseau reconstitué. Il ne juge pas les objectifs "
     "militaires ou politiques, que le modèle ignore.", title="Comment lire cette page")
+_campagne()
+st.markdown("### Quatre tronçons documentés : le trajet et la durée")
 
 try:
     sc = S.scenarios()
@@ -205,8 +250,8 @@ traces = [("(a) optimum physique", coords["a"], COUL["a"], 6)]
 if b:
     traces.append(("(b) par les étapes documentées", coords["b"], COUL["b"], 3))
 st.plotly_chart(carte(traces), width="stretch", key="alx_carte")
-L.source("itinéraires calculés à partir de Neo4j (GEO_STEP, GeoSegment) ; lieux Pleiades ; fond de relief Natural "
-         "Earth. Les tracés (a) et (b) sont des simulations du modèle, pas des routes attestées.")
+L.source("itinéraires calculés à partir de Neo4j (GEO_STEP, GeoSegment) ; lieux Pleiades ; relief GMTED2010, côtes "
+         "et fleuves Natural Earth. Les tracés (a) et (b) sont des simulations du modèle, pas des routes attestées.")
 
 
 def ligne(nom, x, jours_doc=None):
@@ -380,6 +425,6 @@ elif run:
     st.caption("La dernière simulation concerne un autre tronçon : relancez-la ici.")
 
 st.markdown("---")
-st.markdown("**Pour aller plus loin (étude complémentaire)** : [l'ordre des conquêtes et le prix du détour côtier]"
-            "(/ordre-conquetes). Les villes prises l'ont-elles été dans le meilleur ordre ? Que coûtait la campagne par "
-            "Tyr et l'Égypte ?")
+st.markdown("**Pour aller plus loin** : [toute la campagne, phase par phase, et le prix du détour côtier]"
+            "(/ordre-conquetes). Dans quel ordre fallait-il prendre les villes pour marcher le moins ? Que coûtait la "
+            "campagne par Tyr et l'Égypte ?")

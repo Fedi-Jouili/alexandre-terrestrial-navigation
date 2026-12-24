@@ -65,9 +65,9 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 | climate_alerts | 152 | mois-points | alertes chaleur, neige, pluie, altitude | seuils déclarés | `Data/processed/climate_alerts.csv` | vérifié | — | — |
 | heat_alerts | 116 | mois-points | alertes chaleur (≥ 35 °C) | moyenne des maxima journaliers | `Data/processed/climate_alerts.csv` | vérifié | — | le maximum absolu aurait donné 274 |
 | tmax_gap | 9,0 | °C | écart maximum absolu − moyenne des maxima journaliers | moyenne sur 516 mois-points | `Data/processed/climate_monthly.csv` | vérifié | justifie la correction de variable | — |
-| neo4j_nodes | 116 840 | nœuds | graphe Neo4j complet | MATCH (n) RETURN count(n) | `neo4j/validation/validation_report.json` | vérifié | — | — |
-| neo4j_rels | 398 555 | relations | graphe Neo4j complet | MATCH ()-[r]->() RETURN count(r) | `neo4j/validation/validation_report.json` | vérifié | — | — |
-| neo4j_exp_nodes | 701/116840 | nœuds | réseaux expérimentaux (Network, Net*) | comptes par étiquette | `neo4j/validation/validation_report.json` | vérifié | espace expérimental séparé de l'historique | — |
+| neo4j_nodes | 117 852 | nœuds | graphe Neo4j complet | MATCH (n) RETURN count(n) | `neo4j/validation/validation_report.json` | vérifié | — | — |
+| neo4j_rels | 400 550 | relations | graphe Neo4j complet | MATCH ()-[r]->() RETURN count(r) | `neo4j/validation/validation_report.json` | vérifié | — | — |
+| neo4j_exp_nodes | 701/117852 | nœuds | réseaux expérimentaux (Network, Net*) | comptes par étiquette | `neo4j/validation/validation_report.json` | vérifié | espace expérimental séparé de l'historique | — |
 | neo4j_checks_ok | 18/18 | contrôles | validation avec réimport | tools/neo4j_validate.py --reimport | `neo4j/validation/validation_report.json` | vérifié | comptes base = fichiers, provenance, idempotence, séparation | — |
 | cypher_queries | 35 | requêtes | catalogue documenté | src/graphs/queries.py | `src/graphs/queries.py` | exécutées par la validation | — | — |
 | networks | 19 | réseaux | réseaux expérimentaux abstraits | définitions + JSON + Neo4j | `Data/experimental/networks/manifest.json` | vérifié | — | aucun lieu réel |
@@ -90,6 +90,10 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 | abc_a_food | 4/11 | plans | plans A irréalisables comptant des jours sans vivres | rejeu | `results/final/abc.csv` | confirmatoire | — | — |
 | abc_b_infeasible_a_feasible | 4/76 | cas | cas où B prouve l'infaisabilité alors que A annonce un plan |  | `results/final/abc.csv` | confirmatoire | — | — |
 | dyn_ok | 7/7 | contrôles | mise à jour dynamique NET-DYN | modification → Cypher → solveur → restauration | `results/final/dynamique.json` | confirmatoire | — | réseau isolé |
+| dyn_total | 7 | contrôles | mise à jour dynamique NET-DYN : contrôles prévus |  | `results/final/dynamique.json` | confirmatoire | — | — |
+| dyn_avant_j | 6 | jours | NET-DYN, arrivée avant | fermeture saisie dans Neo4j, relue par Cypher | `results/final/summary.json` | confirmatoire | — | réseau isolé |
+| dyn_ferme_j | 10 | jours | NET-DYN, arrivée après modification | fermeture saisie dans Neo4j, relue par Cypher | `results/final/summary.json` | confirmatoire | — | réseau isolé |
+| dyn_restaure_j | 6 | jours | NET-DYN, arrivée après restauration | fermeture saisie dans Neo4j, relue par Cypher | `results/final/summary.json` | confirmatoire | — | réseau isolé |
 | bench_cases | 100 | cas | banc complémentaire RCSPP (6 à 22 nœuds) | protocole figé | `results/final/banc_rcspp.csv` | confirmatoire | — | — |
 | bench_feasible | 92/100 | cas | cas faisables |  | `results/final/banc_rcspp.csv` | confirmatoire | — | — |
 | bench_lab_milp | 83/83 | cas | étiquetage = PLNE, cas conclus par la PLNE | comparaison (arrivée, déficit) ou infaisabilité prouvée | `results/final/banc_rcspp.csv` | confirmatoire | — | — |
@@ -312,16 +316,39 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 | alx_solutions | 89 | solutions | solutions réécrites dans Neo4j (GeoSolution ALX-) |  | `results/alexandre/synthese.json` | vérifié | — | — |
 | alx_equiv_ok | 144/144 | cas | solveur vectorisé = programmation dynamique de référence | mêmes points, itinéraires, départs et attentes | `results/alexandre/evidence/equivalence_front_couches_20261223.log` | vérifié | — | — |
 | alx_equiv_speedup | 19 | fois | accélération du solveur vectorisé | temps cumulé des 144 cas | `results/alexandre/evidence/equivalence_front_couches_20261223.log` | mesuré | — | dépend de la machine |
-| tests_passed | 525 | tests | suite complète | python -m pytest tests dashboard/tests | `results/final/evidence/pytest_final.log` | exécuté | — | des tests verts n'excluent pas toute erreur |
+| camp_etapes | 32 | étapes | ordre documenté d'Ilion (334) à Babylone (323) | Babylone deux fois (331 et 323) | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_lieux | 31 | lieux | lieux distincts de la campagne | épisodes Neo4j et villes nommées par Arrien | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | Malles, Hyphase et Pura : points de peuple, de fleuve ou de région |
+| camp_villes | 25 | villes | villes de l'ordre libre | batailles et Hyphase retirées | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_traj_j | 603 | jours | trajectoire documentée, 30 km/j | plus courts chemins sur le relief continu | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | sièges et séjours non comptés |
+| camp_traj_km | 14 240 | km | trajectoire documentée |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_phases_j | 587 | jours | meilleur ordre, bornes imposées respectées | énumération exacte par phase | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_prix_j | 16 | jours | marche en plus pour l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_prix_pct | 2,7 | % | marche en plus pour l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_libre_doc_j | 569 | jours | mêmes villes dans l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_libre_opt_j | 503 | jours | meilleur ordre sans contrainte (borne) | PLNE exacte, coupes de Dantzig, Fulkerson et Johnson | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | ignore ennemis, chronologie et saisons |
+| camp_libre_gain_j | 66 | jours | gain de la borne sur l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_libre_gain_pct | 13,1 | % | gain de la borne sur l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_libre_km | 11 883 | km | meilleur ordre sans contrainte |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_inverse_j | 0,1 | jour | même boucle dans l'autre sens |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | le sens de la boucle est indifférent | — |
+| camp_p4_rang | 28/362880 | rang | Haute-Asie (330–326) : rang de l'ordre suivi | énumération de tous les ordres | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_p4_ordres | 362 880 | ordres | Haute-Asie : ordres possibles des 9 villes |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_p4_ecart_j | 15,6 | jours | Haute-Asie : écart au meilleur ordre |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | double traversée de l'Hindou Kouch | — |
+| camp_phases_opt | 4/5 | phases | phases où l'ordre pouvait varier, ordre suivi optimal à 0,1 % |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_phases_var | 5 | phases | phases où l'ordre des villes pouvait varier |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_res_max | 1,8 | % | écart entre mailles de 1′ et de 2′ (sept paires) |  | `results/alexandre/campagne/synthese.json` | contrôle | — | — |
+| camp_desert_meme | 6/6 | phases | sensibilité : déserts deux fois plus lents, même meilleur ordre |  | `results/alexandre/campagne/synthese.json` | contrôle | — | — |
+| tests_passed | 571 | tests | suite complète | python -m pytest tests dashboard/tests | `results/final/evidence/pytest_final.log` | exécuté | — | des tests verts n'excluent pas toute erreur |
 | tests_failed | 0 | tests | suite complète |  | `results/final/evidence/pytest_final.log` | exécuté | — | — |
 | tests_skipped | 0 | tests | suite complète |  | `results/final/evidence/pytest_final.log` | exécuté | — | — |
+| tests_total | 571 | tests | suite complète |  | `results/final/evidence/pytest_final.log` | exécuté | — | — |
 
 ## 6. Structure recommandée (A1 paysage, 841 × 594 mm, trois colonnes, fond blanc ou ivoire)
-Le poster livré (`poster.pdf`) suit l'ordre : correspondance du sujet maritime (Ship, Port, Route/Leg, WeatherZone,
-Regulation → étiquettes Neo4j), chaîne Neo4j → Cypher → solveur → Neo4j, optimisation exacte, transport de l'armée
-selon sa charge ;
-au centre, les choix d'Alexandre (`figures/alexandre/alexandre_troncons.png` et tableau) ; à droite, les deux
-résultats (`figures/alexandre/alexandre_neige.png`, `figures/alexandre/alexandre_pareto.png`).
+Le poster livré (`poster.pdf`) suit l'ordre : en-tête, bandeau de six chiffres clés et chaîne fonctionnelle
+(Neo4j → Cypher → Python → solveurs → Streamlit) ; à gauche, problématique et données, graphe de connaissances
+(`figures/neo4j/schema_experimental.png`) et validation numérique ; au centre, les modèles M1 à M4
+(`figures/modeles/v3_abstrait_M1_reseau_front.png`) et la mise à jour dynamique ; à droite, toute la campagne
+(`figures/alexandre/campagne_ordre.png`, légende, verdict, trois chiffres) et le tableau de bord
+(`figures/dashboard/tableau_de_bord_campagne.png`) ; en bas, conclusion et références.
 Autre organisation possible :
 1. **Problématique**, avec la chaîne de preuve en bandeau (`figures/couplage/couplage.png`).
 2. **Données et contraintes** : sources vérifiées, climat moderne déclaré, contraintes physiques adaptant la

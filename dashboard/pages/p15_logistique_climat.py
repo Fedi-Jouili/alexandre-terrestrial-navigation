@@ -119,7 +119,7 @@ L.reading(note, title="Normales et sources")
 L.limits("**Correctif du 2026-12-13** : la variable T2M_MAX de la climatologie POWER est le maximum absolu de "
          "2001–2025, et T2M_MAX_AVG la moyenne des maxima mensuels. Les températures affichées sont les moyennes des "
          "maxima JOURNALIERS, recalculées sur les séries journalières. Les alertes chaleur sont passées de 274 à 116 "
-         "mois-points (voir experiments/PROTOCOL_v3_ecarts.md).")
+         "mois-points (écart déclaré au protocole).")
 
 # ------------------------------------------------------------------------------------------ 4. cohérence rétrospective
 st.markdown("#### 4. Durées rapportées par les sources et simple calcul distance / vitesse (rétrospectif)")

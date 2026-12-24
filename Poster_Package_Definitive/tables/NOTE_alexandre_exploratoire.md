@@ -101,3 +101,54 @@ Le verdict reste conditionnel : le modèle chiffre un prix, pas la valeur d'un c
 
 **Résultats :** `results/alexandre/synthese.json`. Les chiffres du poster et de son dossier en sont tirés par
 `src/evaluation/final_numbers.py`.
+
+## Toute la campagne : ordre des villes et chemin optimal (ajout du 23/12/2026)
+
+Demande de l'utilisateur (23/12/2026) : un chemin optimal pour toute la trajectoire, avec l'ordre optimal des villes,
+et non plus seulement des optimums par tronçon.
+
+**Pourquoi les tronçons ne suffisaient pas.** Un tronçon valide le modèle là où une source donne la durée. À ordre
+des villes fixé, le meilleur chemin de toute la campagne est la suite des meilleurs chemins entre villes consécutives
+(principe d'optimalité de Bellman, saison fixée) : découper ne perd rien. La question d'ensemble est l'ordre des villes,
+un problème de voyageur de commerce. Les réseaux de lieux attestés ne couvrent pas l'est (rien entre Ecbatane et
+l'Hindou Kouch, rien au Pendjab).
+
+**Modèle de déplacement.** Relief continu de toute la zone (23–79° E, 21–44° N), mailles de 2′, avec les règles des
+corridors hypothétiques des réseaux (`src/geonet/relief`, importé sans modification) : Tobler sur GMTED2010, mers et
+lacs infranchissables, 3 h par entrée dans une maille de grand fleuve, hors route partout (φ_h = 0,8), 7 h par jour.
+Une seule différence, déclarée et testée : le tracé des fleuves est fermé (4-connexe). Sans cette fermeture, un pas en
+diagonale traversait le fleuve sans payer le gué (aucun gué compté entre Babylone et Suse, Tigre compris).
+
+**Lieux.** 32 étapes (31 lieux, Babylone deux fois) dans l'ordre documenté des premières visites : épisodes datés de
+Neo4j, et seize lieux nommés par Arrien (III.19 à VII.8), chaque extrait vérifié mot pour mot dans la traduction
+téléchargée (`TravelObservation` CX…). Emplacements approximatifs déclarés : Hyphase (point du fleuve), Malles (point
+du peuple), Pura (point de région), Patala, Artacoana et Ora (identifications). Hydaspe : Nicée, fondée « où la bataille
+eut lieu » (Arr. V.19).
+
+**Problème d'ordre.** Chemin hamiltonien de coût minimal, d'Ilion à Babylone (323), coûts asymétriques :
+
+- ordre libre : 25 villes, batailles et Hyphase retirées ; programme linéaire en nombres entiers exact (PuLP et HiGHS,
+  écart d'optimalité nul, coupes de Dantzig, Fulkerson et Johnson) ; contrôle par recherche locale ;
+- par phases : bornes imposées (Issos, Gaugamèles, Ecbatane où Darius s'est replié, Hydaspe, Hyphase) ; énumération
+  exacte de tous les ordres (au plus 9 villes, 362 880 ordres), d'où le rang de l'ordre suivi.
+
+**Résultats (30 km/j, `results/alexandre/campagne/synthese.json`).**
+
+- Trajectoire documentée : 602,5 jours de marche, 14 240 km.
+- Meilleur ordre, bornes imposées : 586,8 jours (+15,7 j pour l'ordre suivi, +2,7 %). L'ordre suivi est le meilleur
+  (ou à moins de 0,1 %) dans cinq phases sur six. Haute-Asie (330–326) : rang 28 sur 362 880 ordres, +15,6 j ; le
+  meilleur ordre ne franchit l'Hindou Kouch qu'une fois.
+- Ordre libre (borne) : 502,7 jours contre 568,7 pour les mêmes villes dans l'ordre suivi (−66,0 j, −13,1 %). La
+  boucle parcourue dans l'autre sens demande 0,1 jour de plus.
+
+**Contrôles.** Résolution : 1′ contre 2′ sur sept paires, écart de 1,8 % au plus. Accord avec l'optimum (a) des réseaux
+des tronçons (hors neige) : 16,8 j contre 16 (A2, gué du Tigre compris), 9,0 contre 9 (A3E), 11,8 contre 12 (A4).
+Sensibilité des déserts (vitesse × 0,5, déserts de Natural Earth, Pendjab exclu) : durées +2,3 %, même meilleur ordre et
+même rang dans chaque phase, même écart relatif sans contrainte. Tests : `tests/test_campagne.py`.
+
+**Chaîne.** `tools/build_campagne.py` → Neo4j (`GeoParameters`, `GEO_STEP` et `GeoSegment` du réseau CAMP-RELIEF ;
+`GeoScenario` CAMP-334-323 et son ordre documenté `VIA` ; `TravelObservation` CX…) → Cypher → solveur
+(`src/graphs/campagne.py`, `src/retro/campagne.py`) → `GeoSolution` CAMP:… → tableau de bord : page « Toute la
+campagne » (annexe, ex-« Ordre des conquêtes ») et résumé en tête de « Les choix d'Alexandre ». Inventaire contrôlé par
+`tools/neo4j_validate.py` (contrôle `campagne_inventaire`). Verdict conditionnel : le modèle chiffre le prix d'un
+ordre, pas la valeur d'un choix stratégique.

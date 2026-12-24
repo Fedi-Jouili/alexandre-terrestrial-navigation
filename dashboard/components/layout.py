@@ -75,7 +75,7 @@ def md_table(rows: list[dict]) -> None:
 
 
 def source(text: str) -> None:
-    st.markdown(f'<div class="ro-source">Source : {html.escape(text)}</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="ro-source">Source : {html.escape(sans_chemin(text))}</div>', unsafe_allow_html=True)
 
 
 def kpi(col, value, label: str) -> None:
@@ -83,8 +83,19 @@ def kpi(col, value, label: str) -> None:
                  f'<div class="l">{html.escape(label)}</div></div>', unsafe_allow_html=True)
 
 
+# Chemins et noms de fichiers du projet : jamais montrés à l'utilisateur (un message d'erreur peut en contenir).
+_CHEMIN = re.compile(r"(?<![\w@])(?:(?:Data|results|tools|src|experiments|references|neo4j|documentation|notebooks|"
+                     r"reports|suivi|dashboard)/[\w./-]+|[\w-]+\.(?:md|py|json|csv|bib|txt|parquet|gpkg|geojson|tex|log|"
+                     r"jsonl|gz|npz|tif|ipynb)\b)")
+
+
+def sans_chemin(texte: str) -> str:
+    """Remplace les chemins de fichiers par une mention neutre (messages d'erreur, provenance)."""
+    return _CHEMIN.sub("données du projet", str(texte))
+
+
 def unavailable(what: str, err: Exception | str) -> None:
-    st.warning(f"{what} : indisponible. {err}")
+    st.warning(f"{what} : indisponible. {sans_chemin(err)}")
 
 
 def statut(code: str, texte: str = "", titre: str = "") -> None:

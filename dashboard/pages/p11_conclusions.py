@@ -49,7 +49,7 @@ st.markdown("*Comment le couplage d'un graphe de connaissances Neo4j et de modè
             "d'intégrer les contraintes de navigation terrestre et de comparer des scénarios de déplacement (réseaux "
             "abstraits, puis tronçons reconstitués de la campagne d'Alexandre) afin d'éclairer la prise de décision ?*")
 L.note(f"Le couplage **intègre les contraintes de navigation de façon explicite, traçable et modifiable** : le graphe porte "
-       "le véhicule, les étapes, les segments, les zones climatiques et les contraintes (SUBJECT_TO, APPLIES_TO) ; des "
+       "la colonne en marche, les étapes, les segments, les zones climatiques et les contraintes (SUBJECT_TO, APPLIES_TO) ; des "
        "requêtes Cypher en tirent les paramètres des modèles M1, M2 et M3 à chaque calcul. **Il éclaire la décision quand "
        f"l'information manque** : sans les contraintes du graphe, {A['A_irrealisables']} plans sur {A['A_faisables_annonces']} "
        "annoncés faisables sont en réalité irréalisables. **Il ne change pas l'optimum à information égale** : Neo4j et des "
@@ -83,8 +83,9 @@ try:
                      f"{cp['n'] - cp['supportes']} autres.")
     if puces:
         st.markdown("**Deux constats du modèle** (recalculés depuis Neo4j)\n" + "\n".join(puces))
-    st.caption("Étude complémentaire, en annexe : [l'ordre des conquêtes et le prix du détour côtier](/ordre-conquetes) "
-               "(coût en jours de marche de l'ordre des villes prises et de la campagne par Tyr et l'Égypte).")
+    st.caption("Étude complémentaire, en annexe : [toute la campagne, ordre des villes et détour côtier]"
+               "(/ordre-conquetes) (meilleur ordre des villes d'Ilion à Babylone, phase par phase, et coût en jours de "
+               "marche de la campagne par Tyr et l'Égypte).")
 except RuntimeError as e:
     L.unavailable("Comparaison des tronçons d'Alexandre", e)
 
@@ -119,8 +120,8 @@ L.md_table([
 
 c1, c2 = st.columns(2)
 c1.markdown("**Valeur ajoutée de Neo4j (démontrée)**\n"
-            "- Une seule source pour le solveur et le tableau de bord ; des contraintes **typées** et reliées aux arcs et au "
-            "véhicule.\n"
+            "- Une seule source pour le solveur et le tableau de bord ; des contraintes **typées** et reliées aux arcs et à "
+            "la colonne en marche.\n"
             "- Une **provenance** interrogeable : chaque valeur historique remonte à un passage de source.\n"
             "- Une **mise à jour** par requête, visible immédiatement dans les calculs.\n"
             "- Une séparation vérifiable des espaces historique et expérimental (aucune relation entre eux).")
@@ -172,6 +173,6 @@ try:
     st.markdown("\n".join(
         f"- {esc(r.auteur)} ({r.annee or 's. d.'}). *{esc(r.titre)}*."
         + (f" DOI : [{r.doi}](https://doi.org/{r.doi})" if r.doi else "") for r in bib.itertuples()))
-    st.caption(f"{len(bib)} références de references/references.bib (DOI vérifiés via Crossref lors de leur saisie).")
+    st.caption(f"{len(bib)} références bibliographiques (DOI vérifiés via Crossref lors de leur saisie).")
 except D.DataUnavailable as e:
     L.unavailable("Bibliographie", e)

@@ -74,12 +74,12 @@ for r in labels.itertuples():
     placed.append((r.lat, r.lon))
 fig.add_trace(go.Scattergeo(lon=labels.lon, lat=labels.lat, mode="text", text=labels.txt, textposition=where,
                             textfont=dict(size=12, color=theme.NUIT), hoverinfo="skip", showlegend=False))
-fig.update_geos(projection_type="natural earth", lonaxis_range=[18, 82], lataxis_range=[18, 46], showcountries=True,
-                countrycolor="#D9CDB4", showcoastlines=True, coastlinecolor="#A0937A", showland=True,
+fig.update_geos(projection_type="natural earth", lonaxis_range=[18, 82], lataxis_range=[18, 46], resolution=50,
+                showcountries=False, showcoastlines=True, coastlinecolor="#A0937A", showland=True,
                 landcolor="#F5F0E6", showocean=True, oceancolor="#E3ECEF", showrivers=True, rivercolor="#BFD4DC")
 fig.update_layout(height=540, margin=dict(l=0, r=0, t=10, b=0), legend=dict(orientation="h", y=-0.02))
 st.plotly_chart(fig, width="stretch")
-L.source("Data/processed/historical_events.csv (citations d'Arrien vérifiées) × Data/processed/places.csv (Pleiades)")
+L.source("épisodes de la campagne (citations d'Arrien vérifiées) × lieux du répertoire Pleiades")
 L.limits("Les numéros donnent l'ordre du récit d'Arrien ; aucun trait ne les relie, car une succession dans le "
          "récit n'est pas une route attestée. Les losanges marquent des entités étendues (fleuves, peuple, région, "
          f"col : {int(geo.etendue.sum())} épisodes) que Pleiades ne localise que par un point représentatif. Le fond "

@@ -1,4 +1,5 @@
-"""Étude complémentaire : l'ordre des conquêtes et le prix du détour côtier (334–330), conditionnels au modèle."""
+"""Toute la campagne (334–323) : meilleur ordre des villes et meilleur chemin, conditionnels au modèle ; prix du détour
+côtier (333–331). Chaîne : Neo4j → Cypher → solveur exact → Neo4j → cette page ; aucune entrée lue dans un fichier."""
 import sys
 from pathlib import Path
 
@@ -10,160 +11,335 @@ import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
 from dashboard.components import layout as L  # noqa: E402
-from dashboard.components.alexandre import COUL, carte  # noqa: E402
-from dashboard.services import conquetes as S  # noqa: E402
-from src.retro import conquetes as C  # noqa: E402
+from dashboard.components.alexandre import COUL, carte, carte_campagne  # noqa: E402
+from dashboard.services import campagne as SC, conquetes as S  # noqa: E402
+from src.logistics import unites as U  # noqa: E402
+from src.retro import campagne as K, conquetes as C  # noqa: E402
 
-L.page_header("L'ordre des conquêtes et le prix du détour côtier",
-              "Étude complémentaire : ce que les choix d'Alexandre ont coûté en jours de marche, de 334 à 330",
+L.page_header("Toute la campagne : le meilleur ordre des villes",
+              "D'Ilion (334) à Babylone (323) : l'ordre suivi par Alexandre comparé au meilleur ordre des mêmes "
+              "villes, sur le relief de toute la campagne",
               natures=("historique", "exploratoire"),
-              question="Les villes prises l'ont-elles été dans le meilleur ordre ? Que coûtait le détour par Tyr et "
-                       "l'Égypte ?")
+              question="Dans quel ordre fallait-il prendre les villes pour marcher le moins, et combien de jours "
+                       "l'ordre suivi a-t-il coûté ?")
 L.reading("Le modèle **ne dit pas si Alexandre a choisi les bonnes villes** : il faudrait connaître la valeur de chaque "
-          "ville (richesse, position, symbole), que les sources ne donnent pas ; l'étude de testabilité du projet la "
-          "classe « non identifiable ». Il mesure en revanche **ce que les choix documentés ont coûté en jours de "
-          "marche**, sur le réseau géographique reconstitué (relief, fleuves, liaisons attestées), au rythme de base de "
-          "30 km/j. Deux questions : (1) les villes prises étant fixées, l'ordre suivi était-il le plus court ? (2) "
-          "combien de jours la campagne côtière (Tyr, Gaza, Égypte) a-t-elle ajoutés à une marche directe vers "
-          "Gaugamèles ? Tous les verdicts valent sous ces hypothèses.", title="Ce que cette page mesure, et ce qu'elle ne "
-          "mesure pas")
-
-
-def nom(i: str) -> str:
-    return C.VILLES.get(i, i)
+          "ville (richesse, position, symbole), que les sources ne donnent pas. Il prend les lieux de la campagne tels "
+          "que les sources les nomment, de la traversée de l'Hellespont au retour à Babylone, et cherche **l'ordre qui "
+          "demande le moins de jours de marche**. Entre deux lieux, le chemin est le plus rapide sur le relief (pente, "
+          "grands fleuves à passer à gué, mers infranchissables), hors route, sans saison ni armée ennemie. Les sièges "
+          "et les séjours ne dépendent pas de l'ordre : ils ne sont pas comptés. Tous les verdicts valent **sous ces "
+          "hypothèses**.", title="Ce que cette page mesure, et ce qu'elle ne mesure pas")
 
 
 def fr(x, nd=1):
     return L.fr(x, nd)
 
 
+def jours(x):
+    return f"{fr(x, 0)}\u00a0j"
+
+
+cle = st.selectbox("Unité en marche", list(U.UNITES), format_func=U.libelle, key="unite21",
+                   help="Rythme de base sur terrain plat ; la pente, les gués et l'absence de route ralentissent la "
+                        "marche réelle. Sources : " + " ; ".join(f"{U.UNITES[k][0]} : {U.source(k)}" for k in U.UNITES))
+rythme = U.rythme(cle)
+if cle == "cavalerie":
+    st.caption("Marche forcée exceptionnelle : un plafond pour la cavalerie seule, pas un rythme tenable sur toute une "
+               "campagne ni pour une armée qui assiège des villes.")
+
 try:
-    with st.spinner("Lecture des réseaux dans Neo4j et calcul des ordres (premier affichage : environ 15 s)…"):
-        phases = {code: S.phase(code) for code in C.PHASES}
-        det = S.detour()
+    with st.spinner("Lecture de la campagne dans Neo4j…"):
+        lieux = SC.ordre()
+        sol = SC.solutions(rythme)
+        par = SC.parametres()
 except RuntimeError as e:
-    L.unavailable("Étude de l'ordre des conquêtes", e)
+    L.unavailable("Étude de toute la campagne", e)
     st.stop()
 
-# ---------------------------------------------------------------------------------------------- 1. ordre
-st.markdown("### 1. Les villes prises l'ont-elles été dans le meilleur ordre ?")
-st.markdown("Pour chaque phase, le point de départ et le point d'arrivée sont imposés (débarquement, batailles choisies "
-            "par Darius) ; on compare l'ordre documenté des villes prises à **tous les ordres possibles des mêmes "
-            "villes** (énumération exacte), et, pour l'ensemble 334–330, au meilleur ordre calculé par programmation "
-            "dynamique (Held et Karp).")
-lignes = []
-for code, r in phases.items():
-    lignes.append({
-        "phase": r["nom"],
-        "villes (ordre documenté)": " → ".join(nom(i) for i in r["documente"]["sequence"]),
-        "ordre documenté": f"{fr(r['documente']['jours'])} j",
-        "meilleur ordre": f"{fr(r['optimum']['jours'])} j",
-        "écart": (f"{fr(r['ecart_jours'])}\u00a0j ({fr(r['ecart_pct'])}\u00a0%)" if r["ecart_pct"] >= 0.1
-                  else "<\u00a00,1\u00a0%"),                      # espaces insécables : pas de « % » orphelin
-        # écart inférieur à 0,1 % : plusieurs ordres à égalité pratique, le rang seul serait trompeur
-        "rang": ("—" if not r["rang"] else f"{r['rang']} sur {r['n_ordres']}" if r["ecart_pct"] >= 0.1
-                 else f"{r['rang']} sur {r['n_ordres']} (à égalité)"),
-        "pire ordre": f"{fr(r['pire_jours'])} j" if r["pire_jours"] else "—"})
-L.md_table(lignes)
-st.caption("Jours de marche au rythme de base de 30 km/j sur le réseau reconstitué ; les sièges et les séjours ne "
-           "dépendent pas de l'ordre et ne sont pas comptés ici. Rang : place de l'ordre documenté parmi tous les "
-           "ordres possibles, du plus court au plus long. Portée de la phase Asie Mineure : seules les villes du "
-           "réseau d'épisodes sont ordonnées ; Éphèse (Arr. 1.17) et la campagne d'hiver en Lycie et en Pamphylie, "
-           f"puis en Pisidie (Arr. 1.24–1.28), en sont absentes : les {fr(phases['P1']['documente']['jours'])} j ne sont pas la durée de "
-           "toute la marche de 334–333.")
+NOM = {r["code"]: r["nom"] for r in lieux}
+POUR_CARTE = [dict(ordre=k + 1, nom=r["nom"], role=r["role"], annee=r["annee"], lon=r["lon"], lat=r["lat"],
+                   approximatif=r.get("approximatif")) for k, r in enumerate(lieux)]
+# ordre libre : batailles et Hyphase retirés ; Ecbatane y redevient une ville comme les autres
+POUR_CARTE_LIBRE = [dict(l, role="ville" if l["role"] == "poursuite" else l["role"]) for l in POUR_CARTE
+                    if l["role"] not in ("bataille", "demi-tour")]
 
-ens, p1 = phases["ENS"], phases["P1"]
-max_ecart = max(r["ecart_pct"] for c, r in phases.items() if c != "ENS")
-L.note(f"Sous les hypothèses du modèle, l'ordre suivi est **à {fr(max_ecart)} % au plus du meilleur ordre** dans chaque "
-       f"phase. Sur l'ensemble 334–330, choisir librement l'ordre des {len(C.PHASES['ENS']['villes'])} villes ne ferait "
-       f"gagner que **{fr(ens['ecart_jours'])} jour** de marche sur {fr(ens['documente']['jours'], 0)}. À titre de "
-       f"comparaison, le pire ordre des villes d'Asie Mineure aurait demandé {fr(p1['pire_jours'], 0)} jours au lieu de "
-       f"{fr(p1['documente']['jours'], 0)}. Sur le réseau reconstitué et pour les villes étudiées, le modèle ne trouve "
-       f"donc **pas de gaspillage notable de marche dans l'ordre des conquêtes** (écart de {fr(max_ecart)} % au plus) ; "
-       f"il ne juge pas le choix des villes elles-mêmes.", title="Verdict, conditionnel au modèle")
 
-code = st.radio("Phase à afficher sur la carte", list(phases), format_func=lambda c: phases[c]["nom"],
-                horizontal=True, key="ordre_phase")
-r = phases[code]
-lieux = [(f"étape {k}", f"{k} · {nom(i)}", r["episodes"][i]["lon"], r["episodes"][i]["lat"])
-         for k, i in enumerate(r["documente"]["sequence"])]
-traces = [("meilleur ordre (modèle)", r["optimum"]["coords"], COUL["a"], 6),
-          ("ordre documenté", r["documente"]["coords"], COUL["c"], 3)]
-fig_phase = carte(traces, lieux, hauteur=520, largeur_min=3, marge=0.1, nom_lieux="villes, dans l'ordre documenté")
-fig_phase.update_layout(legend=dict(orientation="h", x=0, xanchor="left", y=0, yanchor="top"),  # sous la carte
-                        margin=dict(b=40))
-st.plotly_chart(fig_phase, width="stretch", key="ordre_carte")
-st.caption(("L'ordre documenté est aussi le meilleur ordre : les deux tracés se confondent." if r["meme_ordre"] else
-            "Meilleur ordre : " + " → ".join(nom(i) for i in r["optimum"]["sequence"]) + ".") + " " + r["note"])
+def suite(codes) -> str:
+    return " → ".join(NOM[c].split(" (")[0] for c in codes)
 
-# ---------------------------------------------------------------------------------------------- 2. détour
-st.markdown("### 2. Le prix du détour côtier (333–331)")
-st.markdown("Après Issos, Alexandre ne marche pas sur Babylone : il prend Tyr, Gaza et l'Égypte, puis revient par Tyr "
-            "vers Gaugamèles. Le modèle compare cette campagne à la marche directe d'Issos à Gaugamèles.")
+
+def factorielle(n: int) -> str:
+    """n! en notation scientifique française, exposant en exposant typographique (25! ≈ 1,6 × 10²⁵)."""
+    import math
+    m, e = f"{math.factorial(n):.1e}".split("e")
+    return f"{m.replace('.', ',')} × 10{str(int(e)).translate(str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹'))}"
+
+
+traj, opt_ph = sol[("trajectoire", "documente")], sol[("phases", "optimum")]
+lib_doc, lib_opt = sol[("libre", "documente")], sol[("libre", "optimum")]
+PH = {k: (sol[(k, "documente")], sol[(k, "optimum")]) for k in K.PHASES}
+egaux = [k for k, (d, o) in PH.items() if d["days"] - o["days"] <= max(0.001 * o["days"], 1e-9)]
+# une phase à une seule ville n'a qu'un ordre possible : elle ne compte pas dans le verdict sur l'ordre
+variables = [k for k, (d, _) in PH.items() if d["orders"] > 1]
+uniques = [k for k in PH if k not in variables]
+egaux_v = [k for k in egaux if k in variables]
+
+# ---------------------------------------------------------------------------------------------- 1. pourquoi
+st.markdown("### 1. Pourquoi l'optimum était calculé tronçon par tronçon")
+st.markdown(
+    "- **Les tronçons valident le modèle.** Comparer un trajet réel à l'optimum exige une durée donnée par une source "
+    "antique (20 jours de Pella à Sestos, 16 jours pour franchir l'Hindou Kouch, 60 jours en Gédrosie). Ces durées "
+    "n'existent que pour quelques tronçons : la page « Les choix d'Alexandre » les compare un par un.\n"
+    "- **Les villes étant prises dans un ordre donné, découper ne perd rien.** Le meilleur chemin de toute la campagne "
+    "est alors exactement la suite des meilleurs chemins d'une ville à la suivante (principe d'optimalité de Bellman : "
+    "les durées s'ajoutent, la saison est fixée).\n"
+    f"- **La vraie question d'ensemble est l'ordre des villes.** Pour les {len(K.LIBRE['villes'])} villes de la "
+    f"campagne, il existe environ {factorielle(len(K.LIBRE['villes']))} ordres possibles : c'est un problème de "
+    "voyageur de commerce, résolu ici exactement. Il fallait aussi un modèle de déplacement qui couvre toute la "
+    "campagne : les réseaux de lieux attestés s'arrêtent à Ecbatane ; le relief continu va de la mer Égée à l'Indus.")
+
+# ---------------------------------------------------------------------------------------------- 2. vue d'ensemble
+st.markdown("### 2. Toute la campagne : l'ordre suivi et le meilleur ordre")
+st.markdown("Les **bornes imposées** restent à leur rang : les batailles, dont l'adversaire a choisi le lieu (Issos, "
+            "Gaugamèles, l'Hydaspe), Ecbatane, où Darius s'est replié, et l'Hyphase, où l'armée a refusé d'aller plus "
+            "loin. **Entre deux bornes, l'ordre des villes est libre.**")
 k = st.columns(4)
-L.kpi(k[0], f"{fr(det['direct']['jours'])} j", f"marche directe Issos → Gaugamèles ({fr(det['direct']['km'], 0)} km)")
-L.kpi(k[1], f"{fr(det['documente']['jours'])} j",
-      f"marche documentée par Tyr, Gaza, Memphis ({fr(det['documente']['km'], 0)} km)")
-L.kpi(k[2], f"+{fr(det['supplement_jours'])} j", "jours de marche ajoutés par le détour")
-L.kpi(k[3], f"{det['mois_sieges']} mois", "de sièges documentés (Tyr 7, Gaza 2)")
+L.kpi(k[0], jours(traj["days"]), f"trajectoire documentée, villes et batailles dans l'ordre suivi ({fr(traj['km'], 0)} km)")
+L.kpi(k[1], jours(opt_ph["days"]), f"meilleur ordre, bornes imposées respectées ({fr(opt_ph['km'], 0)} km)")
+L.kpi(k[2], f"+{fr(traj['days'] - opt_ph['days'], 0)}\u00a0j",
+      f"de marche pour l'ordre suivi, par rapport au meilleur ordre (+{fr(100 * (traj['days'] - opt_ph['days']) / opt_ph['days'], 1)} %)")
+L.kpi(k[3], f"{len(egaux_v)} sur {len(variables)}",
+      "phases où l'ordre pouvait varier et où l'ordre suivi est le meilleur (à 0,1 % près)")
 
-g1, g2 = st.columns([1.15, 1])
+vues = ["Toute la campagne", *[f"{c} · {ph['nom']}" for c, ph in K.PHASES.items()]]
+lien = st.query_params.get("phase")                     # lien direct vers une phase : ?phase=P4
+vue = st.radio("Cadrage de la carte", vues, horizontal=True, key="vue21",
+               index=1 + list(K.PHASES).index(lien) if lien in K.PHASES else 0)
+if vue == vues[0]:
+    lx = POUR_CARTE
+    t_doc, t_opt = traj["legs"], opt_ph["legs"]
+    noms = False
+else:
+    code = vue.split(" · ")[0]
+    ph = K.PHASES[code]
+    i0, i1 = K.ORDRE_DOCUMENTE.index(ph["debut"]), K.ORDRE_DOCUMENTE.index(ph["fin"])
+    lx = POUR_CARTE[i0:i1 + 1]
+    t_doc, t_opt = PH[code][0]["legs"], PH[code][1]["legs"]
+    noms = True
+fig = carte_campagne(lx, [("ordre documenté (chemin du modèle entre deux lieux)", SC.trace(tuple(t_doc)), COUL["c"], 3),
+                          ("meilleur ordre, bornes imposées respectées", SC.trace(tuple(t_opt)), COUL["a"], 5)],
+                     hauteur=560 if noms else 600, noms=noms)
+st.plotly_chart(fig, width="stretch", key="campagne_carte")
+st.caption("Traits : chemins les plus rapides du modèle entre deux lieux consécutifs, pas des routes attestées ; là où "
+           "les deux ordres coïncident, le trait bleu recouvre le rouge. Numéros : rang dans l'ordre documenté "
+           "(Babylone porte deux rangs : prise en 331, retour en 323). Survolez un lieu pour son nom et sa date.")
+
+# ---------------------------------------------------------------------------------------------- 3. phases
+st.markdown("### 3. Phase par phase")
+lignes = []
+for c, (d, o) in PH.items():
+    ph = K.PHASES[c]
+    ecart = d["days"] - o["days"]
+    lignes.append({
+        "phase": f"{c} · {ph['nom']}",
+        "de → à (bornes)": f"{NOM[ph['debut']].split(' (')[0]} → {NOM[ph['fin']].split(' (')[0]}",
+        "villes, dans l'ordre suivi": suite(ph["villes"]) or "—",
+        "ordre suivi": jours(d["days"]),
+        "meilleur ordre": jours(o["days"]),
+        "écart": ("—" if c in egaux else f"{fr(ecart, 1)}\u00a0j ({fr(100 * ecart / o['days'], 1)}\u00a0%)"),
+        "rang de l'ordre suivi": (f"{d['rank']} sur {L.fr(d['orders'], 0)}" + (" (à égalité)" if c in egaux and
+                                                                              d["rank"] > 1 else "")),
+        "pire ordre": jours(o["worst_days"])})
+L.md_table(lignes)
+st.caption(f"Jours de marche au rythme de base de {fr(rythme, 0)} km/j ; sièges et séjours non comptés. Rang : place de "
+           "l'ordre suivi parmi tous les ordres possibles des mêmes villes (énumération exacte), du plus court au plus "
+           "long ; un écart inférieur à 0,1 % est une égalité pratique.")
+diff = [c for c in PH if c not in egaux]
+for c in diff:
+    d, o = PH[c]
+    st.markdown(f"**{c} · {K.PHASES[c]['nom']}.** Ordre suivi : {suite(d['sequence'][1:-1])}. "
+                f"Meilleur ordre : {suite(o['sequence'][1:-1])}.")
+p4d, p4o = PH["P4"]
+seule = (f" ({' et '.join(K.PHASES[c]['nom'].split(' (')[0] for c in uniques)} : une seule ville, donc un seul "
+         "ordre possible)") if uniques else ""
+L.note(f"Sous les hypothèses du modèle, l'ordre suivi est le meilleur, ou à moins de 0,1 % du meilleur, dans "
+       f"**{len(egaux_v)} des {len(variables)} phases où l'ordre pouvait varier**{seule}. "
+       + (f"La Haute-Asie (330–326) fait exception : {jours(p4d['days'])} de marche contre {jours(p4o['days'])} pour le "
+          f"meilleur ordre (rang {p4d['rank']} sur {L.fr(p4d['orders'], 0)} ordres possibles). Le meilleur ordre prend "
+          "Bactres, Maracanda et Cyropolis avant de franchir l'Hindou Kouch vers l'Inde : il ne le franchit qu'une "
+          "fois, quand l'ordre suivi le franchit deux fois (vers le nord en 329, vers le sud en 327). "
+          if "P4" in diff else "")
+       + "Le modèle ignore pourquoi : la poursuite de Bessus en Bactriane et le soulèvement de la Sogdiane, que "
+         "raconte Arrien (livres III et IV), n'y figurent pas.", title="Verdict, conditionnel au modèle")
+
+# ---------------------------------------------------------------------------------------------- 4. ordre libre
+st.markdown("### 4. Sans aucune contrainte : la borne théorique")
+gain = lib_doc["days"] - lib_opt["days"]
+st.markdown(f"Retirons toute contrainte : ni bataille imposée, ni chronologie. Restent les "
+            f"{len(K.LIBRE['villes'])} villes, le départ (Ilion) et l'arrivée (Babylone, 323). Le meilleur ordre, "
+            f"**prouvé optimal**, demande **{jours(lib_opt['days'])}** de marche, contre **{jours(lib_doc['days'])}** "
+            f"pour les mêmes villes dans l'ordre suivi : **{fr(gain, 0)} jours de moins ({fr(lib_opt['gap_pct'], 1)} "
+            "%)**.")
+inv = lib_opt.get("reverse_loop_days")
+g1, g2 = st.columns([1.35, 1])
 with g1:
-    total = det["duree_documentee_mois"] * 30
-    marche, sieges = det["documente"]["jours"], det["mois_sieges"] * 30
-    reste = max(total - marche - sieges, 0)
-    f = go.Figure()
-    f.add_trace(go.Bar(y=["marche directe<br>(modèle)"], x=[det["direct"]["jours"]], orientation="h",
-                       marker_color=COUL["a"], name="marche", showlegend=False,
-                       hovertemplate="marche directe : %{x:.0f} jours<extra></extra>"))
-    for lib, val, coul in (("marche (modèle)", marche, COUL["a"]), ("sièges (sources)", sieges, COUL["c"]),
-                           ("séjours, Siwa, attente (non modélisés)", reste, "#AAB4BE")):
-        f.add_trace(go.Bar(y=["campagne côtière<br>(documentée)"], x=[val], orientation="h", name=lib,
-                           marker=dict(color=coul, line=dict(color="white", width=2)),
-                           text=[f"{val:.0f} j"], textposition="inside", insidetextfont=dict(color="white"),
-                           hovertemplate=f"{lib} : %{{x:.0f}} jours<extra></extra>"))
-    f.update_layout(barmode="stack", height=300, plot_bgcolor="white", margin=dict(t=40, b=95, l=10, r=10),
-                    title=dict(text=f"Où sont passés les ≈ {det['duree_documentee_mois']} mois d'Issos à Gaugamèles ?",
-                               font=dict(size=15)),
-                    xaxis=dict(title="jours (mois de 30 jours)", gridcolor="#E6E9ED"),
-                    legend=dict(orientation="h", y=-0.42, x=0, yanchor="top"))
-    st.plotly_chart(f, width="stretch", key="detour_barres")
-    st.caption(f"Durée documentée : Issos au mois de Maimaktérion 333 (Arr. 2.11) → Gaugamèles au mois de Pyanepsion 331 "
-               f"(Arr. 3.15), soit ≈ {det['duree_documentee_mois']} mois (± 1 : correspondance approximative des mois "
-               "attiques). Le reste est une différence arithmétique, pas un résultat du modèle.")
+    st.plotly_chart(carte_campagne(POUR_CARTE_LIBRE, [
+        ("ordre suivi des mêmes villes", SC.trace(tuple(lib_doc["legs"])), COUL["c"], 3),
+        ("meilleur ordre sans contrainte", SC.trace(tuple(lib_opt["legs"])), COUL["b"], 5)], hauteur=520),
+        width="stretch", key="libre_carte")
+    st.caption("Batailles et Hyphase retirés : ici, rien n'est imposé. Numéros : rang dans l'ordre documenté.")
 with g2:
-    det_lieux = [("étape", nom(i), det["episodes"][i]["lon"], det["episodes"][i]["lat"])
-                 for i in dict.fromkeys(C.DETOUR["documente"])]
-    st.plotly_chart(carte([("campagne côtière documentée", det["documente"]["coords"], COUL["c"], 4),
-                           ("marche directe (modèle)", det["direct"]["coords"], COUL["a"], 5)], det_lieux,
-                          hauteur=330, largeur_min=3, marge=0.08, nom_lieux="villes et batailles",
-                          largeur_px=600), width="stretch", key="detour_carte")
+    puces = ["**Une grande boucle.** Le meilleur ordre traverse l'Asie Mineure, le Levant et l'Égypte, puis parcourt "
+             "une seule boucle qui relie la Perse, l'Inde, la Bactriane et la Médie avant de revenir à Babylone."]
+    if inv:
+        puces.append(f"**Le sens de la boucle est indifférent.** Parcourue dans l'autre sens, elle demande "
+                     f"{fr(inv - lib_opt['days'], 1)}\u00a0jour de plus : le sens suivi par Alexandre (le nord-est "
+                     "d'abord, le retour par la Gédrosie) n'est pas en cause.")
+    puces += ["**Une seule traversée de l'Hindou Kouch**, comme dans le meilleur ordre de la phase P4 ; l'ordre suivi "
+              "la fait deux fois.",
+              "**Un passage par le sud, l'autre par le nord.** La boucle relie Suse et Persépolis par le sud, Hérat et "
+              "Ecbatane par le nord, sans aller-retour entre les deux. Alexandre, lui, monte de Persépolis à Ecbatane "
+              "en 330 pour y poursuivre Darius : une borne imposée, que l'ordre libre ignore."]
+    st.markdown("\n".join(f"- {p}" for p in puces))
+with st.expander("Les deux ordres, ville par ville"):
+    doc_v = [c for c in lib_doc["sequence"]]
+    opt_v = list(lib_opt["sequence"])
+    n = max(len(doc_v), len(opt_v))
+    L.md_table([{"rang": i + 1, "ordre suivi": NOM[doc_v[i]] if i < len(doc_v) else "",
+                 "meilleur ordre sans contrainte": NOM[opt_v[i]] if i < len(opt_v) else ""} for i in range(n)])
+    st.caption("L'ordre suivi passe deux fois par Babylone (prise en 331, retour en 323) ; le meilleur ordre n'y passe "
+               "qu'à la fin.")
+L.note(f"Sans aucune contrainte, l'ordre suivi des mêmes villes coûte **{fr(gain, 0)} jours de marche** de plus que le "
+       f"meilleur ordre ({fr(lib_opt['gap_pct'], 1)} %). Cette borne ignore tout ce qui a dicté l'ordre réel : Darius "
+       "à vaincre, les trésors de Suse et de Persépolis, les révoltes, les saisons, le ravitaillement. Le modèle chiffre "
+       "le **prix** de ces choix ; il n'en juge pas la **valeur**.", title="Verdict, conditionnel au modèle")
 
-raison = C.EXTRAITS["raison"]
-L.note(f"« {raison[2]} » ({raison[0]}). Alexandre veut d'abord priver la flotte perse de ses bases (Phénicie, "
-       f"Égypte, Chypre) avant de marcher sur Babylone. Ce que le détour a rapporté selon Arrien : « "
-       f"{C.EXTRAITS['flotte'][2]} », puis « {C.EXTRAITS['chypre'][2]} » ({C.EXTRAITS['flotte'][0]}).",
-       title="La raison donnée par Alexandre lui-même")
-L.reading(f"Sous les hypothèses du modèle, la campagne côtière a coûté **≈ {fr(det['supplement_jours'], 0)} jours de "
-          f"marche** et **{det['mois_sieges']} mois de sièges** de plus qu'une marche directe vers la bataille "
-          "décisive. Le modèle mesure ce **prix** ; il ne mesure pas la **valeur** de ce qui a été obtenu (une flotte, "
-          "la mer, la sécurité de la Grèce), qui ne se convertit pas en jours. Le choix ne peut donc être déclaré "
-          "« bon » ou « mauvais » : il est chiffré.", title="Verdict, conditionnel au modèle")
-
-ok = S.extraits_verifies()
+# ---------------------------------------------------------------------------------------------- 5. détour
+st.markdown("### 5. Le prix du détour côtier (333–331)")
+st.markdown("Après Issos, Alexandre ne marche pas sur Babylone : il prend Tyr, Gaza et l'Égypte, puis revient par Tyr "
+            "vers Gaugamèles. Le modèle compare cette campagne à la marche directe d'Issos à Gaugamèles, sur le réseau "
+            "de lieux et de routes attestés de l'ouest.")
 try:
-    from dashboard.services import alexandre as AXS
-    ed = AXS.oeuvres(("arrian_gutenberg", "diodorus_thayer", "curtius_thayer"))
-except RuntimeError:
-    ed = {}
-L.source("épisodes, lieux, réseaux GEO-S1 et GEO-S2 (heures de marche), facteur de marche et durée du siège de Tyr "
-         "(Curt. 4.4.19) lus dans Neo4j ; siège de Gaza : observation vérifiée (Diod. XVII.48.7). Extraits vérifiés "
-         f"mot pour mot dans les textes téléchargés : {sum(ok.values())} sur {len(ok)}."
-         + (" Éditions : " + " ; ".join(ed.values()) + "." if ed else ""))
-L.limits("Géographie et réseau modernes reconstitués ; heures de marche des réseaux civils converties en jours d'armée "
-         "(le temps des gués est rééchelonné avec la marche) ; ordre étudié sans saison ni chronologie imposée ; Siwa, "
-         "les Portes persiques et le Granique sont hors réseau ; batailles et sièges imposés par l'adversaire ; aucun "
-         "jugement sur la valeur des villes.", title="Limites")
-st.caption(f"Calcul : plus courts chemins exacts (Dijkstra) sur {L.fr(phases['ENS']['etapes_reseau'], 0)} étapes, "
-           f"puis ordres exacts (énumération, Held et Karp). Facteur de marche des réseaux : "
-           f"{fr(phases['ENS']['kappa_reseau'], 2)} ; rythme de l'armée : 30 km/j (ORBIS).")
+    with st.spinner("Lecture du réseau de l'ouest dans Neo4j (premier affichage : environ 15 s)…"):
+        det = S.detour()
+except RuntimeError as e:
+    L.unavailable("Prix du détour côtier", e)
+    det = None
+
+
+def nom_ep(i: str) -> str:
+    return C.VILLES.get(i, i)
+
+
+if det:
+    k = st.columns(4)
+    L.kpi(k[0], f"{fr(det['direct']['jours'])} j", f"marche directe Issos → Gaugamèles ({fr(det['direct']['km'], 0)} km)")
+    L.kpi(k[1], f"{fr(det['documente']['jours'])} j",
+          f"marche documentée par Tyr, Gaza, Memphis ({fr(det['documente']['km'], 0)} km)")
+    L.kpi(k[2], f"+{fr(det['supplement_jours'])} j", "jours de marche ajoutés par le détour")
+    L.kpi(k[3], f"{det['mois_sieges']} mois", "de sièges documentés (Tyr 7, Gaza 2)")
+    g1, g2 = st.columns([1.15, 1])
+    with g1:
+        total = det["duree_documentee_mois"] * 30
+        marche, sieges = det["documente"]["jours"], det["mois_sieges"] * 30
+        reste = max(total - marche - sieges, 0)
+        f = go.Figure()
+        f.add_trace(go.Bar(y=["marche directe<br>(modèle)"], x=[det["direct"]["jours"]], orientation="h",
+                           marker_color=COUL["a"], name="marche", showlegend=False,
+                           hovertemplate="marche directe : %{x:.0f} jours<extra></extra>"))
+        for lib, val, coul in (("marche (modèle)", marche, COUL["a"]), ("sièges (sources)", sieges, COUL["c"]),
+                               ("séjours, Siwa, attente (non modélisés)", reste, "#AAB4BE")):
+            f.add_trace(go.Bar(y=["campagne côtière<br>(documentée)"], x=[val], orientation="h", name=lib,
+                               marker=dict(color=coul, line=dict(color="white", width=2)),
+                               text=[f"{val:.0f} j"], textposition="inside", insidetextfont=dict(color="white"),
+                               hovertemplate=f"{lib} : %{{x:.0f}} jours<extra></extra>"))
+        f.update_layout(barmode="stack", height=300, plot_bgcolor="white", margin=dict(t=40, b=95, l=10, r=10),
+                        title=dict(text=f"Où sont passés les ≈ {det['duree_documentee_mois']} mois d'Issos à "
+                                        "Gaugamèles ?", font=dict(size=15)),
+                        xaxis=dict(title="jours (mois de 30 jours)", gridcolor="#E6E9ED"),
+                        legend=dict(orientation="h", y=-0.42, x=0, yanchor="top"))
+        st.plotly_chart(f, width="stretch", key="detour_barres")
+        st.caption(f"Durée documentée : Issos au mois de Maimaktérion 333 (Arr. 2.11) → Gaugamèles au mois de Pyanepsion "
+                   f"331 (Arr. 3.15), soit ≈ {det['duree_documentee_mois']} mois (± 1 : correspondance approximative des "
+                   "mois attiques). Le reste est une différence arithmétique, pas un résultat du modèle.")
+    with g2:
+        det_lieux = [("étape", nom_ep(i), det["episodes"][i]["lon"], det["episodes"][i]["lat"])
+                     for i in dict.fromkeys(C.DETOUR["documente"])]
+        st.plotly_chart(carte([("campagne côtière documentée", det["documente"]["coords"], COUL["c"], 4),
+                               ("marche directe (modèle)", det["direct"]["coords"], COUL["a"], 5)], det_lieux,
+                              hauteur=330, largeur_min=3, marge=0.08, nom_lieux="villes et batailles",
+                              largeur_px=600), width="stretch", key="detour_carte")
+    raison = C.EXTRAITS["raison"]
+    L.note(f"« {raison[2]} » ({raison[0]}). Alexandre veut d'abord priver la flotte perse de ses bases (Phénicie, "
+           f"Égypte, Chypre) avant de marcher sur Babylone. Ce que le détour a rapporté selon Arrien : « "
+           f"{C.EXTRAITS['flotte'][2]} », puis « {C.EXTRAITS['chypre'][2]} » ({C.EXTRAITS['flotte'][0]}).",
+           title="La raison donnée par Alexandre lui-même")
+    L.reading(f"Sous les hypothèses du modèle, la campagne côtière a coûté **≈ {fr(det['supplement_jours'], 0)} jours "
+              f"de marche** et **{det['mois_sieges']} mois de sièges** de plus qu'une marche directe vers la bataille "
+              "décisive. Le modèle mesure ce **prix** ; il ne mesure pas la **valeur** de ce qui a été obtenu (une "
+              "flotte, la mer, la sécurité de la Grèce), qui ne se convertit pas en jours. Le choix ne peut donc être "
+              "déclaré « bon » ou « mauvais » : il est chiffré.", title="Verdict, conditionnel au modèle")
+
+# ---------------------------------------------------------------------------------------------- 6. contrôles
+with st.expander("Contrôles : exactitude du solveur, résolution du relief, accord avec les autres modèles"):
+    st.markdown(f"**Exactitude.** Ordre libre : programme linéaire en nombres entiers (PuLP et HiGHS, écart "
+                f"d'optimalité nul), {lib_opt.get('cuts', 0)} coupes d'élimination des sous-tours ajoutées en "
+                f"{lib_opt.get('solves', 0)} résolutions ; aucune amélioration locale possible ensuite (déplacer une "
+                "ville, en échanger deux, inverser un segment). Phases : énumération de tous les ordres. Les tests "
+                "automatiques du projet vérifient que le solveur retrouve l'optimum de la force brute et de la "
+                "programmation dynamique de Held et Karp sur des instances aléatoires.")
+    if par.get("check_pairs"):
+        st.markdown("**Résolution du relief.** Mêmes paires, mailles de 1′ (≈ 1,85 km) contre 2′ (≈ 3,7 km) :")
+        L.md_table([{"paire": p, "mailles de 1′": f"{fr(a, 1)} j", "mailles de 2′": f"{fr(b, 1)} j",
+                     "écart": f"{fr(100 * (b - a) / a, 1)} %"}
+                    for p, a, b in zip(par["check_pairs"], par["check_days_1min"], par["check_days_2min"])])
+    if par.get("desert_phase_rank"):
+        memes = all(par["desert_phase_same_optimum"])
+        traj30 = SC.solutions(30.0)[("trajectoire", "documente")]          # le test est fait à 30 km/j
+        st.markdown(f"**Déserts.** Le modèle ne voit que le relief : certains tracés traversent le désert de Syrie ou le "
+                    f"Dasht-e Kavir, qu'une armée contournait faute d'eau. Test de sensibilité : vitesse × "
+                    f"{fr(par['desert_factor'], 1)} dans les déserts de Natural Earth (le facteur de la neige). La "
+                    f"trajectoire documentée passe de {jours(traj30['days'])} à {jours(par['desert_trajectory_days'])} "
+                    f"au rythme de 30 km/j ; "
+                    + ("**le meilleur ordre de chaque phase et le rang de l'ordre suivi ne changent pas** "
+                       if memes else "le meilleur ordre change dans au moins une phase ")
+                    + f"(Haute-Asie : rang {par['desert_phase_rank'][3]}, écart "
+                    f"{fr(par['desert_phase_gap_days'][3], 1)} j). Sans contrainte, l'écart reste de "
+                    f"{fr(100 * (par['desert_free_documented_days'] - par['desert_free_optimum_days']) / par['desert_free_optimum_days'], 1)} %. "
+                    "Le verdict ne dépend donc pas des déserts ; seules les durées absolues en dépendent.")
+        if rythme != 30.0:
+            st.caption("Ce test est calculé au rythme de référence de 30 km/j.")
+    try:
+        ct = SC.controle_troncons()
+    except RuntimeError:
+        ct = []
+    if ct:
+        st.markdown("**Accord avec les réseaux des tronçons** (optimum (a) de la page « Les choix d'Alexandre », "
+                    "30 km/j, un mois sans neige) :")
+        noms_t = {"A2": "Babylone → Suse", "A3E": "Drapsaka → Alexandrie du Caucase", "A4": "Ora → Pura"}
+        L.md_table([{"tronçon": f"{r['troncon']} · {noms_t.get(r['troncon'], '')}",
+                     "réseau du tronçon": f"{L.jours(r['jours_reseau'])} j, {fr(r['km_reseau'], 0)} km",
+                     "relief continu": f"{fr(r['jours_relief'], 1)} j, {fr(r['km_relief'], 0)} km"} for r in ct])
+        st.caption("Le réseau du tronçon compte des étapes en jours entiers ; le relief continu compte aussi le gué du "
+                   "Tigre entre Babylone et Suse.")
+    if det:
+        try:
+            ouest = {c: S.phase(c) for c in ("P1", "P2", "P3")}
+            st.markdown("**Même verdict sur le réseau de lieux et de routes attestés de l'ouest** (334–330, routes du "
+                        "Barrington Atlas comprises) :")
+            L.md_table([{"phase": r["nom"], "ordre suivi": f"{fr(r['documente']['jours'])} j",
+                         "meilleur ordre": f"{fr(r['optimum']['jours'])} j",
+                         "rang": f"{r['rang']} sur {r['n_ordres']}" if r["rang"] else "—"} for r in ouest.values()])
+        except RuntimeError:
+            pass
+
+L.source(f"lieux et épisodes, ordre documenté, corridors du relief continu ({L.fr(par.get('cells', 0), 0)} mailles de "
+         f"{fr(par.get('cell_arcmin', 2), 0)}′, relief GMTED2010, eau Natural Earth), solutions et contrôles lus dans "
+         "Neo4j ; lieux nommés par Arrien vérifiés mot pour mot dans la traduction téléchargée (Arr. 3.19 à 7.8) ; "
+         "rythmes : ORBIS (Scheidel 2015) et Plutarque, Alex. 42.")
+L.limits("Relief et fleuves modernes ; marche hors route partout (aucune route datée de l'époque n'est numérisée à "
+         "l'est) ; ni eau, ni désert (testés à part : le verdict n'en dépend pas), ni saison, ni neige, ni ennemi, ni "
+         "ravitaillement ; sièges, séjours et marches secondaires (Siwa, "
+         "Lycie, Sogdiane) hors comparaison ; Malles, l'Hyphase et Pura sont des points de peuple, de fleuve ou de "
+         "région, Patala et Artacoana des identifications débattues ; la descente de l'Indus, en partie par bateau, est "
+         "comptée à pied ; aucun jugement sur la valeur des villes.", title="Limites")

@@ -80,7 +80,7 @@ def n(lbl):
 L.md_table([
     dict(**{"élément": "système de déplacement",
             "historique (descriptif)": n("Army"), "expérimental (décision)": n("NetVehicle"),
-            "contenu": "l'armée d'Alexandre ; le véhicule de chaque réseau abstrait (vitesse, autonomies)"}),
+            "contenu": "l'armée d'Alexandre ; la colonne en marche de chaque réseau abstrait (rythme, autonomies)"}),
     dict(**{"élément": "lieu ou étape",
             "historique (descriptif)": n("Place"), "expérimental (décision)": n("NetNode"),
             "contenu": "eau et vivres disponibles portés par l'étape"}),
@@ -199,7 +199,7 @@ def segs(paires, color, dash, nom):
 segs([(legs[a["leg_id"]], zx[z]) for a in d["arcs"] for z in a["zones"] if z in zx], "#7FA7C9", "dot", "CROSSES (segment → zone)")
 segs([(legs[l_], cx[c_["c_id"]]) for c_ in d["contraintes"] for l_ in c_["arcs"] if l_ in legs], theme.BRIQUE, "dash",
      "SUBJECT_TO (segment → contrainte)")
-segs([(cx[c_["c_id"]], vx) for c_ in d["contraintes"]], theme.OR, "solid", "APPLIES_TO (contrainte → véhicule)")
+segs([(cx[c_["c_id"]], vx) for c_ in d["contraintes"]], theme.OR, "solid", "APPLIES_TO (contrainte → colonne en marche)")
 
 
 def hov(p):
@@ -227,14 +227,14 @@ if cx:
                              hovertext=[f"type : {c_['type']}<br>{c_['description']}<br>arcs et mois : "
                                         + "; ".join(f"{k} {v}" for k, v in c_["arcs"].items()) for c_ in d["contraintes"]],
                              hovertemplate="<b>NetConstraint</b><br>%{hovertext}<extra></extra>"))
-fig.add_trace(go.Scatter(x=[vx[0]], y=[vx[1]], mode="markers+text", name="NetVehicle (véhicule)", text=["véhicule"],
+fig.add_trace(go.Scatter(x=[vx[0]], y=[vx[1]], mode="markers+text", name="NetVehicle (colonne en marche)", text=["colonne"],
                          textposition="top center", marker=dict(size=20, color=theme.OR, symbol="star"),
                          hovertext=[hov(d["vehicule"])], hovertemplate="<b>NetVehicle</b><br>%{hovertext}<extra></extra>"))
 fig.update_layout(height=520, xaxis=dict(visible=False), yaxis=dict(visible=False), margin=dict(l=10, r=10, t=10, b=10),
                   legend=dict(orientation="h", y=-0.04), plot_bgcolor="white")
 st.plotly_chart(fig, width="stretch")
 L.source("Survoler un nœud affiche ses propriétés. Disposition : étapes selon leurs coordonnées abstraites, segments au "
-         "milieu de leurs extrémités, zones en bas, contraintes en haut, véhicule à droite.")
+         "milieu de leurs extrémités, zones en bas, contraintes en haut, colonne en marche à droite.")
 t1, t2, t3, t4 = st.tabs(["Propriétés", "Relations et contraintes", "Provenance", "Requêtes Cypher"])
 with t1:
     typ = st.radio("type de nœud", ["NetNode", "NetLeg", "NetZone", "NetConstraint", "NetVehicle"], horizontal=True, key="sg_type")
@@ -245,7 +245,7 @@ with t1:
 with t2:
     EFFET = {"fermeture": "active : arc interdit ces mois-là", "neige": "active : vitesse × s ces mois-là",
              "chaleur": "informative (la consommation d'eau suit la température de la zone)",
-             "autonomie_eau": "informative (valeur lue dans le véhicule)", "autonomie_vivres": "informative (valeur lue dans le véhicule)"}
+             "autonomie_eau": "informative (valeur lue dans la colonne)", "autonomie_vivres": "informative (valeur lue dans la colonne)"}
     st.dataframe(pd.DataFrame([dict(relation="SUBJECT_TO", segment=leg, contrainte=c_["c_id"], type=c_["type"],
                                     mois=", ".join(map(str, m)), **{"effet dans le modèle": EFFET.get(c_["type"], "non utilisée")})
                                for c_ in d["contraintes"] for leg, m in c_["arcs"].items()]
@@ -254,8 +254,8 @@ with t2:
                  hide_index=True, width="stretch")
 with t3:
     man = {m["net_id"]: m for m in nw.manifeste()}[net_id]
-    st.markdown(f"Fichier source `{man['fichier']}` (SHA-256 `{man['sha256'][:16]}…`), générateur `{d.get('generateur', '—')}`, "
-                f"nature : {d.get('nature', '—')}. Chaque contrainte porte sa description ; une contrainte ajoutée par la mise à "
+    st.markdown(f"Réseau généré par le projet puis importé dans Neo4j ; empreinte SHA-256 de sa version de référence "
+                f"`{man['sha256'][:16]}…` ; nature : {d.get('nature', '—')}. Chaque contrainte porte sa description ; une contrainte ajoutée par la mise à "
                 "jour dynamique porte son auteur, sa date et son motif (page Couplage).")
 with t4:
     for k in ("reseau", "noeuds", "zones", "arcs", "contraintes"):
@@ -276,8 +276,8 @@ for a in net.arcs:
                  f"durée τ au départ en {lm.MOIS_FR[mois - 1]} (jours)": lm.duree_arc(a, sc, b, 0),
                  "ouvert ce mois-là": "non" if a.ferme(mois) else "oui"})
 st.dataframe(pd.DataFrame(rows).astype(str), hide_index=True, width="stretch")
-L.reading(f"C'est exactement ce que reçoit le solveur : τ = ⌈km / (v × s)⌉ avec v = {b.vitesse:g} km/j lu dans le "
-          "véhicule et s = 0,5 les mois de neige lus dans SUBJECT_TO ; un arc fermé est retiré les mois indiqués. "
+L.reading(f"C'est exactement ce que reçoit le solveur : τ = ⌈km / (v × s)⌉ avec v = {b.vitesse:g} km/j, rythme de "
+          "la colonne en marche lu dans le graphe, et s = 0,5 les mois de neige lus dans SUBJECT_TO ; un arc fermé est retiré les mois indiqués. "
           "Modifier une contrainte dans Neo4j change ce tableau, puis la solution (page Couplage).", title="Lecture")
 
 # ------------------------------------------------------------------------------------------ 5. validation, comptes
@@ -297,7 +297,7 @@ try:
                 "provenance, idempotence du ré-import, persistance, séparation historique / expérimental…).")
     if L.exploring():
         st.json({k: v["ok"] for k, v in val["controles"].items()})
-    L.source("neo4j/validation/validation_report.json (tools/neo4j_validate.py)")
+    L.source("rapport de validation de la base (contrôles automatiques avec réimport)")
 except D.DataUnavailable as e:
     L.unavailable("Rapport de validation", e)
 
@@ -376,5 +376,5 @@ else:
     st.download_button("Exporter le résultat (CSV)", df.to_csv(index=False).encode("utf-8"),
                        file_name=f"{q['id']}.csv", mime="text/csv")
 L.limits("Neo4j n'est pas un solveur : il fournit les données et leur provenance. Sa valeur pour la décision est "
-         "structurelle (contraintes typées, reliées aux segments et au véhicule ; mise à jour sans modifier le code) ; à "
+         "structurelle (contraintes typées, reliées aux segments et à la colonne en marche ; mise à jour sans modifier le code) ; à "
          "information égale, il donne les mêmes solutions que des fichiers (page Couplage).")

@@ -67,6 +67,13 @@ FIGS += [
     ("results/final/figures/alexandre_pareto.png", "alexandre",
      "Babylone → Suse en novembre : front exact, points supportés et non supportés, plafond de jours secs",
      "results/alexandre/synthese.json", "tools/figures_alexandre.py", "exploratoire (conditionnel au modèle)", "1"),
+    ("results/final/figures/campagne_ordre.png", "alexandre",
+     "Toute la campagne : ordre suivi par Alexandre et meilleurs ordres des mêmes villes (relief continu, 30 km/j)",
+     "Neo4j (GeoScenario CAMP-334-323, GeoSolution CAMP:, GeoSegment CAMP-RELIEF ; tronçon A1)",
+     "tools/figure_campagne_poster.py", "exploratoire (conditionnel au modèle)", "1"),
+    ("results/final/figures/tableau_de_bord_campagne.png", "dashboard",
+     "Tableau de bord, page « Les choix d'Alexandre » : tronçon Pella → Sestos (capture recadrée)",
+     "capture du tableau de bord (Neo4j en direct)", "tools/dashboard_screenshots.py", "technique", "1"),
 ]
 CARTO_SRC = "results/final/figures/cartographie"
 FIGS += [
@@ -245,11 +252,12 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 {kn_rows}
 
 ## 6. Structure recommandée (A1 paysage, 841 × 594 mm, trois colonnes, fond blanc ou ivoire)
-Le poster livré (`poster.pdf`) suit l'ordre : correspondance du sujet maritime (Ship, Port, Route/Leg, WeatherZone,
-Regulation → étiquettes Neo4j), chaîne Neo4j → Cypher → solveur → Neo4j, optimisation exacte, transport de l'armée
-selon sa charge ;
-au centre, les choix d'Alexandre (`figures/alexandre/alexandre_troncons.png` et tableau) ; à droite, les deux
-résultats (`figures/alexandre/alexandre_neige.png`, `figures/alexandre/alexandre_pareto.png`).
+Le poster livré (`poster.pdf`) suit l'ordre : en-tête, bandeau de six chiffres clés et chaîne fonctionnelle
+(Neo4j → Cypher → Python → solveurs → Streamlit) ; à gauche, problématique et données, graphe de connaissances
+(`figures/neo4j/schema_experimental.png`) et validation numérique ; au centre, les modèles M1 à M4
+(`figures/modeles/v3_abstrait_M1_reseau_front.png`) et la mise à jour dynamique ; à droite, toute la campagne
+(`figures/alexandre/campagne_ordre.png`, légende, verdict, trois chiffres) et le tableau de bord
+(`figures/dashboard/tableau_de_bord_campagne.png`) ; en bas, conclusion et références.
 Autre organisation possible :
 1. **Problématique**, avec la chaîne de preuve en bandeau (`figures/couplage/couplage.png`).
 2. **Données et contraintes** : sources vérifiées, climat moderne déclaré, contraintes physiques adaptant la
@@ -638,6 +646,20 @@ Le fichier complet est `references/references.bib`.
 - Correspondance du sujet : Ship → Army / GeoParameters / NetVehicle ; Port → Place / NetNode ; Route/Leg → Route,
   Leg, GEO_STEP, GeoSegment / NetLeg ; WeatherZone → WeatherZone, ClimateCell / NetZone ; Regulation → Constraint,
   règle de neige / NetConstraint.
+
+**Toute la campagne : l'ordre des villes** (exploratoire, relief continu, 30 km/j)
+- Trajectoire documentée d'Ilion (334) à Babylone (323), {v['camp_lieux']} lieux : {v['camp_traj_j']} jours de marche,
+  {v['camp_traj_km']} km.
+- Meilleur ordre des mêmes villes, batailles imposées respectées : {v['camp_phases_j']} jours ; l'ordre suivi coûte
+  {v['camp_prix_j']} jours de plus ({v['camp_prix_pct']} %).
+- L'ordre suivi est le meilleur dans {v['camp_phases_opt']} des {v['camp_phases_var']} phases où il pouvait varier ;
+  Haute-Asie : rang {v['camp_p4_rang']} sur {v['camp_p4_ordres']}, {v['camp_p4_ecart_j']} jours de plus (Hindou Kouch
+  franchi deux fois).
+- Sans aucune contrainte (borne) : {v['camp_libre_opt_j']} jours, {v['camp_libre_gain_j']} de moins que l'ordre suivi
+  des mêmes villes ({v['camp_libre_gain_pct']} %) ; la même boucle dans l'autre sens coûte {v['camp_inverse_j']} jour
+  de plus.
+- Contrôles : mailles de 1′ contre 2′, écart ≤ {v['camp_res_max']} % ; déserts deux fois plus lents, même meilleur
+  ordre dans {v['camp_desert_meme']} phases sur 6.
 
 **Transport de l'armée : la charge compte.** Durée minimale à 30, 20 et 12 km/j (mois documenté) : A1
 {v['alx_a1_opt']}, {v['alx_a1_p20']}, {v['alx_a1_p12']} j ; A2 {v['alx_a2_opt']}, {v['alx_a2_p20']}, {v['alx_a2_p12']} j ;

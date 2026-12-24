@@ -59,19 +59,23 @@ def graph_figure(nodes: dict, edges: list, highlight: list | None = None, title:
     if len(pos) < len(nodes):
         pos = nx.spring_layout(G, seed=seed, k=1.4 / max(1, math.sqrt(len(nodes))))
     hl = set(zip(highlight, highlight[1:])) if highlight else set()
+    # Étiquettes courtes (« 1 », « S ») dans le nœud ; longues (« NetLeg (345) ») dans une pastille au-dessus du nœud.
+    court = all(len(str(v["label"])) <= 5 for v in nodes.values())
+    taille = {k: (34 if court else 16) + (6 if highlight and k in highlight else 0) for k in nodes}
     fig = go.Figure()
     for a, b, txt in edges:
         on = (a, b) in hl or (not directed and (b, a) in hl)
         (x0, y0), (x1, y1) = pos[a], pos[b]
         fig.add_trace(go.Scatter(x=[x0, x1], y=[y0, y1], mode="lines", hoverinfo="skip", showlegend=False,
-                                 line=dict(color=theme.BRIQUE if on else "#B9AC92", width=4 if on else 1.4)))
-        if directed:
+                                 line=dict(color=theme.BRIQUE if on else "#C3B79F", width=4 if on else 1.6)))
+        if directed:                       # la pointe s'arrête au bord du nœud d'arrivée
             fig.add_annotation(x=x1, y=y1, ax=x0, ay=y0, xref="x", yref="y", axref="x", ayref="y", showarrow=True,
-                               arrowhead=3, arrowsize=1.1, arrowwidth=2 if on else 1, standoff=13,
-                               arrowcolor=theme.BRIQUE if on else "#A0937A", text="")
+                               arrowhead=2, arrowsize=1.2, arrowwidth=2.2 if on else 1.3, standoff=taille[b] / 2 + 2,
+                               startstandoff=taille[a] / 2 + 1, arrowcolor=theme.BRIQUE if on else "#A0937A", text="")
         if txt:
             fig.add_annotation(x=(x0 + x1) / 2, y=(y0 + y1) / 2, text=txt, showarrow=False,
-                               font=dict(size=12, color=theme.GRIS), bgcolor="rgba(251,248,241,0.85)")
+                               font=dict(size=11, color=theme.TEXTE2), bgcolor="rgba(251,248,241,0.95)",
+                               borderpad=2)
     for k_, (path, color, name, dash) in enumerate(overlays or []):
         off = 0.012 * (1 if k_ % 2 else -1)                       # léger décalage : deux chemins restent visibles
         xs, ys = [], []
@@ -87,14 +91,24 @@ def graph_figure(nodes: dict, edges: list, highlight: list | None = None, title:
     for i, (gname, ks) in enumerate(groups.items()):
         color = node_color(gname) if node_color else theme.SERIES[i % len(theme.SERIES)]
         fig.add_trace(go.Scatter(
-            x=[pos[k][0] for k in ks], y=[pos[k][1] for k in ks], mode="markers+text", name=gname or "nœuds",
-            text=[nodes[k]["label"] for k in ks], textposition="top center", textfont=dict(size=13),
-            hovertext=[nodes[k].get("hover", nodes[k]["label"]) for k in ks], hoverinfo="text",
-            marker=dict(size=[22 if highlight and k in highlight else 16 for k in ks], color=color,
-                        line=dict(width=2, color="white"))))
-    fig.update_layout(title=title, height=height, xaxis=dict(visible=False), yaxis=dict(visible=False),
+            x=[pos[k][0] for k in ks], y=[pos[k][1] for k in ks], mode="markers+text" if court else "markers",
+            name=gname or "nœuds", text=[nodes[k]["label"] for k in ks] if court else None,
+            textposition="middle center", textfont=dict(size=12, color="white", family=theme.POLICE_GRAS),
+            hovertext=[nodes[k].get("hover", nodes[k]["label"]) for k in ks], hoverinfo="text", cliponaxis=False,
+            marker=dict(size=[taille[k] for k in ks], color=color, line=dict(width=2, color="white"))))
+    if not court:                          # pastilles lisibles, jamais chevauchées par les arêtes
+        for k, v in nodes.items():
+            fig.add_annotation(x=pos[k][0], y=pos[k][1], text=str(v["label"]), showarrow=False, yshift=taille[k] / 2 + 11,
+                               font=dict(size=12, color=theme.NUIT), bgcolor="rgba(251,248,241,0.95)",
+                               bordercolor="#D9CDB4", borderwidth=1, borderpad=3)
+    xs, ys = [p[0] for p in pos.values()], [p[1] for p in pos.values()]
+    dx, dy = (max(xs) - min(xs)) or 1.0, (max(ys) - min(ys)) or 1.0
+    fig.update_layout(title=title, height=height,
+                      xaxis=dict(visible=False, range=[min(xs) - 0.1 * dx, max(xs) + 0.1 * dx]),
+                      yaxis=dict(visible=False, range=[min(ys) - 0.12 * dy, max(ys) + (0.22 if not court else 0.12) * dy]),
                       plot_bgcolor="rgba(0,0,0,0)", showlegend=len(groups) > 1 or bool(overlays),
-                      legend=dict(orientation="h", y=-0.05))
+                      legend=dict(orientation="h", y=-0.04, x=0.5, xanchor="center"),
+                      margin=dict(l=10, r=10, t=48 if title else 16, b=10))
     return fig
 
 

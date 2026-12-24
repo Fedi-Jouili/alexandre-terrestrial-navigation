@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23T14:12:47",
+  "date": "2026-12-24T11:10:56",
   "url": "http://127.0.0.1:8501",
   "mode": "Présentation",
   "navigateur": "msedge.exe",
@@ -16,10 +16,10 @@
       "exceptions": 0,
       "page_absente": 0,
       "errors": [],
-      "height": 3633,
+      "height": 3656,
       "fichier": "dashboard/screenshots/18_cartographie_alexandre.png",
       "largeur": 1600,
-      "hauteur_capture": 3633
+      "hauteur_capture": 3656
     }
   ]
 }

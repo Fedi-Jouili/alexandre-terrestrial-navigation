@@ -15,6 +15,27 @@ __pycache__/
 *.egg-info/
 .mypy_cache/
 .ruff_cache/
+*.ipynb output.json
+*.ipynb_output.json
+
+# ===== Jeux de données et artefacts générés =====
+# formats locaux couramment exportés par les carnets; les données validées sont suivies explicitement
+*.xlsx
+*.xls
+*.xlsm
+*.feather
+*.npy
+*.npz
+# exception : données du fond de carte haute résolution, nécessaires au tableau de bord déployé
+!Data/processed/cartographie/fond/*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.sqlite
+*.sqlite3
+*.db
 
 # ===== LaTeX : sous-produits de compilation (les PDF restent versionnés) =====
 *.aux

@@ -39,7 +39,7 @@ EARLY, LATE = "classique ou achéménide", "hellénistique seulement (après 330
 
 
 def geo(fig: go.Figure, lon=(15, 90), lat=(18, 47), height=600) -> go.Figure:
-    fig.update_geos(projection_type="natural earth", lonaxis_range=list(lon), lataxis_range=list(lat),
+    fig.update_geos(projection_type="natural earth", lonaxis_range=list(lon), lataxis_range=list(lat), resolution=50,
                     showcountries=False, showcoastlines=True, coastlinecolor="#A0937A", showland=True,
                     landcolor="#F5F0E6", showocean=True, oceancolor="#E3ECEF", showlakes=True, lakecolor="#E3ECEF",
                     showrivers=True, rivercolor="#BFD4DC", showframe=True, framecolor="#D9CDB4")
@@ -138,8 +138,8 @@ if show["peuples"]:
                 "#6B4E2E", True, 10)
 events_trace(fig, loc)
 st.plotly_chart(geo(fig), width="stretch")
-L.source("emprises : AWMC geodata, Cultural-Data/political_shading (licence ODbL 1.0, d'après le Barrington Atlas) ; "
-         "noms : AWMC regional_names_linework, datés par Pleiades ; épisodes : historical_events.csv × places.csv")
+L.source("emprises : données géographiques de l'AWMC (licence ODbL 1.0, d'après le Barrington Atlas) ; "
+         "noms : linéaires d'étiquettes régionales de l'AWMC, datés par Pleiades ; épisodes de la campagne × lieux Pleiades")
 
 le = summ["lieux_episodes"]
 out = [x for x in le["detail"] if x.get("localise") and not x.get("empire_alexandre")]
@@ -240,7 +240,7 @@ if exp:
                       "portees"]], hide_index=True, width="stretch")
     st.markdown("**Contrôle de cohérence entre sources** (lieux Pleiades et emprises AWMC)")
     st.dataframe(pd.DataFrame(le["detail"]), hide_index=True, width="stretch")
-    L.source("Data/processed/territories_summary.json (src/preprocessing/territories.py)")
+    L.source("emprises des territoires (AWMC), mesurées par le projet")
 
 # ------------------------------------------------------------------------------------------ 4. segments documentés
 st.markdown("#### 4. Ce que les sources documentent, segment par segment (matrice v2)")
@@ -304,4 +304,4 @@ L.limits("Une carte réelle ne porte ni chemin optimal ni itinéraire alternatif
          "Xénophon, Strabon), jamais une mesure de la marche d'Alexandre.")
 if exp:
     st.dataframe(mid.drop(columns=["lon", "lat"]), hide_index=True, width="stretch")
-L.source("Data/processed/segment_coverage_v2.csv, Data/metadata/documented_decisions.csv (src/graphs/availability_v2.py)")
+L.source("couverture des segments du récit (version 2) et décisions documentées par les sources")

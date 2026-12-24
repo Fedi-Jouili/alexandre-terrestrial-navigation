@@ -1,0 +1,30 @@
+{
+ "emprise": {
+  "ouest": 12.0,
+  "est": 88.0,
+  "sud": 8.0,
+  "nord": 53.0
+ },
+ "relief": {
+  "fichier": "relief_2min_emprise.npz",
+  "pas_deg": 0.03333333333333333,
+  "forme": [
+   1350,
+   2280
+  ],
+  "couverture": "10.0–50.0° N",
+  "source": "GMTED2010, altitude moyenne 30″ (USGS/NGA, domaine public)"
+ },
+ "vecteurs": {
+  "fichier": "vecteurs_10m.npz",
+  "tolerance_deg": 0.0015,
+  "points_terres": 27904,
+  "points_lacs": 10839,
+  "points_fleuves": 35849,
+  "source": "Natural Earth 1:10 m : land, lakes, rivers_lake_centerlines (domaine public)"
+ },
+ "empreintes": {
+  "relief_2min_emprise.npz": "cf47db9995efc9b58e314ec474ef62013aa64fa548945c18f10aef965862e427",
+  "vecteurs_10m.npz": "a1917bbc898740be7388b0bac5d01664138be2b57a581d119b3a79b80f3b443f"
+ }
+}

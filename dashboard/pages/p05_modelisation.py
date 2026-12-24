@@ -41,7 +41,7 @@ st.markdown("Un réseau est un graphe orienté $G=(V,A)$ d'origine $s$ et de des
 st.latex(r"\tau_{ij}(t)=\left\lceil \frac{d_{ij}\,f}{v\;m_{ij}\;s_{ij}(t)} \right\rceil")
 L.md_table([
     dict(symbole="d_ij, alt_ij", signification="longueur (km) et altitude de l'arc", **{"dans Neo4j": "NetLeg.km, NetLeg.alt"}),
-    dict(symbole="v", signification="vitesse du véhicule (km/j)", **{"dans Neo4j": "NetVehicle.vitesse_km_j"}),
+    dict(symbole="v", signification="rythme de marche de la colonne (km/j)", **{"dans Neo4j": "NetVehicle.vitesse_km_j"}),
     dict(symbole="W̄, F̄", signification="autonomies en eau et en vivres (jours)", **{"dans Neo4j": "NetVehicle.autonomie_eau_j, .autonomie_vivres_j"}),
     dict(symbole="L_W, L_F", signification="étapes où l'on refait le plein d'eau, de vivres", **{"dans Neo4j": "NetNode.eau, NetNode.vivres"}),
     dict(symbole="Φ_ij", signification="mois de fermeture de l'arc", **{"dans Neo4j": "NetLeg -SUBJECT_TO {mois}-> NetConstraint {type: fermeture}"}),
@@ -98,7 +98,7 @@ with onglets[0]:
     L.reading("La solution de l'étiquetage est un optimum démontré ; la PLNE la confirme sur tous les cas qu'elle conclut "
               "(page Couplage). Sur les grands réseaux, la PLNE peut ne pas conclure dans la limite de temps : ce n'est "
               "jamais une preuve d'infaisabilité.", title="Interprétation")
-    L.limits("Hypothèses : durées entières (on campe chaque soir), mois de 30 jours, vitesse du véhicule constante (paramètre lu dans le graphe), ressources comptées en "
+    L.limits("Hypothèses : durées entières (on campe chaque soir), mois de 30 jours, rythme de marche constant (paramètre lu dans le graphe), ressources comptées en "
              "jours d'autonomie, contraintes connues à l'avance (déterministes). Réseaux abstraits de 4 à 20 nœuds.")
 
 # ------------------------------------------------------------------------------------------ front

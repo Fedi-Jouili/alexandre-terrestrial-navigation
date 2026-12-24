@@ -96,10 +96,13 @@ def test_neo4j_integrite_et_persistance(base,gel):
     assert all(z["identique"] for m in lire(v/"civil_persistance.json")["comparaisons"].values() for z in m.values())
     assert base.scalar("""MATCH (p:GeoParameters)-[:USES_SOURCE]->(s:Source)
             WHERE p.ready AND p.fingerprint=$gel WITH p, count(DISTINCT s) AS n WHERE n=5 RETURN count(p)""",gel=gel)==4
-    assert base.scalar("""MATCH (s:GeoSolution) WHERE NOT s.solution_id STARTS WITH 'ALX-' AND size(s.legs)=size(s.departures)
+    assert base.scalar("""MATCH (s:GeoSolution) WHERE NOT s.solution_id STARTS WITH 'ALX-'
+                       AND NOT s.solution_id STARTS WITH 'CAMP:' AND size(s.legs)=size(s.departures)
                        AND size(s.legs)>0 RETURN count(s)""") == r["inventaire"]["noeuds"]["GeoSolution"]
-    # étapes civiles seulement (les tronçons d'Alexandre, scenario « ALX-… », ont leur propre inventaire)
-    assert base.scalar("""MATCH ()-[r:GEO_STEP]->() WHERE r.scenario IS NULL OR NOT r.scenario STARTS WITH 'ALX-'
+    # étapes civiles seulement : les tronçons d'Alexandre (scenario « ALX-… ») et la campagne entière (« CAMP-… »,
+    # ajoutée le 23/12) ont chacun leur propre inventaire, contrôlé par tools/neo4j_validate.py
+    assert base.scalar("""MATCH ()-[r:GEO_STEP]->() WHERE r.scenario IS NULL
+                       OR NOT (r.scenario STARTS WITH 'ALX-' OR r.scenario STARTS WITH 'CAMP-')
                        RETURN count(DISTINCT r.uid)""") == sum(
         x["etapes"] for x in r["reseaux"].values())
 

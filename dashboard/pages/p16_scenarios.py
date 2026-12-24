@@ -17,7 +17,7 @@ import streamlit as st  # noqa: E402
 
 from dashboard.components import cartes as C, layout as L, theme  # noqa: E402
 from dashboard.services import cartographie as K, logistics as S  # noqa: E402
-from src.logistics import model as lm, networks as nw, resolution, statuts  # noqa: E402
+from src.logistics import model as lm, networks as nw, resolution, statuts, unites as U  # noqa: E402
 
 L.page_header("Aide à la décision et comparaison des scénarios",
               "Neo4j → Cypher → modèle M1 → solveur → scénarios comparés : quel itinéraire, quelle date de départ, à quel "
@@ -60,14 +60,25 @@ etapes.append(("2. Requête Cypher" if mode == "neo4j" else "2. Lecture du fichi
 etapes.append(("3. Données extraites", "validées",
                f"{len(d['noeuds'])} nœuds, {len(d['arcs'])} arcs, {len(d['zones'])} zones, "
                f"{sum(len(c['arcs']) for c in d['contraintes'])} relations SUBJECT_TO", 0.0))
+# Unité en marche : le nœud NetVehicle du graphe est une colonne qui avance à 30 km/j (référence ORBIS d'une armée en
+# marche). Choisir une autre unité change son rythme pour ce calcul seulement, jamais ses autonomies ni la base.
+cles = list(U.UNITES)
+unite = st.selectbox("Unité en marche", cles, format_func=U.libelle, key="unite16",
+                     help="Rythme de marche de la colonne, en km par jour. Sources : " +
+                          " ; ".join(f"{U.UNITES[k][0]} : {U.source(k)}" for k in cles) + ".")
+v = d["vehicule"]
+if U.rythme(unite) != float(v["vitesse_km_j"]):
+    d = json.loads(json.dumps(d))
+    d["vehicule"].update(vitesse_km_j=U.rythme(unite), nom=U.UNITES[unite][0])
+    v = d["vehicule"]
 djson = json.dumps(d, sort_keys=True, ensure_ascii=False)
 
-v = d["vehicule"]
 c = st.columns(4)
-L.kpi(c[0], f"{v['vitesse_km_j']:g} km/j", f"vitesse du véhicule : {v['nom']}")
-L.kpi(c[1], f"{v['autonomie_eau_j']} j", "eau emportée (autonomie, propriété du véhicule)")
-L.kpi(c[2], f"{v['autonomie_vivres_j']} j", "vivres emportés (autonomie, contrainte dure)")
+L.kpi(c[0], f"{v['vitesse_km_j']:g} km/j", f"rythme de marche : {U.UNITES[unite][0].lower()}")
+L.kpi(c[1], f"{v['autonomie_eau_j']} j", "eau emportée par la colonne (autonomie lue dans le graphe)")
+L.kpi(c[2], f"{v['autonomie_vivres_j']} j", "vivres emportés par la colonne (contrainte dure)")
 L.kpi(c[3], f"{d['horizon']} j", "horizon de planification")
+st.caption(f"Rythme : {U.source(unite)}. Les autonomies sont celles du réseau, quelle que soit l'unité.")
 st.caption(f"{d['nom']}. {d['description']}")
 
 st.markdown("#### 1. Le problème posé au solveur")
@@ -76,18 +87,19 @@ st.markdown("**Décision** : l'itinéraire de S à T et les jours d'attente aux 
             "dure), eau (le manque est compté, borné par le budget ε), fermetures et neige saisonnières lues dans le "
             "graphe. **Modèle** : M1, plus court chemin sous contraintes de ressources dépendant du temps (page "
             "« Modèles mathématiques »), résolu par étiquetage (programmation dynamique, exacte).")
-EFFET = {"fermeture": "ACTIVE : arc interdit au départ ces mois-là", "neige": "ACTIVE : vitesse × s ces mois-là",
+EFFET = {"fermeture": "ACTIVE : arc interdit au départ ces mois-là", "neige": "ACTIVE : rythme × s ces mois-là",
          "chaleur": "informative : la consommation d'eau suit la température de la zone ; aucune règle ajoutée",
-         "autonomie_eau": "informative : la valeur vient des propriétés du véhicule",
-         "autonomie_vivres": "informative : la valeur vient des propriétés du véhicule"}
+         "autonomie_eau": "informative : la valeur vient des propriétés de la colonne",
+         "autonomie_vivres": "informative : la valeur vient des propriétés de la colonne"}
 cons = [dict(contrainte=x["c_id"], type=x["type"], **{"effet dans le modèle": EFFET.get(x["type"], "non utilisée")},
              description=x["description"], arc=leg, mois=", ".join(map(str, m)))
         for x in d["contraintes"] for leg, m in x["arcs"].items()]
 if cons:
-    st.markdown("**Contraintes lues dans le graphe** (Leg -SUBJECT_TO-> Constraint -APPLIES_TO-> Vehicle)")
+    st.markdown("**Contraintes lues dans le graphe** (segment -SUBJECT_TO-> contrainte -APPLIES_TO-> colonne en "
+                "marche)")
     st.dataframe(pd.DataFrame(cons), hide_index=True, width="stretch")
 else:
-    st.caption("Aucune contrainte saisonnière sur ce réseau (seulement les autonomies du véhicule).")
+    st.caption("Aucune contrainte saisonnière sur ce réseau (seulement les autonomies de la colonne).")
 with st.expander("Requêtes Cypher exécutées et données extraites", expanded=False):
     for k in ("reseau", "noeuds", "zones", "arcs", "contraintes"):
         st.code(nw.Q[k], language="cypher")
@@ -272,13 +284,21 @@ if rows:
                          ("inadmissible", "INADMISSIBLE (arc fermé, vivres ou horizon)", dict(size=11, color=C.FERME, symbol="x"))):
         sub = df[df.classe == cls]
         if len(sub):
-            fig.add_trace(go.Scatter(x=sub.duree, y=sub.deficit_eau, mode="markers", name=nom, marker=mk,
-                                     text=[f"{r.itineraire}" + (f"<br>inadmissible : {r.motif}" if r.motif else "") for r in sub.itertuples()],
-                                     hovertemplate="%{text}<br>%{x} j ; %{y} j sans eau<extra></extra>"))
-    fig.update_layout(height=320, xaxis_title="durée de marche sans attente (jours)", yaxis_title="jours sans eau",
-                      margin=dict(t=10), legend=dict(orientation="h", y=-0.3))
-    fig.update_xaxes(dtick=1 if df.duree.max() - df.duree.min() <= 15 else None)
-    fig.update_yaxes(dtick=1 if df.deficit_eau.max() <= 12 else None, rangemode="tozero")
+            etiquettes = len(df) <= 12               # étiquettes directes tant qu'elles restent lisibles
+            fig.add_trace(go.Scatter(x=sub.duree, y=sub.deficit_eau, mode="markers+text" if etiquettes else "markers",
+                                     name=nom, marker=mk, textposition="top center",
+                                     textfont=dict(size=12, color=theme.TEXTE2),
+                                     text=[r.itineraire for r in sub.itertuples()] if etiquettes else None,
+                                     customdata=[f"{r.itineraire}" + (f"<br>inadmissible : {r.motif}" if r.motif else "")
+                                                 for r in sub.itertuples()],
+                                     hovertemplate="%{customdata}<br>%{x} j ; %{y} j sans eau<extra></extra>"))
+    xmin, xmax, ymax = df.duree.min(), df.duree.max(), df.deficit_eau.max()
+    pad = max(1.0, 0.08 * (xmax - xmin))
+    fig.update_layout(height=340, title=dict(text="Itinéraires élémentaires : durée et jours sans eau (sans attente)"),
+                      xaxis_title="durée de marche sans attente (jours)", yaxis_title="jours sans eau",
+                      margin=dict(t=64), legend=dict(orientation="h", y=1.0, yanchor="bottom", x=0, xanchor="left"))
+    fig.update_xaxes(dtick=1 if xmax - xmin <= 15 else None, range=[xmin - pad, xmax + pad])
+    fig.update_yaxes(dtick=1 if ymax <= 12 else None, range=[-0.6, ymax + max(1.0, 0.18 * ymax)])
     st.plotly_chart(fig, width="stretch")
     adm = int(df.admissible.sum())
     L.source(f"{len(df)} itinéraires élémentaires évalués SANS attente (un autre problème que le front ci-dessus, qui "

@@ -160,6 +160,17 @@ def main() -> int:
             for k, v in declare.items():
                 if k in exp:
                     exp[k] += v
+        # toute la campagne, ordre des villes (tools/build_campagne.py) : même principe, préfixes CAMP- et CX
+        camp = ROOT / "results" / "alexandre" / "campagne" / "synthese.json"
+        if camp.exists() and c["noeuds"].get("GeoScenario"):
+            from src.graphs import campagne as GK
+            declare = json.loads(camp.read_text(encoding="utf-8")).get("neo4j", {})
+            relu = GK.inventaire(g)
+            check("campagne_inventaire", relu == declare,
+                  {k: dict(declare=declare.get(k), base=relu.get(k)) for k in sorted(set(relu) | set(declare))})
+            for k, v in declare.items():
+                if k in exp:
+                    exp[k] += v
         got = {**c["noeuds"], **c["relations"]}
         diff = {k: dict(attendu=v, base=got.get(k, 0)) for k, v in exp.items() if got.get(k, 0) != v}
         check("comparaison_sources_base", not diff, diff or {k: v for k, v in exp.items()})

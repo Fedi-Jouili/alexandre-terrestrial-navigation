@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23T14:38:39",
+  "date": "2026-12-24T11:12:04",
   "url": "http://127.0.0.1:8501",
   "mode": "Présentation",
   "navigateur": "msedge.exe",
@@ -16,10 +16,10 @@
       "exceptions": 0,
       "page_absente": 0,
       "errors": [],
-      "height": 3135,
+      "height": 3089,
       "fichier": "dashboard/screenshots/18_cartographie_hydrographie.png",
       "largeur": 1600,
-      "hauteur_capture": 3135
+      "hauteur_capture": 3089
     }
   ]
 }

@@ -71,7 +71,7 @@ def geometrie(reseau: str, legs: tuple) -> list:
 Q_INVENTAIRE = """
 MATCH (s:GeoScenario) WHERE s.scenario_id STARTS WITH 'ALX-'
 WITH collect(DISTINCT s.network) AS reseaux, count(s) AS troncons
-CALL { MATCH (:GeoScenario)-[v:VIA]->() RETURN count(v) AS via }
+CALL { MATCH (s2:GeoScenario)-[v:VIA]->() WHERE s2.scenario_id STARTS WITH 'ALX-' RETURN count(v) AS via }
 CALL { MATCH (x:GeoSolution) WHERE x.solution_id STARTS WITH 'ALX-' RETURN count(x) AS solutions }
 CALL (reseaux) { UNWIND reseaux AS r MATCH ()-[e:GEO_STEP {scenario:r}]->() RETURN count(e) AS etapes }
 RETURN troncons, via, solutions, etapes

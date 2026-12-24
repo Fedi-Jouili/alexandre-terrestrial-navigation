@@ -143,7 +143,7 @@
   "limite": ""
  },
  "neo4j_nodes": {
-  "valeur": 116840,
+  "valeur": 117852,
   "unite": "nœuds",
   "denominateur": null,
   "contexte": "graphe Neo4j complet",
@@ -154,7 +154,7 @@
   "limite": ""
  },
  "neo4j_rels": {
-  "valeur": 398555,
+  "valeur": 400550,
   "unite": "relations",
   "denominateur": null,
   "contexte": "graphe Neo4j complet",
@@ -167,7 +167,7 @@
  "neo4j_exp_nodes": {
   "valeur": 701,
   "unite": "nœuds",
-  "denominateur": 116840,
+  "denominateur": 117852,
   "contexte": "réseaux expérimentaux (Network, Net*)",
   "methode": "comptes par étiquette",
   "source": "neo4j/validation/validation_report.json",
@@ -413,6 +413,50 @@
   "contexte": "mise à jour dynamique NET-DYN",
   "methode": "modification → Cypher → solveur → restauration",
   "source": "results/final/dynamique.json",
+  "statut": "confirmatoire",
+  "interpretation": "",
+  "limite": "réseau isolé"
+ },
+ "dyn_total": {
+  "valeur": 7,
+  "unite": "contrôles",
+  "denominateur": null,
+  "contexte": "mise à jour dynamique NET-DYN : contrôles prévus",
+  "methode": "",
+  "source": "results/final/dynamique.json",
+  "statut": "confirmatoire",
+  "interpretation": "",
+  "limite": ""
+ },
+ "dyn_avant_j": {
+  "valeur": 6,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "NET-DYN, arrivée avant",
+  "methode": "fermeture saisie dans Neo4j, relue par Cypher",
+  "source": "results/final/summary.json",
+  "statut": "confirmatoire",
+  "interpretation": "",
+  "limite": "réseau isolé"
+ },
+ "dyn_ferme_j": {
+  "valeur": 10,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "NET-DYN, arrivée après modification",
+  "methode": "fermeture saisie dans Neo4j, relue par Cypher",
+  "source": "results/final/summary.json",
+  "statut": "confirmatoire",
+  "interpretation": "",
+  "limite": "réseau isolé"
+ },
+ "dyn_restaure_j": {
+  "valeur": 6,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "NET-DYN, arrivée après restauration",
+  "methode": "fermeture saisie dans Neo4j, relue par Cypher",
+  "source": "results/final/summary.json",
   "statut": "confirmatoire",
   "interpretation": "",
   "limite": "réseau isolé"
@@ -2859,8 +2903,239 @@
   "interpretation": "",
   "limite": "dépend de la machine"
  },
+ "camp_etapes": {
+  "valeur": 32,
+  "unite": "étapes",
+  "denominateur": null,
+  "contexte": "ordre documenté d'Ilion (334) à Babylone (323)",
+  "methode": "Babylone deux fois (331 et 323)",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_lieux": {
+  "valeur": 31,
+  "unite": "lieux",
+  "denominateur": null,
+  "contexte": "lieux distincts de la campagne",
+  "methode": "épisodes Neo4j et villes nommées par Arrien",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": "Malles, Hyphase et Pura : points de peuple, de fleuve ou de région"
+ },
+ "camp_villes": {
+  "valeur": 25,
+  "unite": "villes",
+  "denominateur": null,
+  "contexte": "villes de l'ordre libre",
+  "methode": "batailles et Hyphase retirées",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_traj_j": {
+  "valeur": 603,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "trajectoire documentée, 30 km/j",
+  "methode": "plus courts chemins sur le relief continu",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": "sièges et séjours non comptés"
+ },
+ "camp_traj_km": {
+  "valeur": 14240,
+  "unite": "km",
+  "denominateur": null,
+  "contexte": "trajectoire documentée",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_phases_j": {
+  "valeur": 587,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "meilleur ordre, bornes imposées respectées",
+  "methode": "énumération exacte par phase",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_prix_j": {
+  "valeur": 16,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "marche en plus pour l'ordre suivi",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_prix_pct": {
+  "valeur": 2.7,
+  "unite": "%",
+  "denominateur": null,
+  "contexte": "marche en plus pour l'ordre suivi",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_libre_doc_j": {
+  "valeur": 569,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "mêmes villes dans l'ordre suivi",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_libre_opt_j": {
+  "valeur": 503,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "meilleur ordre sans contrainte (borne)",
+  "methode": "PLNE exacte, coupes de Dantzig, Fulkerson et Johnson",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": "ignore ennemis, chronologie et saisons"
+ },
+ "camp_libre_gain_j": {
+  "valeur": 66,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "gain de la borne sur l'ordre suivi",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_libre_gain_pct": {
+  "valeur": 13.1,
+  "unite": "%",
+  "denominateur": null,
+  "contexte": "gain de la borne sur l'ordre suivi",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_libre_km": {
+  "valeur": 11883,
+  "unite": "km",
+  "denominateur": null,
+  "contexte": "meilleur ordre sans contrainte",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_inverse_j": {
+  "valeur": 0.1,
+  "unite": "jour",
+  "denominateur": null,
+  "contexte": "même boucle dans l'autre sens",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "le sens de la boucle est indifférent",
+  "limite": ""
+ },
+ "camp_p4_rang": {
+  "valeur": 28,
+  "unite": "rang",
+  "denominateur": 362880,
+  "contexte": "Haute-Asie (330–326) : rang de l'ordre suivi",
+  "methode": "énumération de tous les ordres",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_p4_ordres": {
+  "valeur": 362880,
+  "unite": "ordres",
+  "denominateur": null,
+  "contexte": "Haute-Asie : ordres possibles des 9 villes",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_p4_ecart_j": {
+  "valeur": 15.6,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "Haute-Asie : écart au meilleur ordre",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "double traversée de l'Hindou Kouch",
+  "limite": ""
+ },
+ "camp_phases_opt": {
+  "valeur": 4,
+  "unite": "phases",
+  "denominateur": 5,
+  "contexte": "phases où l'ordre pouvait varier, ordre suivi optimal à 0,1 %",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_phases_var": {
+  "valeur": 5,
+  "unite": "phases",
+  "denominateur": null,
+  "contexte": "phases où l'ordre des villes pouvait varier",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_res_max": {
+  "valeur": 1.8,
+  "unite": "%",
+  "denominateur": null,
+  "contexte": "écart entre mailles de 1′ et de 2′ (sept paires)",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "contrôle",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_desert_meme": {
+  "valeur": 6,
+  "unite": "phases",
+  "denominateur": 6,
+  "contexte": "sensibilité : déserts deux fois plus lents, même meilleur ordre",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "contrôle",
+  "interpretation": "",
+  "limite": ""
+ },
  "tests_passed": {
-  "valeur": 525,
+  "valeur": 571,
   "unite": "tests",
   "denominateur": null,
   "contexte": "suite complète",
@@ -2883,6 +3158,17 @@
  },
  "tests_skipped": {
   "valeur": 0,
+  "unite": "tests",
+  "denominateur": null,
+  "contexte": "suite complète",
+  "methode": "",
+  "source": "results/final/evidence/pytest_final.log",
+  "statut": "exécuté",
+  "interpretation": "",
+  "limite": ""
+ },
+ "tests_total": {
+  "valeur": 571,
   "unite": "tests",
   "denominateur": null,
   "contexte": "suite complète",
