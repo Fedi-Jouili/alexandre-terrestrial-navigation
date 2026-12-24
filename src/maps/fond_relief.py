@@ -18,6 +18,7 @@ import base64
 import functools
 import io
 import math
+import os
 from pathlib import Path
 
 import numpy as np
@@ -39,7 +40,10 @@ EAU = (176, 205, 222)
 COTE = (122, 160, 186)
 FLEUVE = (96, 146, 189)
 ZONE_1MIN = (19.0, 76.0, 22.0, 46.0)            # ouest, est, sud, nord du relief à 1′
-LARGEUR_MAX = 2200                               # pixels
+# Mode léger (RO_MEMOIRE_LEGERE=1, hébergement à 512 Mo) : images moins larges, sans suréchantillonnage, cache réduit.
+LEGER = os.environ.get("RO_MEMOIRE_LEGERE", "") == "1"
+LARGEUR_MAX = 1100 if LEGER else 2200            # pixels
+SUR = 1 if LEGER else 2
 
 
 def merc(lat):
@@ -168,7 +172,7 @@ def _dans(xy: np.ndarray, b: dict, marge: float = 0.5) -> bool:
                 xy[:, 1].max() < b["south"] - marge or xy[:, 1].min() > b["north"] + marge)
 
 
-def _masque_eau(b: dict, w: int, h: int, sur: int = 2) -> tuple[np.ndarray, np.ndarray]:
+def _masque_eau(b: dict, w: int, h: int, sur: int = SUR) -> tuple[np.ndarray, np.ndarray]:
     """(terre émergée hors lacs, trait de côte) : fractions 0–1 anticrénelées (suréchantillonnage × sur)."""
     v = _vecteurs()
     terre = Image.new("L", (w * sur, h * sur), 0)
@@ -189,7 +193,7 @@ def _masque_eau(b: dict, w: int, h: int, sur: int = 2) -> tuple[np.ndarray, np.n
     return f(terre), f(trait)
 
 
-def _masque_fleuves(b: dict, w: int, h: int, largeur_deg: float, sur: int = 2) -> np.ndarray:
+def _masque_fleuves(b: dict, w: int, h: int, largeur_deg: float, sur: int = SUR) -> np.ndarray:
     v = _vecteurs()
     im = Image.new("L", (w * sur, h * sur), 0)
     d = ImageDraw.Draw(im)
@@ -207,7 +211,7 @@ def _relief_rgb(ouest: float, est: float, sud: float, nord: float, w: int, h: in
     """Teintes et ombrage calculés sur une grille ajustée à la résolution réelle du relief (≈ 2,2 points par maille),
     puis agrandis à la taille de l'image : aucun détail perdu, dix fois moins de calcul sur les vues rapprochées."""
     deg_px = (est - ouest) / w
-    fin = deg_px < 0.012                                   # le relief à 1′ n'apporte rien sur les vues d'ensemble
+    fin = deg_px < 0.012 and not LEGER                                  # le relief à 1′ n'apporte rien sur les vues d'ensemble
     pas = (1 / 60) if fin else (1 / 30)
     wr = int(min(w, max(64, math.ceil(2.2 * (est - ouest) / pas))))
     hr = max(2, round(h * wr / w))
@@ -228,7 +232,7 @@ def _relief_rgb(ouest: float, est: float, sud: float, nord: float, w: int, h: in
     return np.asarray(im, np.float32)
 
 
-@functools.lru_cache(maxsize=48)
+@functools.lru_cache(maxsize=4 if LEGER else 48)
 def _rendu(ouest: float, est: float, sud: float, nord: float, largeur: int, style: str,
            fleuves: bool) -> tuple[str, int, int]:
     b = dict(west=ouest, east=est, south=sud, north=nord)
