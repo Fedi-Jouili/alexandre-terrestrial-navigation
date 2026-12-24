@@ -178,9 +178,17 @@ def saisonnalite(djson: str, params: tuple) -> list:
     net, b = _modele(djson, True)
     out = []
     for mois in range(1, 13):
-        s = lm.etiquetage(net, nw.scenario_defaut(d, **dict(params, mois=mois)), b)
+        sc = nw.scenario_defaut(d, **dict(params, mois=mois))
+        s = lm.etiquetage(net, sc, b)
+        cause = ""
+        if not s.faisable:      # pourquoi aucun itinéraire : l'itinéraire le moins bloqué et ses causes (sans attente)
+            diag = lm.diagnostic(net, sc, b)
+            x = min(diag, key=lambda r: (len(r["causes"]), r["duree"])) if diag else None
+            cause = (f"{x['itineraire']} bloqué : {' ; '.join(x['causes'])}" + (
+                f" (et {len(diag) - 1} autre(s) itinéraire(s) bloqué(s))" if len(diag) > 1 else "")
+                     if x else "aucun itinéraire ne relie le départ à l'arrivée")
         out.append(dict(mois=mois, faisable=s.faisable, arrivee=s.arrivee, deficit=s.deficit, attente=s.attente,
-                        arcs=" ; ".join(s.arcs)))
+                        arcs=" ; ".join(s.arcs), cause=cause))
     return out
 
 
