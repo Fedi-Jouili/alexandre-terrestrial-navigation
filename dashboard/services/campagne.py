@@ -58,6 +58,15 @@ def trace(legs: tuple) -> list:
     return GK.trace(_g(), list(legs))
 
 
+@st.cache_data(ttl=3600, show_spinner=False, max_entries=32)
+def troncons(legs: tuple) -> dict:
+    """Tracé (lon, lat) de chaque corridor, séparément : {leg: [(lon, lat), …]} (même requête que trace)."""
+    out = {}
+    for r in _g().run(GK.Q_TRACE, net=K.RESEAU, legs=list(legs)):
+        out[legs[r["i"]]] = list(zip(r["lon"], r["lat"]))
+    return out
+
+
 @st.cache_data(ttl=3600, show_spinner=False)
 def parametres() -> dict:
     r = _g().run(Q_PARAMETRES, net=K.RESEAU)

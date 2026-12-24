@@ -274,7 +274,10 @@ if Tf["front"]:
     else:
         st.caption("Front exact d'un seul point : la solution la plus rapide est aussi celle qui a le moins de jours sans eau.")
 else:
-    L.statut(Tf.get("statut"), "Aucun front : le scénario 1 n'a pas de solution admissible.")
+    diag = sorted(Tf.get("diagnostic") or [], key=lambda r: (len(r["causes"]), r["duree"]))
+    cause = (f" Itinéraire le moins bloqué : {diag[0]['itineraire']}, bloqué par : {' ; '.join(diag[0]['causes'])}."
+             if diag and statuts.infaisabilite_prouvee(Tf.get("statut")) else "")
+    L.statut(Tf.get("statut"), "Aucun front : le scénario 1 n'a pas de solution admissible." + cause)
 rows = S.compromis(djson, p1_sans_eps)
 if rows:
     df = pd.DataFrame(rows)
@@ -286,7 +289,7 @@ if rows:
         if len(sub):
             etiquettes = len(df) <= 12               # étiquettes directes tant qu'elles restent lisibles
             fig.add_trace(go.Scatter(x=sub.duree, y=sub.deficit_eau, mode="markers+text" if etiquettes else "markers",
-                                     name=nom, marker=mk, textposition="top center",
+                                     name=nom, marker=mk, textposition="top center", showlegend=True,
                                      textfont=dict(size=12, color=theme.TEXTE2),
                                      text=[r.itineraire for r in sub.itertuples()] if etiquettes else None,
                                      customdata=[f"{r.itineraire}" + (f"<br>inadmissible : {r.motif}" if r.motif else "")
@@ -310,12 +313,18 @@ if rows:
 # ------------------------------------------------------------------------------------------ 4. sensibilité
 with st.expander("Sensibilité au mois de départ (scénario 1)", expanded=False):
     sa = pd.DataFrame(S.saisonnalite(djson, tuple((k, v_) for k, v_ in p1 if k != "mois")))
+    # mois infaisable : pas de case vide, la cause démontrée prend la place de l'itinéraire
     st.dataframe(pd.DataFrame([dict(mois=lm.MOIS_FR[r.mois - 1], statut="solution optimale" if r.faisable else "infaisabilité démontrée",
-                                    arrivée=f"jour {int(r.arrivee)}" if r.faisable else "—",
-                                    **{"jours sans eau": L.jours(r.deficit) if r.faisable else "—",
-                                       "attente": f"{int(r.attente)} j" if r.faisable else "—"},
-                                    itinéraire=r.arcs.replace(" ; ", " → ") if r.faisable else "—") for r in sa.itertuples()]),
+                                    arrivée=f"jour {int(r.arrivee)}" if r.faisable else "aucune",
+                                    **{"jours sans eau": L.jours(r.deficit) if r.faisable else "sans objet",
+                                       "attente": f"{int(r.attente)} j" if r.faisable else "sans objet",
+                                       "itinéraire (ou cause de l'infaisabilité)": r.arcs.replace(" ; ", " → ") if r.faisable
+                                       else r.cause}) for r in sa.itertuples()]),
                  hide_index=True, width="stretch")
+    if not sa.faisable.any():
+        st.caption("Aucun mois de départ ne rend ce scénario faisable : la cause ne dépend pas de la saison. "
+                   "La section « Ravitaillement » ci-dessous calcule les dépôts qui lèveraient le blocage, s'il porte "
+                   "sur les vivres.")
 
 # ------------------------------------------------------------------------------------------ 5. ravitaillement (M2, M3)
 if not T1["duree_min"].get("faisable") and statuts.infaisabilite_prouvee(T1.get("statut")):

@@ -126,13 +126,64 @@ else:
     lx = POUR_CARTE[i0:i1 + 1]
     t_doc, t_opt = PH[code][0]["legs"], PH[code][1]["legs"]
     noms = True
-fig = carte_campagne(lx, [("ordre documenté (chemin du modèle entre deux lieux)", SC.trace(tuple(t_doc)), COUL["c"], 3),
-                          ("meilleur ordre, bornes imposées respectées", SC.trace(tuple(t_opt)), COUL["a"], 5)],
-                     hauteur=560 if noms else 600, noms=noms)
+# Trois catégories de traits, sans recouvrement : ce que les deux ordres partagent, et ce qui les distingue. Un
+# corridor parcouru dans un sens par un ordre et dans l'autre sens par l'autre compte comme commun (même chemin).
+def _cle(leg: str) -> str:
+    return ">".join(sorted(leg.split(">")))
+
+
+def categories(l_doc, l_opt, noms=("ordre suivi par Alexandre, là où il diffère",
+                                    "meilleur ordre, là où il diffère")) -> list:
+    seg = SC.troncons(tuple(dict.fromkeys([*l_doc, *l_opt])))
+
+    def joindre(legs):
+        xy = []
+        for g in legs:
+            if xy:
+                xy.append((None, None))
+            xy += seg.get(g, [])
+        return xy
+    kd, ko = {_cle(g) for g in l_doc}, {_cle(g) for g in l_opt}
+    return [("chemin commun aux deux ordres", joindre([g for g in l_doc if _cle(g) in ko]), GRIS_COMMUN, 3),
+            # bleu large dessous, rouge fin dessus : là où les deux longent la même vallée, les deux restent visibles
+            (noms[1], joindre([g for g in l_opt if _cle(g) not in kd]), COUL["a"], 6),
+            (noms[0], joindre([g for g in l_doc if _cle(g) not in ko]), COUL["c"], 3)]
+
+
+def lecture(codes) -> str:
+    """Phrase de lecture tirée des solutions : où les deux ordres se séparent, et ce que cela coûte."""
+    ecarts = []
+    for c in codes:
+        d, o = PH[c]
+        if {_cle(g) for g in d["legs"]} == {_cle(g) for g in o["legs"]}:
+            continue
+        e, nom = d["days"] - o["days"], K.PHASES[c]["nom"]
+        ecarts.append(f"**{nom}** : deux ordres presque équivalents (écart de {fr(e, 2)}\u00a0j)" if c in egaux else
+                      f"**{nom}** : l'ordre suivi demande **{fr(e, 1)}\u00a0j** de plus que le meilleur")
+    if not ecarts:
+        return "Sur cette vue, l'ordre suivi par Alexandre et le meilleur ordre empruntent exactement le même chemin."
+    return ("Les deux ordres suivent le même chemin (trait gris), sauf là où les traits rouge et bleu se séparent. "
+            + " ; ".join(ecarts) + ".")
+
+
+GRIS_COMMUN = "#4A5A68"
+codes_vue = list(K.PHASES) if vue == vues[0] else [vue.split(" · ")[0]]
+L.reading(lecture(codes_vue), title="Où les deux ordres diffèrent")
+fig = carte_campagne(lx, categories(t_doc, t_opt), hauteur=560 if noms else 600, noms=noms)
 st.plotly_chart(fig, width="stretch", key="campagne_carte")
-st.caption("Traits : chemins les plus rapides du modèle entre deux lieux consécutifs, pas des routes attestées ; là où "
-           "les deux ordres coïncident, le trait bleu recouvre le rouge. Numéros : rang dans l'ordre documenté "
-           "(Babylone porte deux rangs : prise en 331, retour en 323). Survolez un lieu pour son nom et sa date.")
+st.caption("Traits : chemins les plus rapides du modèle entre deux lieux consécutifs, pas des routes attestées. Gris : "
+           "tronçons communs aux deux ordres ; rouge : tronçons de l'ordre suivi que le meilleur ordre n'emprunte pas ; "
+           "bleu : l'inverse (un trait rouge dans un trait bleu : les deux ordres longent la même vallée entre des "
+           "lieux différents). Numéros : rang dans l'ordre suivi (Babylone porte deux rangs : prise en 331, retour en "
+           "323). Choisir une phase dans « Cadrage de la carte » pour l'agrandir avec les noms.")
+with st.expander("Les lieux numérotés de la carte", expanded=False):
+    cols = st.columns(3)
+    par_col = -(-len(lx) // 3)
+    for j, col in enumerate(cols):
+        col.markdown("\n".join(
+            f"{x['ordre']}. {x['nom'].split(' (')[0]} ({x['annee']})"
+            + (" · *borne imposée*" if x["role"] in ("bataille", "poursuite", "demi-tour") else "")
+            for x in lx[j * par_col:(j + 1) * par_col]))
 
 # ---------------------------------------------------------------------------------------------- 3. phases
 st.markdown("### 3. Phase par phase")
@@ -183,11 +234,12 @@ st.markdown(f"Retirons toute contrainte : ni bataille imposée, ni chronologie. 
 inv = lib_opt.get("reverse_loop_days")
 g1, g2 = st.columns([1.35, 1])
 with g1:
-    st.plotly_chart(carte_campagne(POUR_CARTE_LIBRE, [
-        ("ordre suivi des mêmes villes", SC.trace(tuple(lib_doc["legs"])), COUL["c"], 3),
-        ("meilleur ordre sans contrainte", SC.trace(tuple(lib_opt["legs"])), COUL["b"], 5)], hauteur=520),
+    st.plotly_chart(carte_campagne(POUR_CARTE_LIBRE, categories(
+        lib_doc["legs"], lib_opt["legs"], ("ordre suivi des mêmes villes, là où il diffère",
+                                           "meilleur ordre sans contrainte, là où il diffère")), hauteur=520),
         width="stretch", key="libre_carte")
-    st.caption("Batailles et Hyphase retirés : ici, rien n'est imposé. Numéros : rang dans l'ordre documenté.")
+    st.caption("Batailles et Hyphase retirés : ici, rien n'est imposé. Gris : tronçons communs ; rouge : ordre suivi ; "
+               "bleu : meilleur ordre sans contrainte. Numéros : rang dans l'ordre documenté.")
 with g2:
     puces = ["**Une grande boucle.** Le meilleur ordre traverse l'Asie Mineure, le Levant et l'Égypte, puis parcourt "
              "une seule boucle qui relie la Perse, l'Inde, la Bactriane et la Médie avant de revenir à Babylone."]

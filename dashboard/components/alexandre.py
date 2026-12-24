@@ -41,11 +41,11 @@ def carte(traces: list, lieux: list, hauteur: int = 520, largeur_min: float = 1.
     f = go.Figure()
     pts = []
     for nom, xy, couleur, largeur in traces:
-        if xy:
+        if xy:                   # (None, None) sépare deux morceaux d'une même catégorie de traits
             lon, lat = zip(*xy)
             f.add_trace(go.Scattermap(lon=lon, lat=lat, mode="lines", name=nom, line=dict(width=largeur, color=couleur),
                                       hovertemplate=f"{html.escape(nom)}<extra></extra>"))
-            pts += xy
+            pts += [p for p in xy if p[0] is not None]
     if jalons:
         f.add_trace(go.Scattermap(lon=[j[1] for j in jalons], lat=[j[2] for j in jalons],
                                   text=[f"j{j[3]} · {j[0]}" for j in jalons], mode="markers+text",
@@ -107,11 +107,11 @@ def carte_campagne(lieux: list[dict], traces: list, hauteur: int = 560, largeur_
     f = go.Figure()
     pts = []
     for nom, xy, couleur, largeur in traces:
-        if xy:
+        if xy:                   # (None, None) sépare deux morceaux d'une même catégorie de traits
             lon, lat = zip(*xy)
             f.add_trace(go.Scattermap(lon=lon, lat=lat, mode="lines", name=nom, line=dict(width=largeur, color=couleur),
                                       hovertemplate=f"{html.escape(nom)}<extra></extra>"))
-            pts += xy
+            pts += [p for p in xy if p[0] is not None]
     # un marqueur par lieu : Babylone, prise en 331 et point d'arrivée de 323, porte ses deux rangs
     par_lieu: dict = {}
     for l in lieux:
