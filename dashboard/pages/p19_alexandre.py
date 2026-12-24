@@ -282,14 +282,46 @@ def ligne_doc() -> go.Scatter:
                       name=f"(c) durée documentée : {t['jours']} j", hoverinfo="skip")
 
 
+def effet_saison(ma: list) -> str:
+    """Phrase de lecture tirée des solutions (a) mois par mois : ce que la saison change, et ce qu'elle ne change pas."""
+    def ecart(vals, nd, unite):
+        lo, hi = min(vals), max(vals)
+        n = lambda v: L.fr(v, 0 if round(v, nd) == int(round(v, nd)) else nd)  # noqa: E731   (17 et non 17,0)
+        return None if round(lo, nd) == round(hi, nd) else f"de {n(lo)} à {n(hi)} {unite}"
+    jours = [x["jours"] for x in ma]
+    km = ecart([x["km"] for x in ma], 0, "km")
+    secs = ecart([x["secs"] or 0 for x in ma], 1, "jours secs")
+    att = ecart([x["attente"] or 0 for x in ma], 0, "jours d'attente")
+    change = [c for c in (f"l'itinéraire ({km})" if km else None, f"l'exposition aux mois secs ({secs})" if secs else None,
+                          f"l'attente ({att})" if att else None) if c]
+    liste = (", ".join(change[:-1]) + " et " if len(change) > 1 else "") + (change[-1] if change else "")
+    if min(jours) == max(jours):
+        tete = f"**Sur ce tronçon, la durée minimale est la même quel que soit le mois de départ : {jours[0]} jours.**"
+        if change:
+            return (f"{tete} La saison change {liste}, mais pas le nombre de jours de marche (compté en jours entiers).")
+        return f"{tete} Ni l'itinéraire, ni l'exposition aux mois secs, ni l'attente ne changent avec la saison."
+    def quand(j):                  # mois de départ donnant j jours : « de mai à décembre » ou « en janvier, mars »
+        m = [x["mois"] for x in ma if x["jours"] == j]
+        if len(m) == 1:
+            return f"départ en {MOIS[m[0] - 1]}"
+        suite = m == list(range(m[0], m[-1] + 1))
+        return (f"départ de {MOIS[m[0] - 1]} à {MOIS[m[-1] - 1]}" if suite else
+                "départ en " + ", ".join(MOIS[k - 1] for k in m))
+    txt = (f"**La durée minimale varie de {min(jours)} jours ({quand(min(jours))}) à {max(jours)} jours "
+           f"({quand(max(jours))}).**")
+    return txt + (f" La saison change aussi {liste}." if change else "")
+
+
 g1, g2 = st.columns(2)
 with g1:
     ma = sorted((x for x in sols if x["kind"] == "a" and x["rythme"] == A.RYTHME_REFERENCE), key=lambda x: x["mois"])
     f = go.Figure()
     f.add_trace(go.Scatter(x=[x["mois"] for x in ma], y=[x["jours"] for x in ma], mode="lines+markers",
                            name="(a) optimum du modèle", line=dict(color=COUL["a"], width=2), marker=dict(size=8),
-                           customdata=[MOIS[x["mois"] - 1] for x in ma],
-                           hovertemplate="départ en %{customdata} : %{y} jours<extra></extra>"))
+                           customdata=[[MOIS[x["mois"] - 1], L.fr(x["km"], 0), L.fr(x["secs"] or 0, 1),
+                                        x["attente"] or 0] for x in ma],
+                           hovertemplate="départ en %{customdata[0]} : <b>%{y} jours</b><br>%{customdata[1]} km · "
+                                         "%{customdata[2]} jours secs · attente %{customdata[3]} j<extra></extra>"))
     f.add_hline(y=t["jours"], line=dict(color=COUL["c"], width=2, dash="dash"))
     f.add_trace(ligne_doc())
     f.add_vline(x=t["mois"], line=dict(color=theme.GRIS, width=1, dash="dot"))
@@ -300,7 +332,9 @@ with g1:
                     yaxis=dict(title="jours", rangemode="tozero", gridcolor="#E6E9ED"))
     st.plotly_chart(f, width="stretch", key="alx_mois_graph")
     st.caption("Lecture : effet de la saison (neige, mois secs) sur le trajet le plus rapide. Un mois sans point : "
-               "aucun trajet possible dans l'horizon du tronçon.")
+               "aucun trajet possible dans l'horizon du tronçon. Survoler un point : distance, jours secs, attente.")
+    if ma:
+        st.markdown(effet_saison(ma))
 with g2:
     pr = sorted((x for x in sols if x["kind"] == "a" and x["mois"] == t["mois"]), key=lambda x: x["rythme"])
     noms = {12: "convoi lourd", 20: "armée chargée", 30: "troupe en marche"}

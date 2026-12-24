@@ -18,6 +18,7 @@ import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
 from dashboard.components import theme
+from src.logistics import statuts
 from src.maps import carte_historique as CH, fond_relief as FR
 
 HIST, HIST_SUITE = theme.NUIT, "#4C6E8C"
@@ -476,6 +477,18 @@ def fig_reseau(d: dict, t: dict, pareto: int | None = None, afficher=("duree", "
                 fig.add_annotation(x=pos[n][0], y=pos[n][1], text=f"attente {j} j", showarrow=True, arrowhead=0,
                                    ax=0, ay=-34 - 16 * (len(attentes_vues) - 1), font=dict(size=11, color=col),
                                    bgcolor="rgba(255,255,255,0.85)", bordercolor=col, borderwidth=1)
+    if "duree" in afficher and not (t.get("duree_min") or {}).get("faisable"):
+        # aucun itinéraire à dessiner : le dire dans la figure elle-même, avec la cause lue dans le diagnostic
+        diag = t.get("diagnostic") or []
+        if statuts.infaisabilite_prouvee(t.get("statut")):
+            txt = "<b>Aucun itinéraire faisable</b> dans ce scénario"
+            if diag and diag[0].get("causes"):
+                txt += f"<br>{diag[0]['itineraire']} : {diag[0]['causes'][0]}"
+        else:
+            txt = f"<b>Aucun itinéraire à afficher</b> : {statuts.libelle(t.get('statut')).lower()}"
+        fig.add_annotation(xref="paper", yref="paper", x=0.5, y=0.86, text=txt, showarrow=False, align="center",
+                           font=dict(size=12, color=FERME), bgcolor="rgba(255,255,255,0.92)", bordercolor=FERME,
+                           borderwidth=1, borderpad=6)
     if traces and fermes:          # arcs fermés au départ redessinés PAR-DESSUS les chemins (ils restent visibles)
         for a in d["arcs"]:
             if a["leg_id"] in fermes:
