@@ -113,38 +113,49 @@ des villes fixé, le meilleur chemin de toute la campagne est la suite des meill
 un problème de voyageur de commerce. Les réseaux de lieux attestés ne couvrent pas l'est (rien entre Ecbatane et
 l'Hindou Kouch, rien au Pendjab).
 
-**Modèle de déplacement.** Relief continu de toute la zone (23–79° E, 21–44° N), mailles de 2′, avec les règles des
+**Mise à jour du 25/12/2026.** À la demande de l'utilisateur, Alexandrie (fondation, Arr. III.1) et Siwa (oracle
+d'Ammon, épisode E11, Arr. III.3) sont ajoutées après Memphis, dans la phase « Levant et Égypte ». Elles manquaient :
+pour 334–330, la liste ne reprenait que les épisodes de la base, qui ne contient pas la fondation d'Alexandrie ; Siwa
+(E11) avait été laissée de côté. Toute la chaîne a été recalculée. Les valeurs précédentes sont archivées dans
+`results/alexandre/archive/campagne_20261225_avant_alexandrie_siwa/` (synthèse, corridors, export des solutions Neo4j).
+
+**Modèle de déplacement.** Relief continu de toute la zone (22–79° E, 21–44° N), mailles de 2′, avec les règles des
 corridors hypothétiques des réseaux (`src/geonet/relief`, importé sans modification) : Tobler sur GMTED2010, mers et
 lacs infranchissables, 3 h par entrée dans une maille de grand fleuve, hors route partout (φ_h = 0,8), 7 h par jour.
 Une seule différence, déclarée et testée : le tracé des fleuves est fermé (4-connexe). Sans cette fermeture, un pas en
 diagonale traversait le fleuve sans payer le gué (aucun gué compté entre Babylone et Suse, Tigre compris).
 
-**Lieux.** 32 étapes (31 lieux, Babylone deux fois) dans l'ordre documenté des premières visites : épisodes datés de
-Neo4j, et seize lieux nommés par Arrien (III.19 à VII.8), chaque extrait vérifié mot pour mot dans la traduction
-téléchargée (`TravelObservation` CX…). Emplacements approximatifs déclarés : Hyphase (point du fleuve), Malles (point
+**Lieux.** 34 étapes (33 lieux, Babylone deux fois) dans l'ordre documenté des premières visites : épisodes datés de
+Neo4j, et dix-huit lieux nommés par Arrien (III.1 à VII.8), chaque extrait vérifié mot pour mot dans la traduction
+téléchargée (`TravelObservation` CX…). Les retours ne sont pas des lieux nouveaux : après Siwa, le retour à Memphis
+puis à Tyr n'est pas compté (ordre des premières visites). Emplacements approximatifs déclarés : Hyphase (point du fleuve), Malles (point
 du peuple), Pura (point de région), Patala, Artacoana et Ora (identifications). Hydaspe : Nicée, fondée « où la bataille
 eut lieu » (Arr. V.19).
 
 **Problème d'ordre.** Chemin hamiltonien de coût minimal, d'Ilion à Babylone (323), coûts asymétriques :
 
-- ordre libre : 25 villes, batailles et Hyphase retirées ; programme linéaire en nombres entiers exact (PuLP et HiGHS,
+- ordre libre : 27 villes, batailles et Hyphase retirées ; programme linéaire en nombres entiers exact (PuLP et HiGHS,
   écart d'optimalité nul, coupes de Dantzig, Fulkerson et Johnson) ; contrôle par recherche locale ;
 - par phases : bornes imposées (Issos, Gaugamèles, Ecbatane où Darius s'est replié, Hydaspe, Hyphase) ; énumération
   exacte de tous les ordres (au plus 9 villes, 362 880 ordres), d'où le rang de l'ordre suivi.
 
 **Résultats (30 km/j, `results/alexandre/campagne/synthese.json`).**
 
-- Trajectoire documentée : 602,5 jours de marche, 14 240 km.
-- Meilleur ordre, bornes imposées : 586,8 jours (+15,7 j pour l'ordre suivi, +2,7 %). L'ordre suivi est le meilleur
-  (ou à moins de 0,1 %) dans cinq phases sur six. Haute-Asie (330–326) : rang 28 sur 362 880 ordres, +15,6 j ; le
-  meilleur ordre ne franchit l'Hindou Kouch qu'une fois.
-- Ordre libre (borne) : 502,7 jours contre 568,7 pour les mêmes villes dans l'ordre suivi (−66,0 j, −13,1 %). La
-  boucle parcourue dans l'autre sens demande 0,1 jour de plus.
+- Trajectoire documentée : 656,7 jours de marche, 15 539 km.
+- Meilleur ordre, bornes imposées : 636,2 jours (+20,4 j pour l'ordre suivi, +3,2 %). L'ordre suivi est le meilleur
+  (ou à moins de 0,1 %) dans trois des cinq phases où l'ordre pouvait varier (le Pendjab n'a qu'une ville).
+  Haute-Asie (330–326) : rang 28 sur 362 880 ordres, +15,6 j ; le meilleur ordre ne franchit l'Hindou Kouch qu'une
+  fois. Levant et Égypte (333–331) : rang 11 sur 120, +4,8 j ; le meilleur ordre (Tyr → Alexandrie → Siwa → Memphis
+  → Gaza) ne voit pas d'adversaire : Gaza, qui refuse d'ouvrir ses portes (Arr. II.25) et résiste deux mois
+  (Diod. XVII.48), y est une ville comme une autre.
+- Ordre libre (borne) : 552,1 jours contre 622,8 pour les mêmes villes dans l'ordre suivi (−70,7 j, −12,8 % de la
+  borne). La boucle parcourue dans l'autre sens demande 0,1 jour de plus.
 
-**Contrôles.** Résolution : 1′ contre 2′ sur sept paires, écart de 1,8 % au plus. Accord avec l'optimum (a) des réseaux
+**Contrôles.** Résolution : 1′ contre 2′ sur huit paires (dont Alexandrie → Siwa), écart de 1,8 % au plus. Accord avec l'optimum (a) des réseaux
 des tronçons (hors neige) : 16,8 j contre 16 (A2, gué du Tigre compris), 9,0 contre 9 (A3E), 11,8 contre 12 (A4).
-Sensibilité des déserts (vitesse × 0,5, déserts de Natural Earth, Pendjab exclu) : durées +2,3 %, même meilleur ordre et
-même rang dans chaque phase, même écart relatif sans contrainte. Tests : `tests/test_campagne.py`.
+Sensibilité des déserts (vitesse × 0,5, déserts de Natural Earth, Pendjab exclu) : durées +7,3 % (Siwa est en plein
+désert), même meilleur ordre dans chaque phase ; même rang de l'ordre suivi, sauf au Levant et en Égypte (11 → 8,
+écart 4,8 → 1,1 j) ; sans contrainte, écart de 11,5 % au lieu de 12,8 %, avec un autre meilleur ordre libre. Tests : `tests/test_campagne.py`.
 
 **Chaîne.** `tools/build_campagne.py` → Neo4j (`GeoParameters`, `GEO_STEP` et `GeoSegment` du réseau CAMP-RELIEF ;
 `GeoScenario` CAMP-334-323 et son ordre documenté `VIA` ; `TravelObservation` CX…) → Cypher → solveur

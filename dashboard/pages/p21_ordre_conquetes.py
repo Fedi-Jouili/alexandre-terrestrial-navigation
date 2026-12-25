@@ -192,17 +192,22 @@ for c in diff:
     st.markdown(f"**{c} · {K.PHASES[c]['nom']}.** Ordre suivi : {suite(d['sequence'][1:-1])}. "
                 f"Meilleur ordre : {suite(o['sequence'][1:-1])}.")
 p4d, p4o = PH["P4"]
+p2d, p2o = PH["P2"]
 seule = (f" ({' et '.join(K.PHASES[c]['nom'].split(' (')[0] for c in uniques)} : une seule ville, donc un seul "
          "ordre possible)") if uniques else ""
 L.note(f"Sous les hypothèses du modèle, l'ordre suivi est le meilleur, ou à moins de 0,1 % du meilleur, dans "
        f"**{len(egaux_v)} des {len(variables)} phases où l'ordre pouvait varier**{seule}. "
-       + (f"La Haute-Asie (330–326) fait exception : {jours(p4d['days'])} de marche contre {jours(p4o['days'])} pour le "
+       + (f"**Haute-Asie (330–326)** : {jours(p4d['days'])} de marche contre {jours(p4o['days'])} pour le "
           f"meilleur ordre (rang {p4d['rank']} sur {L.fr(p4d['orders'], 0)} ordres possibles). Le meilleur ordre prend "
           "Bactres, Maracanda et Cyropolis avant de franchir l'Hindou Kouch vers l'Inde : il ne le franchit qu'une "
-          "fois, quand l'ordre suivi le franchit deux fois (vers le nord en 329, vers le sud en 327). "
-          if "P4" in diff else "")
-       + "Le modèle ignore pourquoi : la poursuite de Bessus en Bactriane et le soulèvement de la Sogdiane, que "
-         "raconte Arrien (livres III et IV), n'y figurent pas.", title="Verdict, conditionnel au modèle")
+          "fois, quand l'ordre suivi le franchit deux fois (vers le nord en 329, vers le sud en 327). Le modèle ignore "
+          "pourquoi : la poursuite de Bessus en Bactriane et le soulèvement de la Sogdiane, que raconte Arrien (livres "
+          "III et IV), n'y figurent pas. " if "P4" in diff else "")
+       + (f"**Levant et Égypte (333–331)** : {jours(p2d['days'])} contre {jours(p2o['days'])} (rang {p2d['rank']} sur "
+          f"{L.fr(p2d['orders'], 0)}). Le meilleur ordre ({suite(p2o['sequence'][1:-1])}) ne voit pas d'adversaire : "
+          "Gaza, qui refuse d'ouvrir ses portes sur la route de l'Égypte (Arr. 2.25) et résiste deux mois (Diod. "
+          "17.48), n'y est qu'une ville comme une autre." if "P2" in diff else ""),
+       title="Verdict, conditionnel au modèle")
 
 # ---------------------------------------------------------------------------------------------- 4. ordre libre
 st.markdown("### 4. Sans aucune contrainte : la borne théorique")
@@ -251,7 +256,8 @@ L.note(f"Sans aucune contrainte, l'ordre suivi des mêmes villes coûte **{fr(ga
 st.markdown("### 5. Le prix du détour côtier (333–331)")
 st.markdown("Après Issos, Alexandre ne marche pas sur Babylone : il prend Tyr, Gaza et l'Égypte, puis revient par Tyr "
             "vers Gaugamèles. Le modèle compare cette campagne à la marche directe d'Issos à Gaugamèles, sur le réseau "
-            "de lieux et de routes attestés de l'ouest.")
+            "de lieux et de routes attestés de l'ouest. Alexandrie et Siwa n'appartiennent pas à ce réseau : elles "
+            "ne sont comptées que sur le relief continu, plus haut.")
 try:
     with st.spinner("Lecture du réseau de l'ouest dans Neo4j (premier affichage : environ 15 s)…"):
         det = S.detour()
@@ -323,23 +329,37 @@ with st.expander("Contrôles : exactitude du solveur, résolution du relief, acc
                 "programmation dynamique de Held et Karp sur des instances aléatoires.")
     if par.get("check_pairs"):
         st.markdown("**Résolution du relief.** Mêmes paires, mailles de 1′ (≈ 1,85 km) contre 2′ (≈ 3,7 km) :")
+        # écart calculé sur les durées non arrondies (stocké par tools/build_campagne.py), comme le chiffre clé
+        ecarts_res = par.get("check_gap_pct") or [100 * (b - a) / a for a, b in zip(par["check_days_1min"],
+                                                                                    par["check_days_2min"])]
         L.md_table([{"paire": p, "mailles de 1′": f"{fr(a, 1)} j", "mailles de 2′": f"{fr(b, 1)} j",
-                     "écart": f"{fr(100 * (b - a) / a, 1)} %"}
-                    for p, a, b in zip(par["check_pairs"], par["check_days_1min"], par["check_days_2min"])])
+                     "écart": f"{fr(e + 0.0, 1)} %"}       # + 0.0 : pas de « −0,0 »
+                    for p, a, b, e in zip(par["check_pairs"], par["check_days_1min"], par["check_days_2min"],
+                                          ecarts_res)])
     if par.get("desert_phase_rank"):
         memes = all(par["desert_phase_same_optimum"])
-        traj30 = SC.solutions(30.0)[("trajectoire", "documente")]          # le test est fait à 30 km/j
+        s30 = SC.solutions(30.0)                                          # le test est fait à 30 km/j
+        traj30 = s30[("trajectoire", "documente")]
+        ref = {c: (s30[(c, "documente")]["rank"], s30[(c, "optimum")].get("gap_days") or 0.0) for c in K.PHASES}
+        des = dict(zip(K.PHASES, zip(par["desert_phase_rank"], par["desert_phase_gap_days"])))
+        changes = [c for c in K.PHASES if des[c][0] != ref[c][0] or abs(des[c][1] - ref[c][1]) >= 0.5]
+        libre_ref = s30[("libre", "optimum")]["gap_pct"]
+        libre_des = 100 * (par["desert_free_documented_days"] - par["desert_free_optimum_days"]) / par["desert_free_optimum_days"]
         st.markdown(f"**Déserts.** Le modèle ne voit que le relief : certains tracés traversent le désert de Syrie ou le "
                     f"Dasht-e Kavir, qu'une armée contournait faute d'eau. Test de sensibilité : vitesse × "
                     f"{fr(par['desert_factor'], 1)} dans les déserts de Natural Earth (le facteur de la neige). La "
                     f"trajectoire documentée passe de {jours(traj30['days'])} à {jours(par['desert_trajectory_days'])} "
                     f"au rythme de 30 km/j ; "
-                    + ("**le meilleur ordre de chaque phase et le rang de l'ordre suivi ne changent pas** "
-                       if memes else "le meilleur ordre change dans au moins une phase ")
-                    + f"(Haute-Asie : rang {par['desert_phase_rank'][3]}, écart "
-                    f"{fr(par['desert_phase_gap_days'][3], 1)} j). Sans contrainte, l'écart reste de "
-                    f"{fr(100 * (par['desert_free_documented_days'] - par['desert_free_optimum_days']) / par['desert_free_optimum_days'], 1)} %. "
-                    "Le verdict ne dépend donc pas des déserts ; seules les durées absolues en dépendent.")
+                    + ("**le meilleur ordre de chaque phase ne change pas**" if memes else
+                       "le meilleur ordre change dans au moins une phase")
+                    + (" ; " + " ; ".join(f"{K.PHASES[c]['nom'].split(' (')[0]} : rang {ref[c][0]} → {des[c][0]}, "
+                                          f"écart {fr(ref[c][1], 1)} → {fr(des[c][1], 1)} j" for c in changes)
+                       if changes else ", ni le rang de l'ordre suivi")
+                    + f". Sans contrainte, l'écart est de {fr(libre_des, 1)} % (contre {fr(libre_ref, 1)} %). "
+                    + ("Le verdict ne dépend donc pas des déserts ; seules les durées absolues en dépendent."
+                       if memes and not changes else
+                       "Le meilleur ordre ne dépend pas des déserts ; l'ampleur de certains écarts, si." if memes else
+                       "Le verdict dépend donc en partie des déserts."))
         if rythme != 30.0:
             st.caption("Ce test est calculé au rythme de référence de 30 km/j.")
     try:
@@ -368,11 +388,12 @@ with st.expander("Contrôles : exactitude du solveur, résolution du relief, acc
 
 L.source(f"lieux et épisodes, ordre documenté, corridors du relief continu ({L.fr(par.get('cells', 0), 0)} mailles de "
          f"{fr(par.get('cell_arcmin', 2), 0)}′, relief GMTED2010, eau Natural Earth), solutions et contrôles lus dans "
-         "Neo4j ; lieux nommés par Arrien vérifiés mot pour mot dans la traduction téléchargée (Arr. 3.19 à 7.8) ; "
+         "Neo4j ; lieux nommés par Arrien vérifiés mot pour mot dans la traduction téléchargée (Arr. 3.1 à 7.8) ; "
          "rythmes : ORBIS (Scheidel 2015) et Plutarque, Alex. 42.")
 L.limits("Relief et fleuves modernes ; marche hors route partout (aucune route datée de l'époque n'est numérisée à "
-         "l'est) ; ni eau, ni désert (testés à part : le verdict n'en dépend pas), ni saison, ni neige, ni ennemi, ni "
-         "ravitaillement ; sièges, séjours et marches secondaires (Siwa, "
-         "Lycie, Sogdiane) hors comparaison ; Malles, l'Hyphase et Pura sont des points de peuple, de fleuve ou de "
+         "l'est) ; ni eau, ni désert (testés à part : le meilleur ordre de chaque phase n'en dépend pas), ni saison, ni "
+         "neige, ni ennemi, ni ravitaillement ; sièges, séjours et marches secondaires (Lycie, Sogdiane) hors "
+         "comparaison ; ordre des premières visites : les retours (de Siwa à Memphis, puis à Tyr) ne sont pas comptés ; "
+         "Malles, l'Hyphase et Pura sont des points de peuple, de fleuve ou de "
          "région, Patala et Artacoana des identifications débattues ; la descente de l'Indus, en partie par bateau, est "
          "comptée à pied ; aucun jugement sur la valeur des villes.", title="Limites")

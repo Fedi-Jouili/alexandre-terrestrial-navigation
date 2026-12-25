@@ -143,7 +143,7 @@
   "limite": ""
  },
  "neo4j_nodes": {
-  "valeur": 117852,
+  "valeur": 117980,
   "unite": "nœuds",
   "denominateur": null,
   "contexte": "graphe Neo4j complet",
@@ -154,7 +154,7 @@
   "limite": ""
  },
  "neo4j_rels": {
-  "valeur": 400550,
+  "valeur": 400808,
   "unite": "relations",
   "denominateur": null,
   "contexte": "graphe Neo4j complet",
@@ -167,7 +167,7 @@
  "neo4j_exp_nodes": {
   "valeur": 701,
   "unite": "nœuds",
-  "denominateur": 117852,
+  "denominateur": 117980,
   "contexte": "réseaux expérimentaux (Network, Net*)",
   "methode": "comptes par étiquette",
   "source": "neo4j/validation/validation_report.json",
@@ -2904,7 +2904,7 @@
   "limite": "dépend de la machine"
  },
  "camp_etapes": {
-  "valeur": 32,
+  "valeur": 34,
   "unite": "étapes",
   "denominateur": null,
   "contexte": "ordre documenté d'Ilion (334) à Babylone (323)",
@@ -2915,7 +2915,7 @@
   "limite": ""
  },
  "camp_lieux": {
-  "valeur": 31,
+  "valeur": 33,
   "unite": "lieux",
   "denominateur": null,
   "contexte": "lieux distincts de la campagne",
@@ -2926,7 +2926,7 @@
   "limite": "Malles, Hyphase et Pura : points de peuple, de fleuve ou de région"
  },
  "camp_villes": {
-  "valeur": 25,
+  "valeur": 27,
   "unite": "villes",
   "denominateur": null,
   "contexte": "villes de l'ordre libre",
@@ -2937,7 +2937,7 @@
   "limite": ""
  },
  "camp_traj_j": {
-  "valeur": 603,
+  "valeur": 657,
   "unite": "jours",
   "denominateur": null,
   "contexte": "trajectoire documentée, 30 km/j",
@@ -2948,7 +2948,7 @@
   "limite": "sièges et séjours non comptés"
  },
  "camp_traj_km": {
-  "valeur": 14240,
+  "valeur": 15539,
   "unite": "km",
   "denominateur": null,
   "contexte": "trajectoire documentée",
@@ -2959,7 +2959,7 @@
   "limite": ""
  },
  "camp_phases_j": {
-  "valeur": 587,
+  "valeur": 636,
   "unite": "jours",
   "denominateur": null,
   "contexte": "meilleur ordre, bornes imposées respectées",
@@ -2970,7 +2970,7 @@
   "limite": ""
  },
  "camp_prix_j": {
-  "valeur": 16,
+  "valeur": 20,
   "unite": "jours",
   "denominateur": null,
   "contexte": "marche en plus pour l'ordre suivi",
@@ -2981,7 +2981,7 @@
   "limite": ""
  },
  "camp_prix_pct": {
-  "valeur": 2.7,
+  "valeur": 3.2,
   "unite": "%",
   "denominateur": null,
   "contexte": "marche en plus pour l'ordre suivi",
@@ -2992,7 +2992,7 @@
   "limite": ""
  },
  "camp_libre_doc_j": {
-  "valeur": 569,
+  "valeur": 623,
   "unite": "jours",
   "denominateur": null,
   "contexte": "mêmes villes dans l'ordre suivi",
@@ -3003,7 +3003,7 @@
   "limite": ""
  },
  "camp_libre_opt_j": {
-  "valeur": 503,
+  "valeur": 552,
   "unite": "jours",
   "denominateur": null,
   "contexte": "meilleur ordre sans contrainte (borne)",
@@ -3014,7 +3014,7 @@
   "limite": "ignore ennemis, chronologie et saisons"
  },
  "camp_libre_gain_j": {
-  "valeur": 66,
+  "valeur": 71,
   "unite": "jours",
   "denominateur": null,
   "contexte": "gain de la borne sur l'ordre suivi",
@@ -3025,7 +3025,7 @@
   "limite": ""
  },
  "camp_libre_gain_pct": {
-  "valeur": 13.1,
+  "valeur": 12.8,
   "unite": "%",
   "denominateur": null,
   "contexte": "gain de la borne sur l'ordre suivi",
@@ -3036,7 +3036,7 @@
   "limite": ""
  },
  "camp_libre_km": {
-  "valeur": 11883,
+  "valeur": 13058,
   "unite": "km",
   "denominateur": null,
   "contexte": "meilleur ordre sans contrainte",
@@ -3090,8 +3090,41 @@
   "interpretation": "double traversée de l'Hindou Kouch",
   "limite": ""
  },
+ "camp_p2_rang": {
+  "valeur": 11,
+  "unite": "rang",
+  "denominateur": 120,
+  "contexte": "Levant et Égypte (333–331) : rang de l'ordre suivi",
+  "methode": "énumération de tous les ordres",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_p2_ordres": {
+  "valeur": 120,
+  "unite": "ordres",
+  "denominateur": null,
+  "contexte": "Levant et Égypte : ordres possibles des 5 villes",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": ""
+ },
+ "camp_p2_ecart_j": {
+  "valeur": 4.8,
+  "unite": "jours",
+  "denominateur": null,
+  "contexte": "Levant et Égypte : écart au meilleur ordre",
+  "methode": "",
+  "source": "results/alexandre/campagne/synthese.json",
+  "statut": "exploratoire (conditionnel au modèle)",
+  "interpretation": "",
+  "limite": "modèle sans ennemi : le siège de Gaza n'est pas compté"
+ },
  "camp_phases_opt": {
-  "valeur": 4,
+  "valeur": 3,
   "unite": "phases",
   "denominateur": 5,
   "contexte": "phases où l'ordre pouvait varier, ordre suivi optimal à 0,1 %",
@@ -3116,7 +3149,7 @@
   "valeur": 1.8,
   "unite": "%",
   "denominateur": null,
-  "contexte": "écart entre mailles de 1′ et de 2′ (sept paires)",
+  "contexte": "écart entre mailles de 1′ et de 2′ (huit paires)",
   "methode": "",
   "source": "results/alexandre/campagne/synthese.json",
   "statut": "contrôle",

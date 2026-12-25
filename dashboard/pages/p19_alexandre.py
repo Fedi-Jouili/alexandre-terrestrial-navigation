@@ -59,6 +59,11 @@ L.page_header("Les choix d'Alexandre face au modèle",
               "recherche opérationnelle", natures=("historique", "exploratoire"),
               question="Alexandre a-t-il choisi le meilleur ordre des villes et le meilleur trajet, selon le modèle ?")
 
+# où se trouve chaque phase de la campagne, pour les phrases (« 4,8 au Levant et en Égypte (333–331) »)
+LIEU_PHASE = {"P1": "en Asie Mineure", "P2": "au Levant et en Égypte", "P3": "au cœur de l'Empire",
+              "P4": "en Haute-Asie", "P5": "au Pendjab", "P6": "au retour"}
+
+
 def _campagne() -> None:
     """Toute la campagne en résumé : ordre suivi contre meilleur ordre des mêmes villes (analyse complète sur la page
     « Toute la campagne »). Lecture Cypher des solutions précalculées."""
@@ -73,6 +78,9 @@ def _campagne() -> None:
     traj, opt = sol[("trajectoire", "documente")], sol[("phases", "optimum")]
     lib_doc, lib = sol[("libre", "documente")], sol[("libre", "optimum")]
     p4 = sol[("P4", "optimum")]
+    # phases où l'ordre suivi coûte au moins un jour de plus que le meilleur ordre, de la plus coûteuse à la moins coûteuse
+    ecarts = sorted(((k, sol[(k, "optimum")].get("gap_days") or 0.0) for k in K.PHASES), key=lambda x: -x[1])
+    ecarts = [(k, e) for k, e in ecarts if e >= 1]
     st.markdown("### Toute la campagne : l'ordre des villes")
     st.markdown("Les tronçons, plus bas, valident le modèle là où une source antique donne la durée. Pour toute la "
                 "campagne, la question est l'**ordre des villes** : les mêmes villes, prises dans un autre ordre, "
@@ -88,21 +96,34 @@ def _campagne() -> None:
     traits = traits_compares(SC.troncons(tuple(dict.fromkeys([*l_doc, *l_opt]))), l_doc, l_opt)
     # le résultat écrit sur la carte, juste à l'ouest des villes de la Haute-Asie (désert du Karakoum, sans tracé),
     # seulement si l'écart compte
-    etiq = ()
+    etiq = []
     if p4["gap_days"] >= 1:
         haute = [r for r in lx if r["code"] in K.PHASES["P4"]["villes"]]
         ouest = min(haute, key=lambda r: r["lon"])
-        etiq = ((ouest["lon"] - 0.4, (ouest["lat"] + max(r["lat"] for r in haute)) / 2,
-                 f"Hindou Kouch franchi deux fois par l'ordre suivi : +{L.fr(p4['gap_days'], 1)} j"),)
-    st.plotly_chart(carte_campagne(pts, traits, hauteur=500, numeros=False, etiquettes=etiq),
+        etiq.append((ouest["lon"] - 0.4, (ouest["lat"] + max(r["lat"] for r in haute)) / 2,
+                     f"Hindou Kouch franchi deux fois par l'ordre suivi : +{L.fr(p4['gap_days'], 1)}\u00a0j"))
+    p2 = sol[("P2", "optimum")]
+    if (p2.get("gap_days") or 0) >= 1:      # Levant et Égypte : sous les villes d'Égypte, dans le désert occidental
+        eg = [r for r in lx if r["code"] in K.PHASES["P2"]["villes"] and r["lat"] < 32]
+        etiq.append((max(r["lon"] for r in eg) + 0.3, min(r["lat"] for r in eg) - 1.9,
+                     f"Levant et Égypte : +{L.fr(p2['gap_days'], 1)}\u00a0j pour l'ordre suivi"))
+    st.plotly_chart(carte_campagne(pts, traits, hauteur=500, numeros=False, etiquettes=tuple(etiq)),
                     width="stretch", key="alx_campagne")
     ecart = traj["days"] - opt["days"]
-    ou = ("presque tout en Haute-Asie (330–326)" if p4["gap_days"] >= 0.9 * ecart else
-          f"dont {L.fr(p4['gap_days'], 0)} en Haute-Asie (330–326)")
+
+    def ou_phase(k: str) -> str:
+        nom, dates = K.PHASES[k]["nom"].rstrip(")").rsplit(" (", 1)
+        return (f"{LIEU_PHASE.get(k, 'en ' + nom)} ({dates}"
+                + (" : Hindou Kouch franchi deux fois" if k == "P4" else "") + ")")
+    if ecarts and ecarts[0][1] >= 0.9 * ecart:
+        ou = f", presque tout {ou_phase(ecarts[0][0])}"
+    elif ecarts:
+        ou = ", dont " + " et ".join(f"{L.fr(e, 1)} {ou_phase(k)}" for k, e in ecarts)
+    else:
+        ou = ""
     st.caption(f"Sous les hypothèses du modèle (relief continu, hors route, sans saison ni ennemi), l'ordre suivi "
                f"coûte {L.fr(ecart, 0)} jours de marche de plus que le meilleur ordre qui respecte les batailles "
-               f"imposées (+{L.fr(100 * ecart / opt['days'], 1)} %), {ou}, où l'Hindou Kouch est franchi deux "
-               "fois. Sans aucune contrainte, l'écart pour les mêmes "
+               f"imposées (+{L.fr(100 * ecart / opt['days'], 1)} %){ou}. Sans aucune contrainte, l'écart pour les mêmes "
                f"villes monte à {L.fr(lib_doc['days'] - lib['days'], 0)} jours ({L.fr(lib['gap_pct'], 1)} %). "
                "Gris : chemin commun aux deux ordres ; rouge : ordre suivi, là où il diffère ; bleu : meilleur ordre, là "
                "où il diffère. Survoler un lieu pour son nom et sa date. Analyse complète, phase par phase : "

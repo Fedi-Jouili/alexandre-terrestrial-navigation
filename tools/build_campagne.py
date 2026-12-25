@@ -8,7 +8,8 @@ Cypher → corridors de moindre coût sur le relief continu (src/retro/campagne.
 GeoSegment, GEO_STEP du réseau CAMP-RELIEF ; GeoScenario CAMP-334-323 et son ordre documenté VIA ; TravelObservation
 CX…) → solveur alimenté UNIQUEMENT par Cypher (src/graphs/campagne.py) → GeoSolution CAMP:… réécrites dans Neo4j.
 Contrôles enregistrés : extraits, exactitude du solveur (recherche locale indépendante), résolution (mailles de 1′
-contre 2′ sur sept paires), accord avec l'optimum des réseaux de tronçons (hors neige).
+contre 2′ sur huit paires, dont Alexandrie → Siwa dans le désert), accord avec l'optimum des réseaux de tronçons
+(hors neige).
 Synthèse : results/alexandre/campagne/synthese.json et synthese.csv. Analyse exploratoire : verdict conditionnel.
 """
 from __future__ import annotations
@@ -34,7 +35,7 @@ TEXTES = ROOT / "Data" / "raw" / "historical_texts"
 PLEIADES = ROOT / "Data" / "raw" / "pleiades" / "pleiades-places-latest.csv.gz"
 # Paires du contrôle de résolution, et paires communes avec les réseaux des tronçons (solution (a), mois sans neige)
 RESOLUTION = [("BAB", "SUS"), ("ALC", "DRA"), ("ORA", "PUR"), ("ILI", "SAR"), ("GAZ", "MEM"), ("BAC", "MAR"),
-              ("ECB", "ART")]
+              ("ECB", "ART"), ("ALE", "SIW")]
 TRONCONS = {"A2": ("BAB", "SUS", 11), "A3E": ("DRA", "ALC", 6), "A4": ("ORA", "PUR", 10)}
 
 
@@ -162,6 +163,7 @@ def main() -> int:
                           # contrôle de résolution (mailles de 1′ contre 2′), relu par le tableau de bord
                           check_pairs=[r["paire"] for r in res_], check_days_1min=[r["jours_1min"] for r in res_],
                           check_days_2min=[r["jours_2min"] for r in res_],
+                          check_gap_pct=[r["ecart_pct"] for r in res_],      # sur les durées non arrondies
                           # test de sensibilité des déserts (vitesse × 0,5), relu par le tableau de bord
                           desert_factor=sd["s"], desert_names=sd["deserts"],
                           desert_phase_rank=[p["rang"] for p in sd["phases"]],

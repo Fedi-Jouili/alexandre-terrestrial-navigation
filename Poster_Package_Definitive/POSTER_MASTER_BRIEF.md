@@ -65,9 +65,9 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 | climate_alerts | 152 | mois-points | alertes chaleur, neige, pluie, altitude | seuils déclarés | `Data/processed/climate_alerts.csv` | vérifié | — | — |
 | heat_alerts | 116 | mois-points | alertes chaleur (≥ 35 °C) | moyenne des maxima journaliers | `Data/processed/climate_alerts.csv` | vérifié | — | le maximum absolu aurait donné 274 |
 | tmax_gap | 9,0 | °C | écart maximum absolu − moyenne des maxima journaliers | moyenne sur 516 mois-points | `Data/processed/climate_monthly.csv` | vérifié | justifie la correction de variable | — |
-| neo4j_nodes | 117 852 | nœuds | graphe Neo4j complet | MATCH (n) RETURN count(n) | `neo4j/validation/validation_report.json` | vérifié | — | — |
-| neo4j_rels | 400 550 | relations | graphe Neo4j complet | MATCH ()-[r]->() RETURN count(r) | `neo4j/validation/validation_report.json` | vérifié | — | — |
-| neo4j_exp_nodes | 701/117852 | nœuds | réseaux expérimentaux (Network, Net*) | comptes par étiquette | `neo4j/validation/validation_report.json` | vérifié | espace expérimental séparé de l'historique | — |
+| neo4j_nodes | 117 980 | nœuds | graphe Neo4j complet | MATCH (n) RETURN count(n) | `neo4j/validation/validation_report.json` | vérifié | — | — |
+| neo4j_rels | 400 808 | relations | graphe Neo4j complet | MATCH ()-[r]->() RETURN count(r) | `neo4j/validation/validation_report.json` | vérifié | — | — |
+| neo4j_exp_nodes | 701/117980 | nœuds | réseaux expérimentaux (Network, Net*) | comptes par étiquette | `neo4j/validation/validation_report.json` | vérifié | espace expérimental séparé de l'historique | — |
 | neo4j_checks_ok | 18/18 | contrôles | validation avec réimport | tools/neo4j_validate.py --reimport | `neo4j/validation/validation_report.json` | vérifié | comptes base = fichiers, provenance, idempotence, séparation | — |
 | cypher_queries | 35 | requêtes | catalogue documenté | src/graphs/queries.py | `src/graphs/queries.py` | exécutées par la validation | — | — |
 | networks | 19 | réseaux | réseaux expérimentaux abstraits | définitions + JSON + Neo4j | `Data/experimental/networks/manifest.json` | vérifié | — | aucun lieu réel |
@@ -316,26 +316,29 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 | alx_solutions | 89 | solutions | solutions réécrites dans Neo4j (GeoSolution ALX-) |  | `results/alexandre/synthese.json` | vérifié | — | — |
 | alx_equiv_ok | 144/144 | cas | solveur vectorisé = programmation dynamique de référence | mêmes points, itinéraires, départs et attentes | `results/alexandre/evidence/equivalence_front_couches_20261223.log` | vérifié | — | — |
 | alx_equiv_speedup | 19 | fois | accélération du solveur vectorisé | temps cumulé des 144 cas | `results/alexandre/evidence/equivalence_front_couches_20261223.log` | mesuré | — | dépend de la machine |
-| camp_etapes | 32 | étapes | ordre documenté d'Ilion (334) à Babylone (323) | Babylone deux fois (331 et 323) | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_lieux | 31 | lieux | lieux distincts de la campagne | épisodes Neo4j et villes nommées par Arrien | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | Malles, Hyphase et Pura : points de peuple, de fleuve ou de région |
-| camp_villes | 25 | villes | villes de l'ordre libre | batailles et Hyphase retirées | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_traj_j | 603 | jours | trajectoire documentée, 30 km/j | plus courts chemins sur le relief continu | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | sièges et séjours non comptés |
-| camp_traj_km | 14 240 | km | trajectoire documentée |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_phases_j | 587 | jours | meilleur ordre, bornes imposées respectées | énumération exacte par phase | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_prix_j | 16 | jours | marche en plus pour l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_prix_pct | 2,7 | % | marche en plus pour l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_libre_doc_j | 569 | jours | mêmes villes dans l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_libre_opt_j | 503 | jours | meilleur ordre sans contrainte (borne) | PLNE exacte, coupes de Dantzig, Fulkerson et Johnson | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | ignore ennemis, chronologie et saisons |
-| camp_libre_gain_j | 66 | jours | gain de la borne sur l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_libre_gain_pct | 13,1 | % | gain de la borne sur l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_libre_km | 11 883 | km | meilleur ordre sans contrainte |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_etapes | 34 | étapes | ordre documenté d'Ilion (334) à Babylone (323) | Babylone deux fois (331 et 323) | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_lieux | 33 | lieux | lieux distincts de la campagne | épisodes Neo4j et villes nommées par Arrien | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | Malles, Hyphase et Pura : points de peuple, de fleuve ou de région |
+| camp_villes | 27 | villes | villes de l'ordre libre | batailles et Hyphase retirées | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_traj_j | 657 | jours | trajectoire documentée, 30 km/j | plus courts chemins sur le relief continu | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | sièges et séjours non comptés |
+| camp_traj_km | 15 539 | km | trajectoire documentée |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_phases_j | 636 | jours | meilleur ordre, bornes imposées respectées | énumération exacte par phase | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_prix_j | 20 | jours | marche en plus pour l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_prix_pct | 3,2 | % | marche en plus pour l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_libre_doc_j | 623 | jours | mêmes villes dans l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_libre_opt_j | 552 | jours | meilleur ordre sans contrainte (borne) | PLNE exacte, coupes de Dantzig, Fulkerson et Johnson | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | ignore ennemis, chronologie et saisons |
+| camp_libre_gain_j | 71 | jours | gain de la borne sur l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_libre_gain_pct | 12,8 | % | gain de la borne sur l'ordre suivi |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_libre_km | 13 058 | km | meilleur ordre sans contrainte |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
 | camp_inverse_j | 0,1 | jour | même boucle dans l'autre sens |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | le sens de la boucle est indifférent | — |
 | camp_p4_rang | 28/362880 | rang | Haute-Asie (330–326) : rang de l'ordre suivi | énumération de tous les ordres | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
 | camp_p4_ordres | 362 880 | ordres | Haute-Asie : ordres possibles des 9 villes |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
 | camp_p4_ecart_j | 15,6 | jours | Haute-Asie : écart au meilleur ordre |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | double traversée de l'Hindou Kouch | — |
-| camp_phases_opt | 4/5 | phases | phases où l'ordre pouvait varier, ordre suivi optimal à 0,1 % |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_p2_rang | 11/120 | rang | Levant et Égypte (333–331) : rang de l'ordre suivi | énumération de tous les ordres | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_p2_ordres | 120 | ordres | Levant et Égypte : ordres possibles des 5 villes |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
+| camp_p2_ecart_j | 4,8 | jours | Levant et Égypte : écart au meilleur ordre |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | modèle sans ennemi : le siège de Gaza n'est pas compté |
+| camp_phases_opt | 3/5 | phases | phases où l'ordre pouvait varier, ordre suivi optimal à 0,1 % |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
 | camp_phases_var | 5 | phases | phases où l'ordre des villes pouvait varier |  | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) | — | — |
-| camp_res_max | 1,8 | % | écart entre mailles de 1′ et de 2′ (sept paires) |  | `results/alexandre/campagne/synthese.json` | contrôle | — | — |
+| camp_res_max | 1,8 | % | écart entre mailles de 1′ et de 2′ (huit paires) |  | `results/alexandre/campagne/synthese.json` | contrôle | — | — |
 | camp_desert_meme | 6/6 | phases | sensibilité : déserts deux fois plus lents, même meilleur ordre |  | `results/alexandre/campagne/synthese.json` | contrôle | — | — |
 | tests_passed | 571 | tests | suite complète | python -m pytest tests dashboard/tests | `results/final/evidence/pytest_final.log` | exécuté | — | des tests verts n'excluent pas toute erreur |
 | tests_failed | 0 | tests | suite complète |  | `results/final/evidence/pytest_final.log` | exécuté | — | — |
@@ -343,12 +346,15 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 | tests_total | 571 | tests | suite complète |  | `results/final/evidence/pytest_final.log` | exécuté | — | — |
 
 ## 6. Structure recommandée (A1 paysage, 841 × 594 mm, trois colonnes, fond blanc ou ivoire)
-Le poster livré (`poster.pdf`) suit l'ordre : en-tête, bandeau de six chiffres clés et chaîne fonctionnelle
-(Neo4j → Cypher → Python → solveurs → Streamlit) ; à gauche, problématique et données, graphe de connaissances
-(`figures/neo4j/schema_experimental.png`) et validation numérique ; au centre, les modèles M1 à M4
-(`figures/modeles/v3_abstrait_M1_reseau_front.png`) et la mise à jour dynamique ; à droite, toute la campagne
-(`figures/alexandre/campagne_ordre.png`, légende, verdict, trois chiffres) et le tableau de bord
-(`figures/dashboard/tableau_de_bord_campagne.png`) ; en bas, conclusion et références.
+Le poster livré (`poster.pdf`) suit l'ordre : en-tête avec les logos officiels de l'ESSAI et de l'Université de
+Carthage (`assets/`), bandeau de six chiffres clés et chaîne fonctionnelle (Neo4j → Cypher → Python → solveurs →
+Streamlit) ; sections numérotées dans l'ordre de lecture : à gauche, 1 contexte, problématique et objectifs, 2 données
+et sources, 3 graphe de connaissances (`figures/neo4j/schema_experimental.png`) et mise à jour dynamique ; au centre,
+4 modèles M1 à M4 (`figures/modeles/v3_abstrait_M1_reseau_front.png`) et 5 validation numérique ; à droite, 6 toute la
+campagne (`figures/alexandre/campagne_ordre.png` : mêmes trois traits et mêmes couleurs que la carte résumée du tableau
+de bord ; légende, verdict, trois chiffres) et 7 tableau de bord (`figures/dashboard/tableau_de_bord_campagne.png`) ;
+en bas, 8 conclusion et limites, références numérotées (citées [n] dans le texte, toutes dans
+`references/references.bib` ou les fichiers bruts) et code QR du dépôt.
 Autre organisation possible :
 1. **Problématique**, avec la chaîne de preuve en bandeau (`figures/couplage/couplage.png`).
 2. **Données et contraintes** : sources vérifiées, climat moderne déclaré, contraintes physiques adaptant la

@@ -52,8 +52,8 @@ ARRIEN = "gutenberg_46976.txt"
 # Lieux de la campagne, dans l'ordre documenté des premières visites. Emplacement : lieu de l'épisode dans Neo4j
 # (« episode ») ou identifiant Pleiades (« place », emplacement précis) ; extrait vérifié mot pour mot dans la
 # traduction d'Arrien téléchargée quand le lieu n'est pas un épisode de la base. Rôles : départ, ville (prise,
-# assiégée, soumise ou fondée), bataille (lieu choisi par l'adversaire), poursuite (Darius s'y est replié), demi-tour
-# (refus de l'armée), arrivée.
+# assiégée, soumise ou fondée, ou lieu visité par choix : l'oracle d'Ammon à Siwa), bataille (lieu choisi par
+# l'adversaire), poursuite (Darius s'y est replié), demi-tour (refus de l'armée), arrivée.
 LIEUX = {
     "ILI": dict(nom="Ilion", role="départ", episode="E01", annee=334),
     "SAR": dict(nom="Sardes", role="ville", episode="E03", annee=334),
@@ -64,6 +64,13 @@ LIEUX = {
     "TYR": dict(nom="Tyr", role="ville", episode="E08", annee=332),
     "GAZ": dict(nom="Gaza", role="ville", episode="E09", annee=332),
     "MEM": dict(nom="Memphis", role="ville", episode="E10", annee=332),
+    # Égypte, hiver 332–331 (Arrien 3.1–3.4) : fondation d'Alexandrie, puis l'oracle d'Ammon à Siwa (épisode E11, 331),
+    # enfin retour à Memphis, seconde visite qui n'ajoute pas de lieu (ordre des premières visites). Année
+    # d'Alexandrie : celle de Siwa, Arrien plaçant la fondation entre l'arrivée à Memphis et le voyage à l'oracle.
+    "ALE": dict(nom="Alexandrie", role="ville", place="pleiades:727070", annee=331, citation="Arr. Anab. 3.1",
+                extrait="disembarked where now is situated the city of Alexandria, which takes its name from him"),
+    "SIW": dict(nom="Siwa (oracle d'Ammon)", role="ville", episode="E11", annee=331, citation="Arr. Anab. 3.3",
+                extrait="Alexander was seized by an ardent desire to visit Ammon in Libya"),
     "GAU": dict(nom="Gaugamèles", role="bataille", episode="E12", annee=331),
     "BAB": dict(nom="Babylone", role="ville", episode="E13", annee=331),
     "SUS": dict(nom="Suse", role="ville", episode="E14", annee=331),
@@ -119,7 +126,7 @@ APPROXIMATIFS = {"HYP": "point représentatif du fleuve", "MAL": "point représe
 PHASES = {
     "P1": dict(nom="Asie Mineure (334–333)", debut="ILI", fin="ISS", villes=["SAR", "MIL", "HAL", "GOR"],
                borne="Issos : Darius choisit le lieu de la bataille"),
-    "P2": dict(nom="Levant et Égypte (333–331)", debut="ISS", fin="GAU", villes=["TYR", "GAZ", "MEM"],
+    "P2": dict(nom="Levant et Égypte (333–331)", debut="ISS", fin="GAU", villes=["TYR", "GAZ", "MEM", "ALE", "SIW"],
                borne="Gaugamèles : Darius choisit le champ de bataille"),
     "P3": dict(nom="Cœur de l'Empire (331–330)", debut="GAU", fin="ECB", villes=["BAB", "SUS", "PER"],
                borne="Ecbatane : Darius s'y est replié (Arr. 3.19)"),
@@ -453,7 +460,7 @@ def analyser(M: dict, debut, fin, villes: list, documente: list) -> dict:
                 meme_ordre=[v for v in documente if v in set(villes)] == list(best), **extra)
 
 
-OUEST = ("SAR", "MIL", "HAL", "GOR", "TYR", "GAZ", "MEM")     # Asie Mineure, Levant, Égypte
+OUEST = ("SAR", "MIL", "HAL", "GOR", "TYR", "GAZ", "MEM", "ALE", "SIW")     # Asie Mineure, Levant, Égypte
 
 
 def boucle_inverse(M: dict, sequence: list) -> dict | None:

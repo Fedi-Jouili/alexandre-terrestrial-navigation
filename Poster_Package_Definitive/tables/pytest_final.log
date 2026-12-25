@@ -17,4 +17,4 @@
   <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-571 passed, 3 warnings in 149.11s (0:02:29)
+571 passed, 3 warnings in 160.73s (0:02:40)

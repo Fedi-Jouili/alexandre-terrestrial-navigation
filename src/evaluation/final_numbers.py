@@ -391,11 +391,17 @@ def campagne(add) -> None:
         st, "", "")
     add("camp_p4_ecart_j", round(ph["P4"]["ecart"], 1), "jours", None, "Haute-Asie : écart au meilleur ordre", "", src, st,
         "double traversée de l'Hindou Kouch", "")
+    add("camp_p2_rang", ph["P2"]["rang"], "rang", ph["P2"]["n_ordres"],
+        "Levant et Égypte (333–331) : rang de l'ordre suivi", "énumération de tous les ordres", src, st, "", "")
+    add("camp_p2_ordres", ph["P2"]["n_ordres"], "ordres", None,
+        f"Levant et Égypte : ordres possibles des {len(ph['P2']['documente']) - 2} villes", "", src, st, "", "")
+    add("camp_p2_ecart_j", round(ph["P2"]["ecart"], 1), "jours", None, "Levant et Égypte : écart au meilleur ordre", "",
+        src, st, "", "modèle sans ennemi : le siège de Gaza n'est pas compté")
     add("camp_phases_opt", len(opt), "phases", len(var), "phases où l'ordre pouvait varier, ordre suivi optimal à 0,1 %",
         "", src, st, "", "")
     add("camp_phases_var", len(var), "phases", None, "phases où l'ordre des villes pouvait varier", "", src, st, "", "")
     add("camp_res_max", round(max(abs(x["ecart_pct"]) for x in S["controle_resolution"]), 1), "%", None,
-        "écart entre mailles de 1′ et de 2′ (sept paires)", "", src, "contrôle", "", "")
+        "écart entre mailles de 1′ et de 2′ (huit paires)", "", src, "contrôle", "", "")
     sd = S["sensibilite_deserts"]
     add("camp_desert_meme", sum(p["meme_optimum"] for p in sd["phases"]), "phases", len(sd["phases"]),
         "sensibilité : déserts deux fois plus lents, même meilleur ordre", "", src, "contrôle", "", "")

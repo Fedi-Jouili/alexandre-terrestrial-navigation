@@ -1,6 +1,6 @@
 # 4. Neo4j et Cypher
 
-- **Base** : Neo4j 5.26 (Docker, 127.0.0.1), 117852 nœuds et 400550 relations, dont
+- **Base** : Neo4j 5.26 (Docker, 127.0.0.1), 117980 nœuds et 400808 relations, dont
   701 nœuds expérimentaux. Les espaces historique et expérimental sont **séparés** : aucune
   relation ne les relie, ce que contrôle la validation.
 - **Tronçons d'Alexandre** : 28177 nœuds (dont 89 solutions réécrites) et

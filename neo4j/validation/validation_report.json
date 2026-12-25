@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23T22:26:13",
+ "date": "2026-12-25T13:43:02",
  "controles": {
   "connexion_et_authentification": {
    "ok": true,
@@ -491,16 +491,16 @@
      "base": 1
     },
     "DOCUMENTS": {
-     "declare": 16,
-     "base": 16
+     "declare": 18,
+     "base": 18
     },
     "FROM_SOURCE": {
-     "declare": 16,
-     "base": 16
+     "declare": 18,
+     "base": 18
     },
     "GEO_STEP": {
-     "declare": 930,
-     "base": 930
+     "declare": 1056,
+     "base": 1056
     },
     "GeoParameters": {
      "declare": 1,
@@ -511,8 +511,8 @@
      "base": 1
     },
     "GeoSegment": {
-     "declare": 930,
-     "base": 930
+     "declare": 1056,
+     "base": 1056
     },
     "GeoSolution": {
      "declare": 64,
@@ -527,24 +527,24 @@
      "base": 0
     },
     "TravelObservation": {
-     "declare": 16,
-     "base": 16
+     "declare": 18,
+     "base": 18
     },
     "USES_PARAMETERS": {
      "declare": 1,
      "base": 1
     },
     "USES_SEGMENT": {
-     "declare": 930,
-     "base": 930
+     "declare": 1056,
+     "base": 1056
     },
     "USES_SOURCE": {
      "declare": 4,
      "base": 4
     },
     "VIA": {
-     "declare": 32,
-     "base": 32
+     "declare": 34,
+     "base": 34
     }
    }
   },
@@ -572,7 +572,7 @@
     "LOCATED_AT": 36,
     "SUBJECT_TO": 982,
     "APPLIES_TO": 80,
-    "FROM_SOURCE": 1120,
+    "FROM_SOURCE": 1122,
     "MEASURES": 61,
     "ASSESSES": 60,
     "Route": 5,
@@ -605,7 +605,7 @@
     "DUPLICATE_OF": 40,
     "EXTRACTED_FROM": 360,
     "AncientRoad": 1064,
-    "TravelObservation": 34,
+    "TravelObservation": 36,
     "ClimateCell": 241,
     "AnalysisRegion": 3,
     "GeoHypothesis": 6,
@@ -620,9 +620,9 @@
     "HAS_STATUS": 1413,
     "GeoParameters": 9,
     "USES_PARAMETERS": 10,
-    "GeoSegment": 105260,
-    "USES_SEGMENT": 105260,
-    "GEO_STEP": 249899,
+    "GeoSegment": 105386,
+    "USES_SEGMENT": 105386,
+    "GEO_STEP": 250025,
     "USES_SOURCE": 48
    }
   },
@@ -652,7 +652,7 @@
     },
     {
      "relation": "DOCUMENTS",
-     "total": 211,
+     "total": 213,
      "sans_source": 0
     },
     {
@@ -672,7 +672,7 @@
     },
     {
      "relation": "FROM_SOURCE",
-     "total": 1120,
+     "total": 1122,
      "sans_source": 0
     },
     {
@@ -956,7 +956,7 @@
    "GeoHypothesis": 6,
    "GeoParameters": 9,
    "GeoScenario": 11,
-   "GeoSegment": 105260,
+   "GeoSegment": 105386,
    "GeoSolution": 240,
    "HistoricalEvent": 25,
    "HistoricalPeriod": 182,
@@ -979,7 +979,7 @@
    "Source": 29,
    "TestabilityCondition": 12,
    "Tradition": 7,
-   "TravelObservation": 34,
+   "TravelObservation": 36,
    "UncertaintyStatus": 5,
    "VerifiedObservation": 360,
    "WeatherZone": 43
@@ -999,16 +999,16 @@
    "DEPARTS_FROM": 370,
    "DIVERGES_FROM": 31,
    "DOCUMENTED_BY": 25,
-   "DOCUMENTS": 211,
+   "DOCUMENTS": 213,
    "DUPLICATE_OF": 40,
    "EVIDENCED_BY": 36,
    "EXTRACTED_FROM": 360,
    "FOLLOWED_BY": 23,
    "FOR_ARMY": 5,
    "FROM_EVENT": 24,
-   "FROM_SOURCE": 1120,
+   "FROM_SOURCE": 1122,
    "GEOGRAPHIC_CONNECTION": 3160,
-   "GEO_STEP": 249899,
+   "GEO_STEP": 250025,
    "HAS_LEG": 14,
    "HAS_OBSERVATION": 100,
    "HAS_RESOURCE": 34,
@@ -1029,10 +1029,10 @@
    "SUBJECT_TO": 982,
    "TO_EVENT": 24,
    "USES_PARAMETERS": 10,
-   "USES_SEGMENT": 105260,
+   "USES_SEGMENT": 105386,
    "USES_SOURCE": 48,
    "VALIDATES": 4,
-   "VIA": 35,
+   "VIA": 37,
    "WRITTEN_BY": 24
   }
  },

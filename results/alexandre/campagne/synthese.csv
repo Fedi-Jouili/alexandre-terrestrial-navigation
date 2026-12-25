@@ -1,40 +1,40 @@
 rythme_kmj,variante,jours,km,jours_optimum,rang,ordres
-30,trajectoire documentée,602.54,14239.7,,,
-30,meilleur ordre par phases,586.84,13886.4,,,
-30,ordre libre : ordre documenté,568.66,13446.9,,,
-30,ordre libre : meilleur ordre,502.68,11882.9,,,
+30,trajectoire documentée,656.67,15538.7,,,
+30,meilleur ordre par phases,636.24,15061.5,,,
+30,ordre libre : ordre documenté,622.79,14745.9,,,
+30,ordre libre : meilleur ordre,552.08,13058.1,,,
 30,P1 Asie Mineure (334–333),62.12,,62.12,1.0,24.0
-30,P2 Levant et Égypte (333–331),106.88,,106.82,2.0,6.0
+30,P2 Levant et Égypte (333–331),161.01,,156.21,11.0,120.0
 30,P3 Cœur de l'Empire (331–330),89.36,,89.36,1.0,6.0
 30,P4 Haute-Asie (330–326),170.58,,154.95,28.0,362880.0
 30,P5 Pendjab (326),10.03,,10.03,1.0,1.0
 30,P6 Retour (326–323),163.58,,163.58,1.0,120.0
-20,trajectoire documentée,901.45,14239.7,,,
-20,meilleur ordre par phases,877.91,13886.4,,,
-20,ordre libre : ordre documenté,851.06,13446.9,,,
-20,ordre libre : meilleur ordre,751.88,11882.9,,,
+20,trajectoire documentée,982.65,15538.7,,,
+20,meilleur ordre par phases,951.79,15061.5,,,
+20,ordre libre : ordre documenté,932.26,14745.9,,,
+20,ordre libre : meilleur ordre,825.77,13058.1,,,
 20,P1 Asie Mineure (334–333),93.18,,93.18,1.0,24.0
-20,P2 Levant et Égypte (333–331),159.46,,159.37,2.0,6.0
+20,P2 Levant et Égypte (333–331),240.65,,233.25,11.0,120.0
 20,P3 Cœur de l'Empire (331–330),133.61,,133.61,1.0,6.0
 20,P4 Haute-Asie (330–326),255.23,,231.78,28.0,362880.0
 20,P5 Pendjab (326),15.04,,15.04,1.0,1.0
 20,P6 Retour (326–323),244.94,,244.94,1.0,120.0
-12,trajectoire documentée,1499.28,14239.7,,,
-12,meilleur ordre par phases,1460.04,13886.4,,,
-12,ordre libre : ordre documenté,1415.86,13446.9,,,
-12,ordre libre : meilleur ordre,1250.28,11882.9,,,
+12,trajectoire documentée,1634.61,15538.7,,,
+12,meilleur ordre par phases,1582.89,15061.5,,,
+12,ordre libre : ordre documenté,1551.19,14745.9,,,
+12,ordre libre : meilleur ordre,1373.14,13058.1,,,
 12,P1 Asie Mineure (334–333),155.29,,155.29,1.0,24.0
-12,P2 Levant et Égypte (333–331),264.62,,264.47,2.0,6.0
+12,P2 Levant et Égypte (333–331),399.95,,387.32,11.0,120.0
 12,P3 Cœur de l'Empire (331–330),222.11,,222.11,1.0,6.0
 12,P4 Haute-Asie (330–326),424.53,,385.44,28.0,362880.0
 12,P5 Pendjab (326),25.07,,25.07,1.0,1.0
 12,P6 Retour (326–323),407.66,,407.66,1.0,120.0
-53,trajectoire documentée,343.11,14239.7,,,
-53,meilleur ordre par phases,334.22,13886.4,,,
-53,ordre libre : ordre documenté,323.56,13446.9,,,
-53,ordre libre : meilleur ordre,286.26,11903.8,,,
+53,trajectoire documentée,373.75,15538.7,,,
+53,meilleur ordre par phases,362.37,15061.5,,,
+53,ordre libre : ordre documenté,354.2,14745.9,,,
+53,ordre libre : meilleur ordre,314.41,13079.0,,,
 53,P1 Asie Mineure (334–333),35.16,,35.16,1.0,24.0
-53,P2 Levant et Égypte (333–331),61.24,,61.21,2.0,6.0
+53,P2 Levant et Égypte (333–331),91.88,,89.35,11.0,120.0
 53,P3 Cœur de l'Empire (331–330),50.95,,50.95,1.0,6.0
 53,P4 Haute-Asie (330–326),97.12,,88.26,26.0,362880.0
 53,P5 Pendjab (326),5.68,,5.68,1.0,1.0

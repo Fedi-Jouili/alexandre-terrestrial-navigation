@@ -18,9 +18,9 @@ Chaque valeur est recalculée par `src/evaluation/final_numbers.py` au moment de
 | climate_alerts | 152 | `Data/processed/climate_alerts.csv` | vérifié |
 | heat_alerts | 116 | `Data/processed/climate_alerts.csv` | vérifié |
 | tmax_gap | 9,0 | `Data/processed/climate_monthly.csv` | vérifié |
-| neo4j_nodes | 117 852 | `neo4j/validation/validation_report.json` | vérifié |
-| neo4j_rels | 400 550 | `neo4j/validation/validation_report.json` | vérifié |
-| neo4j_exp_nodes | 701/117852 | `neo4j/validation/validation_report.json` | vérifié |
+| neo4j_nodes | 117 980 | `neo4j/validation/validation_report.json` | vérifié |
+| neo4j_rels | 400 808 | `neo4j/validation/validation_report.json` | vérifié |
+| neo4j_exp_nodes | 701/117980 | `neo4j/validation/validation_report.json` | vérifié |
 | neo4j_checks_ok | 18/18 | `neo4j/validation/validation_report.json` | vérifié |
 | cypher_queries | 35 | `src/graphs/queries.py` | exécutées par la validation |
 | networks | 19 | `Data/experimental/networks/manifest.json` | vérifié |
@@ -269,24 +269,27 @@ Chaque valeur est recalculée par `src/evaluation/final_numbers.py` au moment de
 | alx_solutions | 89 | `results/alexandre/synthese.json` | vérifié |
 | alx_equiv_ok | 144/144 | `results/alexandre/evidence/equivalence_front_couches_20261223.log` | vérifié |
 | alx_equiv_speedup | 19 | `results/alexandre/evidence/equivalence_front_couches_20261223.log` | mesuré |
-| camp_etapes | 32 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_lieux | 31 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_villes | 25 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_traj_j | 603 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_traj_km | 14 240 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_phases_j | 587 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_prix_j | 16 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_prix_pct | 2,7 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_libre_doc_j | 569 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_libre_opt_j | 503 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_libre_gain_j | 66 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_libre_gain_pct | 13,1 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_libre_km | 11 883 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_etapes | 34 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_lieux | 33 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_villes | 27 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_traj_j | 657 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_traj_km | 15 539 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_phases_j | 636 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_prix_j | 20 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_prix_pct | 3,2 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_libre_doc_j | 623 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_libre_opt_j | 552 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_libre_gain_j | 71 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_libre_gain_pct | 12,8 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_libre_km | 13 058 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
 | camp_inverse_j | 0,1 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
 | camp_p4_rang | 28/362880 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
 | camp_p4_ordres | 362 880 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
 | camp_p4_ecart_j | 15,6 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
-| camp_phases_opt | 4/5 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_p2_rang | 11/120 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_p2_ordres | 120 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_p2_ecart_j | 4,8 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
+| camp_phases_opt | 3/5 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
 | camp_phases_var | 5 | `results/alexandre/campagne/synthese.json` | exploratoire (conditionnel au modèle) |
 | camp_res_max | 1,8 | `results/alexandre/campagne/synthese.json` | contrôle |
 | camp_desert_meme | 6/6 | `results/alexandre/campagne/synthese.json` | contrôle |

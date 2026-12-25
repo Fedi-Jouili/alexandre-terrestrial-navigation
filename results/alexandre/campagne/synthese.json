@@ -1,7 +1,180 @@
 {
- "date": "2026-12-23T22:44:59",
- "extraits_verifies": 16,
- "calcul_s": 4.4,
+ "date": "2026-12-25T13:36:13",
+ "extraits_verifies": 18,
+ "lieux_crees": 0,
+ "controle_resolution": [
+  {
+   "paire": "Babylone → Suse",
+   "jours_1min": 16.72,
+   "jours_2min": 16.76,
+   "ecart_pct": 0.2,
+   "km_1min": 390.8,
+   "km_2min": 391.7
+  },
+  {
+   "paire": "Alexandrie du Caucase → Drapsaka",
+   "jours_1min": 9.02,
+   "jours_2min": 8.89,
+   "ecart_pct": -1.4,
+   "km_1min": 207.2,
+   "km_2min": 207.7
+  },
+  {
+   "paire": "Ora (Rhambakia) → Pura",
+   "jours_1min": 11.79,
+   "jours_2min": 11.81,
+   "ecart_pct": 0.2,
+   "km_1min": 279.7,
+   "km_2min": 280.3
+  },
+  {
+   "paire": "Ilion → Sardes",
+   "jours_1min": 10.0,
+   "jours_2min": 9.9,
+   "ecart_pct": -1.0,
+   "km_1min": 234.9,
+   "km_2min": 234.9
+  },
+  {
+   "paire": "Gaza → Memphis",
+   "jours_1min": 16.73,
+   "jours_2min": 16.69,
+   "ecart_pct": -0.2,
+   "km_1min": 391.4,
+   "km_2min": 390.4
+  },
+  {
+   "paire": "Bactres → Maracanda (Samarcande)",
+   "jours_1min": 14.47,
+   "jours_2min": 14.2,
+   "ecart_pct": -1.8,
+   "km_1min": 328.6,
+   "km_2min": 321.8
+  },
+  {
+   "paire": "Ecbatane → Artacoana (Hérat)",
+   "jours_1min": 53.22,
+   "jours_2min": 53.03,
+   "ecart_pct": -0.4,
+   "km_1min": 1277.3,
+   "km_2min": 1273.6
+  },
+  {
+   "paire": "Alexandrie → Siwa (oracle d'Ammon)",
+   "jours_1min": 21.66,
+   "jours_2min": 21.66,
+   "ecart_pct": -0.0,
+   "km_1min": 519.9,
+   "km_2min": 519.9
+  }
+ ],
+ "sensibilite_deserts": {
+  "deserts": [
+   "Dacht-e Kavir",
+   "Dasht-e Lut",
+   "Désert Arabique",
+   "Désert occidental",
+   "Margo Desert",
+   "Néfoud",
+   "Néguev",
+   "Rub al-Khali",
+   "Sahara",
+   "Sarïr Kalanshiyu ar Ramli al Kabi",
+   "Steppe de la Faim",
+   "Wahiba Sands",
+   "désert Libyque",
+   "désert de Nubie",
+   "désert de Syrie",
+   "désert du Karakoum",
+   "désert du Kyzylkoum",
+   "désert du Registan",
+   "désert du Taklamakan",
+   "désert du Thar"
+  ],
+  "s": 0.5,
+  "phases": [
+   {
+    "phase": "P1",
+    "rang": 1,
+    "rang_reference": 1,
+    "ordres": 24,
+    "ecart_jours": 0.0,
+    "ecart_jours_reference": 0.0,
+    "meme_optimum": true
+   },
+   {
+    "phase": "P2",
+    "rang": 8,
+    "rang_reference": 11,
+    "ordres": 120,
+    "ecart_jours": 1.06,
+    "ecart_jours_reference": 4.79,
+    "meme_optimum": true
+   },
+   {
+    "phase": "P3",
+    "rang": 1,
+    "rang_reference": 1,
+    "ordres": 6,
+    "ecart_jours": 0.0,
+    "ecart_jours_reference": 0.0,
+    "meme_optimum": true
+   },
+   {
+    "phase": "P4",
+    "rang": 28,
+    "rang_reference": 28,
+    "ordres": 362880,
+    "ecart_jours": 15.64,
+    "ecart_jours_reference": 15.64,
+    "meme_optimum": true
+   },
+   {
+    "phase": "P5",
+    "rang": 1,
+    "rang_reference": 1,
+    "ordres": 1,
+    "ecart_jours": 0.0,
+    "ecart_jours_reference": 0.0,
+    "meme_optimum": true
+   },
+   {
+    "phase": "P6",
+    "rang": 1,
+    "rang_reference": 1,
+    "ordres": 120,
+    "ecart_jours": 0.0,
+    "ecart_jours_reference": 0.0,
+    "meme_optimum": true
+   }
+  ],
+  "trajectoire": 704.68,
+  "trajectoire_reference": 656.67,
+  "par_phases": 687.98,
+  "libre_documente": 675.66,
+  "libre_optimum": 606.03,
+  "libre_ecart_pct": 11.49,
+  "libre_meme_optimum": false
+ },
+ "import": {
+  "segments": 1056,
+  "etapes": 1056,
+  "via": 34,
+  "observations": 18
+ },
+ "construction": {
+  "emprise": [
+   22,
+   79,
+   21,
+   44
+  ],
+  "maille_arcmin": 2.0,
+  "mailles": 1179900,
+  "corridors": 1056,
+  "secondes": 11.2
+ },
+ "calcul_s": 1.8,
  "solutions_ecrites": 64,
  "controle_troncons": [
   {
@@ -34,8 +207,8 @@
  ],
  "rythmes": {
   "30": {
-   "trajectoire_documentee": 602.54,
-   "par_phases": 586.84,
+   "trajectoire_documentee": 656.67,
+   "par_phases": 636.24,
    "sequence_par_phases": [
     "ILI",
     "SAR",
@@ -44,6 +217,8 @@
     "GOR",
     "ISS",
     "TYR",
+    "ALE",
+    "SIW",
     "MEM",
     "GAZ",
     "GAU",
@@ -114,29 +289,35 @@
       "TYR",
       "GAZ",
       "MEM",
+      "ALE",
+      "SIW",
       "GAU"
      ],
-     "cout_documente": 106.88,
+     "cout_documente": 161.01,
      "optimum": [
       "ISS",
       "TYR",
+      "ALE",
+      "SIW",
       "MEM",
       "GAZ",
       "GAU"
      ],
-     "cout_optimum": 106.82,
-     "ecart": 0.06,
-     "ecart_pct": 0.06,
+     "cout_optimum": 156.21,
+     "ecart": 4.79,
+     "ecart_pct": 3.07,
      "meme_ordre": false,
      "methode": "énumération exacte",
-     "n_ordres": 6,
-     "rang": 2,
+     "n_ordres": 120,
+     "rang": 11,
      "pire": [
+      "SIW",
       "GAZ",
+      "ALE",
       "TYR",
       "MEM"
      ],
-     "cout_pire": 125.37
+     "cout_pire": 247.27
     },
     "P3": {
      "nom": "Cœur de l'Empire (331–330)",
@@ -295,6 +476,8 @@
      "TYR",
      "GAZ",
      "MEM",
+     "ALE",
+     "SIW",
      "BAB",
      "SUS",
      "PER",
@@ -316,7 +499,7 @@
      "OPI",
      "BABF"
     ],
-    "cout_documente": 568.66,
+    "cout_documente": 622.79,
     "optimum": [
      "ILI",
      "SAR",
@@ -324,6 +507,8 @@
      "HAL",
      "GOR",
      "TYR",
+     "ALE",
+     "SIW",
      "MEM",
      "GAZ",
      "SUS",
@@ -346,16 +531,16 @@
      "OPI",
      "BABF"
     ],
-    "cout_optimum": 502.68,
-    "ecart": 65.97,
-    "ecart_pct": 13.12,
+    "cout_optimum": 552.08,
+    "ecart": 70.71,
+    "ecart_pct": 12.81,
     "meme_ordre": false,
     "methode": "programme linéaire en nombres entiers (PuLP + HiGHS, coupes DFJ)",
-    "n_ordres": 15511210043330985984000000,
+    "n_ordres": 10888869450418352160768000000,
     "rang": null,
-    "coupes": 23,
+    "coupes": 26,
     "resolutions": 7,
-    "recherche_locale": 502.68,
+    "recherche_locale": 552.08,
     "boucle_inverse": {
      "sequence": [
       "ILI",
@@ -364,6 +549,8 @@
       "HAL",
       "GOR",
       "TYR",
+      "ALE",
+      "SIW",
       "MEM",
       "GAZ",
       "OPI",
@@ -386,19 +573,19 @@
       "SUS",
       "BABF"
      ],
-     "cout": 502.7657571428572
+     "cout": 552.1642571428572
     }
    },
    "km": {
-    "documente": 14239.7,
-    "par_phases": 13886.4,
-    "libre_documente": 13446.9,
-    "libre_optimum": 11882.9
+    "documente": 15538.7,
+    "par_phases": 15061.5,
+    "libre_documente": 14745.9,
+    "libre_optimum": 13058.1
    }
   },
   "20": {
-   "trajectoire_documentee": 901.45,
-   "par_phases": 877.91,
+   "trajectoire_documentee": 982.65,
+   "par_phases": 951.79,
    "sequence_par_phases": [
     "ILI",
     "SAR",
@@ -407,6 +594,8 @@
     "GOR",
     "ISS",
     "TYR",
+    "ALE",
+    "SIW",
     "MEM",
     "GAZ",
     "GAU",
@@ -477,29 +666,35 @@
       "TYR",
       "GAZ",
       "MEM",
+      "ALE",
+      "SIW",
       "GAU"
      ],
-     "cout_documente": 159.46,
+     "cout_documente": 240.65,
      "optimum": [
       "ISS",
       "TYR",
+      "ALE",
+      "SIW",
       "MEM",
       "GAZ",
       "GAU"
      ],
-     "cout_optimum": 159.37,
-     "ecart": 0.09,
-     "ecart_pct": 0.06,
+     "cout_optimum": 233.25,
+     "ecart": 7.4,
+     "ecart_pct": 3.17,
      "meme_ordre": false,
      "methode": "énumération exacte",
-     "n_ordres": 6,
-     "rang": 2,
+     "n_ordres": 120,
+     "rang": 11,
      "pire": [
-      "GAZ",
+      "SIW",
       "TYR",
+      "ALE",
+      "GAZ",
       "MEM"
      ],
-     "cout_pire": 187.19
+     "cout_pire": 368.76
     },
     "P3": {
      "nom": "Cœur de l'Empire (331–330)",
@@ -658,6 +853,8 @@
      "TYR",
      "GAZ",
      "MEM",
+     "ALE",
+     "SIW",
      "BAB",
      "SUS",
      "PER",
@@ -679,7 +876,7 @@
      "OPI",
      "BABF"
     ],
-    "cout_documente": 851.06,
+    "cout_documente": 932.26,
     "optimum": [
      "ILI",
      "SAR",
@@ -687,6 +884,8 @@
      "HAL",
      "GOR",
      "TYR",
+     "ALE",
+     "SIW",
      "MEM",
      "GAZ",
      "SUS",
@@ -709,16 +908,16 @@
      "OPI",
      "BABF"
     ],
-    "cout_optimum": 751.88,
-    "ecart": 99.18,
-    "ecart_pct": 13.19,
+    "cout_optimum": 825.77,
+    "ecart": 106.49,
+    "ecart_pct": 12.9,
     "meme_ordre": false,
     "methode": "programme linéaire en nombres entiers (PuLP + HiGHS, coupes DFJ)",
-    "n_ordres": 15511210043330985984000000,
+    "n_ordres": 10888869450418352160768000000,
     "rang": null,
-    "coupes": 23,
+    "coupes": 26,
     "resolutions": 7,
-    "recherche_locale": 751.88,
+    "recherche_locale": 825.77,
     "boucle_inverse": {
      "sequence": [
       "ILI",
@@ -727,6 +926,8 @@
       "HAL",
       "GOR",
       "TYR",
+      "ALE",
+      "SIW",
       "MEM",
       "GAZ",
       "OPI",
@@ -749,19 +950,19 @@
       "SUS",
       "BABF"
      ],
-     "cout": 752.2200642857144
+     "cout": 826.1035285714287
     }
    },
    "km": {
-    "documente": 14239.7,
-    "par_phases": 13886.4,
-    "libre_documente": 13446.9,
-    "libre_optimum": 11882.9
+    "documente": 15538.7,
+    "par_phases": 15061.5,
+    "libre_documente": 14745.9,
+    "libre_optimum": 13058.1
    }
   },
   "12": {
-   "trajectoire_documentee": 1499.28,
-   "par_phases": 1460.04,
+   "trajectoire_documentee": 1634.61,
+   "par_phases": 1582.89,
    "sequence_par_phases": [
     "ILI",
     "SAR",
@@ -770,6 +971,8 @@
     "GOR",
     "ISS",
     "TYR",
+    "ALE",
+    "SIW",
     "MEM",
     "GAZ",
     "GAU",
@@ -840,29 +1043,35 @@
       "TYR",
       "GAZ",
       "MEM",
+      "ALE",
+      "SIW",
       "GAU"
      ],
-     "cout_documente": 264.62,
+     "cout_documente": 399.95,
      "optimum": [
       "ISS",
       "TYR",
+      "ALE",
+      "SIW",
       "MEM",
       "GAZ",
       "GAU"
      ],
-     "cout_optimum": 264.47,
-     "ecart": 0.15,
-     "ecart_pct": 0.06,
+     "cout_optimum": 387.32,
+     "ecart": 12.63,
+     "ecart_pct": 3.26,
      "meme_ordre": false,
      "methode": "énumération exacte",
-     "n_ordres": 6,
-     "rang": 2,
+     "n_ordres": 120,
+     "rang": 11,
      "pire": [
+      "SIW",
       "GAZ",
+      "ALE",
       "TYR",
       "MEM"
      ],
-     "cout_pire": 310.84
+     "cout_pire": 611.75
     },
     "P3": {
      "nom": "Cœur de l'Empire (331–330)",
@@ -1021,6 +1230,8 @@
      "TYR",
      "GAZ",
      "MEM",
+     "ALE",
+     "SIW",
      "BAB",
      "SUS",
      "PER",
@@ -1042,7 +1253,7 @@
      "OPI",
      "BABF"
     ],
-    "cout_documente": 1415.86,
+    "cout_documente": 1551.19,
     "optimum": [
      "ILI",
      "SAR",
@@ -1050,6 +1261,8 @@
      "HAL",
      "GOR",
      "TYR",
+     "ALE",
+     "SIW",
      "MEM",
      "GAZ",
      "SUS",
@@ -1072,16 +1285,16 @@
      "OPI",
      "BABF"
     ],
-    "cout_optimum": 1250.28,
-    "ecart": 165.58,
-    "ecart_pct": 13.24,
+    "cout_optimum": 1373.14,
+    "ecart": 178.05,
+    "ecart_pct": 12.97,
     "meme_ordre": false,
     "methode": "programme linéaire en nombres entiers (PuLP + HiGHS, coupes DFJ)",
-    "n_ordres": 15511210043330985984000000,
+    "n_ordres": 10888869450418352160768000000,
     "rang": null,
-    "coupes": 23,
+    "coupes": 26,
     "resolutions": 7,
-    "recherche_locale": 1250.28,
+    "recherche_locale": 1373.14,
     "boucle_inverse": {
      "sequence": [
       "ILI",
@@ -1090,6 +1303,8 @@
       "HAL",
       "GOR",
       "TYR",
+      "ALE",
+      "SIW",
       "MEM",
       "GAZ",
       "OPI",
@@ -1112,19 +1327,19 @@
       "SUS",
       "BABF"
      ],
-     "cout": 1251.1286785714285
+     "cout": 1373.9820714285715
     }
    },
    "km": {
-    "documente": 14239.7,
-    "par_phases": 13886.4,
-    "libre_documente": 13446.9,
-    "libre_optimum": 11882.9
+    "documente": 15538.7,
+    "par_phases": 15061.5,
+    "libre_documente": 14745.9,
+    "libre_optimum": 13058.1
    }
   },
   "53": {
-   "trajectoire_documentee": 343.11,
-   "par_phases": 334.22,
+   "trajectoire_documentee": 373.75,
+   "par_phases": 362.37,
    "sequence_par_phases": [
     "ILI",
     "SAR",
@@ -1133,6 +1348,8 @@
     "GOR",
     "ISS",
     "TYR",
+    "ALE",
+    "SIW",
     "MEM",
     "GAZ",
     "GAU",
@@ -1203,29 +1420,35 @@
       "TYR",
       "GAZ",
       "MEM",
+      "ALE",
+      "SIW",
       "GAU"
      ],
-     "cout_documente": 61.24,
+     "cout_documente": 91.88,
      "optimum": [
       "ISS",
       "TYR",
+      "ALE",
+      "SIW",
       "MEM",
       "GAZ",
       "GAU"
      ],
-     "cout_optimum": 61.21,
-     "ecart": 0.03,
-     "ecart_pct": 0.06,
+     "cout_optimum": 89.35,
+     "ecart": 2.53,
+     "ecart_pct": 2.83,
      "meme_ordre": false,
      "methode": "énumération exacte",
-     "n_ordres": 6,
-     "rang": 2,
+     "n_ordres": 120,
+     "rang": 11,
      "pire": [
+      "SIW",
       "GAZ",
+      "ALE",
       "TYR",
       "MEM"
      ],
-     "cout_pire": 71.71
+     "cout_pire": 141.82
     },
     "P3": {
      "nom": "Cœur de l'Empire (331–330)",
@@ -1384,6 +1607,8 @@
      "TYR",
      "GAZ",
      "MEM",
+     "ALE",
+     "SIW",
      "BAB",
      "SUS",
      "PER",
@@ -1405,7 +1630,7 @@
      "OPI",
      "BABF"
     ],
-    "cout_documente": 323.56,
+    "cout_documente": 354.2,
     "optimum": [
      "ILI",
      "SAR",
@@ -1413,6 +1638,8 @@
      "HAL",
      "GOR",
      "TYR",
+     "ALE",
+     "SIW",
      "MEM",
      "GAZ",
      "OPI",
@@ -1435,16 +1662,16 @@
      "SUS",
      "BABF"
     ],
-    "cout_optimum": 286.26,
-    "ecart": 37.3,
-    "ecart_pct": 13.03,
+    "cout_optimum": 314.41,
+    "ecart": 39.79,
+    "ecart_pct": 12.66,
     "meme_ordre": false,
     "methode": "programme linéaire en nombres entiers (PuLP + HiGHS, coupes DFJ)",
-    "n_ordres": 15511210043330985984000000,
+    "n_ordres": 10888869450418352160768000000,
     "rang": null,
-    "coupes": 23,
+    "coupes": 26,
     "resolutions": 7,
-    "recherche_locale": 286.26,
+    "recherche_locale": 314.41,
     "boucle_inverse": {
      "sequence": [
       "ILI",
@@ -1453,6 +1680,8 @@
       "HAL",
       "GOR",
       "TYR",
+      "ALE",
+      "SIW",
       "MEM",
       "GAZ",
       "SUS",
@@ -1475,198 +1704,33 @@
       "OPI",
       "BABF"
      ],
-     "cout": 286.39804851752024
+     "cout": 314.54544743935315
     }
    },
    "km": {
-    "documente": 14239.7,
-    "par_phases": 13886.4,
-    "libre_documente": 13446.9,
-    "libre_optimum": 11903.8
+    "documente": 15538.7,
+    "par_phases": 15061.5,
+    "libre_documente": 14745.9,
+    "libre_optimum": 13079.0
    }
   }
  },
  "neo4j": {
   "GeoScenario": 1,
   "GeoParameters": 1,
-  "GeoSegment": 930,
+  "GeoSegment": 1056,
   "GeoSolution": 64,
-  "TravelObservation": 16,
+  "TravelObservation": 18,
   "Place": 0,
-  "GEO_STEP": 930,
-  "USES_SEGMENT": 930,
+  "GEO_STEP": 1056,
+  "USES_SEGMENT": 1056,
   "USES_SOURCE": 4,
   "USES_PARAMETERS": 1,
   "DEPARTS_FROM": 1,
   "ARRIVES_AT": 1,
-  "VIA": 32,
+  "VIA": 34,
   "HAS_SOLUTION": 64,
-  "FROM_SOURCE": 16,
-  "DOCUMENTS": 16
- },
- "lieux_crees": 0,
- "import": {
-  "segments": 930,
-  "etapes": 930,
-  "via": 32,
-  "observations": 16
- },
- "construction": {
-  "emprise": [
-   23,
-   79,
-   21,
-   44
-  ],
-  "maille_arcmin": 2.0,
-  "mailles": 1159200,
-  "corridors": 930,
-  "secondes": 24.2
- },
- "controle_resolution": [
-  {
-   "paire": "Babylone → Suse",
-   "jours_1min": 16.72,
-   "jours_2min": 16.76,
-   "ecart_pct": 0.2,
-   "km_1min": 390.8,
-   "km_2min": 391.7
-  },
-  {
-   "paire": "Alexandrie du Caucase → Drapsaka",
-   "jours_1min": 9.02,
-   "jours_2min": 8.89,
-   "ecart_pct": -1.4,
-   "km_1min": 207.2,
-   "km_2min": 207.7
-  },
-  {
-   "paire": "Ora (Rhambakia) → Pura",
-   "jours_1min": 11.79,
-   "jours_2min": 11.81,
-   "ecart_pct": 0.2,
-   "km_1min": 279.7,
-   "km_2min": 280.3
-  },
-  {
-   "paire": "Ilion → Sardes",
-   "jours_1min": 10.0,
-   "jours_2min": 9.9,
-   "ecart_pct": -1.0,
-   "km_1min": 234.9,
-   "km_2min": 234.9
-  },
-  {
-   "paire": "Gaza → Memphis",
-   "jours_1min": 16.73,
-   "jours_2min": 16.69,
-   "ecart_pct": -0.2,
-   "km_1min": 391.4,
-   "km_2min": 390.4
-  },
-  {
-   "paire": "Bactres → Maracanda (Samarcande)",
-   "jours_1min": 14.47,
-   "jours_2min": 14.2,
-   "ecart_pct": -1.8,
-   "km_1min": 328.6,
-   "km_2min": 321.8
-  },
-  {
-   "paire": "Ecbatane → Artacoana (Hérat)",
-   "jours_1min": 53.22,
-   "jours_2min": 53.03,
-   "ecart_pct": -0.4,
-   "km_1min": 1277.3,
-   "km_2min": 1273.6
-  }
- ],
- "sensibilite_deserts": {
-  "deserts": [
-   "Dacht-e Kavir",
-   "Dasht-e Lut",
-   "Désert Arabique",
-   "Désert occidental",
-   "Margo Desert",
-   "Néfoud",
-   "Néguev",
-   "Rub al-Khali",
-   "Sahara",
-   "Sarïr Kalanshiyu ar Ramli al Kabi",
-   "Steppe de la Faim",
-   "Wahiba Sands",
-   "désert Libyque",
-   "désert de Nubie",
-   "désert de Syrie",
-   "désert du Karakoum",
-   "désert du Kyzylkoum",
-   "désert du Registan",
-   "désert du Taklamakan",
-   "désert du Thar"
-  ],
-  "s": 0.5,
-  "phases": [
-   {
-    "phase": "P1",
-    "rang": 1,
-    "rang_reference": 1,
-    "ordres": 24,
-    "ecart_jours": 0.0,
-    "ecart_jours_reference": 0.0,
-    "meme_optimum": true
-   },
-   {
-    "phase": "P2",
-    "rang": 2,
-    "rang_reference": 2,
-    "ordres": 6,
-    "ecart_jours": 0.06,
-    "ecart_jours_reference": 0.06,
-    "meme_optimum": true
-   },
-   {
-    "phase": "P3",
-    "rang": 1,
-    "rang_reference": 1,
-    "ordres": 6,
-    "ecart_jours": 0.0,
-    "ecart_jours_reference": 0.0,
-    "meme_optimum": true
-   },
-   {
-    "phase": "P4",
-    "rang": 28,
-    "rang_reference": 28,
-    "ordres": 362880,
-    "ecart_jours": 15.64,
-    "ecart_jours_reference": 15.64,
-    "meme_optimum": true
-   },
-   {
-    "phase": "P5",
-    "rang": 1,
-    "rang_reference": 1,
-    "ordres": 1,
-    "ecart_jours": 0.0,
-    "ecart_jours_reference": 0.0,
-    "meme_optimum": true
-   },
-   {
-    "phase": "P6",
-    "rang": 1,
-    "rang_reference": 1,
-    "ordres": 120,
-    "ecart_jours": 0.0,
-    "ecart_jours_reference": 0.0,
-    "meme_optimum": true
-   }
-  ],
-  "trajectoire": 616.5,
-  "trajectoire_reference": 602.54,
-  "par_phases": 600.8,
-  "libre_documente": 586.77,
-  "libre_optimum": 518.86,
-  "libre_ecart_pct": 13.09,
-  "libre_meme_optimum": false
+  "FROM_SOURCE": 18,
+  "DOCUMENTS": 18
  }
 }

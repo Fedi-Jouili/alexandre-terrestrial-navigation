@@ -252,12 +252,15 @@ Il ne contient pas le poster. Tous les chiffres sont recalculés depuis les fich
 {kn_rows}
 
 ## 6. Structure recommandée (A1 paysage, 841 × 594 mm, trois colonnes, fond blanc ou ivoire)
-Le poster livré (`poster.pdf`) suit l'ordre : en-tête, bandeau de six chiffres clés et chaîne fonctionnelle
-(Neo4j → Cypher → Python → solveurs → Streamlit) ; à gauche, problématique et données, graphe de connaissances
-(`figures/neo4j/schema_experimental.png`) et validation numérique ; au centre, les modèles M1 à M4
-(`figures/modeles/v3_abstrait_M1_reseau_front.png`) et la mise à jour dynamique ; à droite, toute la campagne
-(`figures/alexandre/campagne_ordre.png`, légende, verdict, trois chiffres) et le tableau de bord
-(`figures/dashboard/tableau_de_bord_campagne.png`) ; en bas, conclusion et références.
+Le poster livré (`poster.pdf`) suit l'ordre : en-tête avec les logos officiels de l'ESSAI et de l'Université de
+Carthage (`assets/`), bandeau de six chiffres clés et chaîne fonctionnelle (Neo4j → Cypher → Python → solveurs →
+Streamlit) ; sections numérotées dans l'ordre de lecture : à gauche, 1 contexte, problématique et objectifs, 2 données
+et sources, 3 graphe de connaissances (`figures/neo4j/schema_experimental.png`) et mise à jour dynamique ; au centre,
+4 modèles M1 à M4 (`figures/modeles/v3_abstrait_M1_reseau_front.png`) et 5 validation numérique ; à droite, 6 toute la
+campagne (`figures/alexandre/campagne_ordre.png` : mêmes trois traits et mêmes couleurs que la carte résumée du tableau
+de bord ; légende, verdict, trois chiffres) et 7 tableau de bord (`figures/dashboard/tableau_de_bord_campagne.png`) ;
+en bas, 8 conclusion et limites, références numérotées (citées [n] dans le texte, toutes dans
+`references/references.bib` ou les fichiers bruts) et code QR du dépôt.
 Autre organisation possible :
 1. **Problématique**, avec la chaîne de preuve en bandeau (`figures/couplage/couplage.png`).
 2. **Données et contraintes** : sources vérifiées, climat moderne déclaré, contraintes physiques adaptant la
@@ -762,8 +765,17 @@ def main() -> int:
     for f in ("formulations.tex", "formulations.pdf"):
         shutil.copy2(ROOT / "reports/final/formulations" / f, OUT / "formulations" / f)
     (OUT / "assets").mkdir(exist_ok=True)
-    (OUT / "assets/README.md").write_text("# Logos\n\nLes logos de l'ESSAI et de l'Université de Carthage ne sont pas dans le "
-                                          "dépôt : les ajouter ici depuis les sources officielles de l'établissement si une version avec logos est souhaitée.\n", encoding="utf-8")
+    # logos officiels du poster (origine et traitement : poster/assets/LOGOS_SOURCES.md) ; poster/ n'est pas versionné
+    logos = [ROOT / "poster/assets" / n for n in ("logo_essai.png", "logo_carthage.png", "LOGOS_SOURCES.md")]
+    for f in logos:
+        if f.exists():
+            shutil.copy2(f, OUT / "assets" / f.name)
+    (OUT / "assets/README.md").write_text(
+        "# Logos\n\n" + ("Logos officiels de l'ESSAI et de l'Université de Carthage, utilisés dans l'en-tête du poster ; "
+                         "origine et traitement : `assets/LOGOS_SOURCES.md`.\n" if all(f.exists() for f in logos) else
+                         "Les logos de l'ESSAI et de l'Université de Carthage ne sont pas dans le dépôt : les ajouter ici "
+                         "depuis les sources officielles de l'établissement si une version avec logos est souhaitée.\n"),
+        encoding="utf-8")
     with (OUT / "figures_catalog.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(cat[0])); w.writeheader(); w.writerows(cat)
     with (OUT / "key_numbers.csv").open("w", encoding="utf-8", newline="") as f:

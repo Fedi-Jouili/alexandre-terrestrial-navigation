@@ -98,7 +98,7 @@ def test_boucle_inverse():
 def test_phases_contigues_et_ordre_libre():
     K.coherent()
     assert K.ORDRE_DOCUMENTE[0] == "ILI" and K.ORDRE_DOCUMENTE[-1] == "BABF"
-    assert len(K.LIBRE["villes"]) == 25 and not set(K.BORNES) & set(K.LIBRE["villes"])
+    assert len(K.LIBRE["villes"]) == 27 and not set(K.BORNES) & set(K.LIBRE["villes"])
     assert K.DOCUMENTE_LIBRE[0] == "ILI" and K.DOCUMENTE_LIBRE[-1] == "BABF"
     assert all(len(ph["villes"]) <= 9 for ph in K.PHASES.values())          # énumération exacte possible
     for c, v in K.LIEUX.items():
@@ -110,7 +110,7 @@ def test_extraits_verifies_mot_pour_mot():
     if not (dossier / K.ARRIEN).exists():
         pytest.skip("textes sources absents (Data/raw non distribué)")
     ok = K.verifier_extraits(dossier)
-    assert len(ok) == 16 and all(ok.values()), {k: v for k, v in ok.items() if not v}
+    assert len(ok) == 18 and all(ok.values()), {k: v for k, v in ok.items() if not v}
 
 
 def test_conversion_en_jours():

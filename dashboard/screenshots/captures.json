@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24T11:10:33",
+  "date": "2026-12-25T13:42:02",
   "url": "http://127.0.0.1:8501",
   "mode": "Présentation",
   "navigateur": "msedge.exe",
@@ -10,16 +10,50 @@
       "connection": "CONNECTED",
       "running": "",
       "skeleton": 0,
-      "title": "Cartographie et comparaison des trajectoires",
-      "plots": 13,
-      "drawn": 13,
+      "title": "Aide à la décision et comparaison des scénarios",
+      "plots": 3,
+      "drawn": 3,
       "exceptions": 0,
       "page_absente": 0,
       "errors": [],
-      "height": 3144,
-      "fichier": "dashboard/screenshots/18_cartographie.png",
+      "height": 3938,
+      "fichier": "dashboard/screenshots/16_decision.png",
       "largeur": 1600,
-      "hauteur_capture": 3144
+      "hauteur_capture": 3938
+    },
+    {
+      "app": true,
+      "script": "notRunning",
+      "connection": "CONNECTED",
+      "running": "",
+      "skeleton": 0,
+      "title": "Les choix d'Alexandre face au modèle",
+      "plots": 4,
+      "drawn": 4,
+      "exceptions": 0,
+      "page_absente": 0,
+      "errors": [],
+      "height": 4662,
+      "fichier": "dashboard/screenshots/19_alexandre.png",
+      "largeur": 1600,
+      "hauteur_capture": 4662
+    },
+    {
+      "app": true,
+      "script": "notRunning",
+      "connection": "CONNECTED",
+      "running": "",
+      "skeleton": 0,
+      "title": "Toute la campagne : le meilleur ordre des villes",
+      "plots": 4,
+      "drawn": 4,
+      "exceptions": 0,
+      "page_absente": 0,
+      "errors": [],
+      "height": 5346,
+      "fichier": "dashboard/screenshots/21_ordre-conquetes.png",
+      "largeur": 1600,
+      "hauteur_capture": 5346
     }
   ]
 }
