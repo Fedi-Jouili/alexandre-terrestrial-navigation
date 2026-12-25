@@ -77,7 +77,6 @@ def _campagne() -> None:
         return
     traj, opt = sol[("trajectoire", "documente")], sol[("phases", "optimum")]
     lib_doc, lib = sol[("libre", "documente")], sol[("libre", "optimum")]
-    p4 = sol[("P4", "optimum")]
     # phases où l'ordre suivi coûte au moins un jour de plus que le meilleur ordre, de la plus coûteuse à la moins coûteuse
     ecarts = sorted(((k, sol[(k, "optimum")].get("gap_days") or 0.0) for k in K.PHASES), key=lambda x: -x[1])
     ecarts = [(k, e) for k, e in ecarts if e >= 1]
@@ -94,20 +93,7 @@ def _campagne() -> None:
                 approximatif=r.get("approximatif")) for i, r in enumerate(lx)]
     l_doc, l_opt = traj["legs"], opt["legs"]
     traits = traits_compares(SC.troncons(tuple(dict.fromkeys([*l_doc, *l_opt]))), l_doc, l_opt)
-    # le résultat écrit sur la carte, juste à l'ouest des villes de la Haute-Asie (désert du Karakoum, sans tracé),
-    # seulement si l'écart compte
-    etiq = []
-    if p4["gap_days"] >= 1:
-        haute = [r for r in lx if r["code"] in K.PHASES["P4"]["villes"]]
-        ouest = min(haute, key=lambda r: r["lon"])
-        etiq.append((ouest["lon"] - 0.4, (ouest["lat"] + max(r["lat"] for r in haute)) / 2,
-                     f"Hindou Kouch franchi deux fois par l'ordre suivi : +{L.fr(p4['gap_days'], 1)}\u00a0j"))
-    p2 = sol[("P2", "optimum")]
-    if (p2.get("gap_days") or 0) >= 1:      # Levant et Égypte : sous les villes d'Égypte, dans le désert occidental
-        eg = [r for r in lx if r["code"] in K.PHASES["P2"]["villes"] and r["lat"] < 32]
-        etiq.append((max(r["lon"] for r in eg) + 0.3, min(r["lat"] for r in eg) - 1.9,
-                     f"Levant et Égypte : +{L.fr(p2['gap_days'], 1)}\u00a0j pour l'ordre suivi"))
-    st.plotly_chart(carte_campagne(pts, traits, hauteur=500, numeros=False, etiquettes=tuple(etiq)),
+    st.plotly_chart(carte_campagne(pts, traits, hauteur=500, numeros=False),
                     width="stretch", key="alx_campagne")
     ecart = traj["days"] - opt["days"]
 
