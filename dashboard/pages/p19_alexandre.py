@@ -62,8 +62,9 @@ L.page_header("Les choix d'Alexandre face au modèle",
 def _campagne() -> None:
     """Toute la campagne en résumé : ordre suivi contre meilleur ordre des mêmes villes (analyse complète sur la page
     « Toute la campagne »). Lecture Cypher des solutions précalculées."""
-    from dashboard.components.alexandre import carte_campagne
+    from dashboard.components.alexandre import carte_campagne, traits_compares
     from dashboard.services import campagne as SC
+    from src.retro import campagne as K
     try:
         lx, sol = SC.ordre(), SC.solutions(A.RYTHME_REFERENCE)
     except RuntimeError as e:
@@ -83,10 +84,17 @@ def _campagne() -> None:
     L.kpi(k[2], f"{L.fr(lib['days'], 0)} j", "meilleur ordre sans aucune contrainte (borne théorique)")
     pts = [dict(ordre=i + 1, nom=r["nom"], role=r["role"], annee=r["annee"], lon=r["lon"], lat=r["lat"],
                 approximatif=r.get("approximatif")) for i, r in enumerate(lx)]
-    st.plotly_chart(carte_campagne(pts, [("ordre documenté (chemin du modèle entre deux lieux)",
-                                          SC.trace(tuple(traj["legs"])), COUL["c"], 3),
-                                         ("meilleur ordre, batailles imposées respectées",
-                                          SC.trace(tuple(opt["legs"])), COUL["a"], 5)], hauteur=500),
+    l_doc, l_opt = traj["legs"], opt["legs"]
+    traits = traits_compares(SC.troncons(tuple(dict.fromkeys([*l_doc, *l_opt]))), l_doc, l_opt)
+    # le résultat écrit sur la carte, juste à l'ouest des villes de la Haute-Asie (désert du Karakoum, sans tracé),
+    # seulement si l'écart compte
+    etiq = ()
+    if p4["gap_days"] >= 1:
+        haute = [r for r in lx if r["code"] in K.PHASES["P4"]["villes"]]
+        ouest = min(haute, key=lambda r: r["lon"])
+        etiq = ((ouest["lon"] - 0.4, (ouest["lat"] + max(r["lat"] for r in haute)) / 2,
+                 f"Hindou Kouch franchi deux fois par l'ordre suivi : +{L.fr(p4['gap_days'], 1)} j"),)
+    st.plotly_chart(carte_campagne(pts, traits, hauteur=500, numeros=False, etiquettes=etiq),
                     width="stretch", key="alx_campagne")
     ecart = traj["days"] - opt["days"]
     ou = ("presque tout en Haute-Asie (330–326)" if p4["gap_days"] >= 0.9 * ecart else
@@ -96,7 +104,8 @@ def _campagne() -> None:
                f"imposées (+{L.fr(100 * ecart / opt['days'], 1)} %), {ou}, où l'Hindou Kouch est franchi deux "
                "fois. Sans aucune contrainte, l'écart pour les mêmes "
                f"villes monte à {L.fr(lib_doc['days'] - lib['days'], 0)} jours ({L.fr(lib['gap_pct'], 1)} %). "
-               "Numéros : rang dans l'ordre documenté. Analyse complète, phase par phase : "
+               "Gris : chemin commun aux deux ordres ; rouge : ordre suivi, là où il diffère ; bleu : meilleur ordre, là "
+               "où il diffère. Survoler un lieu pour son nom et sa date. Analyse complète, phase par phase : "
                "[toute la campagne](/ordre-conquetes).")
 
 

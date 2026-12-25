@@ -99,11 +99,41 @@ ROLES_CAMPAGNE = {"ville": ("villes (numéro : rang dans l'ordre documenté)", N
                   "arrivée": ("départ (Ilion) et arrivée (Babylone)", "#1E6B52", 15)}
 
 
+GRIS_COMMUN = "#4A5A68"
+
+
+def cle_troncon(leg: str) -> str:
+    """Corridor sans son sens : a>b et b>a sont le même chemin."""
+    return ">".join(sorted(leg.split(">")))
+
+
+def traits_compares(troncons: dict, l_doc, l_opt, noms=("ordre suivi par Alexandre, là où il diffère",
+                                                         "meilleur ordre, là où il diffère")) -> list:
+    """Trois catégories de traits, sans recouvrement : chemin commun aux deux ordres (gris), ordre suivi là où il
+    diffère (rouge), meilleur ordre là où il diffère (bleu). troncons : {leg: [(lon, lat), …]}. Un corridor parcouru
+    dans un sens par un ordre et dans l'autre sens par l'autre compte comme commun."""
+    def joindre(legs):
+        xy = []
+        for g in legs:
+            if xy:
+                xy.append((None, None))
+            xy += troncons.get(g, [])
+        return xy
+    kd, ko = {cle_troncon(g) for g in l_doc}, {cle_troncon(g) for g in l_opt}
+    return [("chemin commun aux deux ordres", joindre([g for g in l_doc if cle_troncon(g) in ko]), GRIS_COMMUN, 3),
+            # bleu large dessous, rouge fin dessus : là où les deux longent la même vallée, les deux restent visibles
+            (noms[1], joindre([g for g in l_opt if cle_troncon(g) not in kd]), COUL["a"], 6),
+            (noms[0], joindre([g for g in l_doc if cle_troncon(g) not in ko]), COUL["c"], 3)]
+
+
 def carte_campagne(lieux: list[dict], traces: list, hauteur: int = 560, largeur_px: int = 1100,
-                   noms: bool = False, marge: float = 0.06, legende: bool = True) -> go.Figure:
+                   noms: bool = False, marge: float = 0.06, legende: bool = True, numeros: bool = True,
+                   etiquettes: tuple = ()) -> go.Figure:
     """Toute la campagne, ou une phase : tracés calculés et lieux numérotés dans l'ordre documenté.
     lieux : dicts (ordre, nom, role, annee, lon, lat, approximatif) ; traces : (nom, [(lon, lat), …], couleur, largeur).
-    noms : nom à côté du numéro (vue d'une phase) ; sinon numéro seul, nom au survol (vue d'ensemble)."""
+    noms : nom à côté du numéro (vue d'une phase) ; sinon numéro seul, nom au survol (vue d'ensemble).
+    numeros=False : marqueurs seuls, nom au survol (vue résumée). etiquettes : (lon, lat, texte) écrits sur la carte,
+    à gauche du point."""
     f = go.Figure()
     pts = []
     for nom, xy, couleur, largeur in traces:
@@ -127,17 +157,24 @@ def carte_campagne(lieux: list[dict], traces: list, hauteur: int = 560, largeur_
             if not g2:
                 continue
             rangs = [" · ".join(str(x["ordre"]) for x in v) for v in g2]
-            texte = [f"{r} {v[-1]['nom']}" if noms else r for r, v in zip(rangs, g2)]
+            texte = [f"{r} {v[-1]['nom']}" if noms else r for r, v in zip(rangs, g2)] if numeros else None
+            nom_groupe = groupe if numeros else groupe.split(" (numéro")[0]
             survol = ["<br>".join(f"{x['ordre']}. {html.escape(x['nom'])} ({x['annee']} av. J.-C.)"
                                   + (f" : {html.escape(x['approximatif'])}" if x.get("approximatif") else "")
                                   for x in v) for v in g2]
             f.add_trace(go.Scattermap(lon=[v[0]["lon"] for v in g2], lat=[v[0]["lat"] for v in g2], text=texte,
-                                      hovertext=survol, mode="markers+text", textposition=pos,
-                                      textfont=dict(size=13 if noms else 12, color=NUIT), name=groupe,
-                                      legendgroup=groupe, showlegend=groupe not in vus,
+                                      hovertext=survol, mode="markers+text" if numeros else "markers",
+                                      textposition=pos, textfont=dict(size=13 if noms else 12, color=NUIT),
+                                      name=nom_groupe, legendgroup=groupe, showlegend=groupe not in vus,
                                       marker=dict(size=taille, color=couleur),
                                       hovertemplate="%{hovertext}<extra></extra>"))
             vus.add(groupe)
+    for lon, lat, texte in etiquettes:          # message écrit sur la carte, à l'endroit dont il parle
+        # une seule trace : MapLibre coupe lui-même le texte en lignes (≈ 10 caractères larges) ; « markers+text » avec
+        # un marqueur transparent, car le mode « text » seul n'est pas dessiné sur ces cartes
+        f.add_trace(go.Scattermap(lon=[lon], lat=[lat], mode="markers+text", marker=dict(size=1, color="rgba(0,0,0,0)"),
+                                  text=[texte], textposition="middle left", textfont=dict(size=16, color=COUL["c"]),
+                                  showlegend=False, hoverinfo="skip"))
     tous = pts + [(l["lon"], l["lat"]) for l in lieux]
     view = fond.cadrage(tous, largeur_min=3.0, marge=marge, largeur_px=largeur_px)
     layers = [c for c in [fond_relief.couche(view["bounds"], largeur_px)] if c]

@@ -11,7 +11,7 @@ import plotly.graph_objects as go  # noqa: E402
 import streamlit as st  # noqa: E402
 
 from dashboard.components import layout as L  # noqa: E402
-from dashboard.components.alexandre import COUL, carte, carte_campagne  # noqa: E402
+from dashboard.components.alexandre import COUL, carte, carte_campagne, cle_troncon, traits_compares  # noqa: E402
 from dashboard.services import campagne as SC, conquetes as S  # noqa: E402
 from src.logistics import unites as U  # noqa: E402
 from src.retro import campagne as K, conquetes as C  # noqa: E402
@@ -126,28 +126,10 @@ else:
     lx = POUR_CARTE[i0:i1 + 1]
     t_doc, t_opt = PH[code][0]["legs"], PH[code][1]["legs"]
     noms = True
-# Trois catégories de traits, sans recouvrement : ce que les deux ordres partagent, et ce qui les distingue. Un
-# corridor parcouru dans un sens par un ordre et dans l'autre sens par l'autre compte comme commun (même chemin).
-def _cle(leg: str) -> str:
-    return ">".join(sorted(leg.split(">")))
-
-
-def categories(l_doc, l_opt, noms=("ordre suivi par Alexandre, là où il diffère",
-                                    "meilleur ordre, là où il diffère")) -> list:
+def categories(l_doc, l_opt, noms=None) -> list:
+    """Chemin commun, ordre suivi et meilleur ordre, tracés séparément (corridors lus dans Neo4j)."""
     seg = SC.troncons(tuple(dict.fromkeys([*l_doc, *l_opt])))
-
-    def joindre(legs):
-        xy = []
-        for g in legs:
-            if xy:
-                xy.append((None, None))
-            xy += seg.get(g, [])
-        return xy
-    kd, ko = {_cle(g) for g in l_doc}, {_cle(g) for g in l_opt}
-    return [("chemin commun aux deux ordres", joindre([g for g in l_doc if _cle(g) in ko]), GRIS_COMMUN, 3),
-            # bleu large dessous, rouge fin dessus : là où les deux longent la même vallée, les deux restent visibles
-            (noms[1], joindre([g for g in l_opt if _cle(g) not in kd]), COUL["a"], 6),
-            (noms[0], joindre([g for g in l_doc if _cle(g) not in ko]), COUL["c"], 3)]
+    return traits_compares(seg, l_doc, l_opt, *([noms] if noms else []))
 
 
 def lecture(codes) -> str:
@@ -155,7 +137,7 @@ def lecture(codes) -> str:
     ecarts = []
     for c in codes:
         d, o = PH[c]
-        if {_cle(g) for g in d["legs"]} == {_cle(g) for g in o["legs"]}:
+        if {cle_troncon(g) for g in d["legs"]} == {cle_troncon(g) for g in o["legs"]}:
             continue
         e, nom = d["days"] - o["days"], K.PHASES[c]["nom"]
         ecarts.append(f"**{nom}** : deux ordres presque équivalents (écart de {fr(e, 2)}\u00a0j)" if c in egaux else
@@ -166,7 +148,6 @@ def lecture(codes) -> str:
             + " ; ".join(ecarts) + ".")
 
 
-GRIS_COMMUN = "#4A5A68"
 codes_vue = list(K.PHASES) if vue == vues[0] else [vue.split(" · ")[0]]
 L.reading(lecture(codes_vue), title="Où les deux ordres diffèrent")
 fig = carte_campagne(lx, categories(t_doc, t_opt), hauteur=560 if noms else 600, noms=noms)
